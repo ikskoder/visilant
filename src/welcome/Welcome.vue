@@ -5,8 +5,10 @@ import { useI18n } from '~/composables/useI18n'
 import { useTheme } from '~/composables/useTheme'
 import { HISTORY_IMPORT_STATE_KEY, readHistoryImportState } from '~/logic/history-import'
 import { isolatePageZoom } from '~/logic/page-zoom'
+import { makeSettingsReadOnly } from '~/logic/storage'
 
-const { t, isLoaded } = useI18n()
+makeSettingsReadOnly()
+const { t, isLoaded, languageTag } = useI18n()
 useTheme()
 
 // The import runs in the background, so this page is a viewer of the published
@@ -221,7 +223,7 @@ function close() {
           <div class="flex gap-8">
             <div>
               <div class="welcome-figure">
-                {{ doneStats.domains.toLocaleString() }}
+                {{ doneStats.domains.toLocaleString(languageTag) }}
               </div>
               <div class="vz-small">
                 {{ t('importSitesStored') }}
@@ -229,7 +231,7 @@ function close() {
             </div>
             <div>
               <div class="welcome-figure">
-                {{ doneStats.visits.toLocaleString() }}
+                {{ doneStats.visits.toLocaleString(languageTag) }}
               </div>
               <div class="vz-small">
                 {{ t('familiarityVisitsUnit') }}
@@ -291,7 +293,7 @@ function close() {
         <h2 class="vz-title mb-2">
           {{ nothingToImport ? t('welcomeSavedTitleNoImport') : t('welcomeSavedTitle') }}
         </h2>
-        <ul class="vz-body space-y-1 list-disc pl-5">
+        <ul class="vz-body space-y-1 list-disc ps-5">
           <li>{{ t('welcomeSavedHostname') }}</li>
           <li>{{ t('welcomeSavedCount') }}</li>
           <li>{{ t('welcomeSavedFirstSeen') }}</li>

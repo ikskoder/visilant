@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "ನಿಮ್ಮ ಬ್ರೌಸಿಂಗ್ ಇತಿಹಾಸದ ಆಧಾರದಲ್ಲಿ ಒಂದೇ ರೀತಿ ಕಾಣುವ ವಿಳಾಸಗಳು ಮತ್ತು ನಕಲಿ ಸೈಟ್‌ಗಳ ಮೂಲಕ ನಡೆಯುವ ವಂಚನೆಯಿಂದ ರಕ್ಷಣೆ"
+  },
+  "securityWarning": {
+    "message": "ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್"
+  },
+  "inputWarningMessage": {
+    "message": "ನೀವು ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ನಲ್ಲಿ ಬರೆಯುತ್ತಿದ್ದೀರಿ. ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಕಾರ್ಡ್ ವಿವರ ನೀಡುವ ಮುನ್ನ ಬ್ರೌಸರ್‌ನ ಟೂಲ್‌ಬಾರ್ ಅಥವಾ ವಿಸ್ತರಣೆಗಳ ಮೆನುವಿನಿಂದ Visilant ತೆರೆದು ಇದು ನೀವು ಅಂದುಕೊಂಡ ಸೈಟ್ ಹೌದೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+  },
+  "copyAction": {
+    "message": "ಕಾಪಿ ಮಾಡಿ"
+  },
+  "copyDone": {
+    "message": "ಕಾಪಿ ಆಯಿತು"
+  },
+  "copyFailed": {
+    "message": "ಇಲ್ಲಿ ಕಾಪಿ ಮಾಡಲು ಆಗಲಿಲ್ಲ"
+  },
+  "copyWarningMessage": {
+    "message": "ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ನಲ್ಲಿ ಈಗಷ್ಟೇ ಏನೋ ಕಾಪಿ ಆಗಿದೆ. ಅದು ನೀವು ಆರಿಸಿದ್ದಕ್ಕಿಂತ ಬೇರೆಯಾಗಿರಬಹುದು. ಮುಖ್ಯವಾದ ಕಡೆ ಪೇಸ್ಟ್ ಮಾಡುವ ಮುನ್ನ ನೋಡಿ."
+  },
+  "avoidShell": {
+    "message": "ಕೆಲವು ಕೀಗಳನ್ನು ಒತ್ತಿ ನಂತರ Run ಬಾಕ್ಸ್ ಅಥವಾ ಟರ್ಮಿನಲ್‌ನಂತಹ ಕಡೆ ಪೇಸ್ಟ್ ಮಾಡಲು ಸೈಟ್ ಹೇಳಿದರೆ ಹಾಗೆ ಮಾಡಬೇಡಿ. ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್‌ನ ನಿಯಂತ್ರಣ ಪಡೆಯಬಲ್ಲ ಕಮಾಂಡ್ ಚಾಲನೆಯಾಗಬಹುದು."
+  },
+  "verifyContent": {
+    "message": "ನಿಜವಾಗಿ ಏನು ಕಾಪಿ ಆಗಿದೆ ಎಂದು ನೋಡಲು ಮೊದಲು ಟಿಪ್ಪಣಿಯಲ್ಲಿ ಪೇಸ್ಟ್ ಮಾಡಿ."
+  },
+  "warningSilenceHint": {
+    "message": "ಈ ಸೈಟ್‌ನ ಎಚ್ಚರಿಕೆ ನಿಲ್ಲಿಸಲು ಬ್ರೌಸರ್‌ನ ಟೂಲ್‌ಬಾರ್ ಅಥವಾ ವಿಸ್ತರಣೆಗಳ ಮೆನುವಿನಿಂದ Visilant ತೆರೆಯಿರಿ. ಸೈಟ್ ತಾನೇ ಅವನ್ನು ನಿಲ್ಲಿಸಲು ಹೇಳಿದರೆ ಅದು ವಂಚನೆ."
+  },
+  "settings": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "onThisPage": {
+    "message": "ಈ ಪುಟದಲ್ಲಿ"
+  },
+  "generalSettings": {
+    "message": "ಸಾಮಾನ್ಯ"
+  },
+  "familiaritySettings": {
+    "message": "ಸೈಟ್ ಪರಿಚಯದ ನಿಯಮಗಳು"
+  },
+  "familiarityIntro": {
+    "message": "ಯಾವಾಗ ಸೈಟ್ ಅನ್ನು ಪರಿಚಿತ ಎಂದು ಪರಿಗಣಿಸಬೇಕು. ಎಚ್ಚರಿಕೆಗಳು, ಐಕಾನ್ ಬಣ್ಣ, ಲಿಂಕ್ ಪರಿಶೀಲನೆ ಮತ್ತು ಪೇಸ್ಟ್ ತಡೆ ಈ ನಿರ್ಧಾರವನ್ನು ಅವಲಂಬಿಸಿವೆ."
+  },
+  "familiarityVisits": {
+    "message": "ಭೇಟಿಗಳು"
+  },
+  "familiarityVisitsDesc": {
+    "message": "ನೀವು ಸೈಟ್ ಅನ್ನು ಎಷ್ಟು ಬಾರಿ ಬಳಸಿದ್ದೀರಿ. ಪುಟದಲ್ಲಿ ಕ್ಲಿಕ್, ಟ್ಯಾಪ್, ಟೈಪ್ ಅಥವಾ ಸ್ಕ್ರಾಲ್ ಮಾಡಿದರೆ ಮಾತ್ರ ಭೇಟಿ ಎಣಿಸಲಾಗುತ್ತದೆ. ಕೇವಲ ಲೋಡ್ ಅಥವಾ ರೀಲೋಡ್ ಮಾಡಿದರೆ ಅಲ್ಲ. ಒಂದು ನಿಮಿಷದೊಳಗಿನ ಭೇಟಿಗಳನ್ನು ಒಂದಾಗಿ ಎಣಿಸಲಾಗುತ್ತದೆ."
+  },
+  "familiarityActiveDays": {
+    "message": "ಬಳಸಿದ ದಿನಗಳು"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "ಎಷ್ಟು ಬೇರೆ ಬೇರೆ ದಿನಗಳಲ್ಲಿ ಬಂದಿದ್ದೀರಿ. ಒಂದೇ ಮಧ್ಯಾಹ್ನ ಹತ್ತು ಬಾರಿ ಬಂದರೂ ಒಂದು ದಿನ."
+  },
+  "familiarityAge": {
+    "message": "ಮೊದಲ ಭೇಟಿಯಿಂದ"
+  },
+  "familiarityVisitsCompact": {
+    "message": "ಕನಿಷ್ಠ {n} ಭೇಟಿಗಳು"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "ಕನಿಷ್ಠ {n} ದಿನ ಬಳಕೆ"
+  },
+  "familiarityAgeCompact": {
+    "message": "ಮೊದಲ ಭೇಟಿಯಿಂದ ಕನಿಷ್ಠ {n} ದಿನಗಳು"
+  },
+  "familiarityAgeDesc": {
+    "message": "ಮೊದಲ ದಾಖಲಾದ ಭೇಟಿಯಿಂದ ಕಳೆದ ದಿನಗಳು."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "ಕನಿಷ್ಠ"
+  },
+  "familiarityVisitsUnit": {
+    "message": "ಭೇಟಿಗಳು"
+  },
+  "familiarityDaysUnit": {
+    "message": "ದಿನಗಳು"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "ಕನಿಷ್ಠ ಬೇಕಾದದ್ದು:"
+  },
+  "familiarityModeLabel": {
+    "message": "ಎಷ್ಟು ಷರತ್ತುಗಳು ಈಡೇರಬೇಕು"
+  },
+  "familiarityModeAll": {
+    "message": "ಚಾಲ್ತಿಯಲ್ಲಿರುವ ಎಲ್ಲ ಷರತ್ತುಗಳು"
+  },
+  "familiarityModeAny": {
+    "message": "ಅವುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ಒಂದು"
+  },
+  "familiarityModeAtLeast": {
+    "message": "ನಿರ್ದಿಷ್ಟ ಸಂಖ್ಯೆಯಷ್ಟು"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "ಈಡೇರಬೇಕಾದ ಷರತ್ತುಗಳ ಸಂಖ್ಯೆ"
+  },
+  "familiarityKeepOne": {
+    "message": "ಕನಿಷ್ಠ ಒಂದು ಷರತ್ತು ಚಾಲ್ತಿಯಲ್ಲಿರಬೇಕು."
+  },
+  "familiarityShowThresholds": {
+    "message": "ಪ್ರತಿ ಷರತ್ತಿಗೂ ಬೇಕಾದ ಸಂಖ್ಯೆ ತೋರಿಸಿ"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "ಸೈಟ್‌ನ ಸಂಖ್ಯೆಯ ಪಕ್ಕದಲ್ಲಿ ಷರತ್ತು ಈಡೇರಲು ಬೇಕಾದ ಸಂಖ್ಯೆಯೂ ಕಾಣುತ್ತದೆ."
+  },
+  "familiarityFactCheck": {
+    "message": "ಷರತ್ತು"
+  },
+  "familiarityFactValue": {
+    "message": "ಈ ಸೈಟ್"
+  },
+  "familiarityFactNeeded": {
+    "message": "ಕನಿಷ್ಠ"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "ಕೆಲವು ಸೈಟ್‌ಗಳ ದಿನಾಂಕ ದಾಖಲಾಗಿಲ್ಲ"
+  },
+  "familiarityNeedsImportText": {
+    "message": "ಸೈಟ್‌ಗಳಿಗೆ ಬಳಸಿದ ದಿನಗಳು ಅಥವಾ ಮೊದಲ ಭೇಟಿ ದಿನಾಂಕ ದಾಖಲಾಗಿಲ್ಲ. ಹಾಗಾಗಿ ಆ ಷರತ್ತುಗಳು ಈಡೇರುವುದಿಲ್ಲ. ಪೂರ್ಣ ಇತಿಹಾಸ ಆಮದು ಮಾಡಿದರೆ ಈ ಮಾಹಿತಿ ಸಿಗುತ್ತದೆ."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "ಇತಿಹಾಸ ಆಮದಿಗೆ ಹೋಗಿ"
+  },
+  "displaySettings": {
+    "message": "ಟೂಲ್‌ಬಾರ್ ಐಕಾನ್"
+  },
+  "displaySettingsPinNote": {
+    "message": "ಎರಡೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗಾಗಿ Visilant ಐಕಾನ್ ಅನ್ನು ಬ್ರೌಸರ್ ಟೂಲ್‌ಬಾರ್‌ಗೆ ಪಿನ್ ಮಾಡಿ."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ Visilant ಐಕಾನ್ ಮೆನುವಿನ ವಿಸ್ತರಣೆಗಳ ವಿಭಾಗದಲ್ಲಿದೆ. ಎರಡೂ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಪರಿಣಾಮ ಅಲ್ಲೇ ಕಾಣುತ್ತದೆ."
+  },
+  "dynamicIcon": {
+    "message": "ಬಣ್ಣ ಬದಲಿಸುವ ಐಕಾನ್"
+  },
+  "dynamicIconDesc": {
+    "message": "ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ನಲ್ಲಿ ಕೆಂಪು. ಅದರ ಎಚ್ಚರಿಕೆಗಳನ್ನು ನಿಲ್ಲಿಸಿದ್ದರೆ ಬೂದು."
+  },
+  "showBadge": {
+    "message": "ಐಕಾನ್‌ನಲ್ಲಿ ಸಂಖ್ಯೆ"
+  },
+  "badgeContentLabel": {
+    "message": "ಯಾವ ಸಂಖ್ಯೆ ತೋರಿಸಬೇಕು"
+  },
+  "badgeContentDesc": {
+    "message": "ಫಲಿತಾಂಶದ ಪ್ರಕಾರ ಬಣ್ಣ ಬದಲಾಗುತ್ತದೆ. ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ನ ಎಚ್ಚರಿಕೆ ನಿಲ್ಲಿಸಿದ್ದರೆ ಬೂದು. ಪರಿಚಯ ನಿಯಮಗಳಲ್ಲಿ ನಿಲ್ಲಿಸಿದ ಷರತ್ತು ಆರಿಸಲಾಗದು."
+  },
+  "badgeContentVisits": {
+    "message": "ಭೇಟಿಗಳು"
+  },
+  "badgeContentActiveDays": {
+    "message": "ಬಳಸಿದ ದಿನಗಳು"
+  },
+  "badgeContentAge": {
+    "message": "ಮೊದಲ ಭೇಟಿಯಿಂದ"
+  },
+  "badgeContentChecks": {
+    "message": "ಈಡೇರಿದ ಷರತ್ತುಗಳು"
+  },
+  "showBadgeDesc": {
+    "message": "ಈಗಿನ ಸೈಟ್‌ಗೆ ಸಂಬಂಧಿಸಿದ ಒಂದು ಸಂಖ್ಯೆ ಐಕಾನ್‌ನಲ್ಲಿ ಕಾಣುತ್ತದೆ."
+  },
+  "notificationSettings": {
+    "message": "ಎಚ್ಚರಿಕೆಗಳು"
+  },
+  "showWarningNotification": {
+    "message": "ಎಚ್ಚರಿಕೆ ತೋರಿಸಿ"
+  },
+  "showWarningNotificationDesc": {
+    "message": "ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ಗಳಲ್ಲಿ, ಕೆಳಗೆ ಆರಿಸಿದ ಸಂದರ್ಭಗಳಲ್ಲಿ ಮಾತ್ರ."
+  },
+  "notificationStyle": {
+    "message": "ಎಚ್ಚರಿಕೆ ಎಲ್ಲಿ ಕಾಣಬೇಕು"
+  },
+  "browserNotifications": {
+    "message": "ಸಿಸ್ಟಂ ಸೂಚನೆ"
+  },
+  "browserNotificationsDesc": {
+    "message": "ಸಿಸ್ಟಂ ಪುಟದ ಹೊರಗೆ ತೋರಿಸುವುದರಿಂದ ಯಾವ ಸೈಟ್ ಕೂಡ ಹಸ್ತಕ್ಷೇಪ ಮಾಡಲಾಗದು. “ಅಡಚಣೆ ಬೇಡ” ಮೋಡ್ ಇವನ್ನು ಮೌನವಾಗಿಡುತ್ತದೆ."
+  },
+  "inPageNotifications": {
+    "message": "ಪುಟದಲ್ಲಿ"
+  },
+  "inPageNotificationsDesc": {
+    "message": "ಪುಟದಲ್ಲೇ ಕಾಣುತ್ತದೆ. ಸಿಸ್ಟಂ ಅದನ್ನು ನಿಲ್ಲಿಸಲಾರದು, ಆದರೆ ನಕಲಿ ಸೈಟ್ ಅದನ್ನು ಮರೆಮಾಡಲು ಪ್ರಯತ್ನಿಸಬಹುದು."
+  },
+  "bothNotifications": {
+    "message": "ಎರಡೂ ಕಡೆ"
+  },
+  "notificationStylePinNote": {
+    "message": "ಯಾವುದನ್ನು ಆರಿಸಿದರೂ Visilant ಐಕಾನ್ ಪುಟದ ಹೊರಗಿರುತ್ತದೆ. ಸೈಟ್ ಅದನ್ನು ನಿಲ್ಲಿಸಲು, ತೆಗೆಯಲು ಅಥವಾ ಮೇಲೆ ನಕಲಿ ಐಕಾನ್ ತೋರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ಟೂಲ್‌ಬಾರ್‌ಗೆ ಪಿನ್ ಮಾಡಿಡಿ."
+  },
+  "databaseManagement": {
+    "message": "ನಿಮ್ಮ ಡೇಟಾ"
+  },
+  "importing": {
+    "message": "ಆಮದಾಗುತ್ತಿದೆ…"
+  },
+  "importHistoryIntro": {
+    "message": "ನೀವು ಈಗಾಗಲೇ ಬಳಸುವ ಸೈಟ್‌ಗಳನ್ನು ತಿಳಿಯಲು ಬ್ರೌಸರ್ ಇತಿಹಾಸವನ್ನು ಇದೇ ಸಾಧನದಲ್ಲಿ ಓದಲಾಗುತ್ತದೆ. ಏನನ್ನೂ ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ."
+  },
+  "importStatusNever": {
+    "message": "ಇನ್ನೂ ಏನೂ ಆಮದಾಗಿಲ್ಲ. ಕೆಳಗೆ ಆಮದು ಆರಂಭಿಸಿ."
+  },
+  "importStatusRunning": {
+    "message": "ಈಗ ಆಮದು ನಡೆಯುತ್ತಿದೆ."
+  },
+  "importStatusComplete": {
+    "message": "ದಿನಾಂಕ ಸೇರಿ ಸಂಪೂರ್ಣ ಆಮದಾಗಿದೆ."
+  },
+  "importStatusPartial": {
+    "message": "ಭೇಟಿಗಳ ಸಂಖ್ಯೆ ಸಿಕ್ಕಿದೆ. ಮೊದಲ ಭೇಟಿ ದಿನಾಂಕ ಮತ್ತು ಬಳಸಿದ ದಿನಗಳನ್ನು ಸೇರಿಸಲು ಆಮದು ಮಾಡಿ."
+  },
+  "importStatusInterrupted": {
+    "message": "ಆಮದು ಮಧ್ಯೆ ನಿಂತು ಮತ್ತೆ ಆರಂಭವಾಗಿಲ್ಲ. ಮತ್ತೆ ಚಾಲನೆ ಮಾಡಿದರೆ ನಿಂತಲ್ಲಿಂದ ಮುಂದುವರಿಯುತ್ತದೆ."
+  },
+  "importStatusCancelled": {
+    "message": "ಮುಗಿಯುವ ಮುನ್ನ ಆಮದು ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಭೇಟಿಗಳ ಲೆಕ್ಕ ಅಪೂರ್ಣವಿರಬಹುದು. ಮತ್ತೆ ಚಾಲನೆ ಮಾಡಿ."
+  },
+  "importStatusFailed": {
+    "message": "ಕಳೆದ ಆಮದಿನಲ್ಲಿ ದೋಷವಾಯಿತು. ಮತ್ತೆ ಆಮದು ಮಾಡಿ."
+  },
+  "importStatusUnsupported": {
+    "message": "ಈ ಬ್ರೌಸರ್ ವಿಸ್ತರಣೆಗಳಿಗೆ ಇತಿಹಾಸ ಓದಲು ಬಿಡುವುದಿಲ್ಲ. ಆಮದು ಮಾಡಲು ಏನೂ ಇಲ್ಲ. ನೀವು ಭೇಟಿ ನೀಡುತ್ತಾ ಹೋದಂತೆ ಸೈಟ್‌ಗಳು ಪರಿಚಿತವಾಗುತ್ತವೆ."
+  },
+  "importLastRun": {
+    "message": "ಕೊನೆಯ ಆಮದು"
+  },
+  "importSitesStored": {
+    "message": "ಸೈಟ್‌ಗಳು"
+  },
+  "importHistoryRun": {
+    "message": "ಇತಿಹಾಸ ಮತ್ತೆ ಆಮದು ಮಾಡಿ"
+  },
+  "importHistoryFirstRun": {
+    "message": "ಇತಿಹಾಸ ಆಮದು ಮಾಡಿ"
+  },
+  "importHistoryRunDesc": {
+    "message": "ಮತ್ತೆ ಮಾಡಿದರೂ ಸಂಖ್ಯೆಗಳನ್ನು ಹೋಲಿಸಲಾಗುತ್ತದೆ, ಕೂಡಿಸುವುದಿಲ್ಲ. ದೊಡ್ಡ ಇತಿಹಾಸಕ್ಕೆ ಸಮಯ ಬೇಕು. ರದ್ದು ಮಾಡಿದರೂ ಓದಿದ ಮಾಹಿತಿ ಉಳಿಯುತ್ತದೆ."
+  },
+  "statsUnknown": {
+    "message": "ದಾಖಲಾಗಿಲ್ಲ"
+  },
+  "statsNoneYet": {
+    "message": "ಯಾವುದೂ ಇಲ್ಲ"
+  },
+  "statsImportHint": {
+    "message": "ಇದಕ್ಕಾಗಿ ಬ್ರೌಸರ್ ಇತಿಹಾಸ ಆಮದು ಮಾಡಿ"
+  },
+  "untrackedHostBadge": {
+    "message": "ಎಣಿಸುವುದಿಲ್ಲ"
+  },
+  "untrackedHostTitle": {
+    "message": "ಇಲ್ಲಿ ಭೇಟಿಗಳನ್ನು ಎಣಿಸುವುದಿಲ್ಲ"
+  },
+  "untrackedHostText": {
+    "message": "localhost ಅಥವಾ printer.lan ನಂತಹ ಹೆಸರು ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಅಂತರ್ಜಾಲದಲ್ಲಿ ಯಾರೂ ಅದನ್ನು ನೋಂದಾಯಿಸಲಾಗದು. ಹಾಗಾಗಿ ಬೇರೆ ಸೈಟ್‌ನ ನಕಲು ಆಗಿರಲಾರದು. Visilant ಇಲ್ಲಿ ಭೇಟಿಗಳನ್ನು ಎಣಿಸುವುದಿಲ್ಲ, ಎಚ್ಚರಿಸುವುದಿಲ್ಲ."
+  },
+  "untrackedIpBadge": {
+    "message": "IP ವಿಳಾಸ"
+  },
+  "untrackedIpTitle": {
+    "message": "ಇದು IP ವಿಳಾಸ, ಡೊಮೇನ್ ಹೆಸರಲ್ಲ"
+  },
+  "untrackedIpText": {
+    "message": "ನಿಮ್ಮ ಮನೆಯ ರೂಟರ್‌ನಂತಹ ಖಾಸಗಿ ನೆಟ್‌ವರ್ಕ್ ವಿಳಾಸ. ಅಂತರ್ಜಾಲದಲ್ಲಿ ಯಾರೂ ಇದರ ಮಾಲೀಕರಾಗಲಾರರು. ಹಾಗಾಗಿ Visilant ಇಲ್ಲಿ ಭೇಟಿಗಳನ್ನು ಎಣಿಸುವುದಿಲ್ಲ, ಎಚ್ಚರಿಸುವುದಿಲ್ಲ."
+  },
+  "resetData": {
+    "message": "ಡೇಟಾ ಮರುಹೊಂದಿಸಿ"
+  },
+  "visitsInfo": {
+    "message": "ಸೈಟ್ ಭೇಟಿಗಳ ಎಲ್ಲ ಮಾಹಿತಿ"
+  },
+  "allSettings": {
+    "message": "ಎಲ್ಲ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "resetSelectedData": {
+    "message": "ಆರಿಸಿದ ಡೇಟಾ ಮರುಹೊಂದಿಸಿ"
+  },
+  "confirmReset": {
+    "message": "ಮರುಹೊಂದಿಕೆ ಖಚಿತಪಡಿಸಿ"
+  },
+  "confirmResetMessage": {
+    "message": "ಕೆಳಗಿನ ಡೇಟಾವನ್ನು ಖಂಡಿತ ಮರುಹೊಂದಿಸಬೇಕೇ?"
+  },
+  "cannotBeUndone": {
+    "message": "ಇದನ್ನು ಹಿಂತೆಗೆದುಕೊಳ್ಳಲು ಸಾಧ್ಯವಿಲ್ಲ"
+  },
+  "cancel": {
+    "message": "ರದ್ದುಮಾಡಿ"
+  },
+  "reset": {
+    "message": "ಮರುಹೊಂದಿಸಿ"
+  },
+  "languageSettings": {
+    "message": "ಭಾಷೆಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+  },
+  "selectLanguage": {
+    "message": "ಭಾಷೆ ಆರಿಸಿ"
+  },
+  "languageEnglish": {
+    "message": "ಇಂಗ್ಲಿಷ್"
+  },
+  "languageRussian": {
+    "message": "ರಷ್ಯನ್"
+  },
+  "languageUkrainian": {
+    "message": "ಉಕ್ರೇನಿಯನ್"
+  },
+  "showInputWarning": {
+    "message": "ಟೈಪ್ ಅಥವಾ ಪೇಸ್ಟ್ ಮಾಡುವಾಗ"
+  },
+  "showInputWarningDesc": {
+    "message": "ಪಾಸ್‌ವರ್ಡ್, ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ಅಥವಾ ಕೋಡ್ ತಪ್ಪು ಸೈಟ್‌ಗೆ ಹೋಗದಂತೆ ಎಚ್ಚರಿಸಲು ಕೊನೆಯ ಅವಕಾಶ."
+  },
+  "showCopyWarning": {
+    "message": "ನೀವು ಅಥವಾ ನಿಮ್ಮ ಪರವಾಗಿ ಸೈಟ್ ಏನಾದರೂ ಕಾಪಿ ಮಾಡಿದಾಗ"
+  },
+  "showCopyWarningDesc": {
+    "message": "ನೀವು ಆರಿಸಿದ್ದಕ್ಕೆ ಬದಲಾಗಿ ಟರ್ಮಿನಲ್ ಕಮಾಂಡ್‌ನಂತಹ ಬೇರೆ ಏನಾದರೂ ಕ್ಲಿಪ್‌ಬೋರ್ಡ್‌ಗೆ ಬರಬಹುದು. ಬಟನ್ ಒತ್ತಿದಾಗ ಸೈಟ್ ತಾನೇ ಏನಾದರೂ ಕಾಪಿ ಮಾಡಿದರೂ ಅನ್ವಯಿಸುತ್ತದೆ."
+  },
+  "bothWarningTriggers": {
+    "message": "ಎರಡೂ ಸಂದರ್ಭಗಳಲ್ಲಿ"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ಗಳಲ್ಲಿ ಪೇಸ್ಟ್ ತಡೆಯಿರಿ"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "ವಿಳಾಸ ನೋಡಲು ಮೊದಲ ಬಾರಿ ಪೇಸ್ಟ್ ತಡೆಯುತ್ತೇವೆ. ಅನುಮತಿ ನೀಡಿ ಮತ್ತೆ ಪೇಸ್ಟ್ ಮಾಡಿ. ಈ ಪುಟದಲ್ಲಿ ಮತ್ತೆ ಕೇಳುವುದಿಲ್ಲ. ಮೇಲಿನ ಎಚ್ಚರಿಕೆ ನಿಲ್ಲಿಸಿದ್ದರೂ ಇದು ಕೆಲಸ ಮಾಡುತ್ತದೆ."
+  },
+  "pasteInterceptTitle": {
+    "message": "ಪೇಸ್ಟ್ ತಡೆಯಲಾಗಿದೆ"
+  },
+  "pasteInterceptMessage": {
+    "message": "ಏನೂ ಪೇಸ್ಟ್ ಆಗಿಲ್ಲ. ಇದು ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್. ಪಾಸ್‌ವರ್ಡ್, ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ಅಥವಾ ಕೋಡ್ ಆಗಿದ್ದರೆ ಮೊದಲು ನೀವು ತೆರೆಯಬೇಕೆಂದಿದ್ದ ಸೈಟ್ ಇದೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "“ಪೇಸ್ಟ್ ಮಾಡಲು ಬಿಡಿ” ಒತ್ತಿ ಮತ್ತೆ ಪೇಸ್ಟ್ ಮಾಡಿ. ಈ ಪುಟದಲ್ಲಿ ಮತ್ತೆ ಕೇಳುವುದಿಲ್ಲ."
+  },
+  "pasteInterceptAllow": {
+    "message": "ಪೇಸ್ಟ್ ಮಾಡಲು ಬಿಡಿ"
+  },
+  "pasteInterceptCancel": {
+    "message": "ಪೇಸ್ಟ್ ಮಾಡಬೇಡಿ"
+  },
+  "pasteInterceptReveal": {
+    "message": "ವಿಷಯ ತೋರಿಸಿ"
+  },
+  "pasteInterceptHide": {
+    "message": "ವಿಷಯ ಮರೆಮಾಡಿ"
+  },
+  "pasteInterceptChars": {
+    "message": "ಅಕ್ಷರಗಳು"
+  },
+  "pasteInterceptKindText": {
+    "message": "ಪಠ್ಯ"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "ವೆಬ್ ವಿಳಾಸ"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "ಇಮೇಲ್ ವಿಳಾಸ"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "ಅಂಕೆಗಳು, ಉದಾ. ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ಅಥವಾ ಕೋಡ್"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "ಯಾವಾಗ ಎಚ್ಚರಿಸಬೇಕು"
+  },
+  "currentDomain": {
+    "message": "ಈ ವಿಳಾಸ"
+  },
+  "checkedDomain": {
+    "message": "ಪರಿಶೀಲಿಸಿದ ವಿಳಾಸ"
+  },
+  "baseDomain": {
+    "message": "ಸೈಟ್"
+  },
+  "relatedDomains": {
+    "message": "ಈ ಸೈಟ್‌ನ ವಿಳಾಸಗಳು"
+  },
+  "foldTotal": {
+    "message": "ಒಟ್ಟು"
+  },
+  "foldMax": {
+    "message": "ಗರಿಷ್ಠ"
+  },
+  "familySummaryTitle": {
+    "message": "ಈ ಸೈಟ್‌ನ ಎಲ್ಲ ವಿಳಾಸಗಳು ಸೇರಿ"
+  },
+  "shortenerHostNotice": {
+    "message": "ಲಿಂಕ್ ಚಿಕ್ಕದಾಗಿಸುವ ಸೇವೆ. ಇದರ ಲಿಂಕ್‌ಗಳು ಯಾವುದೇ ಸೈಟ್‌ಗೆ ಹೋಗಬಹುದು. ಇಲ್ಲಿನ ಭೇಟಿಗಳಿಂದ ಲಿಂಕ್ ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತದೆಂದು ತಿಳಿಯುವುದಿಲ್ಲ."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "ಈ ಸೈಟ್‌ನಲ್ಲಿ ಇನ್ನೇನೂ ದಾಖಲಾಗಿಲ್ಲ."
+  },
+  "listNumberLabel": {
+    "message": "ಸಂಖ್ಯೆ"
+  },
+  "listShowLabel": {
+    "message": "ತೋರಿಸಿ"
+  },
+  "listSortLabel": {
+    "message": "ಕ್ರಮ"
+  },
+  "sortByName": {
+    "message": "ಹೆಸರು"
+  },
+  "sortToName": {
+    "message": "ಹೆಸರಿನಂತೆ ಜೋಡಿಸಿ. ಈಗ ತೋರಿಸಿದ ಸಂಖ್ಯೆಯಂತೆ ಇದೆ"
+  },
+  "sortToNumber": {
+    "message": "ತೋರಿಸಿದ ಸಂಖ್ಯೆಯಂತೆ ಜೋಡಿಸಿ. ಈಗ ಹೆಸರಿನಂತೆ ಇದೆ"
+  },
+  "firstVisitOn": {
+    "message": "ಮೊದಲ ಭೇಟಿ ದಿನಾಂಕ"
+  },
+  "sortOrderToAsc": {
+    "message": "ಏರಿಕೆ ಕ್ರಮದಲ್ಲಿ ತೋರಿಸಿ. ಈಗ ಇಳಿಕೆ ಕ್ರಮ"
+  },
+  "sortOrderToDesc": {
+    "message": "ಇಳಿಕೆ ಕ್ರಮದಲ್ಲಿ ತೋರಿಸಿ. ಈಗ ಏರಿಕೆ ಕ್ರಮ"
+  },
+  "caseToUpper": {
+    "message": "ದೊಡ್ಡ ಅಕ್ಷರ ತೋರಿಸಿ. ಈಗ ಸಣ್ಣ ಅಕ್ಷರ"
+  },
+  "caseToLower": {
+    "message": "ಸಣ್ಣ ಅಕ್ಷರ ತೋರಿಸಿ. ಈಗ ದೊಡ್ಡ ಅಕ್ಷರ"
+  },
+  "punycodeShowAscii": {
+    "message": "ಕೋಡ್ ರೂಪ ತೋರಿಸಿ (Punycode). ಈಗ ಓದಬಹುದಾದ ರೂಪ"
+  },
+  "punycodeShowUnicode": {
+    "message": "ಓದಬಹುದಾದ ರೂಪ ತೋರಿಸಿ. ಈಗ ಕೋಡ್ ರೂಪ (Punycode)"
+  },
+  "domainOriginal": {
+    "message": "ಓದಬಹುದಾದ ರೂಪ"
+  },
+  "domainPunycode": {
+    "message": "ಕೋಡ್ ರೂಪ (Punycode)"
+  },
+  "current": {
+    "message": "ಈಗಿನದು"
+  },
+  "noVisitData": {
+    "message": "ಈ ಸೈಟ್‌ಗೆ ಇನ್ನೂ ಭೇಟಿಗಳು ದಾಖಲಾಗಿಲ್ಲ."
+  },
+  "visitWebsite": {
+    "message": "ಸೈಟ್ ಬಗ್ಗೆ Visilant ಗೆ ಏನು ಗೊತ್ತಿದೆ ಎಂದು ನೋಡಲು ಸೈಟ್ ತೆರೆಯಿರಿ"
+  },
+  "logoAlt": {
+    "message": "Visilant ಲೋಗೋ"
+  },
+  "tamperingMessage": {
+    "message": "ಈ ಪುಟ Visilant ಎಚ್ಚರಿಕೆಗಳನ್ನು ಮರೆಮಾಡಲು ಪ್ರಯತ್ನಿಸಿದೆ. ನಕಲಿ ಸೈಟ್‌ಗಳು ಹೀಗೆ ಮಾಡುತ್ತವೆ. ನಿಜವಾದ ಸೈಟ್‌ಗಳಲ್ಲೂ ತಪ್ಪಾಗಿ ಆಗಬಹುದು. ಇಲ್ಲಿ ಏನಾದರೂ ಟೈಪ್ ಮಾಡುವ ಮುನ್ನ ಬ್ರೌಸರ್ ಟೂಲ್‌ಬಾರ್ ಅಥವಾ ವಿಸ್ತರಣೆಗಳ ಮೆನುವಿನಲ್ಲಿ Visilant ತೆರೆದು ಸೈಟ್ ಪರಿಶೀಲಿಸಿ."
+  },
+  "linkSafetySettings": {
+    "message": "ಲಿಂಕ್ ಪರಿಶೀಲನೆ"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "ತೆರೆಯುವ ಮುನ್ನ ಲಿಂಕ್ ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತದೆಂದು ತೋರಿಸುತ್ತದೆ."
+  },
+  "linkSafetyEnabled": {
+    "message": "ಲಿಂಕ್ ಪರಿಶೀಲಿಸಿ"
+  },
+  "linkTooltipTrigger": {
+    "message": "ಲಿಂಕ್ ಪರಿಶೀಲನೆ ಯಾವಾಗ ತೋರಿಸಬೇಕು"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "ಪಾಯಿಂಟರ್ ಇಟ್ಟಾಗ"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "ಲಿಂಕ್ ಮೇಲೆ ಪಾಯಿಂಟರ್ ನಿಂತಾಗ ಕಾಣುತ್ತದೆ. ಚಿಕ್ಕ ಲಿಂಕ್‌ಗಳನ್ನು ಕೂಡಲೇ ಅನುಸರಿಸುವ ಆಯ್ಕೆ ಇದ್ದರೆ ಆಗಲೇ ವಿನಂತಿ ಹೋಗುತ್ತದೆ."
+  },
+  "linkHoverDelay": {
+    "message": "ಪರಿಶೀಲನೆ ಕಾಣಲು ಕಾಯುವ ಸಮಯ"
+  },
+  "linkHoverDelayDesc": {
+    "message": "ಲಿಂಕ್ ಮೇಲೆ ಎಷ್ಟು ಹೊತ್ತು ಪಾಯಿಂಟರ್ ಇರಿಸಬೇಕು."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "ಸೆ."
+  },
+  "linkHoverDelayInstant": {
+    "message": "ಕೂಡಲೇ"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "ಬಲ ಕ್ಲಿಕ್ ಮಾಡಿದಾಗ (ಸಂದರ್ಭ ಮೆನು)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "ಲಿಂಕ್ ಮೇಲೆ ಬಲ ಕ್ಲಿಕ್ ಮಾಡಿದರೆ ಮೆನುವಿನಲ್ಲಿ “ಈ ಲಿಂಕ್ ಪರಿಶೀಲಿಸಿ” ಕಾಣುತ್ತದೆ."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "ಫೋನ್‌ನಲ್ಲಿ ಲಿಂಕ್ ಮೇಲೆ ಇರಿಸಲು ಪಾಯಿಂಟರ್ ಇಲ್ಲದ ಕಾರಣ ಇದು ಲಭ್ಯವಿಲ್ಲ."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android ಗಾಗಿ Firefox ನಲ್ಲಿ ಒತ್ತಿಹಿಡಿದಾಗ ಬರುವ ಮೆನುಗೆ ವಿಸ್ತರಣೆಗಳು ಆಯ್ಕೆ ಸೇರಿಸಲು ಆಗುವುದಿಲ್ಲ."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "ಈ ಸಾಧನದಲ್ಲಿ ಪಾಯಿಂಟರ್ ಅಥವಾ ಬಲ ಕ್ಲಿಕ್ ಇಲ್ಲ. ತಡೆದ ಲಿಂಕ್‌ಗಳಿಗೆ ಮಾತ್ರ ಪರಿಶೀಲನೆ ಕಾಣುತ್ತದೆ. ಯಾವುದನ್ನು ತಡೆಯಬೇಕೆಂದು ಕೆಳಗೆ ಆರಿಸಿ."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "ಒತ್ತಿಹಿಡಿದಾಗ ಬರುವ ಮೆನುಗೆ ಆಯ್ಕೆ ಸೇರಿಸಲು ಈ ಬ್ರೌಸರ್ ವಿಸ್ತರಣೆಗಳಿಗೆ ಬಿಡುವುದಿಲ್ಲ. ಆದ್ದರಿಂದ ಲಿಂಕ್ ಮೇಲೆ ಪಾಯಿಂಟರ್ ನಿಂತಾಗ ಪರಿಶೀಲನೆ ಕಾಣುತ್ತದೆ."
+  },
+  "linkShowVisitCount": {
+    "message": "ಲಿಂಕ್ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಪರಿಚಯದ ಮಾಹಿತಿ ತೋರಿಸಿ"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "ಫಲಿತಾಂಶದ ಜೊತೆಗೆ ಭೇಟಿಗಳು, ಬಳಸಿದ ದಿನಗಳು ಹಾಗೂ ಮೊದಲ ಭೇಟಿಯಿಂದ ಕಳೆದ ದಿನಗಳನ್ನು ಯಾವಾಗ ತೋರಿಸಬೇಕು."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "ಯಾವಾಗಲೂ"
+  },
+  "linkShowVisitCountNever": {
+    "message": "ಎಂದಿಗೂ ಬೇಡ"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ಗಳಿಗೆ ಮಾತ್ರ"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "ಪರಿಚಿತ ಸೈಟ್‌ಗಳಿಗೆ ಮಾತ್ರ"
+  },
+  "linkShortUrlSection": {
+    "message": "ಚಿಕ್ಕ ಲಿಂಕ್‌ಗಳು"
+  },
+  "linkShortUrlModeOff": {
+    "message": "ಎಂದಿಗೂ ಅನುಸರಿಸಬೇಡಿ"
+  },
+  "linkShortUrlModeButton": {
+    "message": "ಬಟನ್ ಒತ್ತಿದಾಗ ಅನುಸರಿಸಿ"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "ಲಿಂಕ್ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಬಟನ್ ಒತ್ತುವವರೆಗೆ ವಿನಂತಿ ಹೋಗುವುದಿಲ್ಲ."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "ಕೂಡಲೇ ಅನುಸರಿಸಿ"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "ನೀವು ನೋಡುವ ಪ್ರತಿ ಚಿಕ್ಕ ಲಿಂಕ್‌ನ ದಾರಿಯಲ್ಲಿ ಕೊನೆಯ ಸೈಟ್ ಸೇರಿ ಎಲ್ಲ ಸೈಟ್‌ಗಳಿಗೂ ಕೂಡಲೇ ವಿನಂತಿ ಹೋಗುತ್ತದೆ, ಕ್ಲಿಕ್ ಮಾಡದಿದ್ದರೂ ಸಹ."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "ಸೈಟ್ ಹೆಸರು ಮಾತ್ರವಲ್ಲದೆ ಗಮ್ಯದ ಪೂರ್ಣ ವಿಳಾಸ ತೋರಿಸಿ"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "ದಾರಿಯ ಪ್ರತಿ ಹಂತವನ್ನೂ ತೋರಿಸಿ"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "ಗೊತ್ತಿರುವ ಚಿಕ್ಕ ಲಿಂಕ್‌ಗಳ ಜೊತೆಗೆ ಯಾವುದೇ ಲಿಂಕ್ ಅನುಸರಿಸಲು ಆಯ್ಕೆ ನೀಡಿ"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "ಒಳಗಿನ ಪಟ್ಟಿಯಲ್ಲಿ ಯಾವುದಾದರೂ ಸೇವೆ ತಪ್ಪಿಹೋಗಿದ್ದರೆ ಉಪಯುಕ್ತ. “ಕೂಡಲೇ ಅನುಸರಿಸಿ” ಆರಿಸಿದರೆ ನೀವು ನೋಡುವ ಪ್ರತಿ ಲಿಂಕ್‌ಗೂ ವಿನಂತಿ ಹೋಗುತ್ತದೆ."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "ಲಿಂಕ್ ಚಿಕ್ಕದಾಗಿಸುವ ಸೇವೆಗಳ ಪಟ್ಟಿಗಳು"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "ಸಾಲಿಗೊಂದು ವಿಳಾಸ. ಪ್ರತಿಯೊಂದರಲ್ಲಿ ಸೇವೆಗಳ ಸರಳ ಪಠ್ಯದ ಪಟ್ಟಿ ಇರಬೇಕು. ಬಟನ್ ಒತ್ತಿದಾಗ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತದೆ."
+  },
+  "linkScopeMode": {
+    "message": "ಸಕ್ರಿಯವಾಗಿರುವ ಕಡೆ"
+  },
+  "linkScopeModeDesc": {
+    "message": "ಲಿಂಕ್ ಎಲ್ಲಿ ಪರಿಶೀಲಿಸಬೇಕು. ನಿರೀಕ್ಷಿಸದ ಲಿಂಕ್ ಎಲ್ಲಿ ಬೇಕಾದರೂ ಸಿಗಬಹುದು. ಆದ್ದರಿಂದ ಪ್ರತಿ ಸೈಟ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸುವುದು ಒಳ್ಳೆಯದು."
+  },
+  "linkScopeEverywhere": {
+    "message": "ಪ್ರತಿ ಸೈಟ್‌ನಲ್ಲಿ"
+  },
+  "linkScopeWhitelist": {
+    "message": "ಈ ಸೈಟ್‌ಗಳಲ್ಲಿ ಮಾತ್ರ"
+  },
+  "linkScopeBlacklist": {
+    "message": "ಈ ಸೈಟ್‌ಗಳನ್ನು ಬಿಟ್ಟು ಎಲ್ಲೆಡೆ"
+  },
+  "linkScopeDomains": {
+    "message": "ಸಾಲಿಗೊಂದು ಡೊಮೇನ್"
+  },
+  "linkScopeDomainsNote": {
+    "message": "ಸಾಲಿಗೊಂದು. ಉಪಡೊಮೇನ್‌ಗಳೂ ಸೇರಿವೆ."
+  },
+  "linkTooltipFamiliar": {
+    "message": "ಪರಿಚಿತ ಸೈಟ್"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "ಎಂದೂ ಭೇಟಿ ನೀಡಿಲ್ಲ"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "ಲಿಂಕ್ ಒಂದು ಸೈಟ್ ತೋರಿಸಿ ಮತ್ತೊಂದಕ್ಕೆ ಕರೆದೊಯ್ಯುತ್ತದೆ."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "ತೋರಿಸುವುದು"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "ಹೋಗುವುದು"
+  },
+  "addressMeantToReadAs": {
+    "message": "ಓದಿದಾಗ ಹೀಗೆ ಕಾಣುತ್ತದೆ"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ ಮೊದಲು ದಾರಿ ತಪ್ಪಿಸುವ ಹೆಸರು, ಅದನ್ನು ಕಡೆಗಣಿಸಿ"
+  },
+  "domainMarkerIpHost": {
+    "message": "IP ವಿಳಾಸ, ಡೊಮೇನ್ ಹೆಸರಲ್ಲ"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} ನಲ್ಲಿ ಯಾರು ಬೇಕಾದರೂ ಸೈಟ್ ಮಾಡಬಹುದು. ಇದನ್ನು ಸ್ವತಃ ಆ ವೇದಿಕೆಯೇ ನಡೆಸುವುದಿಲ್ಲ."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} ಹಾಗೆ ಕಾಣುವಂತೆ ಮಾಡಿದೆ ಆದರೆ ನಿಜವಾದ ಸೈಟ್ {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "ಉಪಡೊಮೇನ್‌ನ ಹಲವು ಹಂತಗಳು"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "ವಿಳಾಸದ ಒಂದೇ ಭಾಗದಲ್ಲಿ ಹಲವು ಲಿಪಿಗಳು"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "ಎಲ್ಲವೂ ಲ್ಯಾಟಿನ್‌ನಂತೆ ಕಾಣುವ {alphabet} ಲಿಪಿಯ ಅಕ್ಷರಗಳು"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "ಓದಿದರೆ ಲ್ಯಾಟಿನ್ ಹೆಸರಿನಂತೆ ತೋರುತ್ತದೆ ಆದರೆ ವಿಳಾಸ ಬೇರೆ."
+  },
+  "domainMarkerNonLatin": {
+    "message": "ಲ್ಯಾಟಿನ್‌ನಲ್ಲಿರುವ {ending} ಮೊದಲು {alphabet} ಲಿಪಿಯಲ್ಲಿ {name} ಇದೆ"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{endingAlphabet} ಲಿಪಿಯ {ending} ಮೊದಲು {alphabet} ಲಿಪಿಯಲ್ಲಿ {name} ಇದೆ"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "ಬೇರೆ ಲಿಪಿಯ {ending} ಮೊದಲು {alphabet} ಲಿಪಿಯಲ್ಲಿ {name} ಇದೆ"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "ಹೆಸರು ಮತ್ತು ಅದರ ಕೊನೆಯ ಭಾಗ ಒಂದೇ ಲಿಪಿಯಲ್ಲಿರುತ್ತವೆ ಎಂದು Visilant ನಿರೀಕ್ಷಿಸುತ್ತದೆ."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "{alphabet} ಲಿಪಿಯ ಹೆಸರಿನ ಕೊನೆಯ ಭಾಗವೂ ಅದೇ ಲಿಪಿಯಲ್ಲಿರುತ್ತದೆ ಎಂದು Visilant ನಿರೀಕ್ಷಿಸುತ್ತದೆ, ಉದಾ. {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "ಸಿರಿಲಿಕ್"
+  },
+  "scriptGreek": {
+    "message": "ಗ್ರೀಕ್"
+  },
+  "scriptArmenian": {
+    "message": "ಅರ್ಮೇನಿಯನ್"
+  },
+  "scriptGeorgian": {
+    "message": "ಜಾರ್ಜಿಯನ್"
+  },
+  "scriptHebrew": {
+    "message": "ಹೀಬ್ರೂ"
+  },
+  "scriptArabic": {
+    "message": "ಅರೇಬಿಕ್"
+  },
+  "scriptDevanagari": {
+    "message": "ದೇವನಾಗರಿ"
+  },
+  "scriptBengali": {
+    "message": "ಬಂಗಾಳಿ"
+  },
+  "scriptThai": {
+    "message": "ಥಾಯ್"
+  },
+  "scriptCjk": {
+    "message": "ಚೀನೀ, ಜಪಾನೀಸ್ ಅಥವಾ ಕೊರಿಯನ್"
+  },
+  "scriptOther": {
+    "message": "ಲ್ಯಾಟಿನ್ ಅಲ್ಲದ"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "ಪರಿಚಿತ ಸೈಟ್"
+  },
+  "lookalikeWhoProvider": {
+    "message": "ಹೆಸರಾಂತ ಇಮೇಲ್ ಸೇವೆ"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "{who} {site} ಹಾಗೆ ಕಾಣಿಸಲು ಕೆಲವು ಅಕ್ಷರಗಳ ಬದಲು ಅದೇ ರೀತಿ ಕಾಣುವ ಅಕ್ಷರಗಳನ್ನು ಬಳಸಿರಬಹುದು"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "{who} {site} ಹಾಗೆ ಕಾಣಿಸಲು ಒಂದೆರಡು ಅಕ್ಷರ ಬದಲಿಸಿರಬಹುದು"
+  },
+  "lookalikeReasonContains": {
+    "message": "{who} {site} ಹಾಗೆ ಕಾಣಿಸಲು ಹೆಚ್ಚುವರಿ ಪಠ್ಯ ಸೇರಿಸಿರಬಹುದು"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "{who} {site} ಹಾಗೆ ತೋರಿಸಿರಬಹುದು ಆದರೆ ನಿಜವಾದ ಸೈಟ್ {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "{who} {site} ಹಾಗೆ ಕಾಣಿಸಲು ಅದೇ ಹೆಸರಿನ ಕೊನೆಯ ಭಾಗ ಬದಲಿಸಿರಬಹುದು"
+  },
+  "verdictUnchecked": {
+    "message": "ಪರಿಶೀಲಿಸಿಲ್ಲ"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "ಲಿಂಕ್ ಪರಿಶೀಲಿಸಿಲ್ಲ"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ಗೆ ಈಗ ಸೈಟ್ ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ. ಹಿಂದೆ ಇಲ್ಲಿಗೆ ಬಂದಿದ್ದೀರಾ ಎಂದು ಹೇಳಲಾಗದು. ಪುಟ ಮತ್ತೆ ಲೋಡ್ ಮಾಡಿದರೆ ಸಾಮಾನ್ಯವಾಗಿ ಸರಿಯಾಗುತ್ತದೆ."
+  },
+  "linkInterceptOpen": {
+    "message": "ಲಿಂಕ್ ತೆರೆಯಿರಿ"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ"
+  },
+  "linkInterceptAllowLink": {
+    "message": "ಈ ಲಿಂಕ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ"
+  },
+  "mismatchVisitsHidden": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದ ಮರೆಮಾಡಿದೆ"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "ನಿಮ್ಮ ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಲಿಂಕ್"
+  },
+  "linkInterceptLocalHint": {
+    "message": "ಈ ಲಿಂಕ್ ಅಂತರ್ಜಾಲದ ಸೈಟ್ ಬದಲು ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ನಿಮ್ಮ ನೆಟ್‌ವರ್ಕ್‌ನ ರೂಟರ್‌ನಂತಹ ಸಾಧನಕ್ಕೆ ಹೋಗುತ್ತದೆ. ವೆಬ್ ಪುಟ ಇಂಥ ಲಿಂಕ್ ಮೂಲಕ ಅದರ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬದಲಿಸಬಹುದು."
+  },
+  "linkInterceptTitle": {
+    "message": "ಮುಂದೆ ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್ ಇದೆ"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "ಚಿಕ್ಕ ಲಿಂಕ್"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "ಲಿಂಕ್ ಪರಿಶೀಲನೆ"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "ನೀವು ಬಳಸುವ ಸೈಟ್‌ಗೆ ಹೋಗಬೇಕೆಂದಿದ್ದರೆ ಇದು ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಹಣ ಕದಿಯಲು ಮಾಡಿದ ನಕಲಿ ಇರಬಹುದು. ಆ ಸೈಟ್ ಅನ್ನು ಎಂದಿನಂತೆ ಬುಕ್‌ಮಾರ್ಕ್‌ನಿಂದ ಅಥವಾ ವಿಳಾಸ ಟೈಪ್ ಮಾಡಿ ತೆರೆಯಿರಿ."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "ಸೈಟ್ ವಿವರಗಳು"
+  },
+  "linkInterceptContinue": {
+    "message": "ಆದರೂ ತೆರೆಯಿರಿ"
+  },
+  "linkInterceptStatus": {
+    "message": "ಸ್ಥಿತಿ"
+  },
+  "linkTooltipDestination": {
+    "message": "ಗಮ್ಯ"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಸೈಟ್ ವಿವರಗಳು"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "ಈ ಲಿಂಕ್ ಪರಿಶೀಲಿಸಿ"
+  },
+  "linkTooltipShortener": {
+    "message": "ಚಿಕ್ಕ ಲಿಂಕ್"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "ನಿಜವಾದ ಗಮ್ಯ"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "ಲಿಂಕ್ ಅನುಸರಿಸುತ್ತಿದ್ದೇವೆ…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "ಈ ಲಿಂಕ್ ನಿಮ್ಮ ನೆಟ್‌ವರ್ಕ್‌ನ ರೂಟರ್ ಅಥವಾ ಕಂಪ್ಯೂಟರ್‌ಗೆ ಹೋಗುತ್ತದೆ. Visilant ಅಲ್ಲೇ ನಿಲ್ಲುತ್ತದೆ. ಅಂತಿಮ ಗಮ್ಯ ತಿಳಿದಿಲ್ಲ."
+  },
+  "linkTooltipResolveError": {
+    "message": "ಲಿಂಕ್ ಎಲ್ಲಿಗೆ ಹೋಗುತ್ತದೆಂದು ತಿಳಿಯಲಿಲ್ಲ"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant ಲಿಂಕ್ ಅನುಸರಿಸಿದಾಗ ಅದು ಅದೇ ಸೈಟ್‌ನಲ್ಲಿತ್ತು."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "ಚಿಕ್ಕ ಲಿಂಕ್‌ನ ಗಮ್ಯ ತಿಳಿಯಲಿಲ್ಲ. ಅದು ಕೆಲಸ ಮಾಡದಿರಬಹುದು ಅಥವಾ ಸೇವೆ ಪರಿಶೀಲನೆ ತಡೆದಿರಬಹುದು."
+  },
+  "linkResolveTry": {
+    "message": "ಗಮ್ಯ ಪತ್ತೆ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "ಚಿಕ್ಕ ಲಿಂಕ್ ಅನುಸರಿಸಿದಾಗ ಕೊನೆಯ ಸೈಟ್ ಸೇರಿ ದಾರಿಯ ಪ್ರತಿ ಸೈಟ್‌ಗೂ ವಿನಂತಿ ಹೋಗುತ್ತದೆ. ಪ್ರತಿಯೊಂದಕ್ಕೂ ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ವಿಳಾಸದಿಂದ ಭೇಟಿ ಕಾಣುತ್ತದೆ. ಒಮ್ಮೆ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುವ ಲಿಂಕ್ ಮತ್ತೆ ಕೆಲಸ ಮಾಡದಿರಬಹುದು. ಪುಟ ತೋರಿಸುವುದಿಲ್ಲ, ಸ್ಕ್ರಿಪ್ಟ್ ಓಡುವುದಿಲ್ಲ."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "ಈ ಲಿಂಕ್‌ನ ನಿಜವಾದ ಗಮ್ಯ ಮರೆಯಾಗಿದೆ."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "ದಾರಿಯ ಹಂತಗಳು"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "ಬಹುಶಃ"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant ಸೈನ್ ಇನ್ ಮಾಡದೆ ಈ ಲಿಂಕ್ ತೆರೆಯಿತು. ಸೈನ್ ಇನ್ ಮಾಡಿದವರಿಗೆ ಸೈಟ್ ಬೇರೆ ಪುಟ ತೋರಿಸಬಹುದು. ಹಾಗಾಗಿ ನೀವು ಬೇರೆಡೆ ತಲುಪಬಹುದು. ಕೆಲವು ಪುಟಗಳು ನಿಜವಾದ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ತೆರೆದ ನಂತರವೇ ಮುಂದೆ ಕಳುಹಿಸುತ್ತವೆ. Visilant ಹಾಗೆ ತೆರೆಯುವುದಿಲ್ಲ."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "ಲಿಂಕ್ ಚಿಕ್ಕದಾಗಿಸುವ ಸೇವೆ ಎಂದು ಗುರುತಿಸಿ"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "ನಿಮ್ಮ ಲಿಂಕ್ ಚಿಕ್ಕದಾಗಿಸುವ ಸೇವೆಗಳು"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "ಸಾಲಿಗೊಂದು. ಉಪಡೊಮೇನ್‌ಗಳ ಸಹಿತ ಒಳಗಿನ ಪಟ್ಟಿಗೆ ಸೇರುತ್ತವೆ."
+  },
+  "antiTamperingSettings": {
+    "message": "ಹಸ್ತಕ್ಷೇಪದಿಂದ ರಕ್ಷಣೆ"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "ಪುಟ Visilant ಎಚ್ಚರಿಕೆ ಮರೆಮಾಡಿದರೆ ತಿಳಿಸುತ್ತದೆ. ತಪ್ಪು ಎಚ್ಚರಿಕೆ ಬರುವ ನಿಜವಾದ ಸೈಟ್‌ಗಳನ್ನು ಕೆಳಗೆ ಸೇರಿಸಬಹುದು. ನಂತರ ಅವು ನಿಮಗೆ ತಿಳಿಯದಂತೆ ಎಚ್ಚರಿಕೆ ಮರೆಮಾಡಬಹುದು. ಖಚಿತವಾದವುಗಳನ್ನಷ್ಟೇ ಸೇರಿಸಿ."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "ಹೊರಗಿಟ್ಟ ಡೊಮೇನ್‌ಗಳು"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "ಸಾಲಿಗೊಂದು. ಉಪಡೊಮೇನ್‌ಗಳ ಸಹಿತ ಈ ಸೈಟ್‌ಗಳಲ್ಲಿ ಹಸ್ತಕ್ಷೇಪದಿಂದ ರಕ್ಷಣೆ ನಿಂತಿದೆ."
+  },
+  "antiTamperingProtected": {
+    "message": "ಈ ಸೈಟ್ Visilant ಎಚ್ಚರಿಕೆ ಮರೆಮಾಡುತ್ತದೆಯೇ ಎಂದು ಗಮನಿಸುತ್ತಿದ್ದೇವೆ"
+  },
+  "antiTamperingNotProtected": {
+    "message": "ಈ ಸೈಟ್ Visilant ಎಚ್ಚರಿಕೆ ಮರೆಮಾಡುತ್ತದೆಯೇ ಎಂದು ಗಮನಿಸುತ್ತಿಲ್ಲ"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "ನಿಲ್ಲಿಸಿ"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "ಚಾಲೂ ಮಾಡಿ"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "ಪುಟ ತನ್ನ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆಯೇ ಎಂದು Visilant ಗಮನಿಸುತ್ತದೆ. ನಕಲಿ ಸೈಟ್ ಹಾಗೆ ಮಾಡಬಹುದು."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant ಈ ಸೈಟ್ ಗಮನಿಸುತ್ತಿದೆ. ಎಚ್ಚರಿಕೆಗಳನ್ನು ಮರೆಮಾಡಿದರೆ ನಿಮಗೆ ತಿಳಿಯುತ್ತದೆ. ಚೆನ್ನಾಗಿ ಗೊತ್ತಿರುವ ಸೈಟ್‌ನಲ್ಲಿ ತಪ್ಪು ಎಚ್ಚರಿಕೆಗಳು ಬಂದರೆ ಮಾತ್ರ ನಿಲ್ಲಿಸಿ. ನಕಲಿ ಸೈಟ್ ಕೂಡ ನೀವು ನಿಲ್ಲಿಸಬೇಕೆಂದೇ ಬಯಸುತ್ತದೆ."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ಈ ಸೈಟ್ ಗಮನಿಸುತ್ತಿಲ್ಲ. ಎಚ್ಚರಿಕೆಗಳನ್ನು ಮರೆಮಾಡಿದರೆ ಗೊತ್ತಾಗದು. ತಪ್ಪು ಎಚ್ಚರಿಕೆಗಳು ಬರುವುದು ನಿಂತ ಕೂಡಲೇ ಮತ್ತೆ ಚಾಲೂ ಮಾಡಿ."
+  },
+  "themeSettings": {
+    "message": "ಥೀಮ್"
+  },
+  "themeSystem": {
+    "message": "ಸಿಸ್ಟಂ ಪ್ರಕಾರ"
+  },
+  "themeLight": {
+    "message": "ತಿಳಿ"
+  },
+  "themeDark": {
+    "message": "ಗಾಢ"
+  },
+  "emailTooltipTitle": {
+    "message": "ಇಮೇಲ್ ವಿಳಾಸ"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "ಲಿಂಕ್ ಒಂದು ವಿಳಾಸ ತೋರಿಸುತ್ತದೆ ಆದರೆ ಇಮೇಲ್ ಮತ್ತೊಂದಕ್ಕೆ ಹೋಗುತ್ತದೆ."
+  },
+  "emailTooltipActualAddress": {
+    "message": "ಹೋಗುವುದು"
+  },
+  "emailMismatchHowTo": {
+    "message": "ವ್ಯತ್ಯಾಸವಿದ್ದರೆ ಪ್ರತ್ಯೇಕ ಕಾಲಂಗಳಲ್ಲಿ ತೋರಿಸುತ್ತೇವೆ. ಒಂದೇ ಆಗಿದ್ದರೆ ಎರಡಕ್ಕೂ ಸೇರಿ ಒಮ್ಮೆ ಕಾಣುತ್ತದೆ."
+  },
+  "emailUsernameLabel": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರು"
+  },
+  "emailMismatchNoUsername": {
+    "message": "ಲಿಂಕ್ ಪಠ್ಯದಲ್ಲಿ ಇಲ್ಲ"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "ಹೋಗುವುದು ({total} ರಲ್ಲಿ #{n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "ಈ ಡೊಮೇನ್ ಯಾರೂ ತೆರೆಯುವುದಿಲ್ಲ, ಹಾಗಾಗಿ ಭೇಟಿಗಳಿಂದ ಅಳೆಯುವುದಿಲ್ಲ"
+  },
+  "emailTooltipParams": {
+    "message": "ಮೊದಲೇ ತುಂಬಿದ ಸಂದೇಶದ ವಿವರಗಳು"
+  },
+  "emailSuspiciousPattern": {
+    "message": "ಡೊಮೇನ್ ಮಧ್ಯದಲ್ಲಿ ಪರಿಚಿತ ಕೊನೆಯ ಭಾಗ ಕಾಣುತ್ತಿದೆ"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರಿನಲ್ಲಿ ಒಂದು ಕಾಣದ ಅಕ್ಷರವಿದೆ. ಅದಿಲ್ಲದೆ ನೋಡಲು ಹಾಗೆಯೇ ಕಂಡರೂ ವಿಳಾಸ ಬೇರೆ."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರಿನಲ್ಲಿ ಕಾಣದ {n} ಅಕ್ಷರಗಳಿವೆ. ಅವಿಲ್ಲದೆ ನೋಡಲು ಹಾಗೆಯೇ ಕಂಡರೂ ವಿಳಾಸ ಬೇರೆ."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರಿನ 1 ಅಕ್ಷರ ಲ್ಯಾಟಿನ್‌ನಂತೆ ಕಂಡರೂ ಅದು {alphabet} ಲಿಪಿಯದ್ದು."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರಿನ {n} ಅಕ್ಷರಗಳು ಲ್ಯಾಟಿನ್‌ನಂತೆ ಕಂಡರೂ ಅವು {alphabet} ಲಿಪಿಯವು."
+  },
+  "emailLocalReadsAs": {
+    "message": "ಓದಿದರೆ {reads} ಎನಿಸುತ್ತದೆ ಆದರೆ ವಿಳಾಸ ಬೇರೆ."
+  },
+  "emailLocalPassesFor": {
+    "message": "ಲ್ಯಾಟಿನ್ ಅಕ್ಷರಗಳಲ್ಲಿ ಬಳಕೆದಾರ ಹೆಸರಿನಂತೆ ಕಂಡರೂ ಅದು ಬೇರೆ."
+  },
+  "emailLocalStyled": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರಿನಲ್ಲಿ ಸಾಮಾನ್ಯ ಅಕ್ಷರ ಅಥವಾ ಅಂಕೆಗಳ ಅಗಲವಾದ ಅಥವಾ ಅಲಂಕರಿಸಿದ ರೂಪಗಳಿವೆ. ಓದಿದರೆ {reads} ಎನಿಸುತ್ತದೆ ಆದರೆ ವಿಳಾಸ ಬೇರೆ."
+  },
+  "emailLocalMixed": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರಿನಲ್ಲಿ ಲ್ಯಾಟಿನ್ ಮತ್ತು {alphabet} ಲಿಪಿ ಬೆರೆತಿವೆ. ಕೆಲವು ಮೇಲ್ ಸೇವೆಗಳು ಇಂಥ ವಿಳಾಸಕ್ಕೆ ಕಳುಹಿಸಲಾರವು."
+  },
+  "emailLocalMarks": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರಿನ ಅಕ್ಷರಗಳ ಮೇಲೆ ಸಾಮಾನ್ಯ a ಯಿಂದ z ವರೆಗೆ ಇಲ್ಲದ ಚಿಹ್ನೆಗಳಿವೆ. ಅವಿಲ್ಲದೆ {plain} ಬೇರೆ ವಿಳಾಸ."
+  },
+  "emailLocalScript": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರು ಲ್ಯಾಟಿನ್ ಬದಲಿಗೆ {alphabet} ಲಿಪಿಯಲ್ಲಿದೆ. ಕೆಲವು ಮೇಲ್ ಸೇವೆಗಳು ಇಂಥ ವಿಳಾಸಕ್ಕೆ ಕಳುಹಿಸಲಾರವು."
+  },
+  "emailLocalOther": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರಿನಲ್ಲಿ ಸಾಮಾನ್ಯ ಲ್ಯಾಟಿನ್ ಅಕ್ಷರ, ಅಂಕೆ, ಚಿಹ್ನೆ ಹೊರತಾಗಿ ಬೇರೆ ಅಕ್ಷರಗಳಿವೆ. ಕೆಲವು ಮೇಲ್ ಸೇವೆಗಳು ಇಂಥ ವಿಳಾಸಕ್ಕೆ ಕಳುಹಿಸಲಾರವು."
+  },
+  "emailOpenMailApp": {
+    "message": "ಇಮೇಲ್ ಆ್ಯಪ್ ತೆರೆಯಿರಿ"
+  },
+  "contextMenuCheckSelection": {
+    "message": "ಆರಿಸಿದ ಪಠ್ಯವನ್ನು Visilant ಮೂಲಕ ಪರಿಶೀಲಿಸಿ"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Visilant ಮೂಲಕ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ"
+  },
+  "qrNotFound": {
+    "message": "ಚಿತ್ರದಲ್ಲಿ QR ಕೋಡ್ ಸಿಗಲಿಲ್ಲ"
+  },
+  "qrDecodeError": {
+    "message": "ಚಿತ್ರ ಓದಲಾಗಲಿಲ್ಲ"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant ಗೆ ಇಲ್ಲಿ ಕೋಡ್ ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ. ಪುಟ ಮತ್ತೆ ಲೋಡ್ ಮಾಡಿ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. ಕೋಡ್‌ನಲ್ಲಿರುವುದು:"
+  },
+  "qrPayloadType": {
+    "message": "ಮಾಹಿತಿಯ ಪ್ರಕಾರ"
+  },
+  "qrTypeTel": {
+    "message": "ಫೋನ್ ಸಂಖ್ಯೆ"
+  },
+  "qrTypeWifi": {
+    "message": "ವೈ-ಫೈ ನೆಟ್‌ವರ್ಕ್"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "ಸ್ಥಳ"
+  },
+  "qrTypeText": {
+    "message": "ಪಠ್ಯ"
+  },
+  "checkFieldTitle": {
+    "message": "ಲಿಂಕ್, ಇಮೇಲ್ ವಿಳಾಸ ಅಥವಾ QR ಕೋಡ್ ಪರಿಶೀಲಿಸಿ"
+  },
+  "checkFieldPlaceholder": {
+    "message": "ಲಿಂಕ್, ಡೊಮೇನ್ ಅಥವಾ ಇಮೇಲ್ ವಿಳಾಸ ಪೇಸ್ಟ್ ಮಾಡಿ"
+  },
+  "checkFieldButton": {
+    "message": "ಪರಿಶೀಲಿಸಿ"
+  },
+  "checkFieldPasteHint": {
+    "message": "ಅಥವಾ QR ಕೋಡ್ ಚಿತ್ರ ಇಲ್ಲಿ ಪೇಸ್ಟ್ ಮಾಡಿ ಅಥವಾ ಎಳೆದು ಬಿಡಿ"
+  },
+  "checkFieldInvalid": {
+    "message": "ಪರಿಶೀಲಿಸಲು ಏನೂ ಇಲ್ಲ. ಲಿಂಕ್, ಡೊಮೇನ್ ಅಥವಾ ಇಮೇಲ್ ವಿಳಾಸ ನೀಡಿ"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR ಕೋಡ್ ಚಿತ್ರ ಆರಿಸಿ"
+  },
+  "emailPublicProvider": {
+    "message": "ಸಾರ್ವಜನಿಕ ಇಮೇಲ್ ಸೇವೆ"
+  },
+  "emailPublicProviderHint": {
+    "message": "ಇಲ್ಲಿ ಯಾರು ಬೇಕಾದರೂ ವಿಳಾಸ ನೋಂದಾಯಿಸಬಹುದು. ಡೊಮೇನ್ ಬದಲು ಬಳಕೆದಾರ ಹೆಸರಿನಿಂದ ಗುರುತಿಸಿ."
+  },
+  "emailDisposableDomain": {
+    "message": "ತಾತ್ಕಾಲಿಕ ಇಮೇಲ್ ಸೇವೆ"
+  },
+  "emailDisposableHint": {
+    "message": "ಯಾರು ಬೇಕಾದರೂ ಹೆಸರು ಹೇಳದೆ ಕೆಲವೇ ಕ್ಷಣಗಳಲ್ಲಿ ವಿಳಾಸ ಮಾಡಬಹುದು. ನಿಜವಾದ ಕಂಪನಿಗಳು ಇಂಥವುಗಳನ್ನು ಬಳಸುವುದು ಬಹಳ ಅಪರೂಪ."
+  },
+  "emailCaveatTitle": {
+    "message": "ಇಮೇಲ್ ಅನುಮಾನಾಸ್ಪದವಾಗಿ ಕಂಡು ಪರಿಶೀಲಿಸುತ್ತಿದ್ದೀರಾ? ಮೊದಲು ಇದನ್ನು ಓದಿ"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "ಕೇವಲ ವಿಳಾಸ ಪರಿಶೀಲಿಸಿದ್ದೇವೆ. ಸಂದೇಶ ಅಥವಾ ಕಳುಹಿಸಿದ ಸರ್ವರ್ ಪರಿಶೀಲಿಸಿಲ್ಲ. ಮೇಲಿನ ಮಾಹಿತಿಯಿಂದ ಸಂದೇಶ ಸುರಕ್ಷಿತ ಎಂದು ತಿಳಿಯಲಾಗದು."
+  },
+  "emailCaveatReadAddress": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರಿನಲ್ಲಿ ಒಂದು ಅಕ್ಷರ ಬದಲಿಸಿದರೂ ಸಾಕು. ಇವರ ಹಿಂದಿನ ಸಂದೇಶ ಇದ್ದರೆ ಎರಡೂ ವಿಳಾಸ ಹೋಲಿಸಿ."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "ನಿಜವಾದ ಕಳುಹಿಸುವವರ ಖಾತೆಯೂ ಹ್ಯಾಕ್ ಆಗಬಹುದು. ಸಂದೇಶ ನಿಮಗೆ ಏನು ಮಾಡಲು ಹೇಳುತ್ತದೆ ಎಂದು ಯೋಚಿಸಿ."
+  },
+  "emailCaveatLinks": {
+    "message": "ಸಂದೇಶದ ಲಿಂಕ್ ಅಥವಾ QR ಕೋಡ್ ಕೂಡ Visilant ಮೂಲಕ ಪರಿಶೀಲಿಸಬಹುದು. ಹೊಸ ಸೈಟ್ ತೆರೆಯುವ ಮುನ್ನ {virustotal-url} ಅಥವಾ {urlscan} ನಲ್ಲಿ ಯಾರಾದರೂ ಅದನ್ನು ಅಪಾಯಕಾರಿ ಎಂದು ವರದಿ ಮಾಡಿದ್ದಾರೆಯೇ ನೋಡಿ."
+  },
+  "emailCaveatAttachments": {
+    "message": "ಅನುಮಾನವಿರುವ ಲಗತ್ತು ತೆರೆಯಬೇಡಿ. ನಂಬಿಕೆಯ ವ್ಯಕ್ತಿಯನ್ನು ಕೇಳಿ ಅಥವಾ ಫೈಲ್ ಅನ್ನು {virustotal-file} ಗೆ ಕಳುಹಿಸಿ. ಅನುಮಾನವಿದ್ದರೆ ಡೌನ್‌ಲೋಡ್ ಕೂಡ ಮಾಡಬೇಡಿ."
+  },
+  "addressCompareTitle": {
+    "message": "ಮೊದಲೇ ನಂಬಿರುವ ವಿಳಾಸದೊಂದಿಗೆ ಹೋಲಿಸಿ"
+  },
+  "addressCompareHint": {
+    "message": "ಸರಿ ಎಂದು ಗೊತ್ತಿರುವ ವಿಳಾಸವನ್ನು ಉದಾಹರಣೆಗೆ ಹಳೆಯ ಸಂದೇಶದಿಂದ ಪೇಸ್ಟ್ ಮಾಡಿ. ಪ್ರತಿ ವ್ಯತ್ಯಾಸವನ್ನೂ ಗುರುತಿಸಲಾಗುತ್ತದೆ."
+  },
+  "addressComparePlaceholder": {
+    "message": "ಹಿಂದಿನ ಸಂದೇಶದ ವಿಳಾಸ"
+  },
+  "addressCompareChecked": {
+    "message": "ಪರಿಶೀಲಿಸಿದ್ದು"
+  },
+  "addressCompareKnown": {
+    "message": "ನಂಬಿದ್ದು"
+  },
+  "addressCompareIdentical": {
+    "message": "ವಿಳಾಸಗಳು ಒಂದೇ ಆಗಿವೆ"
+  },
+  "addressCompareCaseOnly": {
+    "message": "ವಿಳಾಸಗಳು ಒಂದೇ. ದೊಡ್ಡ ಮತ್ತು ಸಣ್ಣ ಅಕ್ಷರಗಳ ವ್ಯತ್ಯಾಸ ಮಾತ್ರ. ಡೊಮೇನ್‌ಗೆ ಇದರಿಂದ ವ್ಯತ್ಯಾಸವಿಲ್ಲ. ಮೇಲ್ ಸರ್ವರ್‌ಗಳೂ ಹೆಸರನ್ನು ಹಾಗೆಯೇ ಪರಿಗಣಿಸುತ್ತವೆ."
+  },
+  "addressCompareDiffers": {
+    "message": "ವಿಳಾಸಗಳು ಬೇರೆ. {n} ಅಕ್ಷರಗಳು ಹೊಂದುವುದಿಲ್ಲ"
+  },
+  "addressCompareDiffersOne": {
+    "message": "ವಿಳಾಸಗಳು ಬೇರೆ. 1 ಅಕ್ಷರ ಹೊಂದುವುದಿಲ್ಲ"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "ಪಠ್ಯದಲ್ಲಿ ಇಮೇಲ್ ವಿಳಾಸ ಸಿಗಲಿಲ್ಲ"
+  },
+  "emailListsTitle": {
+    "message": "ಇಮೇಲ್ ವಿಳಾಸಗಳು"
+  },
+  "emailListsDesc": {
+    "message": "ಇಮೇಲ್ ವಿಳಾಸ ಪರಿಶೀಲಿಸಲು ಒಳಗಿನ ಪಟ್ಟಿಗಳಿಗೆ ನೀವು ಸೇರಿಸಿದವು."
+  },
+  "emailCustomPublicLabel": {
+    "message": "ಸಾರ್ವಜನಿಕ ಇಮೇಲ್ ಸೇವೆಗಳು"
+  },
+  "emailCustomPublicDesc": {
+    "message": "ಸಾಲಿಗೊಂದು, ಉಪಡೊಮೇನ್‌ಗಳ ಸಹಿತ. ಇಲ್ಲಿನ ವಿಳಾಸವನ್ನು ಸಾರ್ವಜನಿಕ ಇಮೇಲ್ ಸೇವೆ ಎಂದು ತೋರಿಸುತ್ತೇವೆ. ಭೇಟಿಗಳಿಂದ ಅಳೆಯುವುದಿಲ್ಲ."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "ತಾತ್ಕಾಲಿಕ ಇಮೇಲ್ ಸೇವೆಗಳು"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "ಸಾಲಿಗೊಂದು, ಉಪಡೊಮೇನ್‌ಗಳ ಸಹಿತ. ಇಲ್ಲಿನ ವಿಳಾಸವನ್ನು ತಾತ್ಕಾಲಿಕ ಇಮೇಲ್ ಸೇವೆ ಎಂದು ತೋರಿಸುತ್ತೇವೆ. ಭೇಟಿಗಳಿಂದ ಅಳೆಯುವುದಿಲ್ಲ."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "ತಾತ್ಕಾಲಿಕ ಇಮೇಲ್ ಸೇವೆಗಳ ಪಟ್ಟಿಗಳು"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "ಸಾಲಿಗೊಂದು ವಿಳಾಸ. ಪ್ರತಿಯೊಂದರಲ್ಲಿ ಡೊಮೇನ್‌ಗಳ ಸರಳ ಪಠ್ಯದ ಪಟ್ಟಿ ಇರಬೇಕು."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "ಸಾರ್ವಜನಿಕ ಇಮೇಲ್ ಸೇವೆಗಳ ಪಟ್ಟಿಗಳು"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "ಸಾಲಿಗೊಂದು ಸರಳ ಪಠ್ಯದ ಡೊಮೇನ್ ಪಟ್ಟಿಯ ವಿಳಾಸ. ಈ ಪಟ್ಟಿಗಳಲ್ಲಿ ಮಾತ್ರ ಇರುವ ಡೊಮೇನ್‌ಗಳನ್ನು ಭೇಟಿಗಳಿಂದಲೇ ಅಳೆಯುತ್ತೇವೆ. ಇಲ್ಲಿ ಯಾರೂ ನೋಂದಾಯಿಸಬಹುದು ಎಂದೂ ತಿಳಿಸುತ್ತೇವೆ."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "ಈಗಲೇ ನವೀಕರಿಸಿ"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "ಡೊಮೇನ್‌ಗಳು ಲೋಡ್ ಆಗಿವೆ"
+  },
+  "emailDisposableUpdateError": {
+    "message": "ಪಟ್ಟಿ ಲೋಡ್ ಆಗಲಿಲ್ಲ. ವಿಳಾಸ ಪರಿಶೀಲಿಸಿ"
+  },
+  "checkPanelTitle": {
+    "message": "ವಿಳಾಸ ಪರಿಶೀಲನೆ"
+  },
+  "closeDialog": {
+    "message": "ಮುಚ್ಚಿ"
+  },
+  "emailDomainLabel": {
+    "message": "ಡೊಮೇನ್"
+  },
+  "externalLookupsTitle": {
+    "message": "ಬೇರೆಡೆ ಪರಿಶೀಲಿಸಿ"
+  },
+  "externalLookupsCaveat": {
+    "message": "ಪ್ರತಿ ಲಿಂಕ್ ಹಿನ್ನೆಲೆಯ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಇನ್ನೊಂದು ಸೈಟ್ ತೆರೆಯುತ್ತದೆ. ಆ ಸೈಟ್‌ಗೆ ಡೊಮೇನ್ ಮತ್ತು ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ವಿಳಾಸ ಕಾಣುತ್ತವೆ."
+  },
+  "lookupServicesDesc": {
+    "message": "ಸಾಲಿಗೊಂದು, ಉದಾ. ಹೆಸರು = https://example.com/check/{domain}. {domain} ಇರುವ https ಲಿಂಕ್‌ಗಳನ್ನು ಮಾತ್ರ ಸ್ವೀಕರಿಸುತ್ತೇವೆ. ಲಿಂಕ್ ಬೇಡವಾದರೆ ಖಾಲಿ ಬಿಡಿ."
+  },
+  "lookupServicesNote": {
+    "message": "ಇವು ಲಿಂಕ್‌ಗಳು ಮಾತ್ರ. ಕ್ಲಿಕ್ ಮಾಡುವವರೆಗೆ ವಿನಂತಿ ಹೋಗುವುದಿಲ್ಲ."
+  },
+  "optionsVerbose": {
+    "message": "ವಿವರಣೆಗಳು"
+  },
+  "optionsVerboseDesc": {
+    "message": "ಈ ಪುಟದ ಪ್ರತಿ ಸೆಟ್ಟಿಂಗ್ ಕೆಳಗೆ ಹೀಗೆ ಒಂದು ಸಾಲು ಕಾಣುತ್ತದೆ."
+  },
+  "sectionReset": {
+    "message": "ಈ ವಿಭಾಗದ ಮೂಲ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ"
+  },
+  "emailDisposableSources": {
+    "message": "ಮೂಲಗಳು"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "ವಿಫಲ"
+  },
+  "welcomeTitle": {
+    "message": "Visilant ಸಿದ್ಧವಾಗಿದೆ"
+  },
+  "welcomeSubtitle": {
+    "message": "ನಿಮಗಾಗಿ ಒಂದು ಕೆಲಸ ಮಾಡಿದ್ದೇವೆ."
+  },
+  "welcomeWhyTitle": {
+    "message": "ನಿಮ್ಮ ಇತಿಹಾಸ ಏಕೆ ಓದಿದ್ದೇವೆ"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ಗಳ ಬಗ್ಗೆ ಎಚ್ಚರಿಸುತ್ತದೆ. ಮೊದಲು ಯಾವುದು ನಿಮಗೆ ಪರಿಚಿತ ಎಂದು ತಿಳಿಯಬೇಕು. ಅದಕ್ಕಾಗಿ ಒಮ್ಮೆ ಬ್ರೌಸರ್ ಇತಿಹಾಸ ಓದುತ್ತೇವೆ."
+  },
+  "welcomeStatusReading": {
+    "message": "ಬ್ರೌಸರ್ ಇತಿಹಾಸ ಓದುತ್ತಿದ್ದೇವೆ…"
+  },
+  "welcomeStatusSaving": {
+    "message": "ಸಿಕ್ಕ ಮಾಹಿತಿ ಉಳಿಸುತ್ತಿದ್ದೇವೆ…"
+  },
+  "welcomeStatusDone": {
+    "message": "ನೀವು ನಿಯಮಿತವಾಗಿ ಬಳಸುವ ಸೈಟ್‌ಗಳಿಗೆ ಎಚ್ಚರಿಕೆ ಬರುವುದಿಲ್ಲ. ಹೊಸ ಮತ್ತು ಅಪರೂಪಕ್ಕೆ ಬಳಸುವ ಸೈಟ್‌ಗಳಿಗೆ ಬರುತ್ತದೆ."
+  },
+  "welcomeStatusFailed": {
+    "message": "ಆಮದು ಪೂರ್ಣವಾಗಿಲ್ಲ. Visilant ಇನ್ನೂ ಪ್ರತಿ ಸೈಟ್ ಹೊಸದೆಂದು ಭಾವಿಸುತ್ತದೆ. ಮತ್ತೆ ಚಾಲನೆ ಮಾಡಬಹುದು."
+  },
+  "welcomeStatusCancelled": {
+    "message": "ಮುಗಿಯುವ ಮುನ್ನ ಆಮದು ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಮತ್ತೆ ಚಾಲನೆ ಮಾಡಬಹುದು."
+  },
+  "welcomeDetailsRunning": {
+    "message": "ಸೈಟ್‌ಗಳನ್ನು ಎಣಿಸಿದ್ದೇವೆ. ಮೊದಲ ಭೇಟಿ ದಿನಾಂಕ ಮತ್ತು ಬಳಸಿದ ದಿನಗಳನ್ನು ಇನ್ನೂ ಸೇರಿಸುತ್ತಿದ್ದೇವೆ. ಅಲ್ಲಿಯವರೆಗೆ ಪರಿಚಿತ ಸೈಟ್‌ಗಳಲ್ಲೂ ಎಚ್ಚರಿಕೆ ಬರಬಹುದು."
+  },
+  "welcomeKeepOpen": {
+    "message": "ಈ ಪುಟ ಮುಚ್ಚಿ ಬ್ರೌಸ್ ಮಾಡಬಹುದು. ಬ್ರೌಸರ್ ಮುಚ್ಚಿದರೆ ಮುಂದಿನ ಸಲ ಆಮದು ನಿಂತಲ್ಲಿಂದ ಮುಂದುವರಿಯುತ್ತದೆ."
+  },
+  "welcomeTabDone": {
+    "message": "ಆಮದು ಪೂರ್ಣಗೊಂಡಿದೆ"
+  },
+  "welcomeDetailsFailed": {
+    "message": "ಸೈಟ್‌ಗಳನ್ನು ಎಣಿಸಿದ್ದೇವೆ ಆದರೆ ಮೊದಲ ಭೇಟಿ ದಿನಾಂಕ ಮತ್ತು ಬಳಸಿದ ದಿನಗಳನ್ನು ಸೇರಿಸುವುದು ಮುಗಿದಿಲ್ಲ. ಅಲ್ಲಿಯವರೆಗೆ ಪರಿಚಿತ ಸೈಟ್‌ಗಳಲ್ಲೂ ಎಚ್ಚರಿಕೆ ಬರಬಹುದು."
+  },
+  "welcomeSavedTitle": {
+    "message": "ಏನು ಉಳಿಸಿದ್ದೇವೆ"
+  },
+  "welcomeSavedHostname": {
+    "message": "ಸೈಟ್‌ನ ಹೋಸ್ಟ್ ಹೆಸರು, ಉದಾ. example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "ಎಷ್ಟು ಬಾರಿ ಅಲ್ಲಿಗೆ ಹೋಗಿದ್ದೀರಿ"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "ಮೊದಲ ದಾಖಲಾದ ಭೇಟಿಯ ದಿನಾಂಕ"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "ಕೊನೆಯದಾಗಿ ಯಾವಾಗ ಅಲ್ಲಿಗೆ ಹೋಗಿದ್ದೀರಿ"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "ಎಷ್ಟು ಬೇರೆ ಬೇರೆ ದಿನಗಳಲ್ಲಿ ಭೇಟಿ ನೀಡಿದ್ದೀರಿ"
+  },
+  "welcomeSavedRetention": {
+    "message": "ಬ್ರೌಸರ್‌ಗಳು ಹಳೆಯ ಇತಿಹಾಸ ಅಳಿಸುತ್ತವೆ. ಆದ್ದರಿಂದ ವರ್ಷಗಳಿಂದ ಬಳಸುತ್ತಿರುವ ಸೈಟ್‌ಗೂ ಕಡಿಮೆ ಭೇಟಿಗಳು ಹಾಗೂ ಮೊದಲ ಭೇಟಿಗೆ ನಂತರದ ದಿನಾಂಕ ಕಾಣಬಹುದು. ಇನ್ನು ಮುಂದೆ Visilant ತನ್ನದೇ ಲೆಕ್ಕ ಇಡುತ್ತದೆ."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "ಏನೂ ಓದಿಲ್ಲ. ಅಗತ್ಯವೂ ಇರಲಿಲ್ಲ."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "ಆರಂಭದಲ್ಲಿ ಏನೂ ಆಗಲಿಲ್ಲವೇಕೆ"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ಗಳಲ್ಲಿ ಎಚ್ಚರಿಸುತ್ತದೆ. ಈ ಬ್ರೌಸರ್ ವಿಸ್ತರಣೆಗಳಿಗೆ ಇತಿಹಾಸ ಕೊಡುವುದಿಲ್ಲ. ನೀವು ಸಾಕಷ್ಟು ಬಾರಿ ಹೋಗುವವರೆಗೆ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಸೇರಿದಂತೆ ವರ್ಷಗಳಿಂದ ಬಳಸುವ ಸೈಟ್‌ಗಳೂ ಕೆಲಕಾಲ ಪರಿಚಯವಿಲ್ಲದಂತೆ ಕಾಣುತ್ತವೆ."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "ಬ್ರೌಸ್ ಮಾಡುವಾಗ ಏನು ದಾಖಲಾಗುತ್ತದೆ"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "ನೀವು ಮೊದಲ ಬಾರಿ ಸೈಟ್ ತೆರೆದಾಗಿನಿಂದ ಮಾತ್ರ. ಅದಕ್ಕೂ ಮೊದಲಿನದು ಏನೂ ಇಲ್ಲ."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "ಏನು ಉಳಿಸಿಲ್ಲ"
+  },
+  "welcomeNotSaved": {
+    "message": "ಪುಟದ ವಿಳಾಸಗಳು, ಶೀರ್ಷಿಕೆಗಳು, ಹುಡುಕಿದ ಪದಗಳು ಅಥವಾ ನೀವು ಟೈಪ್ ಮಾಡಿದ ಯಾವುದೂ ಇಲ್ಲ."
+  },
+  "welcomeStorageTitle": {
+    "message": "ಎಲ್ಲಿ ಇಟ್ಟಿದ್ದೇವೆ"
+  },
+  "welcomeStorageBody": {
+    "message": "ಇದೇ ಸಾಧನದಲ್ಲಿ ಇದೇ ಬ್ರೌಸರ್‌ನಲ್ಲಿ. Visilant ಗೆ ಸರ್ವರ್ ಅಥವಾ ಖಾತೆ ಇಲ್ಲ. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಎಲ್ಲವನ್ನೂ ಅಳಿಸಬಹುದು."
+  },
+  "welcomeOpenSettings": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು ತೆರೆಯಿರಿ"
+  },
+  "welcomeDone": {
+    "message": "ಮುಗಿಯಿತು"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಒಮ್ಮೆ ನೋಡಿ"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant ಬಳಕೆಯ ಮಾಹಿತಿ ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ಆದ್ದರಿಂದ ಹೆಚ್ಚಿನವರಿಗೆ ಏನು ಸರಿಹೊಂದಬಹುದು ಎಂಬ ಒಬ್ಬರ ಅಂದಾಜಿನಂತೆ ಮೂಲ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿವೆ. ಏತಕ್ಕೆ, ಯಾವಾಗ, ಹೇಗೆ ಎಚ್ಚರಿಸಬೇಕು ಎಂಬುದನ್ನು ಬದಲಿಸಬಹುದು."
+  },
+  "emailMailSitesLabel": {
+    "message": "ಇಮೇಲ್ ಸೇವೆಗಳ ಸೈಟ್‌ಗಳು"
+  },
+  "emailMailSitesDesc": {
+    "message": "ಯಾವ ಡೊಮೇನ್‌ನ ಮೇಲ್ ಎಲ್ಲಿ ಓದುತ್ತೀರಿ. ಸಾಲಿಗೊಂದು ಜೋಡಿ, ಉದಾ. gmail.com = mail.google.com. ಹೆಸರಾಂತ ಸೇವೆಗಳು ಮೊದಲೇ ಇವೆ."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "ಇಮೇಲ್ ಸೇವೆಗಳ ಸೈಟ್ ಪಟ್ಟಿಗಳು"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "ಸಾಲಿಗೊಂದು ವಿಳಾಸ. ಪ್ರತಿಯೊಂದರಲ್ಲಿ ಇದೇ ರೀತಿಯ ಜೋಡಿಗಳ ಪಟ್ಟಿ ಇರಬೇಕು."
+  },
+  "mailSiteLabel": {
+    "message": "ಮೇಲ್ ಓದುವ ತಾಣ"
+  },
+  "mailSiteNote": {
+    "message": "ಈ ಡೊಮೇನ್‌ನ ಮೇಲ್ ಇಲ್ಲಿ ತೋರಿಸಿದ ಸೈಟ್‌ನಲ್ಲಿ ಓದುತ್ತಾರೆ. ಹಾಗಾಗಿ ಡೊಮೇನ್‌ನ ಭೇಟಿಗಳಿಗಿಂತ ಆ ಸೈಟ್‌ನ ಭೇಟಿಗಳು ಹೆಚ್ಚು ಉಪಯುಕ್ತ."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "ಕೆಲವು ಸೈಟ್‌ಗಳ ಮಾಹಿತಿ ಬ್ರೌಸರ್ ಇತಿಹಾಸಕ್ಕಿಂತ ಹಳೆಯದು"
+  },
+  "familiarityNoDatesText": {
+    "message": "ಸೈಟ್‌ಗಳಿಗೆ ಬಳಸಿದ ದಿನಗಳು ಅಥವಾ ಮೊದಲ ಭೇಟಿ ದಿನಾಂಕ ಇಲ್ಲ. ಬ್ರೌಸರ್ ಇತಿಹಾಸದಲ್ಲೂ ಇನ್ನು ಸಿಗುವುದಿಲ್ಲ. ಈ ಸೈಟ್‌ಗಳಿಗೆ ಆ ಎರಡು ಷರತ್ತು ಈಡೇರುವುದಿಲ್ಲ."
+  },
+  "familiarityNoImportTitle": {
+    "message": "ಕೆಲವು ಸೈಟ್‌ಗಳು Visilant ಗಿಂತ ಮೊದಲೇ ಇದ್ದವು"
+  },
+  "familiarityNoImportText": {
+    "message": "ಸೈಟ್‌ಗಳಿಗೆ ಬಳಸಿದ ದಿನಗಳು ಅಥವಾ ಮೊದಲ ಭೇಟಿ ದಿನಾಂಕ ಇಲ್ಲ. ಈ ಬ್ರೌಸರ್ ವಿಸ್ತರಣೆಗಳಿಗೆ ಇತಿಹಾಸ ಕೊಡುವುದಿಲ್ಲ. ಈ ಸೈಟ್‌ಗಳಿಗೆ ಆ ಎರಡು ಷರತ್ತು ಈಡೇರುವುದಿಲ್ಲ."
+  },
+  "settingsNotSaved": {
+    "message": "ಬದಲಾವಣೆ ಉಳಿದಿಲ್ಲ. ಬ್ರೌಸರ್ ನಿರಾಕರಿಸಲು ಕಾರಣ: {reason}. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "settingsNotSavedFull": {
+    "message": "ಬದಲಾವಣೆ ಉಳಿದಿಲ್ಲ. ಸಿಂಕ್ ಆದ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಜಾಗ ತುಂಬಿದೆ. ಕೆಳಗೆ ಯಾವುದಾದರೂ ಪಟ್ಟಿ ಚಿಕ್ಕದಾಗಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "ಬದಲಾವಣೆ ಉಳಿದಿಲ್ಲ. ಕಡಿಮೆ ಅವಧಿಯಲ್ಲಿ ಬ್ರೌಸರ್ ಸೀಮಿತ ಬದಲಾವಣೆಗಳನ್ನು ಸ್ವೀಕರಿಸುತ್ತದೆ. ಕೆಲವು ನಿಮಿಷ ಬಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "ಬದಲಾವಣೆ ಉಳಿದಿಲ್ಲ. ಬ್ರೌಸರ್ ಕಾರಣ ಕೊಟ್ಟಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "ಬದಲಾವಣೆ ಉಳಿದಿಲ್ಲ. Visilant ನಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್ ಉಳಿಸುವ ಭಾಗ ಪ್ರತಿಕ್ರಿಯಿಸಿಲ್ಲ. ಪುಟ ಮತ್ತೆ ಲೋಡ್ ಮಾಡಿ. ಆಗದಿದ್ದರೆ ಬ್ರೌಸರ್ ವಿಸ್ತರಣೆಗಳ ಪುಟದಲ್ಲಿ Visilant ನಿಲ್ಲಿಸಿ ಮತ್ತೆ ಚಾಲೂ ಮಾಡಿ."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "ಹೆಚ್ಚುವರಿ ನಮೂದುಗಳು ಇಮೇಲ್ ವಿಳಾಸಗಳಂತೆ ಕಾಣದ ಕಾರಣ ಪರಿಶೀಲಿಸಿಲ್ಲ"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} ಸ್ವೀಕರಿಸುವವರು · {domains} ಡೊಮೇನ್‌ಗಳು"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} ಸ್ವೀಕರಿಸುವವರು · 1 ಡೊಮೇನ್"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "ಬಳಕೆದಾರ ಹೆಸರು @ ಡೊಮೇನ್"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "ಡೊಮೇನ್ ಮೇಲೆ ಪಾಯಿಂಟರ್ ಇಡಿ ಅಥವಾ ವಿಳಾಸ ತೆರೆಯಿರಿ. ಅದೇ ಡೊಮೇನ್ ಇರುವ ಪ್ರತಿ ವಿಳಾಸದಲ್ಲೂ ಡೊಮೇನ್ ಸುತ್ತ {frame} ಕಾಣುತ್ತದೆ. ಎಲ್ಲೂ ಇಲ್ಲದಿದ್ದರೆ ಬೇರೆ ವಿಳಾಸದಲ್ಲಿ ಆ ಡೊಮೇನ್ ಇಲ್ಲ."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "ನೇರಳೆ ಚೌಕಟ್ಟು"
+  },
+  "emailRecipientsChoose": {
+    "message": "ದೊಡ್ಡದಾಗಿ ನೋಡಿ ನಂಬಿಕೆಯ ವಿಳಾಸದೊಂದಿಗೆ ಹೋಲಿಸಲು ಮೇಲೆ ವಿಳಾಸ ಆರಿಸಿ."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · {total} ಸ್ವೀಕರಿಸುವವರಲ್ಲಿ #{n}"
+  },
+  "emailFieldToHelp": {
+    "message": "ಮುಖ್ಯ ಸ್ವೀಕರಿಸುವವರು. ಸಂದೇಶ ಪಡೆದ ಎಲ್ಲರಿಗೂ ಈ ವಿಳಾಸ ಕಾಣುತ್ತದೆ."
+  },
+  "emailFieldCcHelp": {
+    "message": "ಪ್ರತಿ. ಮಾಹಿತಿಗಾಗಿ ಸಂದೇಶ ಸಿಗುತ್ತದೆ. ಸ್ವೀಕರಿಸಿದ ಎಲ್ಲರಿಗೂ ಈ ವಿಳಾಸ ಕಾಣುತ್ತದೆ."
+  },
+  "emailFieldBccHelp": {
+    "message": "ಗುಪ್ತ ಪ್ರತಿ. ಸಂದೇಶ ಸಿಗುತ್ತದೆ ಆದರೆ ಸ್ವೀಕರಿಸಿದ ಬೇರಾರಿಗೂ ಈ ವಿಳಾಸ ಕಾಣುವುದಿಲ್ಲ."
+  },
+  "cautionsOne": {
+    "message": "ಗಮನಿಸಬೇಕಾದ 1 ವಿಷಯ"
+  },
+  "cautionsMany": {
+    "message": "ಗಮನಿಸಬೇಕಾದ {n} ವಿಷಯಗಳು"
+  },
+  "emailFieldTo": {
+    "message": "ಗೆ"
+  },
+  "emailFieldCc": {
+    "message": "ಪ್ರತಿ"
+  },
+  "emailFieldBcc": {
+    "message": "ಗುಪ್ತ ಪ್ರತಿ"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "ಸೈಟ್ ಪರಿಶೀಲಿಸುತ್ತಿದ್ದೇವೆ"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "ಸೈಟ್ ಪರಿಶೀಲಿಸುವಾಗ ಸ್ವಲ್ಪ ಹೊತ್ತು ಪೇಸ್ಟ್ ತಡೆದಿದ್ದೇವೆ. ಇನ್ನೂ ಏನೂ ಪೇಸ್ಟ್ ಆಗಿಲ್ಲ."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Visilant ಗೆ ಈ ಸೈಟ್ ಪರಿಚಯ ಇರದಿದ್ದ ಕಾರಣ ಪೇಸ್ಟ್ ತಡೆದಿದ್ದೆವು. ಏನೂ ಪೇಸ್ಟ್ ಆಗಿಲ್ಲ. ನಿಮ್ಮ ಭೇಟಿಗಳಿಂದ ಈಗ ಪರಿಚಿತವಾಗಿದೆ. ಮತ್ತೆ ಪೇಸ್ಟ್ ಮಾಡಿ."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "ಸಾಧನ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಪರಿಶೀಲಿಸಲಾಗದ ಕಾರಣ ಪೇಸ್ಟ್ ತಡೆದಿದ್ದೆವು. ಏನೂ ಪೇಸ್ಟ್ ಆಗಿಲ್ಲ. ಇದು ಪರಿಚಿತ ಸೈಟ್. ಮತ್ತೆ ಪೇಸ್ಟ್ ಮಾಡಿ."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "ಸಾಧನ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಪರಿಶೀಲಿಸಲಾಗದ ಕಾರಣ ಪೇಸ್ಟ್ ತಡೆದಿದ್ದೆವು. ಏನೂ ಪೇಸ್ಟ್ ಆಗಿಲ್ಲ. ಈ ಸೈಟ್‌ನ ಎಚ್ಚರಿಕೆಗಳು ನಿಂತಿವೆ. ಮತ್ತೆ ಪೇಸ್ಟ್ ಮಾಡಿ."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "ನೀವು ಇರುವ ಪುಟ"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "ಸೈಟ್ ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "ಏನೂ ಪೇಸ್ಟ್ ಆಗಿಲ್ಲ. Visilant ಗೆ ಈಗ ಸೈಟ್ ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು ಪುಟ ರೀಲೋಡ್ ಮಾಡಿ. ಇಲ್ಲಿ ಟೈಪ್ ಮಾಡಿದ್ದು ಕಳೆದುಹೋಗಬಹುದು. ಸರಿಯಾದ ಸೈಟ್‌ನಲ್ಲಿ ಇದ್ದೀರೆಂದು ಖಚಿತವಾದರೆ “ಪೇಸ್ಟ್ ಮಾಡಲು ಬಿಡಿ” ಒತ್ತಿ ಮತ್ತೆ ಪೇಸ್ಟ್ ಮಾಡಿ."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "ಅರ್ಥವಾಯಿತು"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಎಲ್ಲಿಯೂ ಸೈನ್ ಇನ್ ಮಾಡದೆ ಸ್ವತಃ ಲಿಂಕ್ ತೆರೆಯುತ್ತದೆ. ನಿಮ್ಮ ಲಾಗಿನ್ ಮಾಹಿತಿ ಹೋಗುವುದಿಲ್ಲ. ಆದರೆ ಕೊನೆಯ ಸೈಟ್ ಸೇರಿದಂತೆ ದಾರಿಯ ಪ್ರತಿ ಸೈಟ್‌ಗೂ ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ವಿಳಾಸದಿಂದ ಭೇಟಿ ಕಾಣುತ್ತದೆ. ತೆರೆದ ಕೂಡಲೇ ಇಮೇಲ್ ಖಚಿತಪಡಿಸುವುದು ಅಥವಾ ಚಂದಾದಾರಿಕೆ ರದ್ದು ಮಾಡುವಂತಹ ಕೆಲಸ ನಡೆಯುವ ಲಿಂಕ್ ಆಗಿದ್ದರೆ ಅದು ಆಗಲೇ ಮುಗಿದಿರುತ್ತದೆ. ಒಮ್ಮೆ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುವ ಲಿಂಕ್ ಮತ್ತೆ ಕೆಲಸ ಮಾಡದಿರಬಹುದು. ಕೆಲವು ಪುಟಗಳನ್ನು ಮೊದಲು ನಿಜವಾದ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ತೆರೆಯಬೇಕಾದ ಕಾರಣ ಕೆಲವೊಮ್ಮೆ Visilant ಗೆ ಗಮ್ಯ ತಿಳಿಯದು."
+  },
+  "addressSpellingHelp": {
+    "message": "ಸಾಮಾನ್ಯ ಲ್ಯಾಟಿನ್ a ಯಿಂದ z ಹೊರತಾಗಿ ಇತರ ಅಕ್ಷರಗಳಿರುವ ವಿಳಾಸಕ್ಕೆ ಎರಡು ರೂಪಗಳಿವೆ. ಒಂದು ಓದಬಹುದಾದ ರೂಪ, ಇನ್ನೊಂದು xn-- ಇರುವ ಕೋಡ್ ರೂಪ. ಇದನ್ನು Punycode ಎನ್ನುತ್ತಾರೆ. ವಿಳಾಸ ಒಂದೇ. ಬೇರೆ ಲಿಪಿಯ ಅಕ್ಷರಗಳು ಲ್ಯಾಟಿನ್‌ನಂತೆಯೇ ಕಾಣಬಹುದು. ಹೀಗಾಗಿ ನಕಲಿ ಸೈಟ್ ಪರಿಚಿತ ಸೈಟ್‌ನಂತೆ ಕಾಣಬಹುದು. ಆ ಭಾಷೆಯ ಸೈಟ್‌ನಲ್ಲಿ xn-- ಇರುವ ವಿಳಾಸ ಸಾಮಾನ್ಯ."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "ಈ ಇಮೇಲ್ ಲಿಂಕ್ ಪರಿಶೀಲಿಸಿ"
+  },
+  "antiTamperingParentRule": {
+    "message": "ಇಡೀ ಸೈಟ್‌ಗೆ ನಿಂತಿದೆ. ಮತ್ತೆ ಚಾಲೂ ಮಾಡಿದರೆ ಇಡೀ ಸೈಟ್‌ಗೆ ಅನ್ವಯಿಸುತ್ತದೆ:"
+  },
+  "ignoredSiteNotice": {
+    "message": "ಈ ಸೈಟ್‌ಗೆ ಎಚ್ಚರಿಕೆ ನಿಂತಿದೆ"
+  },
+  "ignoredSiteResume": {
+    "message": "ಚಾಲೂ ಮಾಡಿ"
+  },
+  "ignoredSiteTooltip": {
+    "message": "ಈ ಸೈಟ್‌ಗೆ ಮತ್ತೆ ಎಚ್ಚರಿಸದಂತೆ ಆರಿಸಿದ್ದೀರಿ. ಚಾಲೂ ಮಾಡಿದರೆ ಟೈಪ್, ಕಾಪಿ, ಪೇಸ್ಟ್ ಮಾಡುವಾಗ ಮತ್ತೆ ಎಚ್ಚರಿಕೆ ಬರುತ್ತದೆ."
+  },
+  "warningsActiveNotice": {
+    "message": "ಈ ಸೈಟ್‌ಗೆ ಎಚ್ಚರಿಕೆ ಚಾಲ್ತಿಯಲ್ಲಿದೆ"
+  },
+  "warningsActiveTooltip": {
+    "message": "ಇಲ್ಲಿ ಟೈಪ್, ಕಾಪಿ ಮತ್ತು ಪೇಸ್ಟ್ ಎಚ್ಚರಿಕೆಗಳು ಚಾಲ್ತಿಯಲ್ಲಿವೆ. ನಿಲ್ಲಿಸಿದರೆ ಈ ವಿಂಡೋದಿಂದ ಮತ್ತೆ ಚಾಲೂ ಮಾಡುವವರೆಗೆ ಈ ಸೈಟ್‌ನಲ್ಲಿ ಎಲ್ಲವೂ ನಿಲ್ಲುತ್ತವೆ."
+  },
+  "ignoredSiteSilence": {
+    "message": "ನಿಲ್ಲಿಸಿ"
+  },
+  "silencedSitesTitle": {
+    "message": "ಎಚ್ಚರಿಕೆ ನಿಲ್ಲಿಸಿರುವ ಸೈಟ್‌ಗಳು"
+  },
+  "silencedFamiliarNote": {
+    "message": "ಈಗ ಪರಿಚಿತವಾಗಿವೆ, ಹಾಗಾಗಿ ಹೇಗಿದ್ದರೂ ಎಚ್ಚರಿಕೆ ಬರುವುದಿಲ್ಲ:"
+  },
+  "silencedFamiliarClear": {
+    "message": "ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಿ"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "ಸೈಟ್‌ಗಳು ಪರಿಚಿತವಾದಾಗ ಪಟ್ಟಿಯಿಂದ ತೆಗೆದುಹಾಕಿ"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "ಈಗ ಪರಿಚಿತವಾಗಿರುವ ಎಲ್ಲ ಸೈಟ್‌ಗಳನ್ನು ತೆಗೆಯುತ್ತದೆ. ಉಳಿದವು ಪರಿಚಿತವಾದ ನಂತರ ಮುಂದಿನ ಭೇಟಿಯಲ್ಲಿ ತೆಗೆಯುತ್ತದೆ. ಮುಂದೆ ನಿಯಮ ಕಠಿಣವಾದರೆ ಮತ್ತೆ ಎಚ್ಚರಿಕೆ ಬರುತ್ತದೆ. ಎಚ್ಚರಿಕೆ ನಿಲ್ಲಿಸುವಾಗಲೇ ಪರಿಚಿತವಾಗಿದ್ದ ಸೈಟ್ ಉಳಿಯುತ್ತದೆ."
+  },
+  "silencedSitesDesc": {
+    "message": "Visilant ವಿಂಡೋದಿಂದ ಎಚ್ಚರಿಕೆ ನಿಲ್ಲಿಸಿದ ಸೈಟ್‌ಗಳು, ಸಾಲಿಗೊಂದು. ಮತ್ತೆ ಎಚ್ಚರಿಕೆ ಬರಲು ಆ ಸಾಲು ಅಳಿಸಿ."
+  },
+  "silencedSitesRejected": {
+    "message": "ಉಳಿಸಿಲ್ಲ. ಇವು ಸೈಟ್ ಹೆಸರುಗಳಲ್ಲ:"
+  },
+  "addressCharInvisible": {
+    "message": "ಕಾಣದ ಅಕ್ಷರ $1 ವಿಳಾಸದಲ್ಲಿದೆ ಆದರೆ ನಿಮಗೆ ಕಾಣಿಸುವುದಿಲ್ಲ."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 ಅಕ್ಷರ a ಯಿಂದ z, 0 ಯಿಂದ 9 ಅಥವಾ ಹೈಫನ್ ಯಾವುದೂ ಅಲ್ಲ"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 ಸಾಮಾನ್ಯ ಲ್ಯಾಟಿನ್ ಅಕ್ಷರ, ಅಂಕೆ ಅಥವಾ ಚಿಹ್ನೆ ಅಲ್ಲ"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 ಚುಕ್ಕಿಯಂತೆ ಕಂಡರೂ ಬೇರೆ ಚಿಹ್ನೆ"
+  },
+  "addressTrailingDot": {
+    "message": "ಕೊನೆಯಲ್ಲಿ ಚುಕ್ಕಿ ಇದೆ. ಅದೇ ಸೈಟ್ ತಲುಪುತ್ತದೆ."
+  },
+  "familiarityFactPassed": {
+    "message": "ಈಡೇರಿದೆ"
+  },
+  "familiarityFactFailed": {
+    "message": "ಈಡೇರಿಲ್ಲ"
+  },
+  "familiarityFactResult": {
+    "message": "ಫಲಿತಾಂಶ"
+  },
+  "framesTurnOff": {
+    "message": "ವಿಳಾಸದ ಭಾಗಗಳ ಚೌಕಟ್ಟು ನಿಲ್ಲಿಸಿ. ಈಗ ಚಾಲ್ತಿಯಲ್ಲಿದೆ"
+  },
+  "framesTurnOn": {
+    "message": "ವಿಳಾಸದ ಭಾಗಗಳ ಚೌಕಟ್ಟು ಚಾಲೂ ಮಾಡಿ. ಈಗ ನಿಂತಿದೆ"
+  },
+  "addressDisplayGroup": {
+    "message": "ವಿಳಾಸ ತೋರಿಸುವ ರೀತಿ"
+  },
+  "linkInterceptCancel": {
+    "message": "ತೆರೆಯಬೇಡಿ"
+  },
+  "statusChecking": {
+    "message": "ಪರಿಶೀಲಿಸುತ್ತಿದ್ದೇವೆ"
+  },
+  "popupTextSize": {
+    "message": "ಪಠ್ಯದ ಗಾತ್ರ"
+  },
+  "popupTextSmaller": {
+    "message": "ಪಠ್ಯ ಚಿಕ್ಕದಾಗಿಸಿ"
+  },
+  "popupTextLarger": {
+    "message": "ಪಠ್ಯ ದೊಡ್ಡದಾಗಿಸಿ"
+  },
+  "addressFramesLabel": {
+    "message": "ವಿಳಾಸದ ಭಾಗಗಳ ಸುತ್ತ ಚೌಕಟ್ಟು"
+  },
+  "addressPartsAsk": {
+    "message": "ಈ ವಿಳಾಸದ ಪ್ರತಿ ಭಾಗದ ಅರ್ಥ"
+  },
+  "addressPartUserText": {
+    "message": "ಡೊಮೇನ್ ಮಾಲೀಕರು ಇವುಗಳನ್ನು ಕೊಡುತ್ತಾರೆ. ಸಾರ್ವಜನಿಕ ಇಮೇಲ್ ಸೇವೆಯಲ್ಲಿ ಯಾರು ಬೇಕಾದರೂ ತಮ್ಮ ಹೆಸರು ಆರಿಸಬಹುದು."
+  },
+  "addressPartLevelsTitle": {
+    "message": "ಸೈಟ್ ಹೆಸರಿನ ಮೊದಲಿನ ಹಂತಗಳು"
+  },
+  "addressPartLevelsText": {
+    "message": "ಸೈಟ್ ಮಾಲೀಕರು ಇಲ್ಲಿ ಏನನ್ನಾದರೂ ಬರೆದು ಯಾವಾಗ ಬೇಕಾದರೂ ಬದಲಿಸಬಹುದು. ಇಲ್ಲಿ ಪರಿಚಿತ ಹೆಸರು ಕಂಡರೆ ಏನೂ ಸಾಬೀತಾಗುವುದಿಲ್ಲ."
+  },
+  "addressPartNameTitle": {
+    "message": "ಸೈಟ್‌ನ ಸ್ವಂತ ಹೆಸರು"
+  },
+  "addressPartNameText": {
+    "message": "ಯಾರೋ ತಮ್ಮ ಹೆಸರಿಗೆ ನೋಂದಾಯಿಸಿದ್ದಾರೆ. ಅದು ಅವರ ಬಳಿ ಇರುವವರೆಗೆ {ending} ಅಡಿಯಲ್ಲಿ ಬೇರೆ ಯಾರಿಗೂ ಸಿಗುವುದಿಲ್ಲ."
+  },
+  "addressPartEndingTitle": {
+    "message": "ಕೊನೆಯ ಭಾಗ"
+  },
+  "addressPartEndingText": {
+    "message": "ಹೆಸರು ನೋಂದಾಯಿಸುವವರು ಪಟ್ಟಿಯಿಂದ ಆರಿಸುತ್ತಾರೆ. ಇದರಿಂದ ಸೈಟ್ ಮಾಲೀಕರು ಯಾರೆಂದು ತಿಳಿಯದು."
+  },
+  "addressPartPlatformTitle": {
+    "message": "ಯಾರು ಬೇಕಾದರೂ ಸೈಟ್ ಮಾಡಬಹುದಾದ ವೇದಿಕೆ"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} ಅದರ ಬಳಕೆದಾರರಲ್ಲಿ ಒಬ್ಬರು, ಸ್ವತಃ ವೇದಿಕೆ ಅಲ್ಲ."
+  },
+  "addressFramesLegend": {
+    "message": "ವಿಳಾಸಗಳನ್ನು ಭಾಗಗಳಾಗಿ ತೋರಿಸುತ್ತೇವೆ. ಯಾವ ಭಾಗ ಯಾರದು ಎಂದು ಚೌಕಟ್ಟು ತಿಳಿಸುತ್ತದೆ:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "ತುಂಡುಗೆರೆ ಸೈಟ್ ಹೆಸರಿನ ಮೊದಲಿನ ಹಂತಗಳಿಗೆ."
+  },
+  "addressFramesLegendName": {
+    "message": "ತಿಳಿ ಬಣ್ಣದ ಮೇಲೆ ಪೂರ್ಣ ಗೆರೆ ಸೈಟ್‌ನ ಸ್ವಂತ ಹೆಸರಿಗೆ."
+  },
+  "addressFramesLegendEnding": {
+    "message": "ಬೂದು ಅಂಡಾಕಾರ ಕೊನೆಯ ಭಾಗಕ್ಕೆ."
+  },
+  "addressFramesLegendTones": {
+    "message": "ಕೆಂಪು ಚೌಕಟ್ಟು ಅಪಾಯ ಸೂಚನೆಯ ಭಾಗವನ್ನು, ಕಿತ್ತಳೆ ಚೌಕಟ್ಟು ಗಮನಿಸಬೇಕಾದ ಭಾಗವನ್ನು ತೋರಿಸುತ್ತದೆ."
+  },
+  "addressFramesDesc": {
+    "message": "ವಿಳಾಸದ ಪ್ರತಿ ಭಾಗಕ್ಕೂ ಚೌಕಟ್ಟು ಇರುತ್ತದೆ. ಮಾಲೀಕರನ್ನು ತಿಳಿಸುವ ಭಾಗದ ಚೌಕಟ್ಟು ದಪ್ಪ. ನಿಲ್ಲಿಸಿದರೆ ಆ ಭಾಗ ದಪ್ಪ ಅಕ್ಷರದಲ್ಲಿ ಕಾಣುತ್ತದೆ."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "ಇಷ್ಟು ಉದ್ದದ ಸರಣಿಯಲ್ಲಿ ನಿಜವಾದ ಸೈಟ್ ಹೆಸರು ಕಣ್ಣಿಗೆ ಕಾಣದಂತೆ ಆಗಬಹುದು."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "ಗುರುತಿಸಲು ಇಲ್ಲಿ ಸೈಟ್ ಹೆಸರು ಇಲ್ಲ."
+  },
+  "emailFieldSubject": {
+    "message": "ವಿಷಯ"
+  },
+  "emailFieldBody": {
+    "message": "ಸಂದೇಶ"
+  },
+  "emailRemotePublicHint": {
+    "message": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಪಟ್ಟಿಯ ಪ್ರಕಾರ ಇಲ್ಲಿ ಯಾರು ಬೇಕಾದರೂ ನೋಂದಾಯಿಸಬಹುದಾದ ಸಾರ್ವಜನಿಕ ಇಮೇಲ್ ಸೇವೆ ಇದೆ. ಆದರೂ ನಿಮ್ಮ ಭೇಟಿಗಳಿಂದಲೇ ಅಳೆಯುತ್ತೇವೆ."
+  },
+  "redFlagsOne": {
+    "message": "1 ಅಪಾಯ ಸೂಚನೆ"
+  },
+  "redFlagsMany": {
+    "message": "{n} ಅಪಾಯ ಸೂಚನೆಗಳು"
+  },
+  "linkInterceptHeading": {
+    "message": "ಲಿಂಕ್ ತೆರೆಯುವ ಮುನ್ನ ತಡೆದು ಕೇಳಿ"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "ತೆರೆಯುವ ಮುನ್ನ Visilant ಗೆ ಲಿಂಕ್ ಬಗ್ಗೆ ಗೊತ್ತಿರುವುದು ವಿಂಡೋದಲ್ಲಿ ಕಾಣುತ್ತದೆ. ಆರಿಸಿದ ಕಾರಣಗಳಲ್ಲಿ ಯಾವುದೂ ಅನ್ವಯಿಸದಿದ್ದರೆ ಕೂಡಲೇ ತೆರೆಯುತ್ತದೆ."
+  },
+  "linkInterceptRedFlags": {
+    "message": "ಕನಿಷ್ಠ {n} ಅಪಾಯ ಸೂಚನೆಗಳಿದ್ದರೆ"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "ಅಪಾಯ ಸೂಚನೆ ಎಂದರೆ ಲಿಂಕ್‌ನಲ್ಲೇ ಇರುವ ವಂಚನೆಯ ಗುರುತು. ಉದಾ. @ ಮೊದಲು ದಾರಿ ತಪ್ಪಿಸುವ ಹೆಸರು, ಇನ್ನೊಂದು ಡೊಮೇನ್ ಒಳಗೆ ಹೆಸರಾಂತ ಡೊಮೇನ್, ಬೆರೆತ ಲಿಪಿ, ಬರೀ ಸಾರ್ವಜನಿಕ IP ವಿಳಾಸ, ಪರಿಚಿತ ಸೈಟ್‌ನಂಥ ಹೆಸರು ಅಥವಾ ಬೇರೆ ಸೈಟ್ ತೋರಿಸುವ ಪಠ್ಯ. ಪರಿಚಿತ ಸೈಟ್‌ಗೆ ಹೋದರೂ ಇಂಥ ಲಿಂಕ್ ತಡೆಯುತ್ತದೆ."
+  },
+  "linkInterceptShortLinks": {
+    "message": "ಲಿಂಕ್ ಚಿಕ್ಕದಾಗಿಸುವ ಸೇವೆ ಮೂಲಕ ಹೋದರೆ"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "ಚಿಕ್ಕ ಲಿಂಕ್ ಗಮ್ಯವನ್ನು ಮರೆಮಾಡುತ್ತದೆ. ಪರಿಶೀಲನೆ ವಿಂಡೋದಲ್ಲಿ ಅನುಸರಿಸಿ ನಿಜವಾದ ಗಮ್ಯ ನೋಡಬಹುದು."
+  },
+  "linkInterceptClickAgain": {
+    "message": "ಈ ಲಿಂಕ್ ಪುಟದಲ್ಲಿ ಬೇರೆ ಚೌಕದಲ್ಲಿದೆ. Visilant ಅಲ್ಲಿಂದ ತೆರೆಯಲಾಗದು. ಅನುಮತಿ ನೀಡಿದ ಕೂಡಲೇ ಏನೂ ತೆರೆಯುವುದಿಲ್ಲ. ಒಂದು ನಿಮಿಷದೊಳಗೆ ಮತ್ತೆ ಕ್ಲಿಕ್ ಮಾಡಿ."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "ಸೇವೆಯ ಸ್ವಂತ ಸೈಟ್‌ನಲ್ಲೂ"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "ಕೆಲವು ಸೈಟ್‌ಗಳು ಎಲ್ಲ ಲಿಂಕ್‌ಗಳನ್ನು ಸ್ವಂತ ಸೇವೆ ಮೂಲಕ ಕಳುಹಿಸುತ್ತವೆ, ಉದಾ. X ಬಳಸುವ t.co. ಈ ಆಯ್ಕೆ ತೆಗೆದರೆ ಅಲ್ಲಿ ಅಪಾಯ ಸೂಚನೆ ಇದ್ದಾಗ ಮಾತ್ರ ಅಂಥ ಲಿಂಕ್ ತಡೆಯುತ್ತದೆ."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ಗೆ ಹೋದರೆ"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "ನಿಮಗೆ ಹೊಸ ಪುಟದಲ್ಲಿ ಹೆಚ್ಚಿನ ಲಿಂಕ್‌ಗಳು ಹೀಗಿರಬಹುದು. ಇದನ್ನು ನಿಲ್ಲಿಸಿದರೂ ಪರಿಚಯವಿಲ್ಲದ ಸೈಟ್‌ನಲ್ಲಿ ಟೈಪ್ ಮಾಡಿದರೆ ಎಚ್ಚರಿಕೆ ಬರುತ್ತದೆ."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "ಈ ಲಿಂಕ್‌ನಲ್ಲಿ ಅಪಾಯ ಸೂಚನೆಗಳು"
+  },
+  "listOr": {
+    "message": "ಅಥವಾ"
+  },
+  "mailLinkHeading": {
+    "message": "ಇಮೇಲ್ ಲಿಂಕ್"
+  },
+  "mailLinkNoAddress": {
+    "message": "ಪರಿಶೀಲಿಸಲು ವಿಳಾಸವಿಲ್ಲ. ಇದರಲ್ಲಿರುವುದು:"
+  },
+  "helpButtonLabel": {
+    "message": "ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ"
+  },
+  "emailForwardingDomain": {
+    "message": "ಇಮೇಲ್ ಮುಂದಕ್ಕೆ ಕಳುಹಿಸುವ ಸೇವೆ"
+  },
+  "emailForwardingHint": {
+    "message": "ಈ ವಿಳಾಸಕ್ಕೆ ಕಳುಹಿಸಿದ ಮೇಲ್ ಇನ್ನೊಂದು ಮೇಲ್‌ಬಾಕ್ಸ್ ತಲುಪುತ್ತದೆ. ಹಾಗಾಗಿ ಇದರ ಹಿಂದೆ ಯಾರಿದ್ದಾರೆಂದು ತಿಳಿಯದು."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "ಇಮೇಲ್ ಮುಂದಕ್ಕೆ ಕಳುಹಿಸುವ ಸೇವೆಗಳು"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "ಸಾಲಿಗೊಂದು, ಉಪಡೊಮೇನ್‌ಗಳ ಸಹಿತ. ಇಲ್ಲಿನ ವಿಳಾಸವನ್ನು ಇಮೇಲ್ ಮುಂದಕ್ಕೆ ಕಳುಹಿಸುವ ಸೇವೆ ಎಂದು ತೋರಿಸುತ್ತೇವೆ. ಭೇಟಿಗಳಿಂದ ಅಳೆಯುವುದಿಲ್ಲ."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "ಇಲ್ಲಿಗೆ ಬರೆಯುತ್ತಿದ್ದೀರಾ? ಈ ವಿಳಾಸ ಕೊಟ್ಟವರು ನಿಜವಾದ ವಿಳಾಸ ಖಾಸಗಿಯಾಗಿ ಇಟ್ಟಿದ್ದಾರೆ, ಹೆಚ್ಚಾಗಿ ಸ್ಪ್ಯಾಮ್ ತಪ್ಪಿಸಲು. ಆದರೆ ನಿಮ್ಮ ಸಂದೇಶವನ್ನು ಯಾರು ಓದುತ್ತಾರೆಂದು ತಿಳಿಯದು."
+  },
+  "emailAddressDetails": {
+    "message": "ವಿಳಾಸದ ವಿವರಗಳು"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "ಹೊಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ವಿಳಾಸದ ವಿವರಗಳು"
+  }
+}

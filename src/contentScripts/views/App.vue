@@ -1,6 +1,7 @@
 <!-- eslint-disable no-console -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { useI18n } from '~/composables/useI18n'
 import { isFamiliar, normalizeFamiliarity } from '~/logic/familiarity'
 import { isMessageError } from '~/logic/message-error'
 import { applySettingsSnapshot, defaultSettings, settings } from '~/logic/storage'
@@ -17,6 +18,8 @@ import '~/styles/tokens.css'
 import '~/styles/vz.css'
 import '~/styles/help-cursor.css'
 import 'uno.css'
+
+const { languageTag, direction } = useI18n()
 
 // Theme support for content scripts
 const isDark = ref(true) // default dark until settings load
@@ -212,7 +215,7 @@ onMounted(async () => {
     shadow boundary, and a page whose text is near black used to draw invisibly
     on the dark cards.
   -->
-  <div class="vz-root vz-root--page" :class="{ dark: isDark }">
+  <div class="vz-root vz-root--page" :lang="languageTag" :dir="direction" :class="{ dark: isDark }">
     <InputWarning
       :safety-level="safetyLevel"
       :show="showWarning"

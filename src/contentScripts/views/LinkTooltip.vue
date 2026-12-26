@@ -554,17 +554,17 @@ onBeforeUnmount(() => {
 .tooltip-close {
   position: absolute;
   top: 4px;
-  right: 4px;
+  inset-inline-end: 4px;
 }
 
 /* The first row of the box ends where the close button begins */
 .tooltip-container--closable > :first-child {
-  padding-right: calc(var(--control-sm) * var(--vz-scale, 1));
+  padding-inline-end: calc(var(--control-sm) * var(--vz-scale, 1));
 }
 
 @media (pointer: coarse) {
   .tooltip-container--closable > :first-child {
-    padding-right: var(--touch-target);
+    padding-inline-end: var(--touch-target);
   }
 }
 
@@ -609,7 +609,7 @@ onBeforeUnmount(() => {
 
 /* Beside the button it explains, not a row's gap away from it */
 .tooltip-actions :deep(.vz-help) {
-  margin-left: calc(-1 * var(--space-2) - 4px);
+  margin-inline-start: calc(-1 * var(--space-2) - 4px);
 }
 
 .tooltip-payload {

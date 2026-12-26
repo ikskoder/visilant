@@ -354,10 +354,15 @@ describe('saving through somebody else', () => {
 
   it('does not seed the defaults on a profile where nothing is stored', async () => {
     const handle = createWebExtensionStorage<Prefs>('prefs', defaults, { mergeDefaults: true })
-    handle.setCommit(async () => {})
+    const sendPatch = vi.fn(async () => {})
+    handle.setCommit(sendPatch)
     await handle.ready
     await settle()
 
     expect(browser.storage.sync.set).not.toHaveBeenCalled()
+    expect(sendPatch).not.toHaveBeenCalled()
+    handle.data.value.threshold = 30
+    await settle()
+    expect(sendPatch).toHaveBeenCalledWith({ ...defaults, threshold: 30 }, defaults)
   })
 })

@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "ใช้ประวัติการเข้าชมของคุณเพื่อช่วยป้องกันเว็บปลอมที่ใช้ตัวอักษรคล้ายกันหรือคัดลอกหน้าเว็บจริงมาหลอกลวง"
+  },
+  "securityWarning": {
+    "message": "เว็บที่ไม่คุ้นเคย"
+  },
+  "inputWarningMessage": {
+    "message": "คุณกำลังป้อนข้อมูลในเว็บที่ไม่คุ้นเคย ก่อนกรอกรหัสผ่านหรือข้อมูลบัตร ให้เปิด Visilant จากแถบเครื่องมือหรือเมนูส่วนขยายของเบราว์เซอร์ แล้วตรวจว่าใช่เว็บที่ตั้งใจจะเข้าหรือไม่"
+  },
+  "copyAction": {
+    "message": "คัดลอก"
+  },
+  "copyDone": {
+    "message": "คัดลอกแล้ว"
+  },
+  "copyFailed": {
+    "message": "คัดลอกที่นี่ไม่ได้"
+  },
+  "copyWarningMessage": {
+    "message": "เพิ่งมีการคัดลอกเนื้อหาบนเว็บที่ไม่คุ้นเคย เนื้อหาอาจไม่ตรงกับที่คุณเลือก โปรดตรวจดูก่อนนำไปวางในที่สำคัญ"
+  },
+  "avoidShell": {
+    "message": "หากเว็บบอกให้กดปุ่มบนแป้นพิมพ์แล้ววางเนื้อหา เช่น ในช่อง Run หรือเทอร์มินัล อย่าทำตาม เพราะอาจเป็นการสั่งให้เครื่องทำงานจนผู้อื่นเข้าควบคุมเครื่องคุณได้"
+  },
+  "verifyContent": {
+    "message": "ลองวางในแอปจดบันทึกก่อนเพื่อดูว่าคัดลอกอะไรมาจริง ๆ"
+  },
+  "warningSilenceHint": {
+    "message": "หากต้องการปิดคำเตือนของเว็บนี้ ให้เปิด Visilant จากแถบเครื่องมือหรือเมนูส่วนขยายของเบราว์เซอร์ หากเว็บขอให้คุณปิดคำเตือน นั่นคือกลโกง"
+  },
+  "settings": {
+    "message": "การตั้งค่า"
+  },
+  "onThisPage": {
+    "message": "ในหน้านี้"
+  },
+  "generalSettings": {
+    "message": "ทั่วไป"
+  },
+  "familiaritySettings": {
+    "message": "เกณฑ์ความคุ้นเคย"
+  },
+  "familiarityIntro": {
+    "message": "กำหนดว่าเมื่อใดจึงถือว่าคุ้นเคยกับเว็บ คำเตือน สีไอคอน การตรวจลิงก์ และการระงับการวางจะอิงตามผลนี้"
+  },
+  "familiarityVisits": {
+    "message": "ครั้งที่เข้าชม"
+  },
+  "familiarityVisitsDesc": {
+    "message": "นับเมื่อคุณใช้งานเว็บจริงโดยคลิก แตะ พิมพ์ หรือเลื่อนหน้า ไม่นับแค่การเปิดหรือโหลดหน้าซ้ำ การเข้าชมที่ห่างกันไม่ถึงหนึ่งนาทีจะนับเป็นครั้งเดียว"
+  },
+  "familiarityActiveDays": {
+    "message": "วันที่ใช้งาน"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "นับจำนวนวันที่คุณเข้าเว็บ เข้าสิบครั้งในบ่ายเดียวก็นับเป็นวันเดียว"
+  },
+  "familiarityAge": {
+    "message": "วันนับจากครั้งแรก"
+  },
+  "familiarityVisitsCompact": {
+    "message": "เข้าชมอย่างน้อย {n} ครั้ง"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "ใช้งานอย่างน้อย {n} วัน"
+  },
+  "familiarityAgeCompact": {
+    "message": "ผ่านไปอย่างน้อย {n} วันนับจากครั้งแรก"
+  },
+  "familiarityAgeDesc": {
+    "message": "จำนวนวันนับจากการเข้าชมครั้งแรกที่มีบันทึก"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "อย่างน้อย"
+  },
+  "familiarityVisitsUnit": {
+    "message": "ครั้ง"
+  },
+  "familiarityDaysUnit": {
+    "message": "วัน"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "ขั้นต่ำที่ต้องมี:"
+  },
+  "familiarityModeLabel": {
+    "message": "ต้องผ่านกี่เกณฑ์"
+  },
+  "familiarityModeAll": {
+    "message": "ทุกเกณฑ์ที่เปิดใช้"
+  },
+  "familiarityModeAny": {
+    "message": "เกณฑ์ใดก็ได้อย่างน้อยหนึ่งข้อ"
+  },
+  "familiarityModeAtLeast": {
+    "message": "ตามจำนวนที่กำหนด"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "จำนวนเกณฑ์ที่ต้องผ่าน"
+  },
+  "familiarityKeepOne": {
+    "message": "ต้องเปิดใช้อย่างน้อยหนึ่งเกณฑ์"
+  },
+  "familiarityShowThresholds": {
+    "message": "แสดงค่าขั้นต่ำของแต่ละเกณฑ์"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "แสดงค่าที่ต้องมีเพื่อผ่านแต่ละเกณฑ์ข้างค่าจริงของเว็บ"
+  },
+  "familiarityFactCheck": {
+    "message": "เกณฑ์"
+  },
+  "familiarityFactValue": {
+    "message": "เว็บนี้"
+  },
+  "familiarityFactNeeded": {
+    "message": "ขั้นต่ำ"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "บางเว็บไม่มีข้อมูลวันที่"
+  },
+  "familiarityNeedsImportText": {
+    "message": "เว็บไม่มีบันทึกจำนวนวันที่ใช้งานหรือวันที่เข้าชมครั้งแรก จึงไม่ผ่านเกณฑ์ดังกล่าว นำเข้าประวัติทั้งหมดเพื่อเติมข้อมูลให้ครบ"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "ไปที่การนำเข้าประวัติ"
+  },
+  "displaySettings": {
+    "message": "ไอคอนบนแถบเครื่องมือ"
+  },
+  "displaySettingsPinNote": {
+    "message": "ทั้งสองตัวเลือกต้องปักหมุดไอคอน Visilant ไว้บนแถบเครื่องมือของเบราว์เซอร์"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "เบราว์เซอร์นี้เก็บไอคอน Visilant ไว้ที่ส่วนขยายในเมนู ทั้งสองตัวเลือกจะแสดงผลบนไอคอนนั้น"
+  },
+  "dynamicIcon": {
+    "message": "เปลี่ยนสีไอคอนตามเว็บ"
+  },
+  "dynamicIconDesc": {
+    "message": "สีแดงบนเว็บที่ไม่คุ้นเคย และสีเทาบนเว็บที่ไม่คุ้นเคยซึ่งคุณปิดคำเตือนไว้"
+  },
+  "showBadge": {
+    "message": "แสดงตัวเลขบนไอคอน"
+  },
+  "badgeContentLabel": {
+    "message": "ตัวเลขที่แสดง"
+  },
+  "badgeContentDesc": {
+    "message": "เลือกตัวเลขที่จะแสดง สีจะเปลี่ยนตามผลประเมินและเป็นสีเทาบนเว็บที่ไม่คุ้นเคยซึ่งปิดคำเตือนไว้ เกณฑ์ความคุ้นเคยที่ปิดอยู่จะเลือกไม่ได้"
+  },
+  "badgeContentVisits": {
+    "message": "ครั้งที่เข้าชม"
+  },
+  "badgeContentActiveDays": {
+    "message": "วันที่ใช้งาน"
+  },
+  "badgeContentAge": {
+    "message": "วันนับจากครั้งแรก"
+  },
+  "badgeContentChecks": {
+    "message": "เกณฑ์ที่ผ่าน"
+  },
+  "showBadgeDesc": {
+    "message": "แสดงตัวเลขเกี่ยวกับเว็บปัจจุบันบนไอคอน"
+  },
+  "notificationSettings": {
+    "message": "คำเตือน"
+  },
+  "showWarningNotification": {
+    "message": "แสดงคำเตือน"
+  },
+  "showWarningNotificationDesc": {
+    "message": "แสดงเฉพาะบนเว็บที่ไม่คุ้นเคยและในจังหวะที่เลือกด้านล่าง"
+  },
+  "notificationStyle": {
+    "message": "ตำแหน่งของคำเตือน"
+  },
+  "browserNotifications": {
+    "message": "การแจ้งเตือนของระบบ"
+  },
+  "browserNotificationsDesc": {
+    "message": "ระบบจะแสดงนอกหน้าเว็บเพื่อไม่ให้เว็บแทรกแซง โหมดห้ามรบกวนจะปิดเสียงแจ้งเตือน"
+  },
+  "inPageNotifications": {
+    "message": "บนหน้าเว็บ"
+  },
+  "inPageNotificationsDesc": {
+    "message": "แสดงโดยตรงในหน้าเว็บ ระบบปิดเสียงคำเตือนนี้ไม่ได้ แต่เว็บปลอมอาจพยายามซ่อนไว้"
+  },
+  "bothNotifications": {
+    "message": "ทั้งสองที่"
+  },
+  "notificationStylePinNote": {
+    "message": "ไม่ว่าจะเลือกแบบใด ไอคอน Visilant จะอยู่นอกหน้าเว็บเสมอ เว็บจึงปิดการเตือน ลบไอคอน หรือวางไอคอนปลอมทับไม่ได้ หากใช้คอมพิวเตอร์ ให้ปักหมุดไว้บนแถบเครื่องมือ"
+  },
+  "databaseManagement": {
+    "message": "ข้อมูลของคุณ"
+  },
+  "importing": {
+    "message": "กำลังนำเข้า…"
+  },
+  "importHistoryIntro": {
+    "message": "อ่านประวัติการท่องเว็บในอุปกรณ์นี้เพื่อดูว่าคุณใช้เว็บใดบ้าง ไม่มีการส่งข้อมูลออกไป"
+  },
+  "importStatusNever": {
+    "message": "ยังไม่ได้นำเข้าข้อมูล เริ่มนำเข้าได้ด้านล่าง"
+  },
+  "importStatusRunning": {
+    "message": "กำลังนำเข้าประวัติ"
+  },
+  "importStatusComplete": {
+    "message": "นำเข้าครบแล้ว รวมถึงวันที่"
+  },
+  "importStatusPartial": {
+    "message": "นำเข้าจำนวนครั้งที่เข้าชมแล้ว แต่ยังขาดวันที่เข้าชมครั้งแรกและจำนวนวันที่ใช้งาน โปรดนำเข้าอีกครั้งเพื่อเติมให้ครบ"
+  },
+  "importStatusInterrupted": {
+    "message": "การนำเข้าสะดุดและยังไม่ได้ทำต่อ เริ่มนำเข้าอีกครั้งเพื่อทำต่อจากจุดที่ค้างไว้"
+  },
+  "importStatusCancelled": {
+    "message": "หยุดก่อนนำเข้าเสร็จ จำนวนครั้งที่เข้าชมอาจไม่ครบ โปรดนำเข้าใหม่"
+  },
+  "importStatusFailed": {
+    "message": "การนำเข้าครั้งล่าสุดพบข้อผิดพลาด โปรดลองนำเข้าอีกครั้ง"
+  },
+  "importStatusUnsupported": {
+    "message": "เบราว์เซอร์นี้ไม่อนุญาตให้ส่วนขยายอ่านประวัติ จึงไม่มีข้อมูลให้นำเข้า เมื่อคุณเข้าชมบ่อยพอ เว็บจะกลายเป็นเว็บที่คุ้นเคย"
+  },
+  "importLastRun": {
+    "message": "นำเข้าล่าสุด"
+  },
+  "importSitesStored": {
+    "message": "เว็บ"
+  },
+  "importHistoryRun": {
+    "message": "นำเข้าประวัติอีกครั้ง"
+  },
+  "importHistoryFirstRun": {
+    "message": "นำเข้าประวัติ"
+  },
+  "importHistoryRunDesc": {
+    "message": "นำเข้าซ้ำได้ ระบบจะเทียบจำนวนครั้งโดยไม่นับซ้ำ หากประวัติเยอะอาจใช้เวลา คุณยกเลิกได้โดยข้อมูลที่อ่านแล้วจะยังอยู่"
+  },
+  "statsUnknown": {
+    "message": "ไม่มีบันทึก"
+  },
+  "statsNoneYet": {
+    "message": "ยังไม่มี"
+  },
+  "statsImportHint": {
+    "message": "นำเข้าประวัติการท่องเว็บเพื่อเติมข้อมูลนี้"
+  },
+  "untrackedHostBadge": {
+    "message": "ไม่นับ"
+  },
+  "untrackedHostTitle": {
+    "message": "ไม่นับการเข้าชมที่นี่"
+  },
+  "untrackedHostText": {
+    "message": "ชื่ออย่าง localhost หรือ printer.lan ใช้ได้แค่ในเครือข่ายเดียว ไม่มีใครจดชื่อบนอินเทอร์เน็ตเพื่อปลอมเป็นเว็บอื่นได้ Visilant จึงไม่นับการเข้าชมหรือเตือนสำหรับชื่อเหล่านี้"
+  },
+  "untrackedIpBadge": {
+    "message": "ที่อยู่ IP"
+  },
+  "untrackedIpTitle": {
+    "message": "นี่คือที่อยู่ IP ไม่ใช่ชื่อโดเมน"
+  },
+  "untrackedIpText": {
+    "message": "ที่อยู่ในเครือข่ายส่วนตัว เช่น เราเตอร์ที่บ้าน ไม่มีใครบนอินเทอร์เน็ตเป็นเจ้าของได้ Visilant จึงไม่นับการเข้าชมหรือแจ้งเตือน"
+  },
+  "resetData": {
+    "message": "รีเซ็ตข้อมูล"
+  },
+  "visitsInfo": {
+    "message": "ข้อมูลการเข้าชมเว็บทั้งหมด"
+  },
+  "allSettings": {
+    "message": "การตั้งค่าทั้งหมด"
+  },
+  "resetSelectedData": {
+    "message": "รีเซ็ตข้อมูลที่เลือก"
+  },
+  "confirmReset": {
+    "message": "ยืนยันการรีเซ็ต"
+  },
+  "confirmResetMessage": {
+    "message": "แน่ใจหรือไม่ว่าต้องการรีเซ็ตข้อมูลต่อไปนี้"
+  },
+  "cannotBeUndone": {
+    "message": "การดำเนินการนี้ย้อนกลับไม่ได้"
+  },
+  "cancel": {
+    "message": "ยกเลิก"
+  },
+  "reset": {
+    "message": "รีเซ็ต"
+  },
+  "languageSettings": {
+    "message": "การตั้งค่าภาษา"
+  },
+  "selectLanguage": {
+    "message": "เลือกภาษา"
+  },
+  "languageEnglish": {
+    "message": "อังกฤษ"
+  },
+  "languageRussian": {
+    "message": "รัสเซีย"
+  },
+  "languageUkrainian": {
+    "message": "ยูเครน"
+  },
+  "showInputWarning": {
+    "message": "เมื่อพิมพ์หรือวาง"
+  },
+  "showInputWarningDesc": {
+    "message": "โอกาสสุดท้ายที่จะเตือนก่อนที่รหัสผ่าน หมายเลขบัตร หรือรหัสยืนยันจะไปถึงเว็บผิดแห่ง"
+  },
+  "showCopyWarning": {
+    "message": "เมื่อคุณคัดลอกหรือเว็บคัดลอกให้"
+  },
+  "showCopyWarningDesc": {
+    "message": "สิ่งที่อยู่ในคลิปบอร์ดอาจไม่ตรงกับที่เลือก เช่น อาจเป็นคำสั่งสำหรับเทอร์มินัล รวมถึงกรณีที่เว็บคัดลอกเนื้อหาเองเมื่อคุณกดปุ่มบนเว็บ"
+  },
+  "bothWarningTriggers": {
+    "message": "ทั้งสองกรณี"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "ระงับการวางบนเว็บที่ไม่คุ้นเคย"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "จะหยุดการวางครั้งแรกเพื่อให้คุณตรวจที่อยู่ เมื่ออนุญาตแล้วให้วางอีกครั้ง หน้านี้จะไม่ถามอีก ฟีเจอร์นี้ทำงานแม้ปิดคำเตือนด้านบน"
+  },
+  "pasteInterceptTitle": {
+    "message": "ระงับการวางไว้"
+  },
+  "pasteInterceptMessage": {
+    "message": "ยังไม่ได้วางอะไร นี่เป็นเว็บที่ไม่คุ้นเคย หากจะวางรหัสผ่าน หมายเลขบัตร หรือรหัสยืนยัน โปรดตรวจว่าตรงกับเว็บที่ตั้งใจจะเปิดก่อน"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "กด “อนุญาตให้วาง” แล้ววางอีกครั้ง ระบบจะไม่ถามอีกในหน้านี้"
+  },
+  "pasteInterceptAllow": {
+    "message": "อนุญาตให้วาง"
+  },
+  "pasteInterceptCancel": {
+    "message": "ไม่วาง"
+  },
+  "pasteInterceptReveal": {
+    "message": "แสดงเนื้อหา"
+  },
+  "pasteInterceptHide": {
+    "message": "ซ่อนเนื้อหา"
+  },
+  "pasteInterceptChars": {
+    "message": "อักขระ"
+  },
+  "pasteInterceptKindText": {
+    "message": "ข้อความ"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "ที่อยู่เว็บ"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "ที่อยู่อีเมล"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "ตัวเลข เช่น หมายเลขบัตรหรือรหัสยืนยัน"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "เตือนเมื่อใด"
+  },
+  "currentDomain": {
+    "message": "ที่อยู่ปัจจุบัน"
+  },
+  "checkedDomain": {
+    "message": "ที่อยู่ที่ตรวจ"
+  },
+  "baseDomain": {
+    "message": "เว็บไซต์"
+  },
+  "relatedDomains": {
+    "message": "ที่อยู่ในเว็บนี้"
+  },
+  "foldTotal": {
+    "message": "รวม"
+  },
+  "foldMax": {
+    "message": "สูงสุด"
+  },
+  "familySummaryTitle": {
+    "message": "สรุปทุกที่อยู่ในเว็บนี้"
+  },
+  "shortenerHostNotice": {
+    "message": "บริการย่อลิงก์นี้พาไปยังเว็บใดก็ได้ ประวัติการเข้าชมที่นี่จึงบอกไม่ได้ว่าคุณคุ้นเคยกับปลายทางหรือไม่"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "ไม่มีบันทึกที่อยู่อื่นในเว็บนี้"
+  },
+  "listNumberLabel": {
+    "message": "ตัวเลข"
+  },
+  "listShowLabel": {
+    "message": "แสดง"
+  },
+  "listSortLabel": {
+    "message": "เรียงตาม"
+  },
+  "sortByName": {
+    "message": "ชื่อ"
+  },
+  "sortToName": {
+    "message": "เรียงตามชื่อ ขณะนี้เรียงตามตัวเลขที่แสดง"
+  },
+  "sortToNumber": {
+    "message": "เรียงตามตัวเลขที่แสดง ขณะนี้เรียงตามชื่อ"
+  },
+  "firstVisitOn": {
+    "message": "เข้าชมครั้งแรกเมื่อ"
+  },
+  "sortOrderToAsc": {
+    "message": "เรียงจากน้อยไปมาก ขณะนี้เรียงจากมากไปน้อย"
+  },
+  "sortOrderToDesc": {
+    "message": "เรียงจากมากไปน้อย ขณะนี้เรียงจากน้อยไปมาก"
+  },
+  "caseToUpper": {
+    "message": "แสดงตัวพิมพ์ใหญ่ ขณะนี้เป็นตัวพิมพ์เล็ก"
+  },
+  "caseToLower": {
+    "message": "แสดงตัวพิมพ์เล็ก ขณะนี้เป็นตัวพิมพ์ใหญ่"
+  },
+  "punycodeShowAscii": {
+    "message": "แสดงแบบเข้ารหัส Punycode ขณะนี้เป็นแบบอ่านได้"
+  },
+  "punycodeShowUnicode": {
+    "message": "แสดงแบบอ่านได้ ขณะนี้เป็นแบบเข้ารหัส Punycode"
+  },
+  "domainOriginal": {
+    "message": "แบบอ่านได้"
+  },
+  "domainPunycode": {
+    "message": "แบบเข้ารหัส Punycode"
+  },
+  "current": {
+    "message": "ปัจจุบัน"
+  },
+  "noVisitData": {
+    "message": "ยังไม่มีบันทึกการเข้าชมเว็บนี้"
+  },
+  "visitWebsite": {
+    "message": "เปิดเว็บไซต์เพื่อดูข้อมูลที่ Visilant มีเกี่ยวกับเว็บนั้น"
+  },
+  "logoAlt": {
+    "message": "โลโก้ Visilant"
+  },
+  "tamperingMessage": {
+    "message": "หน้านี้พยายามซ่อนคำเตือนของ Visilant เว็บปลอมมักทำเช่นนี้ แต่เว็บจริงบางแห่งก็อาจทำโดยไม่ตั้งใจ ก่อนพิมพ์อะไร ให้เปิด Visilant จากแถบเครื่องมือหรือเมนูส่วนขยายของเบราว์เซอร์เพื่อตรวจเว็บนี้"
+  },
+  "linkSafetySettings": {
+    "message": "ตรวจลิงก์"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "แสดงว่าลิงก์พาไปที่ไหนก่อนเปิด"
+  },
+  "linkSafetyEnabled": {
+    "message": "เปิดใช้การตรวจลิงก์"
+  },
+  "linkTooltipTrigger": {
+    "message": "แสดงผลตรวจลิงก์"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "เมื่อวางเมาส์เหนือลิงก์"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "แสดงเมื่อหยุดตัวชี้ไว้บนลิงก์ หากตั้งให้ตามลิงก์ย่อทันที จะส่งคำขอตอนนั้นเลย"
+  },
+  "linkHoverDelay": {
+    "message": "เวลารอก่อนแสดงผลตรวจลิงก์"
+  },
+  "linkHoverDelayDesc": {
+    "message": "ระยะเวลาที่ต้องหยุดตัวชี้ไว้บนลิงก์"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "วินาที"
+  },
+  "linkHoverDelayInstant": {
+    "message": "ทันที"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "เมื่อคลิกขวา (เมนูบริบท)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "คลิกขวาที่ลิงก์แล้วจะเห็น “ตรวจลิงก์นี้” ในเมนู"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "ใช้บนโทรศัพท์ไม่ได้ เพราะไม่มีตัวชี้ให้วางค้างบนลิงก์"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "ใช้ใน Firefox สำหรับ Android ไม่ได้ เพราะส่วนขยายเพิ่มรายการในเมนูแตะค้างไม่ได้"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "อุปกรณ์นี้ไม่มีตัวชี้และคลิกขวาไม่ได้ จึงแสดงผลตรวจเฉพาะลิงก์ที่ถูกหยุดไว้ เลือกลิงก์ที่จะหยุดได้ด้านล่าง"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "เบราว์เซอร์นี้ไม่ให้ส่วนขยายเพิ่มรายการในเมนูแตะค้าง จึงแสดงผลเมื่อหยุดตัวชี้ไว้บนลิงก์แทน"
+  },
+  "linkShowVisitCount": {
+    "message": "แสดงข้อมูลความคุ้นเคยเมื่อตรวจลิงก์"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "เลือกว่าจะแสดงข้อมูลที่ใช้ประเมินเมื่อใด ได้แก่ จำนวนครั้งที่เข้าชม วันที่ใช้งาน และวันนับจากครั้งแรก"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "เสมอ"
+  },
+  "linkShowVisitCountNever": {
+    "message": "ไม่แสดง"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "เฉพาะเว็บที่ไม่คุ้นเคย"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "เฉพาะเว็บที่คุ้นเคย"
+  },
+  "linkShortUrlSection": {
+    "message": "ลิงก์ย่อ"
+  },
+  "linkShortUrlModeOff": {
+    "message": "ไม่ตามลิงก์"
+  },
+  "linkShortUrlModeButton": {
+    "message": "ตามลิงก์เมื่อกดปุ่ม"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "จะไม่ส่งคำขอจนกว่าคุณจะกดปุ่มในหน้าตรวจลิงก์"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "ตามลิงก์ทันที"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "ทุกครั้งที่ดูลิงก์ย่อ จะส่งคำขอไปยังทุกเว็บที่ผ่านทันที รวมถึงเว็บปลายทาง แม้คุณไม่ได้คลิก"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "แสดงที่อยู่ปลายทางเต็ม ไม่แสดงแค่ชื่อเว็บ"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "แสดงทุกขั้นที่เปลี่ยนเส้นทาง"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "ให้เลือกตามลิงก์ได้ทุกลิงก์ รวมถึงลิงก์ที่ไม่รู้ว่าเป็นลิงก์ย่อ"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "ใช้กับบริการย่อลิงก์ที่ตกหล่นจากรายการในตัว หากเปิด “ตามลิงก์ทันที” ด้วย ระบบจะส่งคำขอทุกลิงก์ที่คุณดู"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "รายการบริการย่อลิงก์"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "กรอกที่อยู่ของรายการบริการย่อลิงก์แบบข้อความธรรมดาบรรทัดละหนึ่งที่อยู่ กดปุ่มเพื่อดาวน์โหลด"
+  },
+  "linkScopeMode": {
+    "message": "ขอบเขตการทำงาน"
+  },
+  "linkScopeModeDesc": {
+    "message": "เลือกเว็บที่จะตรวจลิงก์ แนะนำให้ตรวจทุกเว็บเพราะอาจเจอลิงก์ที่ไม่คาดคิดได้ทุกที่"
+  },
+  "linkScopeEverywhere": {
+    "message": "ทุกเว็บ"
+  },
+  "linkScopeWhitelist": {
+    "message": "เฉพาะเว็บต่อไปนี้"
+  },
+  "linkScopeBlacklist": {
+    "message": "ทุกเว็บยกเว้นเว็บต่อไปนี้"
+  },
+  "linkScopeDomains": {
+    "message": "บรรทัดละหนึ่งโดเมน"
+  },
+  "linkScopeDomainsNote": {
+    "message": "บรรทัดละหนึ่งรายการ รวมโดเมนย่อยด้วย"
+  },
+  "linkTooltipFamiliar": {
+    "message": "เว็บที่คุ้นเคย"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "เว็บที่ไม่คุ้นเคย"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "ไม่เคยเข้าชม"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "ลิงก์แสดงชื่อเว็บหนึ่งแต่พาไปอีกเว็บ"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "แสดงว่าไป"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "พาไปที่"
+  },
+  "addressMeantToReadAs": {
+    "message": "รูปที่ตั้งใจให้อ่าน"
+  },
+  "domainMarkerUserinfo": {
+    "message": "ชื่อหน้า @ เป็นตัวลวง ไม่ต้องสนใจ"
+  },
+  "domainMarkerIpHost": {
+    "message": "ที่อยู่ IP ไม่ใช่ชื่อโดเมน"
+  },
+  "domainMarkerHostedOn": {
+    "message": "ทุกคนสร้างเว็บบน {platform} ได้ เว็บนี้ไม่ได้ดำเนินการโดยแพลตฟอร์มเอง"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "ทำให้ดูเหมือน {domain} แต่เว็บจริงคือ {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "มีโดเมนย่อยซ้อนกันหลายชั้นเกินไป"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "ส่วนเดียวกันของที่อยู่ใช้หลายระบบตัวอักษรปะปนกัน"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "เป็นตัวอักษร{alphabet}ที่ดูคล้ายอักษรละตินทั้งหมด"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "ดูเหมือนชื่อที่เขียนด้วยอักษรละติน แต่เป็นคนละที่อยู่"
+  },
+  "domainMarkerNonLatin": {
+    "message": "ชื่อ {name} ใช้อักษร{alphabet} ก่อนส่วนท้าย {ending} ที่ใช้อักษรละติน"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "ชื่อ {name} ใช้อักษร{alphabet} ก่อนส่วนท้าย {ending} ที่ใช้อักษร{endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "ชื่อ {name} ใช้อักษร{alphabet} ก่อนส่วนท้าย {ending} ที่ใช้ตัวอักษรอีกระบบ"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "ปกติ Visilant คาดว่าชื่อกับส่วนท้ายจะใช้อักษรระบบเดียวกัน"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant คาดว่าชื่อที่ใช้อักษร{alphabet}จะมีส่วนท้ายเป็นอักษรระบบเดียวกัน เช่น {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "ซีริลลิก"
+  },
+  "scriptGreek": {
+    "message": "กรีก"
+  },
+  "scriptArmenian": {
+    "message": "อาร์เมเนีย"
+  },
+  "scriptGeorgian": {
+    "message": "จอร์เจีย"
+  },
+  "scriptHebrew": {
+    "message": "ฮีบรู"
+  },
+  "scriptArabic": {
+    "message": "อาหรับ"
+  },
+  "scriptDevanagari": {
+    "message": "เทวนาครี"
+  },
+  "scriptBengali": {
+    "message": "เบงกอล"
+  },
+  "scriptThai": {
+    "message": "ไทย"
+  },
+  "scriptCjk": {
+    "message": "จีน ญี่ปุ่น หรือเกาหลี"
+  },
+  "scriptOther": {
+    "message": "ที่ไม่ใช่ละติน"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "เว็บที่คุณคุ้นเคย"
+  },
+  "lookalikeWhoProvider": {
+    "message": "บริการอีเมลชื่อดัง"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "อาจมีการสลับอักขระบางตัวเป็นตัวที่คล้ายกันเพื่อให้ดูเหมือน{who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "อาจมีการเปลี่ยนอักษรหนึ่งหรือสองตัวเพื่อให้ดูเหมือน{who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "อาจมีการเติมข้อความเพื่อให้ดูเหมือน{who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "อาจทำให้ดูเหมือน{who} {site} แต่เว็บจริงคือ {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "อาจมีการเปลี่ยนส่วนท้ายเพื่อให้ดูเหมือน{who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "ยังไม่ได้ตรวจ"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "ยังไม่ได้ตรวจลิงก์"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ตรวจเว็บนี้ไม่ได้ในขณะนี้ จึงบอกไม่ได้ว่าคุณเคยเข้าชมหรือไม่ ปกติการโหลดหน้าใหม่จะช่วยได้"
+  },
+  "linkInterceptOpen": {
+    "message": "เปิดลิงก์"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "เปิดในแท็บใหม่"
+  },
+  "linkInterceptAllowLink": {
+    "message": "อนุญาตลิงก์นี้"
+  },
+  "mismatchVisitsHidden": {
+    "message": "ซ่อนไว้ตามการตั้งค่า"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "ลิงก์ไปยังเครือข่ายภายใน"
+  },
+  "linkInterceptLocalHint": {
+    "message": "ลิงก์นี้พาไปยังคอมพิวเตอร์หรืออุปกรณ์ในเครือข่ายของคุณ เช่น เราเตอร์ ไม่ใช่เว็บบนอินเทอร์เน็ต หน้าเว็บอาจใช้ลิงก์แบบนี้เปลี่ยนการตั้งค่าอุปกรณ์ได้"
+  },
+  "linkInterceptTitle": {
+    "message": "กำลังจะไปยังเว็บที่ไม่คุ้นเคย"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "ลิงก์ย่อ"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "ตรวจลิงก์"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "หากตั้งใจจะไปเว็บที่ใช้ประจำ นี่อาจเป็นเว็บปลอมเพื่อขโมยรหัสผ่านหรือเงินของคุณ โปรดเปิดเว็บนั้นตามวิธีปกติ เช่น ใช้บุ๊กมาร์กหรือพิมพ์ที่อยู่เอง"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "รายละเอียดเว็บ"
+  },
+  "linkInterceptContinue": {
+    "message": "เปิดต่อไป"
+  },
+  "linkInterceptStatus": {
+    "message": "สถานะ"
+  },
+  "linkTooltipDestination": {
+    "message": "ปลายทาง"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "ดูรายละเอียดเว็บในแท็บใหม่"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "ตรวจลิงก์นี้"
+  },
+  "linkTooltipShortener": {
+    "message": "ลิงก์ย่อ"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "ปลายทางจริง"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "กำลังตามลิงก์…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "ลิงก์นี้พาเข้าเครือข่ายของคุณ ไปยังเราเตอร์หรือคอมพิวเตอร์ใกล้ตัว Visilant จะหยุดตามลิงก์ที่นี่ จึงไม่ทราบปลายทางสุดท้าย"
+  },
+  "linkTooltipResolveError": {
+    "message": "หาปลายทางของลิงก์นี้ไม่พบ"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant ตามลิงก์แล้วพบว่ายังอยู่ในเว็บเดิม"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "หาปลายทางของลิงก์ย่อไม่พบ ลิงก์อาจเสียหรือบริการอาจบล็อกการตรวจ"
+  },
+  "linkResolveTry": {
+    "message": "ลองหาปลายทาง"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "การตามลิงก์ย่อจะส่งคำขอไปยังทุกเว็บที่ผ่านรวมถึงเว็บสุดท้าย แต่ละเว็บจะเห็นการเข้าชมจากที่อยู่ IP ของคุณ และลิงก์ใช้ครั้งเดียวอาจหมดสิทธิ์ใช้ ไม่มีการแสดงหน้าเว็บหรือเรียกใช้สคริปต์"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "ลองอีกครั้ง"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "ลิงก์นี้ซ่อนปลายทางจริงไว้"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "ขั้นตอนการเปลี่ยนเส้นทาง"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "คาดว่าใช่"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant เปิดลิงก์ในฐานะผู้เยี่ยมชมที่ไม่ได้ลงชื่อเข้าใช้ เว็บอาจแสดงหน้าอื่นให้ผู้ที่ลงชื่อเข้าใช้แล้ว คุณจึงอาจไปถึงคนละที่ บางหน้าจะพาไปต่อเมื่อเปิดในเบราว์เซอร์จริงเท่านั้น ซึ่ง Visilant ไม่ได้ทำ"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "ระบุว่าเป็นบริการย่อลิงก์"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "บริการย่อลิงก์ที่คุณเพิ่ม"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "บรรทัดละหนึ่งรายการ รวมโดเมนย่อยด้วย ระบบจะเพิ่มลงในรายการที่มีอยู่"
+  },
+  "antiTamperingSettings": {
+    "message": "ป้องกันการแทรกแซง"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "เตือนเมื่อหน้าเว็บซ่อนคำเตือนของ Visilant คุณยกเว้นเว็บจริงที่เตือนผิดพลาดได้ด้านล่าง แต่เว็บเหล่านี้จะซ่อนคำเตือนได้โดยไม่มีใครสังเกต โปรดเพิ่มเฉพาะเว็บที่มั่นใจ"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "โดเมนที่ยกเว้น"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "บรรทัดละหนึ่งรายการ รวมโดเมนย่อยด้วย เว็บเหล่านี้จะไม่ใช้การป้องกันการแทรกแซง"
+  },
+  "antiTamperingProtected": {
+    "message": "กำลังเฝ้าดูว่าเว็บนี้ซ่อนคำเตือนของ Visilant หรือไม่"
+  },
+  "antiTamperingNotProtected": {
+    "message": "ไม่ได้เฝ้าดูว่าเว็บนี้ซ่อนคำเตือนของ Visilant หรือไม่"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "ปิด"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "เปิด"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant เฝ้าดูว่าหน้าเว็บซ่อนคำเตือนหรือไม่ เว็บปลอมอาจทำเช่นนี้"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant กำลังเฝ้าดูเว็บนี้และจะเตือนหากเว็บซ่อนคำเตือน ปิดเฉพาะเมื่อเว็บที่คุณรู้จักดีเตือนผิดพลาด เพราะเว็บปลอมอยากให้คุณปิดการเฝ้าดู"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ไม่ได้เฝ้าดูเว็บนี้ จึงไม่รู้หากเว็บซ่อนคำเตือน โปรดเปิดอีกครั้งเมื่อไม่มีการเตือนผิดพลาดแล้ว"
+  },
+  "themeSettings": {
+    "message": "ธีม"
+  },
+  "themeSystem": {
+    "message": "ตามระบบ"
+  },
+  "themeLight": {
+    "message": "สว่าง"
+  },
+  "themeDark": {
+    "message": "มืด"
+  },
+  "emailTooltipTitle": {
+    "message": "ที่อยู่อีเมล"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "ลิงก์แสดงที่อยู่หนึ่งแต่อีเมลจะถูกส่งไปอีกที่อยู่"
+  },
+  "emailTooltipActualAddress": {
+    "message": "ส่งไปที่"
+  },
+  "emailMismatchHowTo": {
+    "message": "ส่วนที่ต่างกันแยกเป็นสองคอลัมน์ ส่วนที่เหมือนกันจะแสดงเพียงครั้งเดียวแบบรวมคอลัมน์"
+  },
+  "emailUsernameLabel": {
+    "message": "ชื่อผู้ใช้"
+  },
+  "emailMismatchNoUsername": {
+    "message": "ไม่มีในข้อความลิงก์"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "ส่งไปที่ (ลำดับที่ {n} จาก {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "ไม่ประเมินจากการเข้าชม เพราะปกติไม่มีใครเปิดโดเมนนี้โดยตรง"
+  },
+  "emailTooltipParams": {
+    "message": "ช่องอีเมลที่กรอกไว้ล่วงหน้า"
+  },
+  "emailSuspiciousPattern": {
+    "message": "ส่วนท้ายโดเมนที่รู้จักกันดีปรากฏอยู่กลางโดเมน"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "ชื่อผู้ใช้มีอักขระที่มองไม่เห็นหนึ่งตัว เมื่อตัดออก ที่อยู่จะดูเหมือนเดิมแต่เป็นคนละที่อยู่"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "ชื่อผู้ใช้มีอักขระที่มองไม่เห็น {n} ตัว เมื่อตัดออก ที่อยู่จะดูเหมือนเดิมแต่เป็นคนละที่อยู่"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "ชื่อผู้ใช้มีตัวอักษรหนึ่งตัวที่ดูเหมือนอักษรละติน แต่เป็นอักษร{alphabet}"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "ชื่อผู้ใช้มีตัวอักษร {n} ตัวที่ดูเหมือนอักษรละติน แต่เป็นอักษร{alphabet}"
+  },
+  "emailLocalReadsAs": {
+    "message": "อ่านเหมือน {reads} แต่เป็นคนละที่อยู่"
+  },
+  "emailLocalPassesFor": {
+    "message": "ดูเหมือนชื่อผู้ใช้ที่เขียนด้วยอักษรละติน แต่เป็นคนละชื่อ"
+  },
+  "emailLocalStyled": {
+    "message": "ชื่อผู้ใช้มีตัวอักษรหรือตัวเลขแบบเต็มความกว้างหรือมีการตกแต่ง อ่านเหมือน {reads} แต่เป็นคนละที่อยู่"
+  },
+  "emailLocalMixed": {
+    "message": "ชื่อผู้ใช้ผสมอักษรละตินกับอักษร{alphabet} บริการอีเมลบางแห่งส่งถึงที่อยู่แบบนี้ไม่ได้"
+  },
+  "emailLocalMarks": {
+    "message": "ชื่อผู้ใช้มีเครื่องหมายกำกับตัวอักษรที่ a ถึง z ปกติไม่มี เมื่อตัดออก {plain} จะเป็นอีกที่อยู่หนึ่ง"
+  },
+  "emailLocalScript": {
+    "message": "ชื่อผู้ใช้เป็นอักษร{alphabet} ไม่ใช่อักษรละติน บริการอีเมลบางแห่งส่งถึงที่อยู่แบบนี้ไม่ได้"
+  },
+  "emailLocalOther": {
+    "message": "ชื่อผู้ใช้มีอักขระนอกเหนือจากอักษรละติน ตัวเลข และเครื่องหมายทั่วไป บริการอีเมลบางแห่งส่งถึงที่อยู่แบบนี้ไม่ได้"
+  },
+  "emailOpenMailApp": {
+    "message": "เปิดแอปอีเมล"
+  },
+  "contextMenuCheckSelection": {
+    "message": "ตรวจข้อความที่เลือกด้วย Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "สแกนคิวอาร์โค้ดด้วย Visilant"
+  },
+  "qrNotFound": {
+    "message": "ไม่พบคิวอาร์โค้ดในรูปนี้"
+  },
+  "qrDecodeError": {
+    "message": "อ่านรูปนี้ไม่ได้"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant ตรวจโค้ดที่นี่ไม่ได้ โปรดโหลดหน้าใหม่แล้วสแกนอีกครั้ง เนื้อหาในโค้ดคือ"
+  },
+  "qrPayloadType": {
+    "message": "ประเภทเนื้อหา"
+  },
+  "qrTypeTel": {
+    "message": "หมายเลขโทรศัพท์"
+  },
+  "qrTypeWifi": {
+    "message": "เครือข่าย Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "ข้อความ SMS"
+  },
+  "qrTypeGeo": {
+    "message": "ตำแหน่ง"
+  },
+  "qrTypeText": {
+    "message": "ข้อความ"
+  },
+  "checkFieldTitle": {
+    "message": "ตรวจลิงก์ ที่อยู่อีเมล หรือคิวอาร์โค้ด"
+  },
+  "checkFieldPlaceholder": {
+    "message": "วางลิงก์ โดเมน หรือที่อยู่อีเมล"
+  },
+  "checkFieldButton": {
+    "message": "ตรวจ"
+  },
+  "checkFieldPasteHint": {
+    "message": "หรือวางหรือลากรูปคิวอาร์โค้ดมาที่นี่"
+  },
+  "checkFieldInvalid": {
+    "message": "ไม่มีข้อมูลให้ตรวจ โปรดป้อนลิงก์ โดเมน หรือที่อยู่อีเมล"
+  },
+  "checkFieldSelectFile": {
+    "message": "เลือกรูปคิวอาร์โค้ด"
+  },
+  "emailPublicProvider": {
+    "message": "บริการอีเมลสาธารณะ"
+  },
+  "emailPublicProviderHint": {
+    "message": "ทุกคนสมัครที่อยู่อีเมลที่นี่ได้ จึงควรดูที่ชื่อผู้ใช้ ไม่ใช่แค่โดเมน"
+  },
+  "emailDisposableDomain": {
+    "message": "บริการอีเมลชั่วคราว"
+  },
+  "emailDisposableHint": {
+    "message": "ทุกคนสร้างที่อยู่แบบไม่เปิดเผยตัวตนได้ในไม่กี่วินาที บริษัทจริงแทบไม่ใช้ที่อยู่แบบนี้"
+  },
+  "emailCaveatTitle": {
+    "message": "ตรวจเพราะได้รับอีเมลน่าสงสัยใช่ไหม อ่านตรงนี้ก่อน"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "การตรวจนี้เห็นเฉพาะที่อยู่ ไม่เห็นเนื้อหาอีเมลหรือเซิร์ฟเวอร์ที่ส่ง ผลด้านบนจึงไม่รับรองว่าอีเมลปลอดภัย"
+  },
+  "emailCaveatReadAddress": {
+    "message": "เปลี่ยนชื่อผู้ใช้เพียงตัวเดียวก็สวมรอยได้ หากมีอีเมลเก่าจากคนนี้ ให้เปรียบเทียบสองที่อยู่"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "แม้แต่บัญชีผู้ส่งตัวจริงก็อาจถูกยึดได้ ลองคิดให้ดีก่อนทำตามที่อีเมลขอ"
+  },
+  "emailCaveatLinks": {
+    "message": "คุณตรวจลิงก์หรือคิวอาร์โค้ดในอีเมลด้วย Visilant ได้ ก่อนเปิดเว็บที่ไม่เคยใช้ ลองดูที่ {virustotal-url} หรือ {urlscan} ว่ามีใครรายงานว่าเว็บอันตรายหรือไม่"
+  },
+  "emailCaveatAttachments": {
+    "message": "อย่าเปิดไฟล์แนบที่ไม่แน่ใจ ให้ถามคนที่ไว้ใจหรือส่งไฟล์ไปที่ {virustotal-file} หากยังสงสัย อย่าดาวน์โหลดเลย"
+  },
+  "addressCompareTitle": {
+    "message": "เทียบกับที่อยู่ที่เชื่อถืออยู่แล้ว"
+  },
+  "addressCompareHint": {
+    "message": "วางที่อยู่ที่รู้ว่าถูกต้อง เช่น จากอีเมลเก่า ระบบจะทำเครื่องหมายทุกจุดที่ต่างกัน"
+  },
+  "addressComparePlaceholder": {
+    "message": "ที่อยู่จากอีเมลเก่า"
+  },
+  "addressCompareChecked": {
+    "message": "ที่อยู่ที่ตรวจ"
+  },
+  "addressCompareKnown": {
+    "message": "ที่เชื่อถือ"
+  },
+  "addressCompareIdentical": {
+    "message": "ที่อยู่เหมือนกันทุกประการ"
+  },
+  "addressCompareCaseOnly": {
+    "message": "ที่อยู่เดียวกัน ต่างเพียงตัวพิมพ์ใหญ่เล็ก โดเมนไม่แยกตัวพิมพ์ และโดยทั่วไปเซิร์ฟเวอร์อีเมลก็ไม่แยกตัวพิมพ์ในชื่อผู้ใช้"
+  },
+  "addressCompareDiffers": {
+    "message": "ที่อยู่ต่างกัน {n} ตัวอักษร"
+  },
+  "addressCompareDiffersOne": {
+    "message": "ที่อยู่ต่างกัน 1 ตัวอักษร"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "ไม่พบที่อยู่อีเมลในข้อความนี้"
+  },
+  "emailListsTitle": {
+    "message": "ที่อยู่อีเมล"
+  },
+  "emailListsDesc": {
+    "message": "รายการที่คุณเพิ่มจากรายการในตัวสำหรับตรวจที่อยู่อีเมล"
+  },
+  "emailCustomPublicLabel": {
+    "message": "บริการอีเมลสาธารณะ"
+  },
+  "emailCustomPublicDesc": {
+    "message": "บรรทัดละหนึ่งรายการ รวมโดเมนย่อยด้วย ที่อยู่เหล่านี้จะระบุว่าเป็นบริการอีเมลสาธารณะและไม่ประเมินจากการเข้าชม"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "บริการอีเมลชั่วคราว"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "บรรทัดละหนึ่งรายการ รวมโดเมนย่อยด้วย ที่อยู่เหล่านี้จะระบุว่าเป็นบริการอีเมลชั่วคราวและไม่ประเมินจากการเข้าชม"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "รายการบริการอีเมลชั่วคราว"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "กรอกที่อยู่ของรายการโดเมนแบบข้อความธรรมดาบรรทัดละหนึ่งที่อยู่"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "รายการบริการอีเมลสาธารณะ"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "กรอกที่อยู่ของรายการโดเมนแบบข้อความธรรมดาบรรทัดละหนึ่งที่อยู่ โดเมนที่พบเฉพาะในรายการนี้ยังประเมินจากการเข้าชม พร้อมแจ้งว่าทุกคนสมัครได้"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "อัปเดตเลย"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "โดเมนที่โหลดแล้ว"
+  },
+  "emailDisposableUpdateError": {
+    "message": "โหลดรายการไม่ได้ โปรดตรวจที่อยู่"
+  },
+  "checkPanelTitle": {
+    "message": "ตรวจที่อยู่"
+  },
+  "closeDialog": {
+    "message": "ปิด"
+  },
+  "emailDomainLabel": {
+    "message": "โดเมน"
+  },
+  "externalLookupsTitle": {
+    "message": "ตรวจด้วยบริการอื่น"
+  },
+  "externalLookupsCaveat": {
+    "message": "แต่ละลิงก์จะเปิดเว็บอื่นในแท็บเบื้องหลัง เว็บนั้นจะเห็นโดเมนที่ตรวจและที่อยู่ IP ของคุณ"
+  },
+  "lookupServicesDesc": {
+    "message": "กรอกบรรทัดละหนึ่งรายการ เช่น ชื่อ = https://example.com/check/{domain} ใช้ได้เฉพาะลิงก์ HTTPS ที่มี {domain} หากไม่ต้องการแสดงลิงก์ให้ล้างช่องนี้"
+  },
+  "lookupServicesNote": {
+    "message": "แสดงเฉพาะลิงก์ จะไม่ส่งคำขอจนกว่าคุณจะคลิก"
+  },
+  "optionsVerbose": {
+    "message": "คำอธิบาย"
+  },
+  "optionsVerboseDesc": {
+    "message": "แสดงคำอธิบายแบบนี้ใต้ทุกการตั้งค่าในหน้านี้"
+  },
+  "sectionReset": {
+    "message": "คืนค่าเริ่มต้นของส่วนนี้"
+  },
+  "emailDisposableSources": {
+    "message": "แหล่งข้อมูล"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "ไม่สำเร็จ"
+  },
+  "welcomeTitle": {
+    "message": "Visilant พร้อมใช้งานแล้ว"
+  },
+  "welcomeSubtitle": {
+    "message": "ตั้งค่าเบื้องต้นให้คุณแล้วหนึ่งอย่าง"
+  },
+  "welcomeWhyTitle": {
+    "message": "ทำไมต้องอ่านประวัติ"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant เตือนเมื่อคุณเข้าเว็บที่ไม่คุ้นเคย จึงต้องรู้ก่อนว่าคุณใช้เว็บอะไรอยู่แล้ว โดยอ่านประวัติการท่องเว็บหนึ่งครั้ง"
+  },
+  "welcomeStatusReading": {
+    "message": "กำลังอ่านประวัติการท่องเว็บ…"
+  },
+  "welcomeStatusSaving": {
+    "message": "กำลังบันทึกข้อมูลที่พบ…"
+  },
+  "welcomeStatusDone": {
+    "message": "เว็บที่คุณใช้เป็นประจำจะไม่มีคำเตือน ส่วนเว็บใหม่หรือเว็บที่ไม่ค่อยเข้าจะมีคำเตือน"
+  },
+  "welcomeStatusFailed": {
+    "message": "นำเข้าไม่เสร็จ Visilant จึงยังถือว่าทุกเว็บเป็นเว็บใหม่ คุณลองนำเข้าอีกครั้งได้"
+  },
+  "welcomeStatusCancelled": {
+    "message": "หยุดก่อนนำเข้าเสร็จ คุณนำเข้าอีกครั้งได้"
+  },
+  "welcomeDetailsRunning": {
+    "message": "นับจำนวนครั้งที่เข้าชมแล้ว ระหว่างเติมข้อมูลวันที่เข้าชมครั้งแรกและจำนวนวันที่ใช้งาน คุณอาจเห็นคำเตือนบนเว็บที่คุ้นเคย"
+  },
+  "welcomeKeepOpen": {
+    "message": "คุณปิดหน้านี้แล้วท่องเว็บต่อได้ หากปิดเบราว์เซอร์ด้วย การนำเข้าจะทำต่อจากจุดที่หยุดเมื่อเปิดครั้งหน้า"
+  },
+  "welcomeTabDone": {
+    "message": "นำเข้าเสร็จแล้ว"
+  },
+  "welcomeDetailsFailed": {
+    "message": "นับจำนวนครั้งที่เข้าชมแล้ว แต่ยังเติมวันที่เข้าชมครั้งแรกและจำนวนวันที่ใช้งานไม่ครบ เว็บที่คุ้นเคยจึงอาจมีคำเตือนจนกว่าจะเสร็จ"
+  },
+  "welcomeSavedTitle": {
+    "message": "ข้อมูลที่บันทึก"
+  },
+  "welcomeSavedHostname": {
+    "message": "ชื่อโฮสต์ของเว็บ เช่น example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "จำนวนครั้งที่เข้าชม"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "วันที่เข้าชมครั้งแรกที่มีบันทึก"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "เวลาที่เข้าชมครั้งล่าสุด"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "จำนวนวันที่เข้าชมโดยไม่นับวันซ้ำ"
+  },
+  "welcomeSavedRetention": {
+    "message": "เบราว์เซอร์ลบประวัติเก่า เว็บที่ใช้มาหลายปีจึงอาจแสดงจำนวนครั้งน้อยกว่าที่คาดและวันแรกช้ากว่าความจริง จากนี้ Visilant จะนับเอง"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "ไม่จำเป็นต้องอ่านประวัติและไม่ได้อ่านข้อมูลใด"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "ทำไมตอนเริ่มต้นจึงไม่มีการแจ้งเตือน"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant เตือนเมื่อเข้าเว็บที่ไม่คุ้นเคย แต่เบราว์เซอร์นี้ไม่ให้ส่วนขยายอ่านประวัติ ช่วงแรกแม้แต่เว็บที่ใช้มาหลายปี เช่น เว็บธนาคาร ก็จะถือว่ายังไม่คุ้นเคยจนกว่าคุณจะเข้าชมบ่อยพอ"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "ข้อมูลที่บันทึกขณะท่องเว็บ"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "เริ่มนับตั้งแต่เปิดเว็บครั้งแรก ไม่รวมข้อมูลก่อนหน้านั้น"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "ข้อมูลที่ไม่ได้บันทึก"
+  },
+  "welcomeNotSaved": {
+    "message": "ที่อยู่และชื่อของหน้าเว็บ คำค้นหา และทุกอย่างที่คุณพิมพ์"
+  },
+  "welcomeStorageTitle": {
+    "message": "เก็บข้อมูลไว้ที่ไหน"
+  },
+  "welcomeStorageBody": {
+    "message": "ในเบราว์เซอร์นี้บนอุปกรณ์นี้ Visilant ไม่มีเซิร์ฟเวอร์หรือบัญชีผู้ใช้ คุณลบข้อมูลทั้งหมดได้ในการตั้งค่า"
+  },
+  "welcomeOpenSettings": {
+    "message": "เปิดการตั้งค่า"
+  },
+  "welcomeDone": {
+    "message": "เสร็จสิ้น"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "ลองดูการตั้งค่า"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant ไม่เก็บสถิติการใช้งาน ค่าเริ่มต้นจึงเป็นสิ่งที่ผู้พัฒนาคาดว่าน่าจะเหมาะกับคนส่วนใหญ่ คุณปรับได้ว่าจะเตือนเรื่องอะไร เมื่อใด และอย่างไร"
+  },
+  "emailMailSitesLabel": {
+    "message": "เว็บสำหรับอ่านอีเมล"
+  },
+  "emailMailSitesDesc": {
+    "message": "ระบุที่อ่านอีเมลของแต่ละโดเมนบรรทัดละหนึ่งรายการ เช่น gmail.com = mail.google.com มีบริการยอดนิยมอยู่แล้ว"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "รายการเว็บสำหรับอ่านอีเมล"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "บรรทัดละหนึ่งที่อยู่ แต่ละที่อยู่ชี้ไปยังรายการในรูปแบบเดียวกับด้านบน"
+  },
+  "mailSiteLabel": {
+    "message": "อ่านอีเมลที่"
+  },
+  "mailSiteNote": {
+    "message": "อีเมลของโดเมนนี้อ่านบนเว็บที่ระบุ จึงควรดูการเข้าชมเว็บนั้นมากกว่าการเข้าชมโดเมนเอง"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "บางเว็บมีประวัติเก่าเกินกว่าที่เบราว์เซอร์เก็บไว้"
+  },
+  "familiarityNoDatesText": {
+    "message": "เว็บไม่มีจำนวนวันที่ใช้งานหรือวันที่เข้าชมครั้งแรก และประวัติเบราว์เซอร์ก็ไม่มีข้อมูลแล้ว เว็บเหล่านี้จะไม่ผ่านสองเกณฑ์นี้ต่อไป"
+  },
+  "familiarityNoImportTitle": {
+    "message": "บางเว็บเคยเข้าชมก่อนติดตั้ง Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "เว็บไม่มีจำนวนวันที่ใช้งานหรือวันที่เข้าชมครั้งแรก และเบราว์เซอร์ไม่ให้ส่วนขยายอ่านประวัติ เว็บเหล่านี้จะไม่ผ่านสองเกณฑ์นี้ต่อไป"
+  },
+  "settingsNotSaved": {
+    "message": "บันทึกการเปลี่ยนแปลงไม่ได้ เบราว์เซอร์ปฏิเสธด้วยเหตุผลนี้: {reason} โปรดลองอีกครั้ง"
+  },
+  "settingsNotSavedFull": {
+    "message": "บันทึกการเปลี่ยนแปลงไม่ได้ พื้นที่สำหรับซิงค์การตั้งค่าเต็ม โปรดย่อรายการใดรายการหนึ่งด้านล่างแล้วลองอีกครั้ง"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "บันทึกการเปลี่ยนแปลงไม่ได้ เบราว์เซอร์จำกัดจำนวนการเปลี่ยนแปลงในช่วงเวลาสั้น ๆ รอสักครู่แล้วลองอีกครั้ง"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "บันทึกการเปลี่ยนแปลงไม่ได้และเบราว์เซอร์ไม่ได้ระบุเหตุผล โปรดลองอีกครั้ง"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "บันทึกการเปลี่ยนแปลงไม่ได้เพราะส่วนบันทึกการตั้งค่าของ Visilant ไม่ตอบสนอง ลองโหลดหน้านี้ใหม่ หากยังไม่ได้ ให้ปิดแล้วเปิด Visilant อีกครั้งในหน้าส่วนขยายของเบราว์เซอร์"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "รายการที่ไม่เหมือนที่อยู่อีเมล จึงไม่ได้ตรวจ"
+  },
+  "emailRecipientsSummary": {
+    "message": "ผู้รับ {recipients} คน · {domains} โดเมน"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "ผู้รับ {recipients} คน · 1 โดเมน"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "ชื่อผู้ใช้ @ โดเมน"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "วางตัวชี้บนโดเมนหรือเปิดที่อยู่เพื่อแสดง{frame}รอบโดเมนเดียวกันทุกแห่ง หากไม่มีกรอบ แสดงว่าไม่มีที่อยู่อื่นใช้โดเมนนั้น"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "กรอบสีม่วง"
+  },
+  "emailRecipientsChoose": {
+    "message": "เลือกที่อยู่ด้านบนเพื่อดูขนาดใหญ่และเทียบกับที่อยู่ที่เชื่อถือ"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · ผู้รับคนที่ {n} จาก {total} คน"
+  },
+  "emailFieldToHelp": {
+    "message": "ผู้รับหลัก ทุกคนที่ได้รับอีเมลจะเห็นที่อยู่นี้"
+  },
+  "emailFieldCcHelp": {
+    "message": "ได้รับสำเนาเพื่อรับทราบ ทุกคนที่ได้รับอีเมลจะเห็นที่อยู่นี้"
+  },
+  "emailFieldBccHelp": {
+    "message": "ได้รับสำเนาลับ ผู้รับคนอื่นจะไม่เห็นที่อยู่นี้"
+  },
+  "cautionsOne": {
+    "message": "จุดที่ควรสังเกต 1 จุด"
+  },
+  "cautionsMany": {
+    "message": "จุดที่ควรสังเกต {n} จุด"
+  },
+  "emailFieldTo": {
+    "message": "ถึง"
+  },
+  "emailFieldCc": {
+    "message": "สำเนา"
+  },
+  "emailFieldBcc": {
+    "message": "สำเนาลับ"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "กำลังตรวจเว็บนี้"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "ระงับการวางชั่วคราวระหว่างตรวจเว็บ ยังไม่ได้วางอะไร"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Visilant ระงับการวางเพราะตอนนั้นยังไม่คุ้นเคยกับเว็บนี้ ยังไม่ได้วางอะไร ตอนนี้คุณเข้าชมจนถือว่าคุ้นเคยแล้ว โปรดวางอีกครั้ง"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "อุปกรณ์นี้ตรวจเว็บไม่ทัน จึงระงับการวางและยังไม่ได้วางอะไร เว็บนี้เป็นเว็บที่คุ้นเคย โปรดวางอีกครั้ง"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "อุปกรณ์นี้ตรวจเว็บไม่ทัน จึงระงับการวางและยังไม่ได้วางอะไร คุณปิดคำเตือนของเว็บนี้ไว้ โปรดวางอีกครั้ง"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "หน้าที่คุณอยู่"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "ตรวจเว็บนี้ไม่ได้"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "ยังไม่ได้วางอะไร Visilant ตรวจเว็บนี้ไม่ได้ในขณะนี้ ลองโหลดหน้าใหม่ได้ แต่สิ่งที่พิมพ์ไว้อาจหายไป หากมั่นใจว่าเข้าเว็บถูกต้อง ให้กด “อนุญาตให้วาง” แล้ววางอีกครั้ง"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "เข้าใจแล้ว"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant จะเปิดลิงก์เองในเบื้องหลังในฐานะผู้ที่ไม่ได้ลงชื่อเข้าใช้ จะไม่ส่งข้อมูลเข้าสู่ระบบของคุณ แต่ทุกเว็บที่ผ่านรวมถึงเว็บสุดท้ายจะเห็นการเข้าชมจากที่อยู่ IP ของคุณ หากลิงก์ทำงานทันทีที่เปิด เช่น ยืนยันอีเมลหรือยกเลิกการสมัคร การดำเนินการนั้นจะเกิดขึ้นจริง ลิงก์ใช้ครั้งเดียวอาจใช้ไม่ได้อีก บางหน้าต้องเปิดในเบราว์เซอร์จริงก่อน Visilant จึงอาจหาปลายทางไม่พบ"
+  },
+  "addressSpellingHelp": {
+    "message": "โดเมนที่มีอักษรนอกเหนือจาก a ถึง z แบบละตินทั่วไปมีสองรูป คือแบบอ่านได้กับแบบเข้ารหัส Punycode ที่มี xn-- ทั้งคู่เป็นที่อยู่เดียวกัน ตัวอักษรบางภาษาดูเหมือนอักษรละตินทุกประการ เว็บปลอมจึงอาจดูเหมือนเว็บที่คุณรู้จัก แต่สำหรับเว็บที่ใช้ภาษานั้น การมี xn-- ในที่อยู่ถือเป็นเรื่องปกติ"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "ตรวจลิงก์อีเมลนี้"
+  },
+  "antiTamperingParentRule": {
+    "message": "ปิดไว้ทั้งเว็บ เมื่อเปิดอีกครั้งจะมีผลทั้งเว็บเช่นกัน:"
+  },
+  "ignoredSiteNotice": {
+    "message": "ปิดคำเตือนของเว็บนี้ไว้"
+  },
+  "ignoredSiteResume": {
+    "message": "เปิด"
+  },
+  "ignoredSiteTooltip": {
+    "message": "คุณเลือกไม่รับคำเตือนของเว็บนี้อีก เปิดใหม่เพื่อรับคำเตือนเมื่อพิมพ์ คัดลอก และวางที่นี่"
+  },
+  "warningsActiveNotice": {
+    "message": "เปิดคำเตือนของเว็บนี้อยู่"
+  },
+  "warningsActiveTooltip": {
+    "message": "ขณะนี้จะเตือนเมื่อพิมพ์ คัดลอก และวางที่นี่ เมื่อปิด คำเตือนทั้งสามจะหยุดสำหรับเว็บนี้จนกว่าจะเปิดอีกครั้งจากหน้าต่างนี้"
+  },
+  "ignoredSiteSilence": {
+    "message": "ปิด"
+  },
+  "silencedSitesTitle": {
+    "message": "เว็บที่ปิดคำเตือนไว้"
+  },
+  "silencedFamiliarNote": {
+    "message": "เว็บเหล่านี้คุ้นเคยแล้ว จึงไม่มีคำเตือนอยู่แล้ว:"
+  },
+  "silencedFamiliarClear": {
+    "message": "ลบออกจากรายการ"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "ลบเว็บออกจากรายการเมื่อคุ้นเคยแล้ว"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "ลบเว็บที่คุ้นเคยตอนนี้ทันที และลบเว็บอื่นเมื่อเข้าชมครั้งต่อไปหลังจากคุ้นเคยแล้ว เพื่อให้กลับมาเตือนหากเกณฑ์เข้มขึ้น เว็บที่คุ้นเคยอยู่ก่อนปิดคำเตือนจะยังอยู่ในรายการ"
+  },
+  "silencedSitesDesc": {
+    "message": "เว็บที่คุณปิดคำเตือนในหน้าต่าง Visilant บรรทัดละหนึ่งเว็บ ลบบรรทัดเพื่อเปิดคำเตือนอีกครั้ง"
+  },
+  "silencedSitesRejected": {
+    "message": "ไม่ได้บันทึกเพราะรายการต่อไปนี้ไม่ใช่ชื่อเว็บ:"
+  },
+  "addressCharInvisible": {
+    "message": "อักขระที่มองไม่เห็น $1 เป็นส่วนหนึ่งของที่อยู่แม้คุณจะมองไม่เห็น"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 ไม่ใช่ a ถึง z, 0 ถึง 9 หรือเครื่องหมายขีดกลาง"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 ไม่ใช่อักษรละติน ตัวเลข หรือเครื่องหมายทั่วไป"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 ดูเหมือนจุดแต่เป็นอักขระอื่น"
+  },
+  "addressTrailingDot": {
+    "message": "มีจุดอยู่ท้ายสุด ยังพาไปเว็บเดิม"
+  },
+  "familiarityFactPassed": {
+    "message": "ผ่าน"
+  },
+  "familiarityFactFailed": {
+    "message": "ไม่ผ่าน"
+  },
+  "familiarityFactResult": {
+    "message": "ผล"
+  },
+  "framesTurnOff": {
+    "message": "ปิดกรอบรอบส่วนต่าง ๆ ของที่อยู่ ขณะนี้เปิดอยู่"
+  },
+  "framesTurnOn": {
+    "message": "เปิดกรอบรอบส่วนต่าง ๆ ของที่อยู่ ขณะนี้ปิดอยู่"
+  },
+  "addressDisplayGroup": {
+    "message": "วิธีแสดงที่อยู่"
+  },
+  "linkInterceptCancel": {
+    "message": "ไม่เปิด"
+  },
+  "statusChecking": {
+    "message": "กำลังตรวจ"
+  },
+  "popupTextSize": {
+    "message": "ขนาดข้อความ"
+  },
+  "popupTextSmaller": {
+    "message": "ลดขนาดข้อความ"
+  },
+  "popupTextLarger": {
+    "message": "เพิ่มขนาดข้อความ"
+  },
+  "addressFramesLabel": {
+    "message": "กรอบรอบแต่ละส่วนของที่อยู่"
+  },
+  "addressPartsAsk": {
+    "message": "แต่ละส่วนของที่อยู่หมายถึงอะไร"
+  },
+  "addressPartUserText": {
+    "message": "เจ้าของโดเมนเป็นผู้แจกชื่อเหล่านี้ หากเป็นบริการอีเมลสาธารณะ ทุกคนเลือกชื่อเองได้"
+  },
+  "addressPartLevelsTitle": {
+    "message": "ระดับที่อยู่หน้าชื่อเว็บ"
+  },
+  "addressPartLevelsText": {
+    "message": "เจ้าของเว็บเขียนอะไรก็ได้ตรงนี้และแก้ไขได้ทุกเมื่อ ชื่อที่คุ้นเคยตรงนี้ไม่ได้พิสูจน์ว่าเว็บเป็นของใคร"
+  },
+  "addressPartNameTitle": {
+    "message": "ชื่อของเว็บเอง"
+  },
+  "addressPartNameText": {
+    "message": "ตราบใดที่ผู้จดทะเบียนยังถือชื่อนี้อยู่ คนอื่นจะจดชื่อเดียวกันใต้ {ending} ไม่ได้"
+  },
+  "addressPartEndingTitle": {
+    "message": "ส่วนท้าย"
+  },
+  "addressPartEndingText": {
+    "message": "ผู้จดทะเบียนเลือกจากรายการ ส่วนนี้บอกไม่ได้ว่าใครเป็นเจ้าของเว็บ"
+  },
+  "addressPartPlatformTitle": {
+    "message": "แพลตฟอร์มที่ใครก็สร้างเว็บได้"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} เป็นผู้ใช้รายหนึ่งของแพลตฟอร์ม ไม่ใช่ตัวแพลตฟอร์มเอง"
+  },
+  "addressFramesLegend": {
+    "message": "แต่ละที่อยู่แบ่งเป็นส่วน ๆ กรอบบอกว่าใครควบคุมส่วนใด:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "เส้นประคือระดับที่อยู่หน้าชื่อเว็บ"
+  },
+  "addressFramesLegendName": {
+    "message": "เส้นทึบมีสีพื้นคือชื่อของเว็บเอง"
+  },
+  "addressFramesLegendEnding": {
+    "message": "กรอบโค้งสีเทาคือส่วนท้าย"
+  },
+  "addressFramesLegendTones": {
+    "message": "กรอบแดงระบุส่วนที่มีสัญญาณอันตราย กรอบส้มระบุส่วนที่ควรสังเกต"
+  },
+  "addressFramesDesc": {
+    "message": "ใส่กรอบให้แต่ละส่วนของที่อยู่ โดยใช้กรอบหนากับส่วนที่ระบุเจ้าของเว็บ หากปิดจะแสดงส่วนนั้นเป็นตัวหนาแทน"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "ชื่อที่ซ้อนกันยาวแบบนี้อาจดันชื่อเว็บจริงออกไปจนมองไม่เห็น"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "ไม่มีชื่อเว็บให้จำได้"
+  },
+  "emailFieldSubject": {
+    "message": "เรื่อง"
+  },
+  "emailFieldBody": {
+    "message": "เนื้อหา"
+  },
+  "emailRemotePublicHint": {
+    "message": "รายการที่คุณดาวน์โหลดระบุว่าเป็นบริการอีเมลสาธารณะที่ทุกคนสมัครได้ ยังประเมินตามการเข้าชมของคุณ"
+  },
+  "redFlagsOne": {
+    "message": "สัญญาณอันตราย 1 จุด"
+  },
+  "redFlagsMany": {
+    "message": "สัญญาณอันตราย {n} จุด"
+  },
+  "linkInterceptHeading": {
+    "message": "หยุดและถามก่อนเปิดลิงก์"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "กล่องโต้ตอบจะแสดงข้อมูลที่ Visilant ทราบเกี่ยวกับลิงก์ก่อนเปิด หากไม่ตรงกับเหตุผลที่เลือกไว้เลย ลิงก์จะเปิดทันที"
+  },
+  "linkInterceptRedFlags": {
+    "message": "เมื่อมีสัญญาณอันตรายตั้งแต่ {n} จุดขึ้นไป"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "สัญญาณอันตรายคือกลลวงในลิงก์ เช่น ชื่อลวงหน้า @ โดเมนดังซ่อนอยู่ในอีกโดเมน การผสมระบบอักษร การใช้ IP สาธารณะโดยตรง ชื่อที่เลียนแบบเว็บที่รู้จัก หรือข้อความที่ระบุเว็บคนละแห่ง ลิงก์จะถูกหยุดแม้พาไปยังเว็บที่คุ้นเคย"
+  },
+  "linkInterceptShortLinks": {
+    "message": "เมื่อผ่านบริการย่อลิงก์"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "ลิงก์ย่อซ่อนปลายทาง คุณตามลิงก์ในกล่องโต้ตอบเพื่อดูปลายทางจริงได้"
+  },
+  "linkInterceptClickAgain": {
+    "message": "ลิงก์อยู่ในกรอบแยกบนหน้าเว็บ Visilant จึงเปิดจากตรงนั้นไม่ได้ เมื่ออนุญาตแล้วลิงก์จะยังไม่เปิด โปรดคลิกอีกครั้งภายในหนึ่งนาที"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "รวมถึงบนเว็บของบริการนั้นเอง"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "บางเว็บส่งทุกลิงก์ผ่านบริการของตัวเอง เช่น X ใช้ t.co หากไม่เลือก บนเว็บนั้นจะหยุดลิงก์เหล่านี้เฉพาะเมื่อมีสัญญาณอันตราย"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "เมื่อพาไปยังเว็บที่ไม่คุ้นเคย"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "ในหน้าเว็บที่คุณเพิ่งเริ่มใช้ อาจเข้าข่ายเกือบทุกลิงก์ แม้ไม่เลือกก็ยังมีคำเตือนเมื่อคุณพิมพ์บนเว็บที่ไม่คุ้นเคย"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "สัญญาณอันตรายในลิงก์นี้"
+  },
+  "listOr": {
+    "message": "หรือ"
+  },
+  "mailLinkHeading": {
+    "message": "ลิงก์อีเมล"
+  },
+  "mailLinkNoAddress": {
+    "message": "ไม่มีที่อยู่ให้ตรวจ นี่คือเนื้อหาในลิงก์:"
+  },
+  "helpButtonLabel": {
+    "message": "ดูข้อมูลเพิ่มเติม"
+  },
+  "emailForwardingDomain": {
+    "message": "บริการส่งต่ออีเมล"
+  },
+  "emailForwardingHint": {
+    "message": "อีเมลที่ส่งไปยังที่อยู่นี้จะถูกส่งต่อไปอีกกล่องจดหมาย จึงระบุตัวผู้รับจากที่อยู่นี้ไม่ได้"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "บริการส่งต่ออีเมล"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "บรรทัดละหนึ่งรายการ รวมโดเมนย่อยด้วย ที่อยู่เหล่านี้จะระบุว่าเป็นบริการส่งต่ออีเมลและไม่ประเมินจากการเข้าชม"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "กำลังจะเขียนถึงที่อยู่นี้ใช่ไหม ผู้ให้ที่อยู่ซ่อนที่อยู่จริงไว้ ส่วนใหญ่มักทำเพื่อเลี่ยงสแปม แต่คุณไม่รู้ว่าใครจะได้อ่านอีเมล"
+  },
+  "emailAddressDetails": {
+    "message": "รายละเอียดที่อยู่"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "ดูรายละเอียดที่อยู่ในแท็บใหม่"
+  }
+}

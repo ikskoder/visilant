@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Ìdáàbòbò lọ́wọ́ ojúlé ayédèrú tó fara wé orúkọ tàbí ìrísí ojúlé mìíràn, ní ìbámu pẹ̀lú ìtàn ìbẹ̀wò rẹ"
+  },
+  "securityWarning": {
+    "message": "Ojúlé tí o kò mọ̀ dáadáa"
+  },
+  "inputWarningMessage": {
+    "message": "O ń tẹ ọ̀rọ̀ sí ojúlé tí o kò mọ̀ dáadáa. Kí o tó fi ọ̀rọ̀ aṣínà tàbí àlàyé káàdì rẹ sí i, ṣí Visilant láti òpó irinṣẹ́ tàbí àkójọ àfikún aṣàwákiri, kí o sì rí i dájú pé ojúlé tó tọ́ ni."
+  },
+  "copyAction": {
+    "message": "Dà á kọ"
+  },
+  "copyDone": {
+    "message": "A ti dà á kọ"
+  },
+  "copyFailed": {
+    "message": "A kò lè dà á kọ níbí"
+  },
+  "copyWarningMessage": {
+    "message": "A ṣẹ̀ṣẹ̀ da nǹkan kan kọ lórí ojúlé tí o kò mọ̀ dáadáa. Ó lè yàtọ̀ sí ohun tó o yàn. Yẹ̀ ẹ́ wò kí o tó lẹ̀ ẹ́ sí ibi pàtàkì."
+  },
+  "avoidShell": {
+    "message": "Tí ojúlé bá ní kí o tẹ àwọn bọ́tìnì kan, kí o sì lẹ nǹkan sí àpótí Run tàbí tẹ́mínà fún àpẹẹrẹ, má ṣe bẹ́ẹ̀. Ó lè mú àṣẹ kan ṣiṣẹ́ tó máa jẹ́ kí ẹlòmíràn ṣàkóso kọ̀ǹpútà rẹ."
+  },
+  "verifyContent": {
+    "message": "Kọ́kọ́ lẹ̀ ẹ́ sínú àkọsílẹ̀ láti rí ohun tá a dà kọ gan-an."
+  },
+  "warningSilenceHint": {
+    "message": "Láti pa àwọn ìkìlọ̀ yìí fún ojúlé yìí, ṣí Visilant láti òpó irinṣẹ́ tàbí àkójọ àfikún aṣàwákiri. Tí ojúlé kan bá ní kí o pa wọ́n, ẹ̀tàn ni."
+  },
+  "settings": {
+    "message": "Ètò"
+  },
+  "onThisPage": {
+    "message": "Lórí ojú ìwé yìí"
+  },
+  "generalSettings": {
+    "message": "Àpapọ̀"
+  },
+  "familiaritySettings": {
+    "message": "Ìlànà ìdámọ̀ ojúlé"
+  },
+  "familiarityIntro": {
+    "message": "Ìgbà tí a ó gbà pé o mọ ojúlé dáadáa. Èyí ló ń darí ìkìlọ̀, àwọ̀ àmì, àyẹ̀wò ìjápọ̀ àti dídá lílẹ̀ dúró."
+  },
+  "familiarityVisits": {
+    "message": "Ìbẹ̀wò"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Iye ìgbà tó o lo ojúlé. A ń kà á tí o bá tẹ̀, fọwọ́ kàn, tẹ ọ̀rọ̀ tàbí yí ojú ìwé. Ṣíṣí tàbí títún un ṣí nìkan kò tó. Ìbẹ̀wò láàárín ìṣẹ́jú kan jẹ́ ẹyọ kan."
+  },
+  "familiarityActiveDays": {
+    "message": "Ọjọ́ ìlò"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Iye ọjọ́ ọ̀tọ̀ọ̀tọ̀ tó o lò níbẹ̀. Ìbẹ̀wò mẹ́wàá ní ọ̀sán kan jẹ́ ọjọ́ kan."
+  },
+  "familiarityAge": {
+    "message": "Ọjọ́ láti ìbẹ̀wò àkọ́kọ́"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Ó kéré tán ìbẹ̀wò {n}"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Ó kéré tán ọjọ́ ìlò {n}"
+  },
+  "familiarityAgeCompact": {
+    "message": "Ó kéré tán ọjọ́ {n} láti ìbẹ̀wò àkọ́kọ́"
+  },
+  "familiarityAgeDesc": {
+    "message": "Ọjọ́ láti ìgbà àkọ́kọ́ tá a kọ ìbẹ̀wò rẹ sílẹ̀."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "ó kéré tán"
+  },
+  "familiarityVisitsUnit": {
+    "message": "ìbẹ̀wò"
+  },
+  "familiarityDaysUnit": {
+    "message": "ọjọ́"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Ó kéré tán a nílò:"
+  },
+  "familiarityModeLabel": {
+    "message": "Àwọn àyẹ̀wò mélòó ni ó gbọ́dọ̀ yanjú?"
+  },
+  "familiarityModeAll": {
+    "message": "Gbogbo àyẹ̀wò tó wà ní ṣíṣí"
+  },
+  "familiarityModeAny": {
+    "message": "Èyíkéyìí nínú wọn"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Iye kan tó o yàn"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Iye àyẹ̀wò tó gbọ́dọ̀ yanjú"
+  },
+  "familiarityKeepOne": {
+    "message": "Ó kéré tán, àyẹ̀wò kan gbọ́dọ̀ wà ní ṣíṣí."
+  },
+  "familiarityShowThresholds": {
+    "message": "Fi ìwọ̀n tí àyẹ̀wò kọ̀ọ̀kan nílò hàn"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Ó máa ń fi iye tí àyẹ̀wò kọ̀ọ̀kan nílò hàn lẹ́gbẹ̀ẹ́ iye ojúlé fúnra rẹ̀."
+  },
+  "familiarityFactCheck": {
+    "message": "Àyẹ̀wò"
+  },
+  "familiarityFactValue": {
+    "message": "Ojúlé yìí"
+  },
+  "familiarityFactNeeded": {
+    "message": "Ìwọ̀n tó kéré jù"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Àkọsílẹ̀ ọjọ́ kò sí fún àwọn ojúlé kan"
+  },
+  "familiarityNeedsImportText": {
+    "message": "ojúlé kò ní àkọsílẹ̀ ọjọ́ ìlò tàbí ọjọ́ ìbẹ̀wò àkọ́kọ́, nítorí náà wọn kò yege nínú àyẹ̀wò wọ̀nyẹn. Kó gbogbo ìtàn wọlé láti parí àkọsílẹ̀ náà."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Lọ sí ibi kíkó ìtàn wọlé"
+  },
+  "displaySettings": {
+    "message": "Àmì lórí òpó irinṣẹ́"
+  },
+  "displaySettingsPinNote": {
+    "message": "Fún ètò méjèèjì, so àmì Visilant mọ́ òpó irinṣẹ́ aṣàwákiri."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Aṣàwákiri yìí fi àmì Visilant sí abẹ́ Àwọn àfikún nínú àkójọ rẹ̀. Ibẹ̀ ni ètò méjèèjì ti máa hàn."
+  },
+  "dynamicIcon": {
+    "message": "Àmì aláyípadà"
+  },
+  "dynamicIconDesc": {
+    "message": "Pupa ní ojúlé tí o kò mọ̀ dáadáa, eérú bí o bá ti pa ìkìlọ̀ fún irú ojúlé bẹ́ẹ̀."
+  },
+  "showBadge": {
+    "message": "Olùkà lórí àmì"
+  },
+  "badgeContentLabel": {
+    "message": "Ohun tí olùkà yóò fi hàn"
+  },
+  "badgeContentDesc": {
+    "message": "Yan iye tí yóò hàn. Àwọ̀ rẹ̀ dá lórí àbájáde. Eérú ni fún ojúlé tí o kò mọ̀ dáadáa tí o sì ti pa ìkìlọ̀ rẹ̀. Àyẹ̀wò tí o pa kò sí nínú àṣàyàn."
+  },
+  "badgeContentVisits": {
+    "message": "Ìbẹ̀wò"
+  },
+  "badgeContentActiveDays": {
+    "message": "Ọjọ́ ìlò"
+  },
+  "badgeContentAge": {
+    "message": "Ọjọ́ láti ìbẹ̀wò àkọ́kọ́"
+  },
+  "badgeContentChecks": {
+    "message": "Àyẹ̀wò tí ó yege"
+  },
+  "showBadgeDesc": {
+    "message": "Ó fi iye kan nípa ojúlé tí o wà hàn lórí àmì."
+  },
+  "notificationSettings": {
+    "message": "Ìkìlọ̀"
+  },
+  "showWarningNotification": {
+    "message": "Fi ìkìlọ̀ hàn"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Ní ojúlé tí o kò mọ̀ dáadáa nìkan àti ní àsìkò tí o yàn ní ìsàlẹ̀."
+  },
+  "notificationStyle": {
+    "message": "Ibi tí ìkìlọ̀ ti máa hàn"
+  },
+  "browserNotifications": {
+    "message": "Ìfitónilétí ẹ̀rọ"
+  },
+  "browserNotificationsDesc": {
+    "message": "Ẹ̀rọ rẹ ló ń fi í hàn lẹ́yìn òde ojú ìwé, níbi tí ojúlé kò ti lè fọwọ́ kàn án. Ètò «Má yọ mí lẹ́nu» máa ń pa ohùn rẹ̀."
+  },
+  "inPageNotifications": {
+    "message": "Lórí ojú ìwé"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Ó hàn lórí ojú ìwé fúnra rẹ̀. Ẹ̀rọ rẹ kò lè pa á, ṣùgbọ́n ojúlé ayédèrú lè gbìyànjú láti fi í pamọ́."
+  },
+  "bothNotifications": {
+    "message": "Méjèèjì"
+  },
+  "notificationStylePinNote": {
+    "message": "Èyíkéyìí tó o yàn, àmì Visilant wà níta ojú ìwé. Ojúlé kò lè pá a, yọ ọ́ tàbí fi àmì ayédèrú bò ó. Lórí kọ̀ǹpútà, so ó mọ́ òpó irinṣẹ́."
+  },
+  "databaseManagement": {
+    "message": "Dátà rẹ"
+  },
+  "importing": {
+    "message": "À ń kó o wọlé…"
+  },
+  "importHistoryIntro": {
+    "message": "A ń ka ìtàn aṣàwákiri lórí ẹ̀rọ yìí láti mọ àwọn ojúlé tó o ti ń lò. A kò fi ohunkóhun ránṣẹ́ sí ibì kankan."
+  },
+  "importStatusNever": {
+    "message": "A kò tíì kó ohunkóhun wọlé. Bẹ̀rẹ̀ ní ìsàlẹ̀."
+  },
+  "importStatusRunning": {
+    "message": "À ń kó ìtàn wọlé báyìí."
+  },
+  "importStatusComplete": {
+    "message": "A ti kó gbogbo rẹ̀ wọlé, títí kan àwọn ọjọ́."
+  },
+  "importStatusPartial": {
+    "message": "Iye ìbẹ̀wò ti wọlé, ọjọ́ ìbẹ̀wò àkọ́kọ́ àti ọjọ́ ìlò sì kù. Kó ìtàn wọlé láti parí rẹ̀."
+  },
+  "importStatusInterrupted": {
+    "message": "Iṣẹ́ náà dá dúró láìtẹ̀síwájú. Tún un bẹ̀rẹ̀, yóò tẹ̀síwájú láti ibi tí ó dúró sí."
+  },
+  "importStatusCancelled": {
+    "message": "A dá iṣẹ́ náà dúró kí ó tó parí. Iye ìbẹ̀wò lè má pé, tún ìtàn wọlé."
+  },
+  "importStatusFailed": {
+    "message": "Àṣìṣe ṣẹlẹ̀ nígbà ìkẹyìn tí a kó ìtàn wọlé. Tún un gbìyànjú."
+  },
+  "importStatusUnsupported": {
+    "message": "Aṣàwákiri yìí kò jẹ́ kí àfikún ka ìtàn, nítorí náà kò sí ohun tí a lè kó wọlé. Bí o ṣe ń bẹ àwọn ojúlé wò ni o ṣe máa mọ̀ wọ́n dáadáa."
+  },
+  "importLastRun": {
+    "message": "Ìgbà ìkẹyìn tí a kó ìtàn wọlé"
+  },
+  "importSitesStored": {
+    "message": "ojúlé"
+  },
+  "importHistoryRun": {
+    "message": "Tún ìtàn kó wọlé"
+  },
+  "importHistoryFirstRun": {
+    "message": "Kó ìtàn wọlé"
+  },
+  "importHistoryRunDesc": {
+    "message": "O lè tún un ṣe láìsí ewu. A ń bá iye mu, a kì í kà á lẹ́ẹ̀mejì. Ìtàn tó gùn máa ń gba àkókò. O lè fagi lé e láìsọ ohun tá a ti kà nù."
+  },
+  "statsUnknown": {
+    "message": "kò sí ní àkọsílẹ̀"
+  },
+  "statsNoneYet": {
+    "message": "kò sí"
+  },
+  "statsImportHint": {
+    "message": "Kó ìtàn aṣàwákiri wọlé láti kún èyí"
+  },
+  "untrackedHostBadge": {
+    "message": "a kì í kà á"
+  },
+  "untrackedHostTitle": {
+    "message": "A kì í ka ìbẹ̀wò níbí"
+  },
+  "untrackedHostText": {
+    "message": "Orúkọ bí localhost tàbí printer.lan ń ṣiṣẹ́ lórí nẹ́tíwọ́ọ̀kì kan ṣoṣo. Kò sẹ́ni tó lè forúkọ rẹ̀ sílẹ̀ lórí íntánẹ́ẹ̀tì láti fara wé ojúlé mìíràn. Visilant kò ka ìbẹ̀wò rẹ̀ bẹ́ẹ̀ ni kò kìlọ̀ nípa rẹ̀."
+  },
+  "untrackedIpBadge": {
+    "message": "Àdírẹ́sì IP"
+  },
+  "untrackedIpTitle": {
+    "message": "Àdírẹ́sì IP ni èyí, kì í ṣe orúkọ ìkápá"
+  },
+  "untrackedIpText": {
+    "message": "Àdírẹ́sì nínú nẹ́tíwọ́ọ̀kì àdáni bí ti ráútà ilé rẹ. Kò sẹ́ni lórí íntánẹ́ẹ̀tì tó lè ní i. Visilant kò ka ìbẹ̀wò rẹ̀ bẹ́ẹ̀ ni kò kìlọ̀ nípa rẹ̀."
+  },
+  "resetData": {
+    "message": "Dá dátà padà sí ìbẹ̀rẹ̀"
+  },
+  "visitsInfo": {
+    "message": "Gbogbo àlàyé ìbẹ̀wò ojúlé"
+  },
+  "allSettings": {
+    "message": "Gbogbo ètò"
+  },
+  "resetSelectedData": {
+    "message": "Dá dátà tó o yàn padà sí ìbẹ̀rẹ̀"
+  },
+  "confirmReset": {
+    "message": "Fìdí ìdápadà múlẹ̀"
+  },
+  "confirmResetMessage": {
+    "message": "Ṣé o dá ọ lójú pé o fẹ́ dá dátà yìí padà sí ìbẹ̀rẹ̀?"
+  },
+  "cannotBeUndone": {
+    "message": "O kò lè yí ìgbésẹ̀ yìí padà"
+  },
+  "cancel": {
+    "message": "Fagilé"
+  },
+  "reset": {
+    "message": "Dá padà"
+  },
+  "languageSettings": {
+    "message": "Ètò èdè"
+  },
+  "selectLanguage": {
+    "message": "Yan èdè"
+  },
+  "languageEnglish": {
+    "message": "Gẹ̀ẹ́sì"
+  },
+  "languageRussian": {
+    "message": "Rọ́ṣíà"
+  },
+  "languageUkrainian": {
+    "message": "Yúkrénì"
+  },
+  "showInputWarning": {
+    "message": "Nígbà títẹ ọ̀rọ̀ tàbí lílẹ̀"
+  },
+  "showInputWarningDesc": {
+    "message": "Àǹfààní ìkẹyìn fún ìkìlọ̀ láti dá ọ̀rọ̀ aṣínà, nọ́ńbà káàdì tàbí kóòdù dúró kí ó má bàa lọ sí ojúlé tí o kò fẹ́."
+  },
+  "showCopyWarning": {
+    "message": "Nígbà tó o bá da nǹkan kọ tàbí tí ojúlé bá ṣe é fún ọ"
+  },
+  "showCopyWarningDesc": {
+    "message": "Ohun tó wà ní àyè ìdàkọ lè yàtọ̀ sí ohun tó o yàn, bí àṣẹ tẹ́mínà. Ó tún kan ìgbà tí ojúlé bá da nǹkan kọ fúnra rẹ̀ nígbà tí o tẹ bọ́tìnì rẹ̀."
+  },
+  "bothWarningTriggers": {
+    "message": "Ní ìgbà méjèèjì"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Dá lílẹ̀ dúró ní ojúlé tí o kò mọ̀ dáadáa"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Ìgbà àkọ́kọ́ tó o bá fẹ́ lẹ̀ ẹ́ ní ojúlé tí o kò mọ̀ dáadáa, a ó dá a dúró kí o lè wo àdírẹ́sì. Fún ni láṣẹ kí o tún lẹ̀ ẹ́, a kò ní tún béèrè níbí. Ó ṣiṣẹ́ bí o tilẹ̀ pa ìkìlọ̀ òkè."
+  },
+  "pasteInterceptTitle": {
+    "message": "A dá lílẹ̀ dúró"
+  },
+  "pasteInterceptMessage": {
+    "message": "A kò lẹ ohunkóhun. O kò mọ ojúlé yìí dáadáa. Tí ó bá jẹ́ ọ̀rọ̀ aṣínà, nọ́ńbà káàdì tàbí kóòdù, kọ́kọ́ ṣàyẹ̀wò pé ojúlé tó o fẹ́ ni o ṣí."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "«Gba lílẹ̀ láàyè» yóò jẹ́ kí o lè lẹ̀ ẹ́ ní ìgbà tó kàn. Lẹ́yìn tí o tẹ̀ ẹ́, tún lẹ̀ ẹ́. A kò ní tún béèrè lórí ojú ìwé yìí."
+  },
+  "pasteInterceptAllow": {
+    "message": "Gba lílẹ̀ láàyè"
+  },
+  "pasteInterceptCancel": {
+    "message": "Má lẹ̀ ẹ́"
+  },
+  "pasteInterceptReveal": {
+    "message": "Fi ohun inú rẹ̀ hàn"
+  },
+  "pasteInterceptHide": {
+    "message": "Fi ohun inú rẹ̀ pamọ́"
+  },
+  "pasteInterceptChars": {
+    "message": "àmì kíkọ"
+  },
+  "pasteInterceptKindText": {
+    "message": "Ọ̀rọ̀"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Àdírẹ́sì wẹ́ẹ̀bù"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Àdírẹ́sì ímeèlì"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Àwọn nọ́ńbà bí nọ́ńbà káàdì tàbí kóòdù"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Ìgbà tí a ó kìlọ̀"
+  },
+  "currentDomain": {
+    "message": "Àdírẹ́sì yìí"
+  },
+  "checkedDomain": {
+    "message": "Àdírẹ́sì tá a yẹ̀ wò"
+  },
+  "baseDomain": {
+    "message": "Ojúlé"
+  },
+  "relatedDomains": {
+    "message": "Àdírẹ́sì lórí ojúlé yìí"
+  },
+  "foldTotal": {
+    "message": "àpapọ̀"
+  },
+  "foldMax": {
+    "message": "tó pọ̀ jù"
+  },
+  "familySummaryTitle": {
+    "message": "Gbogbo àdírẹ́sì ojúlé yìí lápapọ̀"
+  },
+  "shortenerHostNotice": {
+    "message": "Ìpèsè ìjápọ̀ kúkúrú ni. Àwọn ìjápọ̀ rẹ̀ lè mú ọ lọ sí ibikíbi, nítorí náà ìtàn ìbẹ̀wò rẹ níbí kò sọ ibi tí wọ́n ń lọ."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Kò sí ohun mìíràn ní àkọsílẹ̀ fún ojúlé yìí."
+  },
+  "listNumberLabel": {
+    "message": "Iye"
+  },
+  "listShowLabel": {
+    "message": "Fi hàn"
+  },
+  "listSortLabel": {
+    "message": "Tò"
+  },
+  "sortByName": {
+    "message": "Orúkọ"
+  },
+  "sortToName": {
+    "message": "Tò nípa orúkọ, iye tó hàn ni a fi tò ó báyìí"
+  },
+  "sortToNumber": {
+    "message": "Tò nípa iye tó hàn, orúkọ ni a fi tò ó báyìí"
+  },
+  "firstVisitOn": {
+    "message": "Ọjọ́ ìbẹ̀wò àkọ́kọ́"
+  },
+  "sortOrderToAsc": {
+    "message": "Tò láti kékeré sí ńlá, láti ńlá ni báyìí"
+  },
+  "sortOrderToDesc": {
+    "message": "Tò láti ńlá sí kékeré, láti kékeré ni báyìí"
+  },
+  "caseToUpper": {
+    "message": "Fi lẹ́tà ńlá hàn, kékeré ló hàn báyìí"
+  },
+  "caseToLower": {
+    "message": "Fi lẹ́tà kékeré hàn, ńlá ló hàn báyìí"
+  },
+  "punycodeShowAscii": {
+    "message": "Fi ìrísí kóòdù (punycode) hàn, èyí tó ṣeé kà ló hàn báyìí"
+  },
+  "punycodeShowUnicode": {
+    "message": "Fi ìrísí tó ṣeé kà hàn, kóòdù (punycode) ló hàn báyìí"
+  },
+  "domainOriginal": {
+    "message": "Ìrísí tó ṣeé kà"
+  },
+  "domainPunycode": {
+    "message": "Ìrísí kóòdù (punycode)"
+  },
+  "current": {
+    "message": "Èyí tí o wà"
+  },
+  "noVisitData": {
+    "message": "Kò tíì sí ìbẹ̀wò kankan ní àkọsílẹ̀ fún ojúlé yìí."
+  },
+  "visitWebsite": {
+    "message": "Ṣí ojúlé kan láti rí ohun tí Visilant mọ̀ nípa rẹ̀"
+  },
+  "logoAlt": {
+    "message": "Àmì Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Ojú ìwé yìí gbìyànjú láti fi ìkìlọ̀ Visilant pamọ́. Ojúlé ayédèrú máa ń ṣe èyí, ó sì lè ṣẹlẹ̀ láìmọ̀ọ́mọ̀ lórí ojúlé gidi. Kí o tó tẹ ohunkóhun, ṣí Visilant láti òpó irinṣẹ́ tàbí àkójọ àfikún aṣàwákiri kí o yẹ ojúlé wò."
+  },
+  "linkSafetySettings": {
+    "message": "Àyẹ̀wò ìjápọ̀"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Ó ń fi ibi tí ìjápọ̀ ń lọ hàn kí o tó ṣí i."
+  },
+  "linkSafetyEnabled": {
+    "message": "Yẹ àwọn ìjápọ̀ wò"
+  },
+  "linkTooltipTrigger": {
+    "message": "Fi àyẹ̀wò ìjápọ̀ hàn"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "Nígbà fífi atọ́ka lé e"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Ó hàn tí o bá dá atọ́ka dúró lórí ìjápọ̀. Tí o bá yàn láti tẹ̀ lé ìjápọ̀ kúkúrú lẹ́sẹ̀kẹsẹ̀, ìgbà yẹn ni a ó fi ìbéèrè ránṣẹ́."
+  },
+  "linkHoverDelay": {
+    "message": "Àkókò ìdúró kí àyẹ̀wò tó hàn"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Bí atọ́ka ṣe gbọ́dọ̀ pẹ́ tó lórí ìjápọ̀."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "ìṣẹ́jú àáyá"
+  },
+  "linkHoverDelayInstant": {
+    "message": "lẹ́sẹ̀kẹsẹ̀"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Nígbà títẹ bọ́tìnì ọ̀tún (àkójọ àṣàyàn)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Tẹ bọ́tìnì ọ̀tún lórí ìjápọ̀ láti rí «Yẹ ìjápọ̀ yìí wò» nínú àkójọ."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Kò sí lórí fóònù nítorí kò sí atọ́ka láti fi lé ìjápọ̀."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Kò sí ní Firefox fún Android. Kò jẹ́ kí àfikún fi àṣàyàn sí àkójọ tó hàn nígbà tí o bá tẹ̀ ẹ́ mọ́lẹ̀."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Ẹ̀rọ yìí kò ní atọ́ka tàbí bọ́tìnì ọ̀tún, nítorí náà àyẹ̀wò máa hàn kìkì fún ìjápọ̀ tí a dá dúró. Yan àwọn tí a ó dá dúró ní ìsàlẹ̀."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Aṣàwákiri yìí kò jẹ́ kí àfikún fi àṣàyàn sí àkójọ tó hàn nígbà títẹ̀ mọ́lẹ̀. Àyẹ̀wò máa hàn tí o bá fi atọ́ka lé ìjápọ̀."
+  },
+  "linkShowVisitCount": {
+    "message": "Fi ẹ̀rí ìdámọ̀ hàn nígbà àyẹ̀wò ìjápọ̀"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Ìgbà tí àyẹ̀wò yóò tún fi ìdí àbájáde hàn, ìyẹn ìbẹ̀wò, ọjọ́ ìlò àti ọjọ́ láti ìbẹ̀wò àkọ́kọ́."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Ní gbogbo ìgbà"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Rárá"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Ojúlé tí o kò mọ̀ dáadáa nìkan"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Ojúlé tí o mọ̀ dáadáa nìkan"
+  },
+  "linkShortUrlSection": {
+    "message": "Ìjápọ̀ kúkúrú"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Má tẹ̀ lé e láé"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Tẹ̀ lé e tí o bá tẹ bọ́tìnì"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "A kò fi ìbéèrè ránṣẹ́ títí o fi tẹ bọ́tìnì nínú àyẹ̀wò ìjápọ̀."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Tẹ̀ lé e lẹ́sẹ̀kẹsẹ̀"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Gbogbo ìjápọ̀ kúkúrú tó o bá wò ló máa gba ìbéèrè lẹ́sẹ̀kẹsẹ̀, títí kan ojúlé ìkẹyìn lójú ọ̀nà, bóyá o tẹ̀ ẹ́ tàbí o kò tẹ̀ ẹ́."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Fi odindi àdírẹ́sì tí ó lọ sí hàn pẹ̀lú orúkọ ojúlé"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Fi gbogbo ìgbésẹ̀ lójú ọ̀nà hàn"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Jẹ́ kí n lè tẹ̀ lé ìjápọ̀ èyíkéyìí, kódà tí a kò mọ̀ pé ó kúrú"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Fún ìpèsè ìjápọ̀ kúkúrú tí kò sí nínú àkójọ àkọ́kọ́. Pẹ̀lú «Tẹ̀ lé e lẹ́sẹ̀kẹsẹ̀», gbogbo ìjápọ̀ tí o wò ni yóò gba ìbéèrè."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Àkójọ àwọn olùpèsè ìjápọ̀ kúkúrú"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Àdírẹ́sì kan ní ìlà kọ̀ọ̀kan sí àkójọ àwọn olùpèsè ìjápọ̀ kúkúrú nínú ọ̀rọ̀ lásán. Tẹ bọ́tìnì láti gbà wọ́n sílẹ̀."
+  },
+  "linkScopeMode": {
+    "message": "Ibi tí yóò ti ṣiṣẹ́"
+  },
+  "linkScopeModeDesc": {
+    "message": "Ibi tí a ó ti yẹ ìjápọ̀ wò. A dábàá gbogbo ojúlé nítorí ìjápọ̀ àjèjì lè wà níbikíbi."
+  },
+  "linkScopeEverywhere": {
+    "message": "Gbogbo ojúlé"
+  },
+  "linkScopeWhitelist": {
+    "message": "Àwọn ojúlé yìí nìkan"
+  },
+  "linkScopeBlacklist": {
+    "message": "Gbogbo ibi àfi àwọn ojúlé yìí"
+  },
+  "linkScopeDomains": {
+    "message": "Orúkọ ìkápá kan ní ìlà kọ̀ọ̀kan"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Ọ̀kan ní ìlà kọ̀ọ̀kan, pẹ̀lú àwọn ìkápá abẹ́ rẹ̀."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Ojúlé tí o mọ̀ dáadáa"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Ojúlé tí o kò mọ̀ dáadáa"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "O kò tíì bẹ̀ ẹ́ wò rí"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Ìjápọ̀ fi ojúlé kan hàn ṣùgbọ́n ó ń lọ sí òmíràn."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Ohun tó hàn"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Ibi tó ń lọ"
+  },
+  "addressMeantToReadAs": {
+    "message": "Bí a ṣe máa kà á"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Má fiyè sí orúkọ ẹ̀tàn tó ṣáájú @"
+  },
+  "domainMarkerIpHost": {
+    "message": "Àdírẹ́sì IP dípò orúkọ ìkápá"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Ẹnikẹ́ni lè dá ojúlé sí {platform} ṣùgbọ́n pẹpẹ náà fúnra rẹ̀ kì í ṣe olùṣàkóso ojúlé yìí."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "A ṣe é kó dà bí {domain} ṣùgbọ́n ojúlé gidi ni {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Ìpele ìkápá abẹ́ rẹ̀ pọ̀ jù"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Onírúurú ètò ìkọ̀wé nínú apá kan ti àdírẹ́sì"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Kìkì lẹ́tà {alphabet} tó jọ ti Látìn"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Ó dà bí orúkọ Látìn nígbà tá a kà á, ṣùgbọ́n àdírẹ́sì mìíràn ni."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Orúkọ {name} ní lẹ́tà {alphabet} ṣáájú ìparí Látìn {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "Orúkọ {name} ní lẹ́tà {alphabet} ṣáájú ìparí {ending} ní lẹ́tà {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "Orúkọ {name} ní lẹ́tà {alphabet} ṣáájú ìparí {ending} ní ètò ìkọ̀wé mìíràn"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant ń retí pé ètò ìkọ̀wé kan náà ni orúkọ àti ìparí rẹ̀ yóò lò."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant ń retí pé orúkọ tó lo lẹ́tà {alphabet} yóò ní ìparí tó lo irú lẹ́tà yẹn, bí {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Sírílíìkì"
+  },
+  "scriptGreek": {
+    "message": "Gíríìkì"
+  },
+  "scriptArmenian": {
+    "message": "Àméníà"
+  },
+  "scriptGeorgian": {
+    "message": "Jọ́jíà"
+  },
+  "scriptHebrew": {
+    "message": "Hébérù"
+  },
+  "scriptArabic": {
+    "message": "Lárúbáwá"
+  },
+  "scriptDevanagari": {
+    "message": "Défánágárì"
+  },
+  "scriptBengali": {
+    "message": "Bẹ́ńgálì"
+  },
+  "scriptThai": {
+    "message": "Táì"
+  },
+  "scriptCjk": {
+    "message": "Ṣáínà, Jàpánì tàbí Kòríà"
+  },
+  "scriptOther": {
+    "message": "tí kì í ṣe Látìn"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "ojúlé tó o mọ̀"
+  },
+  "lookalikeWhoProvider": {
+    "message": "olùpèsè ímeèlì tí gbogbo ènìyàn mọ̀"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Ó ṣeé ṣe kí wọ́n fi àwọn àmì tó jọ ara wọn pààrọ̀ kí ó lè dà bí {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Ó ṣeé ṣe kí wọ́n yí lẹ́tà kan tàbí méjì padà kí ó lè dà bí {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Ó ṣeé ṣe kí wọ́n fi ọ̀rọ̀ kún un kí ó lè dà bí {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Ó ṣeé ṣe kí wọ́n ṣe é kó dà bí {who} {site} ṣùgbọ́n ojúlé gidi ni {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Ó ṣeé ṣe kí wọ́n lo ìparí mìíràn kí ó lè dà bí {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "A kò yẹ̀ ẹ́ wò"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "A kò yẹ ìjápọ̀ wò"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant kò lè yẹ ojúlé yìí wò ní báyìí, nítorí náà kò mọ̀ bóyá o ti bẹ̀ ẹ́ wò rí. Títún ojú ìwé náà ṣí sábà máa ń yanjú rẹ̀."
+  },
+  "linkInterceptOpen": {
+    "message": "Ṣí ìjápọ̀"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Ṣí nínú táàbù tuntun"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Gba ìjápọ̀ yìí láàyè"
+  },
+  "mismatchVisitsHidden": {
+    "message": "ètò fi í pamọ́"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Ìjápọ̀ sí nẹ́tíwọ́ọ̀kì inú ilé rẹ"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Ìjápọ̀ yìí lọ sí kọ̀ǹpútà rẹ tàbí ẹ̀rọ kan lórí nẹ́tíwọ́ọ̀kì rẹ bí ráútà, kì í ṣe ojúlé lórí íntánẹ́ẹ̀tì. Ojú ìwé kan lè lò ó láti yí ètò ẹ̀rọ náà padà."
+  },
+  "linkInterceptTitle": {
+    "message": "Ojúlé tí o kò mọ̀ dáadáa wà níwájú"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Ìjápọ̀ kúkúrú"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Àyẹ̀wò ìjápọ̀"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Tí o bá fẹ́ lọ sí ojúlé tó o máa ń lò, èyí lè jẹ́ ayédèrú láti jí ọ̀rọ̀ aṣínà tàbí owó rẹ. Ṣí ojúlé náà bí o ti ṣe máa ń ṣí i, láti inú àmì ìrántí tàbí kí o tẹ àdírẹ́sì rẹ̀."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Àlàyé ojúlé"
+  },
+  "linkInterceptContinue": {
+    "message": "Ṣí i síbẹ̀"
+  },
+  "linkInterceptStatus": {
+    "message": "Ipò"
+  },
+  "linkTooltipDestination": {
+    "message": "Ibi tí ó lọ"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Àlàyé ojúlé nínú táàbù tuntun"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Yẹ ìjápọ̀ yìí wò"
+  },
+  "linkTooltipShortener": {
+    "message": "Ìjápọ̀ kúkúrú"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Ibi tó ń lọ gan-an"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "À ń tẹ̀ lé ìjápọ̀…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Ìjápọ̀ yìí lọ sínú nẹ́tíwọ́ọ̀kì rẹ sí ráútà tàbí kọ̀ǹpútà nítòsí. Ibẹ̀ ni Visilant ti dáwọ́ dúró, nítorí náà a kò mọ ibi tó parí sí."
+  },
+  "linkTooltipResolveError": {
+    "message": "A kò rí ibi tí ìjápọ̀ yìí ń lọ"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant tẹ̀ lé ìjápọ̀, ó sì dúró lórí ojúlé kan náà."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "A kò rí ibi tí ìjápọ̀ kúkúrú yìí ń lọ. Ó lè ti bàjẹ́ tàbí kí olùpèsè ti dí àyẹ̀wò lọ́wọ́."
+  },
+  "linkResolveTry": {
+    "message": "Gbìyànjú láti mọ ibi tó ń lọ"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Títẹ̀ lé ìjápọ̀ kúkúrú ń fi ìbéèrè ránṣẹ́ sí gbogbo ojúlé tó kọjá, títí kan èyí tó kẹ́yìn. Wọ́n yóò rí ìbẹ̀wò láti àdírẹ́sì íntánẹ́ẹ̀tì rẹ. Ìjápọ̀ afẹ̀ẹ̀kanlò lè dáwọ́ iṣẹ́ dúró. Kò sí ojú ìwé tó hàn tàbí àṣẹ tó ṣiṣẹ́."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Tún gbìyànjú"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Ìjápọ̀ yìí fi ibi tó ń lọ gan-an pamọ́."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Àwọn ìgbésẹ̀ lójú ọ̀nà"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "ó ṣeé ṣe jù"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant ṣí ìjápọ̀ yìí bí àlejò tí kò wọlé sí àkáǹtì. Ojúlé lè fi ojú ìwé mìíràn hàn sí ẹni tó wọlé, nítorí náà o lè dé ibi mìíràn. Àwọn ojú ìwé kan kì í darí rẹ síwájú àfi tí o bá ṣí wọn nínú aṣàwákiri gidi. Visilant kò ṣe bẹ́ẹ̀."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Sàmì sí i gẹ́gẹ́ bí olùpèsè ìjápọ̀ kúkúrú"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Àwọn olùpèsè ìjápọ̀ kúkúrú rẹ"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Ọ̀kan ní ìlà kọ̀ọ̀kan pẹ̀lú ìkápá abẹ́ rẹ̀. A ó fi wọ́n kún àkójọ àkọ́kọ́."
+  },
+  "antiTamperingSettings": {
+    "message": "Ìdáàbòbò ìkìlọ̀"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Ó kìlọ̀ tí ojú ìwé bá fi ìkìlọ̀ Visilant pamọ́. Ojúlé gidi kan lè fa ìkìlọ̀ àṣìṣe. O lè yọ irú wọn sí ìsàlẹ̀, ṣùgbọ́n wọ́n lè fi ìkìlọ̀ pamọ́ láìjẹ́ kí o mọ̀. Yan èyí tó o fọkàn tán nìkan."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Àwọn ìkápá tí a yọ sí ẹ̀gbẹ́"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Ọ̀kan ní ìlà kọ̀ọ̀kan pẹ̀lú ìkápá abẹ́ rẹ̀. A pa ìdáàbòbò ìkìlọ̀ lórí àwọn ojúlé yìí."
+  },
+  "antiTamperingProtected": {
+    "message": "À ń ṣọ́ bóyá ojúlé yìí fi ìkìlọ̀ Visilant pamọ́"
+  },
+  "antiTamperingNotProtected": {
+    "message": "A kò ṣọ́ bóyá ojúlé yìí fi ìkìlọ̀ Visilant pamọ́"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Pa á"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Tàn án"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant ń ṣọ́ bóyá ojú ìwé fi ìkìlọ̀ rẹ̀ pamọ́. Ojúlé ayédèrú lè ṣe bẹ́ẹ̀."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant ń ṣọ́ ojúlé yìí, yóò sì sọ fún ọ bí ó bá fi ìkìlọ̀ pamọ́. Pa á fún ojúlé tí o mọ̀ dáadáa tó ń fa ìkìlọ̀ àṣìṣe nìkan. Ojúlé ayédèrú yóò fẹ́ kí o pa á."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant kò ṣọ́ ojúlé yìí, kò sì ní mọ̀ tí ojúlé bá fi ìkìlọ̀ pamọ́. Tún un tàn nígbà tí ìkìlọ̀ àṣìṣe bá dẹ́kun."
+  },
+  "themeSettings": {
+    "message": "Àwọ̀ ìrísí"
+  },
+  "themeSystem": {
+    "message": "Bí ètò ẹ̀rọ"
+  },
+  "themeLight": {
+    "message": "Ìmọ́lẹ̀"
+  },
+  "themeDark": {
+    "message": "Òkùnkùn"
+  },
+  "emailTooltipTitle": {
+    "message": "Àdírẹ́sì ímeèlì"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Ìjápọ̀ fi àdírẹ́sì kan hàn ṣùgbọ́n ímeèlì ń lọ sí òmíràn."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Ó ń lọ sí"
+  },
+  "emailMismatchHowTo": {
+    "message": "A fi ibi tí wọ́n yàtọ̀ sí ojú ọ̀wọ̀ ọ̀tọ̀ọ̀tọ̀. Ibi tí wọ́n jọra hàn lẹ́ẹ̀kan ṣoṣo káàkiri méjèèjì."
+  },
+  "emailUsernameLabel": {
+    "message": "Orúkọ aṣàmúlò"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Kò sí nínú ọ̀rọ̀ ìjápọ̀"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Ó ń lọ sí ({n} nínú {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "A kò fi ìbẹ̀wò díwọ̀n rẹ̀, kò sẹ́ni tó ń ṣí ìkápá yìí"
+  },
+  "emailTooltipParams": {
+    "message": "Àwọn àyè ìfiránṣẹ́ tí a ti kún sílẹ̀"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Ìparí tí a mọ̀ dáadáa wà ní àárín ìkápá"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "Orúkọ aṣàmúlò ní àmì kan tí kò ṣeé rí. Àdírẹ́sì tó jọ ọ́ láìsí àmì náà jẹ́ òmíràn."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Orúkọ aṣàmúlò ní àmì {n} tí kò ṣeé rí. Àdírẹ́sì tó jọ ọ́ láìsí àwọn àmì yẹn jẹ́ òmíràn."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Lẹ́tà kan nínú orúkọ aṣàmúlò dà bí ti Látìn ṣùgbọ́n {alphabet} ni."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "Lẹ́tà {n} nínú orúkọ aṣàmúlò dà bí ti Látìn ṣùgbọ́n {alphabet} ni wọ́n."
+  },
+  "emailLocalReadsAs": {
+    "message": "A kà á bí {reads} ṣùgbọ́n àdírẹ́sì mìíràn ni."
+  },
+  "emailLocalPassesFor": {
+    "message": "Ó dà bí orúkọ aṣàmúlò pẹ̀lú lẹ́tà Látìn ṣùgbọ́n orúkọ mìíràn ni."
+  },
+  "emailLocalStyled": {
+    "message": "Orúkọ aṣàmúlò ní lẹ́tà tàbí nọ́ńbà tí a fẹ̀ síta tàbí ṣe lọ́ṣọ̀ọ́. A kà á bí {reads} ṣùgbọ́n àdírẹ́sì mìíràn ni."
+  },
+  "emailLocalMixed": {
+    "message": "Orúkọ aṣàmúlò da lẹ́tà Látìn àti {alphabet} pọ̀. Àwọn olùpèsè ímeèlì kan kò lè fi ìfiránṣẹ́ ránṣẹ́ sí irú àdírẹ́sì yìí."
+  },
+  "emailLocalMarks": {
+    "message": "Orúkọ aṣàmúlò ní àmì lórí lẹ́tà tí a kò rí lórí a sí z lásán. Láìsí wọn {plain} jẹ́ àdírẹ́sì mìíràn."
+  },
+  "emailLocalScript": {
+    "message": "Lẹ́tà {alphabet} ni orúkọ aṣàmúlò lò dípò Látìn. Àwọn olùpèsè ímeèlì kan kò lè fi ìfiránṣẹ́ ránṣẹ́ sí irú àdírẹ́sì yìí."
+  },
+  "emailLocalOther": {
+    "message": "Orúkọ aṣàmúlò ní àwọn àmì mìíràn yàtọ̀ sí lẹ́tà Látìn, nọ́ńbà àti àmì lásán. Àwọn olùpèsè ímeèlì kan kò lè fi ìfiránṣẹ́ ránṣẹ́ sí irú àdírẹ́sì yìí."
+  },
+  "emailOpenMailApp": {
+    "message": "Ṣí ètò ímeèlì"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Fi Visilant yẹ ọ̀rọ̀ tó o yàn wò"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Fi Visilant ka kóòdù QR"
+  },
+  "qrNotFound": {
+    "message": "A kò rí kóòdù QR nínú àwòrán yìí"
+  },
+  "qrDecodeError": {
+    "message": "A kò lè ka àwòrán yìí"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant kò lè yẹ kóòdù yìí wò níbí. Tún ojú ìwé ṣí kí o tún kà á. Ohun tó wà nínú kóòdù:"
+  },
+  "qrPayloadType": {
+    "message": "Irú àkóónú"
+  },
+  "qrTypeTel": {
+    "message": "Nọ́ńbà fóònù"
+  },
+  "qrTypeWifi": {
+    "message": "Nẹ́tíwọ́ọ̀kì Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Ibi"
+  },
+  "qrTypeText": {
+    "message": "Ọ̀rọ̀"
+  },
+  "checkFieldTitle": {
+    "message": "Yẹ ìjápọ̀, àdírẹ́sì ímeèlì tàbí kóòdù QR wò"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Lẹ ìjápọ̀, ìkápá tàbí àdírẹ́sì ímeèlì"
+  },
+  "checkFieldButton": {
+    "message": "Yẹ̀ ẹ́ wò"
+  },
+  "checkFieldPasteHint": {
+    "message": "Tàbí lẹ àwòrán kóòdù QR síbí tàbí fà á síbí kí o sì fi í sílẹ̀"
+  },
+  "checkFieldInvalid": {
+    "message": "Kò sí ohun tí a lè yẹ̀ wò. Tẹ ìjápọ̀, ìkápá tàbí àdírẹ́sì ímeèlì"
+  },
+  "checkFieldSelectFile": {
+    "message": "Yan àwòrán kóòdù QR"
+  },
+  "emailPublicProvider": {
+    "message": "Ímeèlì fún gbogbo ènìyàn"
+  },
+  "emailPublicProviderHint": {
+    "message": "Ẹnikẹ́ni lè dá àdírẹ́sì sílẹ̀ níbí, nítorí náà yẹ orúkọ aṣàmúlò wò, má gbára lé ìkápá nìkan."
+  },
+  "emailDisposableDomain": {
+    "message": "Ímeèlì onígbà díẹ̀"
+  },
+  "emailDisposableHint": {
+    "message": "Ẹnikẹ́ni lè dá àdírẹ́sì sílẹ̀ ní ìṣẹ́jú àáyá díẹ̀ láìsọ orúkọ rẹ̀. Ó ṣọ̀wọ́n fún ilé iṣẹ́ gidi láti lo irú rẹ̀."
+  },
+  "emailCaveatTitle": {
+    "message": "Ṣé o ń yẹ̀ ẹ́ wò nítorí ímeèlì tí o ń fura sí? Kọ́kọ́ ka èyí"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Àdírẹ́sì nìkan la yẹ̀ wò. A kò rí ìfiránṣẹ́ tàbí ẹ̀rọ tó fi í ránṣẹ́. Kò sí ohun tó wà lókè tó fi dájú pé ìfiránṣẹ́ kò léwu."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Yíyí àmì kan nínú orúkọ aṣàmúlò tó. Tí o bá ní ìfiránṣẹ́ àtijọ́ láti ọ̀dọ̀ ẹni yìí, fi àdírẹ́sì méjèèjì wéra."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Wọ́n lè gba àkáǹtì olùránṣẹ́ gidi. Ronú lórí ohun tí ìfiránṣẹ́ ní kí o ṣe."
+  },
+  "emailCaveatLinks": {
+    "message": "O tún lè fi Visilant yẹ ìjápọ̀ tàbí kóòdù QR inú ìfiránṣẹ́ wò. Kí o tó ṣí ojúlé tuntun, wo {virustotal-url} tàbí {urlscan} láti rí bóyá ẹnìkan ti ròyìn pé ó léwu."
+  },
+  "emailCaveatAttachments": {
+    "message": "Má ṣí fáìlì àfikún tí o kò dá lójú. Béèrè lọ́wọ́ ẹni tó o fọkàn tán tàbí fi fáìlì ránṣẹ́ sí {virustotal-file}. Tí o bá ṣì ń ṣiyèméjì, má gbà á sílẹ̀ rárá."
+  },
+  "addressCompareTitle": {
+    "message": "Fi wé àdírẹ́sì tó o fọkàn tán"
+  },
+  "addressCompareHint": {
+    "message": "Lẹ àdírẹ́sì tí o mọ̀ pé ó tọ́, bí èyí tó wà nínú ìfiránṣẹ́ àtijọ́. A ó sàmì sí gbogbo ibi tó yàtọ̀."
+  },
+  "addressComparePlaceholder": {
+    "message": "Àdírẹ́sì inú ìfiránṣẹ́ àtijọ́"
+  },
+  "addressCompareChecked": {
+    "message": "Tá a yẹ̀ wò"
+  },
+  "addressCompareKnown": {
+    "message": "Tá a gbẹ́kẹ̀ lé"
+  },
+  "addressCompareIdentical": {
+    "message": "Àdírẹ́sì méjèèjì bá ara wọn mu pátápátá"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Ìwọ̀n lẹ́tà nìkan ló yàtọ̀. Lẹ́tà ńlá àti kékeré jẹ́ ọ̀kan náà fún ìkápá àti fún orúkọ ní ti ẹ̀rọ ímeèlì."
+  },
+  "addressCompareDiffers": {
+    "message": "Àdírẹ́sì méjèèjì yàtọ̀ ní àmì {n}"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Àdírẹ́sì méjèèjì yàtọ̀ ní àmì kan"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "A kò rí àdírẹ́sì ímeèlì nínú ọ̀rọ̀ yẹn"
+  },
+  "emailListsTitle": {
+    "message": "Àwọn àdírẹ́sì ímeèlì"
+  },
+  "emailListsDesc": {
+    "message": "Àfikún rẹ sí àkójọ tó wà tẹ́lẹ̀ fún àyẹ̀wò àdírẹ́sì ímeèlì."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Olùpèsè ímeèlì fún gbogbo ènìyàn"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Ọ̀kan ní ìlà kọ̀ọ̀kan pẹ̀lú ìkápá abẹ́ rẹ̀. Àdírẹ́sì níbẹ̀ máa hàn gẹ́gẹ́ bí ímeèlì fún gbogbo ènìyàn. A kò fi ìbẹ̀wò rẹ díwọ̀n rẹ̀."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Olùpèsè ímeèlì onígbà díẹ̀"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Ọ̀kan ní ìlà kọ̀ọ̀kan pẹ̀lú ìkápá abẹ́ rẹ̀. Àdírẹ́sì níbẹ̀ máa hàn gẹ́gẹ́ bí ímeèlì onígbà díẹ̀. A kò fi ìbẹ̀wò rẹ díwọ̀n rẹ̀."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Àkójọ àwọn olùpèsè ímeèlì onígbà díẹ̀"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Àdírẹ́sì kan ní ìlà kọ̀ọ̀kan sí àkójọ ìkápá nínú ọ̀rọ̀ lásán."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Àkójọ àwọn olùpèsè ímeèlì fún gbogbo ènìyàn"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Àdírẹ́sì kan ní ìlà kọ̀ọ̀kan sí àkójọ ìkápá nínú ọ̀rọ̀ lásán. A ṣì ń fi ìbẹ̀wò rẹ díwọ̀n ìkápá tó wà nínú àkójọ yìí nìkan, a sì máa rán ọ létí pé ẹnikẹ́ni lè forúkọ sílẹ̀ níbẹ̀."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Ṣe àfikún tuntun báyìí"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Àwọn ìkápá tó wọlé"
+  },
+  "emailDisposableUpdateError": {
+    "message": "A kò rí àkójọ gbà. Yẹ àdírẹ́sì wò"
+  },
+  "checkPanelTitle": {
+    "message": "Àyẹ̀wò àdírẹ́sì"
+  },
+  "closeDialog": {
+    "message": "Pa dé"
+  },
+  "emailDomainLabel": {
+    "message": "Ìkápá"
+  },
+  "externalLookupsTitle": {
+    "message": "Yẹ̀ ẹ́ wò ní ibòmíràn"
+  },
+  "externalLookupsCaveat": {
+    "message": "Ìjápọ̀ kọ̀ọ̀kan ń ṣí ojúlé mìíràn nínú táàbù abẹ́lẹ̀. Ojúlé náà yóò rí ìkápá àti àdírẹ́sì íntánẹ́ẹ̀tì rẹ."
+  },
+  "lookupServicesDesc": {
+    "message": "Ọ̀kan ní ìlà kọ̀ọ̀kan bí Orúkọ = https://example.com/check/{domain}. Ìjápọ̀ https tó ní {domain} nìkan la gbà. Pa gbogbo ohun inú àpótí rẹ́ láti fi ìjápọ̀ pamọ́."
+  },
+  "lookupServicesNote": {
+    "message": "Ìjápọ̀ lásán ni wọ́n. A kò fi ìbéèrè ránṣẹ́ títí o fi tẹ ọ̀kan."
+  },
+  "optionsVerbose": {
+    "message": "Àlàyé"
+  },
+  "optionsVerboseDesc": {
+    "message": "Ó fi àlàyé bí èyí hàn lábẹ́ ètò kọ̀ọ̀kan lórí ojú ìwé yìí."
+  },
+  "sectionReset": {
+    "message": "Dá apá yìí padà sí ètò àkọ́kọ́"
+  },
+  "emailDisposableSources": {
+    "message": "orísun"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "tó kùnà"
+  },
+  "welcomeTitle": {
+    "message": "Visilant ti ṣe tán"
+  },
+  "welcomeSubtitle": {
+    "message": "A ti ṣètò ohun kan fún ọ."
+  },
+  "welcomeWhyTitle": {
+    "message": "Ìdí tí a fi ka ìtàn rẹ"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant ń kìlọ̀ nípa ojúlé tí o kò mọ̀, nítorí náà ó ní láti kọ́kọ́ mọ àwọn tí o mọ̀. Ìdí nìyẹn tí a fi ka ìtàn aṣàwákiri rẹ lẹ́ẹ̀kan."
+  },
+  "welcomeStatusReading": {
+    "message": "À ń ka ìtàn aṣàwákiri rẹ…"
+  },
+  "welcomeStatusSaving": {
+    "message": "À ń fi ohun tá a rí pamọ́…"
+  },
+  "welcomeStatusDone": {
+    "message": "O kò ní rí ìkìlọ̀ fún ojúlé tó o máa ń lò déédéé. Ìwọ yóò rí i fún tuntun àti èyí tó o kì í sábà bẹ̀ wò."
+  },
+  "welcomeStatusFailed": {
+    "message": "Kíkó ìtàn wọlé kò parí. Visilant ṣì gba gbogbo ojúlé sí tuntun. O lè tún un ṣe."
+  },
+  "welcomeStatusCancelled": {
+    "message": "A dá iṣẹ́ náà dúró kí ó tó parí. O lè tún un ṣe."
+  },
+  "welcomeDetailsRunning": {
+    "message": "A ti ka ìbẹ̀wò rẹ. À ń fi ọjọ́ ìbẹ̀wò àkọ́kọ́ àti ọjọ́ ìlò kún un. Kí ó tó parí, o lè rí ìkìlọ̀ fún ojúlé tó o mọ̀."
+  },
+  "welcomeKeepOpen": {
+    "message": "O lè pa ojú ìwé yìí dé kí o sì máa bá lílo ìkànnì lọ. Tí o bá pa aṣàwákiri náà dé, iṣẹ́ yóò tẹ̀síwájú níbi tó dúró sí nígbà mìíràn."
+  },
+  "welcomeTabDone": {
+    "message": "Ìtàn ti wọlé tán"
+  },
+  "welcomeDetailsFailed": {
+    "message": "A ti ka ìbẹ̀wò rẹ, ṣùgbọ́n àkọsílẹ̀ ọjọ́ ìbẹ̀wò àkọ́kọ́ àti ọjọ́ ìlò kò parí. Kí ó tó parí, o lè rí ìkìlọ̀ fún ojúlé tó o mọ̀."
+  },
+  "welcomeSavedTitle": {
+    "message": "Ohun tá a fi pamọ́"
+  },
+  "welcomeSavedHostname": {
+    "message": "orúkọ olùgbàlejò ojúlé, bí example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "iye ìgbà tó o ti lọ síbẹ̀"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "ọjọ́ ìbẹ̀wò àkọ́kọ́ tó wà ní àkọsílẹ̀"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "ìgbà ìkẹyìn tó o lọ síbẹ̀"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "iye ọjọ́ ọ̀tọ̀ọ̀tọ̀ tó o lọ síbẹ̀"
+  },
+  "welcomeSavedRetention": {
+    "message": "Aṣàwákiri máa ń pa ìtàn àtijọ́ rẹ́. Fún ojúlé tó o ti lò fún ọ̀pọ̀ ọdún, iye ìbẹ̀wò lè kéré, ọjọ́ àkọ́kọ́ sì lè pẹ́ ju bó o ti rò lọ. Láti ìsinsìnyí Visilant á máa ka tirẹ̀."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "A kò ka ohunkóhun, kò sì sídìí láti kà á."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Ìdí tí kò fi sí àlàyé ní ìbẹ̀rẹ̀"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant ń kìlọ̀ nípa ojúlé tí o kò mọ̀. Aṣàwákiri yìí kò fún àfikún ní ìtàn láti fi mọ wọ́n. Fún ìgbà díẹ̀, kódà ojúlé tí o ti lò fún ọdún pípẹ́, bí ti báńkì rẹ, ni yóò dà bí tuntun títí o fi bẹ̀ wọ́n wò tó."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Ohun tó ń kọ sílẹ̀ bí o ṣe ń lo ìkànnì"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Láti ìgbà àkọ́kọ́ tí o ṣí ojúlé, kò sí ohun tó ṣáájú ìgbà náà."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Ohun tá a kò fi pamọ́"
+  },
+  "welcomeNotSaved": {
+    "message": "Àdírẹ́sì àti àkọlé ojú ìwé, ohun tó o wá àti ohunkóhun tó o tẹ̀."
+  },
+  "welcomeStorageTitle": {
+    "message": "Ibi tí a fi í pamọ́"
+  },
+  "welcomeStorageBody": {
+    "message": "Nínú aṣàwákiri yìí lórí ẹ̀rọ yìí. Visilant kò ní ẹ̀rọ àfipamọ́ lórí íńtánẹ́ẹ̀tì tàbí àkáǹtì. O lè pa gbogbo rẹ̀ rẹ́ nínú ètò."
+  },
+  "welcomeOpenSettings": {
+    "message": "Ṣí ètò"
+  },
+  "welcomeDone": {
+    "message": "Ó tán"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Wo àwọn ètò náà"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant kò gba dátà ìlò, nítorí náà èrò ẹni kan nípa ohun tó bá ọ̀pọ̀ ènìyàn mu ni ètò àkọ́kọ́. O lè yí ohun tó ń fa ìkìlọ̀, ìgbà àti bí yóò ṣe hàn padà."
+  },
+  "emailMailSitesLabel": {
+    "message": "Ojúlé àwọn olùpèsè ímeèlì"
+  },
+  "emailMailSitesDesc": {
+    "message": "Ibi tí a ti ń ka ímeèlì ìkápá kọ̀ọ̀kan, ọ̀kan ní ìlà kan bí gmail.com = mail.google.com. Àwọn olùpèsè olókìkí ti wà níbẹ̀."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Àkójọ ojúlé àwọn olùpèsè ímeèlì"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Àdírẹ́sì kan ní ìlà kọ̀ọ̀kan sí àkójọ tó tẹ̀ lé àpẹẹrẹ òkè."
+  },
+  "mailSiteLabel": {
+    "message": "Ibi tí a ti ń ka ímeèlì"
+  },
+  "mailSiteNote": {
+    "message": "Ojúlé tá a darúkọ níbí ni a ti ń ka ímeèlì ìkápá yìí. Ìbẹ̀wò síbẹ̀ wúlò ju ìbẹ̀wò sí ìkápá náà lọ."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Àwọn ojúlé kan ti pẹ́ ju ìtàn tí aṣàwákiri rántí lọ"
+  },
+  "familiarityNoDatesText": {
+    "message": "ojúlé kò ní ọjọ́ ìlò tàbí ọjọ́ ìbẹ̀wò àkọ́kọ́, aṣàwákiri kò sì rántí wọn mọ́. Wọn kò ní yege nínú àyẹ̀wò méjèèjì yẹn."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Àwọn ojúlé kan ti wà ṣáájú Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "ojúlé kò ní ọjọ́ ìlò tàbí ọjọ́ ìbẹ̀wò àkọ́kọ́, aṣàwákiri kò sì fún àfikún ní ìtàn láti rí wọn. Wọn kò ní yege nínú àyẹ̀wò méjèèjì yẹn."
+  },
+  "settingsNotSaved": {
+    "message": "A kò fi ìyípadà yìí pamọ́. Aṣàwákiri kọ̀ nítorí {reason}. Tún gbìyànjú."
+  },
+  "settingsNotSavedFull": {
+    "message": "A kò fi ìyípadà yìí pamọ́. Àyè ètò tó ń bá ara mu ti kún. Dín àkójọ kan ní ìsàlẹ̀ kù kí o tún gbìyànjú."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "A kò fi ìyípadà yìí pamọ́. Aṣàwákiri ní ìdíwọ̀n ìyípadà ní àsìkò kúkúrú. Dúró fún ìṣẹ́jú díẹ̀ kí o tún gbìyànjú."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "A kò fi ìyípadà yìí pamọ́, aṣàwákiri kò sì sọ ìdí. Tún gbìyànjú."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "A kò fi ìyípadà pamọ́. Apá Visilant tó ń fi ètò pamọ́ kò dáhùn. Tún ojú ìwé ṣí. Bí kò bá ṣiṣẹ́, pa Visilant kí o sì tún un tàn ní ojú ìwé àfikún aṣàwákiri."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "mìíràn kò jọ àdírẹ́sì ímeèlì, a kò sì yẹ̀ wọ́n wò"
+  },
+  "emailRecipientsSummary": {
+    "message": "Olùgbà {recipients} · Ìkápá {domains}"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "Olùgbà {recipients} · Ìkápá kan"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Orúkọ aṣàmúlò @ Ìkápá"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Fi atọ́ka sí ìkápá tàbí ṣí àdírẹ́sì. Gbogbo àdírẹ́sì tó ní ìkápá náà yóò ní {frame} yí ìkápá rẹ̀ ká. Tí kò bá sí, kò sí àdírẹ́sì mìíràn tó lo ìkápá náà."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "férémù aláwọ̀ àlùkò"
+  },
+  "emailRecipientsChoose": {
+    "message": "Yan àdírẹ́sì ní òkè láti rí i ní ńlá kí o sì fi wé èyí tó o fọkàn tán."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · olùgbà {n} nínú {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Olùgbà pàtàkì. Gbogbo ẹni tí ìfiránṣẹ́ bá dé ọ̀dọ̀ rẹ̀ yóò rí àdírẹ́sì yìí."
+  },
+  "emailFieldCcHelp": {
+    "message": "Ẹ̀dà fún ìfitónilétí. Gbogbo olùgbà ni yóò rí àdírẹ́sì yìí."
+  },
+  "emailFieldBccHelp": {
+    "message": "Ẹ̀dà ìkọ̀kọ̀. Yóò gba ìfiránṣẹ́ ṣùgbọ́n àwọn olùgbà yòókù kò ní rí àdírẹ́sì yìí."
+  },
+  "cautionsOne": {
+    "message": "Ohun kan tó yẹ kí o wò"
+  },
+  "cautionsMany": {
+    "message": "Ohun {n} tó yẹ kí o wò"
+  },
+  "emailFieldTo": {
+    "message": "Sí"
+  },
+  "emailFieldCc": {
+    "message": "Ẹ̀dà"
+  },
+  "emailFieldBcc": {
+    "message": "Ẹ̀dà ìkọ̀kọ̀"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "À ń yẹ ojúlé yìí wò"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "A dá lílẹ̀ dúró fún ìgbà díẹ̀ bí a ṣe ń yẹ ojúlé yìí wò. A kò tíì lẹ ohunkóhun."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "A dá lílẹ̀ dúró nítorí Visilant kò tíì mọ ojúlé yìí dáadáa. A kò lẹ ohunkóhun. Ìbẹ̀wò rẹ ti mú un di ojúlé tó o mọ̀ báyìí. Tún lẹ̀ ẹ́."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Ẹ̀rọ yìí kò ṣe àyẹ̀wò ní àkókò, a sì dá lílẹ̀ dúró. A kò lẹ ohunkóhun. O mọ ojúlé yìí dáadáa. Tún lẹ̀ ẹ́."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Ẹ̀rọ yìí kò ṣe àyẹ̀wò ní àkókò, a sì dá lílẹ̀ dúró. A kò lẹ ohunkóhun. A pa ìkìlọ̀ fún ojúlé yìí. Tún lẹ̀ ẹ́."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Ojú ìwé tí o wà"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "A kò lè yẹ ojúlé wò"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "A kò lẹ ohunkóhun. Visilant kò lè yẹ ojúlé wò báyìí. Tún ojú ìwé ṣí láti gbìyànjú, ṣùgbọ́n o lè sọ ohun tó o tẹ̀ nù. Tó bá dá ọ lójú pé ojúlé tó tọ́ ni, tẹ «Gba lílẹ̀ láàyè» kí o tún lẹ̀ ẹ́."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Ó yé mi"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant ṣí ìjápọ̀ fúnra rẹ̀ ní abẹ́lẹ̀ bí àlejò tí kò wọlé sí àkáǹtì kankan. Kò fi àlàyé ìwọlé rẹ ránṣẹ́, ṣùgbọ́n gbogbo ojúlé tí ìjápọ̀ kọjá, títí kan èyí tó kẹ́yìn, rí ìbẹ̀wò láti àdírẹ́sì íntánẹ́ẹ̀tì rẹ. Tí ìjápọ̀ bá ń ṣiṣẹ́ lẹ́sẹ̀kẹsẹ̀ tó ṣí, bí ìmúdájú ímeèlì tàbí dídá ìforúkọsílẹ̀ dúró, iṣẹ́ náà á ti ṣẹlẹ̀. Ìjápọ̀ afẹ̀ẹ̀kanlò lè má ṣiṣẹ́ fún ọ mọ́. Nígbà mìíràn Visilant kò lè rí ibi tó ń lọ, nítorí ojú ìwé gbọ́dọ̀ kọ́kọ́ ṣí nínú aṣàwákiri gidi."
+  },
+  "addressSpellingHelp": {
+    "message": "Àdírẹ́sì tó ní lẹ́tà yàtọ̀ sí a sí z Látìn lásán ní ìrísí méjì. Èyí tó ṣeé kà àti kóòdù tó ní xn-- tí a ń pè ní punycode. Àdírẹ́sì kan náà ni. Lẹ́tà ètò ìkọ̀wé mìíràn lè jọ ti Látìn gan-an, kí ojúlé ayédèrú sì jọ èyí tó o mọ̀. Ní ojúlé tó lo èdè náà, xn-- jẹ́ ohun tó wọ́pọ̀."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Yẹ ìjápọ̀ ímeèlì yìí wò"
+  },
+  "antiTamperingParentRule": {
+    "message": "A pa á fún odindi ojúlé yìí, yóò sì tún tàn fún gbogbo rẹ̀:"
+  },
+  "ignoredSiteNotice": {
+    "message": "A pa ìkìlọ̀ fún ojúlé yìí"
+  },
+  "ignoredSiteResume": {
+    "message": "Tàn án"
+  },
+  "ignoredSiteTooltip": {
+    "message": "O yàn láti má gba ìkìlọ̀ mọ́ fún ojúlé yìí. Tí o bá tún tàn án, ìkìlọ̀ títẹ ọ̀rọ̀, dídàkọ àti lílẹ̀ yóò padà."
+  },
+  "warningsActiveNotice": {
+    "message": "Ìkìlọ̀ ń ṣiṣẹ́ fún ojúlé yìí"
+  },
+  "warningsActiveTooltip": {
+    "message": "Ìkìlọ̀ títẹ ọ̀rọ̀, dídàkọ àti lílẹ̀ ń ṣiṣẹ́ níbí. Tí o bá pa wọ́n, gbogbo wọn yóò dá dúró fún ojúlé yìí títí o fi tún wọn tàn láti fèrèsé yìí."
+  },
+  "ignoredSiteSilence": {
+    "message": "Pa á"
+  },
+  "silencedSitesTitle": {
+    "message": "Ojúlé tí o pa ìkìlọ̀ fún"
+  },
+  "silencedFamiliarNote": {
+    "message": "O ti mọ̀ wọ́n dáadáa báyìí, nítorí náà kò ní sí ìkìlọ̀ fún wọn lọ́nàkọnà:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Yọ wọ́n kúrò nínú àkójọ"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Yọ ojúlé kúrò nígbà tí mo bá ti mọ̀ ọ́n dáadáa"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Ó yọ àwọn tí o mọ̀ báyìí, lẹ́yìn náà ó yọ èyí tó kù ní ìbẹ̀wò tó kàn tí o bá ti mọ̀ ọ́n, kí ìlànà tó le le tún kìlọ̀. Èyí tí o ti mọ̀ nígbà tí o pa ìkìlọ̀ rẹ̀ á dúró."
+  },
+  "silencedSitesDesc": {
+    "message": "Ojúlé tí o pa ìkìlọ̀ fún nínú fèrèsé Visilant, ọ̀kan ní ìlà kọ̀ọ̀kan. Pa ìlà kan rẹ́ láti mú ìkìlọ̀ rẹ̀ padà."
+  },
+  "silencedSitesRejected": {
+    "message": "A kò fi wọ́n pamọ́ nítorí wọn kì í ṣe orúkọ ojúlé:"
+  },
+  "addressCharInvisible": {
+    "message": "Àmì àìrí $1. Ó wà nínú àdírẹ́sì náà bó tilẹ̀ jẹ́ pé o kò rí i."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 kò sí nínú a sí z tàbí 0 sí 9, kì í sì í ṣe àmì àsopọ̀"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 kì í ṣe lẹ́tà Látìn, nọ́ńbà tàbí àmì lásán"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 dà bí àmì dúró ṣùgbọ́n àmì mìíràn ni"
+  },
+  "addressTrailingDot": {
+    "message": "Àmì dúró kan ní ìparí gan-an. Ojúlé kan náà ló ń lọ."
+  },
+  "familiarityFactPassed": {
+    "message": "Ó yege"
+  },
+  "familiarityFactFailed": {
+    "message": "Kò yege"
+  },
+  "familiarityFactResult": {
+    "message": "Àbájáde"
+  },
+  "framesTurnOff": {
+    "message": "Pa férémù apá àdírẹ́sì, ó ń hàn báyìí"
+  },
+  "framesTurnOn": {
+    "message": "Tan férémù apá àdírẹ́sì, kò hàn báyìí"
+  },
+  "addressDisplayGroup": {
+    "message": "Bí àdírẹ́sì ṣe hàn"
+  },
+  "linkInterceptCancel": {
+    "message": "Má ṣí i"
+  },
+  "statusChecking": {
+    "message": "À ń yẹ̀ ẹ́ wò"
+  },
+  "popupTextSize": {
+    "message": "Ìwọ̀n ọ̀rọ̀"
+  },
+  "popupTextSmaller": {
+    "message": "Dín ọ̀rọ̀ kù ní ìwọ̀n"
+  },
+  "popupTextLarger": {
+    "message": "Mú ọ̀rọ̀ tóbi sí i"
+  },
+  "addressFramesLabel": {
+    "message": "Férémù yí àwọn apá àdírẹ́sì ká"
+  },
+  "addressPartsAsk": {
+    "message": "Ìtumọ̀ apá kọ̀ọ̀kan nínú àdírẹ́sì yìí"
+  },
+  "addressPartUserText": {
+    "message": "Olúwa ìkápá ló ń pín wọn. Ẹnikẹ́ni lè yan ọ̀kan níbi olùpèsè ímeèlì fún gbogbo ènìyàn."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Ìpele ṣáájú orúkọ ojúlé"
+  },
+  "addressPartLevelsText": {
+    "message": "Olúwa ojúlé lè kọ ohunkóhun síbí, ó sì lè yí i padà nígbàkigbà. Orúkọ tí o mọ̀ níbí kì í ṣe ẹ̀rí."
+  },
+  "addressPartNameTitle": {
+    "message": "Orúkọ ojúlé fúnra rẹ̀"
+  },
+  "addressPartNameText": {
+    "message": "Ẹnìkan ti forúkọ rẹ̀ sílẹ̀ fún ara rẹ̀, kò sì sí ẹlòmíràn tó lè ní i lábẹ́ {ending} níwọ̀n ìgbà tó ṣì ní i."
+  },
+  "addressPartEndingTitle": {
+    "message": "Ìparí"
+  },
+  "addressPartEndingText": {
+    "message": "Ẹni tó forúkọ sílẹ̀ máa ń yàn án nínú àkójọ. Kò sọ ẹni tó ni ojúlé."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Pẹpẹ tí ẹnikẹ́ni lè dá ojúlé sí"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} jẹ́ ọ̀kan nínú àwọn tó ń lo pẹpẹ, kì í ṣe pẹpẹ fúnra rẹ̀."
+  },
+  "addressFramesLegend": {
+    "message": "A fi àdírẹ́sì hàn ní apá, férémù sì sọ ẹni tó ni apá kọ̀ọ̀kan:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Ìlà tó já sí wẹ́wẹ́: ìpele ṣáájú orúkọ ojúlé."
+  },
+  "addressFramesLegendName": {
+    "message": "Ìlà tó pé lórí àwọ̀: orúkọ ojúlé fúnra rẹ̀."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Àpótí olóòbò aláwọ̀ eérú: ìparí."
+  },
+  "addressFramesLegendTones": {
+    "message": "Férémù pupa fi apá tó ní àmì ewu hàn, ti ọsàn fi apá tó yẹ kí o wò hàn."
+  },
+  "addressFramesDesc": {
+    "message": "Apá àdírẹ́sì kọ̀ọ̀kan ní férémù, ó sì nípọn sí i níbi tó fi olúwa ojúlé hàn. Tí o bá pa á, lẹ́tà tó nípọn ni a ó fi kọ apá yẹn."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Ìlà gígùn yìí lè ti orúkọ ojúlé gidi kúrò lójú rẹ."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "Kò sí orúkọ ojúlé tí o lè dá mọ̀ níbẹ̀."
+  },
+  "emailFieldSubject": {
+    "message": "Àkọlé"
+  },
+  "emailFieldBody": {
+    "message": "Ọ̀rọ̀ inú ìfiránṣẹ́"
+  },
+  "emailRemotePublicHint": {
+    "message": "Àkójọ tó o gbà sílẹ̀ sọ pé ímeèlì fún gbogbo ènìyàn ni èyí, tí ẹnikẹ́ni lè forúkọ sílẹ̀ sí. A ṣì ń fi ìbẹ̀wò rẹ díwọ̀n rẹ̀."
+  },
+  "redFlagsOne": {
+    "message": "Àmì ewu kan"
+  },
+  "redFlagsMany": {
+    "message": "Àmì ewu {n}"
+  },
+  "linkInterceptHeading": {
+    "message": "Dúró kí o béèrè ṣáájú ṣíṣí ìjápọ̀"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Fèrèsé kan yóò fi ohun tí Visilant mọ̀ nípa ìjápọ̀ hàn kí ó tó ṣí. Bí kò bá sí ọ̀kan lára ìdí tó o yàn níbí, yóò ṣí lẹ́sẹ̀kẹsẹ̀."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Tí ó bá ní àmì ewu {n} tàbí jù bẹ́ẹ̀ lọ"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Àmì ewu jẹ́ ẹ̀tàn nínú ìjápọ̀, bí orúkọ ẹ̀tàn ṣáájú @, ìkápá olókìkí nínú òmíràn, àdàpọ̀ ètò ìkọ̀wé, IP gbangba láìsí orúkọ, orúkọ tó fara wé ojúlé tí o mọ̀ tàbí ọ̀rọ̀ tó sọ ojúlé mìíràn. Yóò dá ìjápọ̀ dúró kódà tí o mọ ibi tó ń lọ."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Tí ó bá gba ọ̀dọ̀ olùpèsè ìjápọ̀ kúkúrú kọjá"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Ìjápọ̀ kúkúrú fi ibi tó ń lọ pamọ́. Fèrèsé àyẹ̀wò lè tẹ̀ lé e kí ó fi ibi gidi hàn."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Ìjápọ̀ yìí wà nínú àpótí ọ̀tọ̀ lórí ojú ìwé, Visilant kò sì lè ṣí i láti ibẹ̀. Gbigbà á láàyè kò tíì ṣí ohunkóhun. Tún tẹ ìjápọ̀ náà láàárín ìṣẹ́jú kan."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Lórí ojúlé olùpèsè náà pẹ̀lú"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Àwọn ojúlé kan ń darí gbogbo ìjápọ̀ gba iṣẹ́ wọn kọjá, bí X ṣe ń lo t.co. Tí o bá yọ àṣàyàn yìí, àmì ewu nìkan ló lè dá ìjápọ̀ wọ̀nyẹn dúró níbẹ̀."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Tí ó bá lọ sí ojúlé tí o kò mọ̀ dáadáa"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "Lórí ojú ìwé tuntun èyí lè kan ọ̀pọ̀ ìjápọ̀ rẹ̀. Láìsí àṣàyàn yìí pàápàá, o máa gba ìkìlọ̀ nígbà tó o bá bẹ̀rẹ̀ sí í tẹ ọ̀rọ̀ ní ojúlé tí o kò mọ̀ dáadáa."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Àwọn àmì ewu nínú ìjápọ̀"
+  },
+  "listOr": {
+    "message": "tàbí"
+  },
+  "mailLinkHeading": {
+    "message": "Ìjápọ̀ ímeèlì"
+  },
+  "mailLinkNoAddress": {
+    "message": "Kò sí àdírẹ́sì láti yẹ̀ wò. Èyí ló wà nínú rẹ̀:"
+  },
+  "helpButtonLabel": {
+    "message": "Àlàyé sí i"
+  },
+  "emailForwardingDomain": {
+    "message": "Ìpèsè fífi ímeèlì ránṣẹ́ síwájú"
+  },
+  "emailForwardingHint": {
+    "message": "Ímeèlì tí a rán sí àdírẹ́sì yìí ń lọ sí àpótí ìfiránṣẹ́ mìíràn, nítorí náà àdírẹ́sì kò sọ ẹni tó ni ín."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Àwọn olùpèsè fífi ímeèlì ránṣẹ́ síwájú"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Ọ̀kan ní ìlà kọ̀ọ̀kan pẹ̀lú ìkápá abẹ́ rẹ̀. Àdírẹ́sì níbẹ̀ máa hàn gẹ́gẹ́ bí ìpèsè fífi ímeèlì ránṣẹ́ síwájú. A kò fi ìbẹ̀wò rẹ díwọ̀n rẹ̀."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Ṣé o fẹ́ kọ̀wé sí i? Ẹni tó fún ọ ní àdírẹ́sì yìí fi tí gidi pamọ́, ní ọ̀pọ̀ ìgbà láti yẹra fún ímeèlì àìfẹ́. Ṣùgbọ́n o kò lè mọ ẹni tó máa ka ìfiránṣẹ́ rẹ."
+  },
+  "emailAddressDetails": {
+    "message": "Àlàyé àdírẹ́sì"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Àlàyé àdírẹ́sì nínú táàbù tuntun"
+  }
+}

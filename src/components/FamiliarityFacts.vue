@@ -118,6 +118,6 @@ const summary = computed(() => summaryFor(props.stats))
 
 .familiarity-mark {
   width: 1px;
-  padding-right: 0;
+  padding-inline-end: 0;
 }
 </style>

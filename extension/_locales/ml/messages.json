@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "നിങ്ങളുടെ ബ്രൗസിങ് ചരിത്രം നോക്കി ഒരുപോലെ തോന്നുന്ന വിലാസങ്ങളും വ്യാജ സൈറ്റുകളും വഴിയുള്ള തട്ടിപ്പിൽ നിന്ന് സംരക്ഷണം"
+  },
+  "securityWarning": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റ്"
+  },
+  "inputWarningMessage": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റിലാണ് നിങ്ങൾ എഴുതുന്നത്. പാസ്‌വേഡോ കാർഡ് വിവരങ്ങളോ നൽകും മുമ്പ് ബ്രൗസറിന്റെ ടൂൾബാറിലോ എക്സ്റ്റൻഷൻ മെനുവിലോ Visilant തുറന്ന് ഇത് നിങ്ങൾ ഉദ്ദേശിച്ച സൈറ്റ് തന്നെയാണെന്ന് ഉറപ്പാക്കുക."
+  },
+  "copyAction": {
+    "message": "പകർത്തുക"
+  },
+  "copyDone": {
+    "message": "പകർത്തി"
+  },
+  "copyFailed": {
+    "message": "ഇവിടെ പകർത്താനായില്ല"
+  },
+  "copyWarningMessage": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റിൽ ഇപ്പോൾ എന്തോ പകർത്തി. നിങ്ങൾ തിരഞ്ഞെടുത്തതുതന്നെ ആകണമെന്നില്ല. പ്രധാനപ്പെട്ടിടത്ത് ഒട്ടിക്കും മുമ്പ് നോക്കുക."
+  },
+  "avoidShell": {
+    "message": "ചില കീകൾ അമർത്തിയ ശേഷം Run ബോക്സിലോ ടെർമിനലിലോ മറ്റോ ഒട്ടിക്കാൻ സൈറ്റ് പറഞ്ഞാൽ ചെയ്യരുത്. അതുവഴി നിങ്ങളുടെ കമ്പ്യൂട്ടറിന്റെ നിയന്ത്രണം മറ്റൊരാൾക്കു നൽകുന്ന കമാൻഡ് പ്രവർത്തിച്ചേക്കാം."
+  },
+  "verifyContent": {
+    "message": "ശരിക്കും എന്താണ് പകർത്തിയതെന്നു കാണാൻ ആദ്യം ഒരു കുറിപ്പിൽ ഒട്ടിക്കുക."
+  },
+  "warningSilenceHint": {
+    "message": "ഈ സൈറ്റിലെ മുന്നറിയിപ്പുകൾ നിർത്താൻ ബ്രൗസറിന്റെ ടൂൾബാറിലോ എക്സ്റ്റൻഷൻ മെനുവിലോ Visilant തുറക്കുക. ഒരു സൈറ്റ് തന്നെ അവ നിർത്താൻ ആവശ്യപ്പെട്ടാൽ അതു തട്ടിപ്പാണ്."
+  },
+  "settings": {
+    "message": "ക്രമീകരണങ്ങൾ"
+  },
+  "onThisPage": {
+    "message": "ഈ പേജിൽ"
+  },
+  "generalSettings": {
+    "message": "പൊതുവായത്"
+  },
+  "familiaritySettings": {
+    "message": "സൈറ്റ് പരിചയത്തിനുള്ള നിയമങ്ങൾ"
+  },
+  "familiarityIntro": {
+    "message": "ഒരു സൈറ്റിനെ എപ്പോൾ പരിചിതമായി കണക്കാക്കണം. മുന്നറിയിപ്പുകൾ, ഐക്കണിന്റെ നിറം, ലിങ്ക് പരിശോധന, ഒട്ടിക്കുന്നത് തടയൽ എന്നിവ ഈ തീരുമാനത്തെ ആശ്രയിക്കും."
+  },
+  "familiarityVisits": {
+    "message": "സന്ദർശനങ്ങൾ"
+  },
+  "familiarityVisitsDesc": {
+    "message": "സൈറ്റ് എത്ര തവണ ഉപയോഗിച്ചു. പേജിൽ ക്ലിക്ക്, ടാപ്പ്, ടൈപ്പ് അല്ലെങ്കിൽ സ്ക്രോൾ ചെയ്താലേ എണ്ണൂ. ലോഡോ റീലോഡോ ചെയ്താൽ മാത്രം പോരാ. ഒരു മിനിറ്റിനുള്ളിലെ സന്ദർശനങ്ങൾ ഒന്നായി എണ്ണും."
+  },
+  "familiarityActiveDays": {
+    "message": "ഉപയോഗിച്ച ദിവസങ്ങൾ"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "എത്ര വ്യത്യസ്ത ദിവസങ്ങളിൽ വന്നു. ഒരേ ഉച്ചയ്ക്ക് പത്തു തവണ വന്നാലും ഒരു ദിവസം മാത്രം."
+  },
+  "familiarityAge": {
+    "message": "ആദ്യ സന്ദർശനം മുതൽ"
+  },
+  "familiarityVisitsCompact": {
+    "message": "കുറഞ്ഞത് {n} സന്ദർശനങ്ങൾ"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "കുറഞ്ഞത് {n} ദിവസത്തെ ഉപയോഗം"
+  },
+  "familiarityAgeCompact": {
+    "message": "ആദ്യ സന്ദർശനത്തിനു ശേഷം കുറഞ്ഞത് {n} ദിവസം"
+  },
+  "familiarityAgeDesc": {
+    "message": "ആദ്യം രേഖപ്പെടുത്തിയ സന്ദർശനത്തിനു ശേഷം കഴിഞ്ഞ ദിവസങ്ങൾ."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "കുറഞ്ഞത്"
+  },
+  "familiarityVisitsUnit": {
+    "message": "സന്ദർശനങ്ങൾ"
+  },
+  "familiarityDaysUnit": {
+    "message": "ദിവസം"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "കുറഞ്ഞത് വേണ്ടത്:"
+  },
+  "familiarityModeLabel": {
+    "message": "എത്ര നിബന്ധനകൾ പാലിക്കണം"
+  },
+  "familiarityModeAll": {
+    "message": "സജീവമായ എല്ലാം"
+  },
+  "familiarityModeAny": {
+    "message": "അവയിൽ ഏതെങ്കിലും ഒന്ന്"
+  },
+  "familiarityModeAtLeast": {
+    "message": "നിശ്ചിത എണ്ണം"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "പാലിക്കേണ്ട നിബന്ധനകളുടെ എണ്ണം"
+  },
+  "familiarityKeepOne": {
+    "message": "ഒരു നിബന്ധനയെങ്കിലും സജീവമാക്കണം."
+  },
+  "familiarityShowThresholds": {
+    "message": "ഓരോ നിബന്ധനയ്ക്കും വേണ്ടത് കാണിക്കുക"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "സൈറ്റിന്റെ കണക്കിനൊപ്പം നിബന്ധന പാലിക്കാൻ വേണ്ട സംഖ്യയും കാണിക്കും."
+  },
+  "familiarityFactCheck": {
+    "message": "നിബന്ധന"
+  },
+  "familiarityFactValue": {
+    "message": "ഈ സൈറ്റ്"
+  },
+  "familiarityFactNeeded": {
+    "message": "കുറഞ്ഞത്"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "ചില സൈറ്റുകളുടെ തീയതി രേഖപ്പെടുത്തിയിട്ടില്ല"
+  },
+  "familiarityNeedsImportText": {
+    "message": "സൈറ്റുകളിൽ ഉപയോഗിച്ച ദിവസങ്ങളോ ആദ്യ സന്ദർശന തീയതിയോ ഇല്ലാത്തതിനാൽ ആ നിബന്ധനകൾ പാലിക്കുന്നില്ല. മുഴുവൻ ചരിത്രവും ഇറക്കുമതി ചെയ്താൽ ഇതു ലഭിക്കും."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "ചരിത്രം ഇറക്കുമതി ചെയ്യുന്നതിലേക്ക് പോകുക"
+  },
+  "displaySettings": {
+    "message": "ടൂൾബാർ ഐക്കൺ"
+  },
+  "displaySettingsPinNote": {
+    "message": "രണ്ടു ക്രമീകരണങ്ങൾക്കും Visilant ഐക്കൺ ബ്രൗസറിന്റെ ടൂൾബാറിൽ പിൻ ചെയ്യണം."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "ഈ ബ്രൗസറിൽ മെനുവിലെ എക്സ്റ്റൻഷനുകൾക്കു കീഴിലാണ് Visilant ഐക്കൺ. രണ്ടു ക്രമീകരണങ്ങളും അവിടെ കാണാം."
+  },
+  "dynamicIcon": {
+    "message": "നിറം മാറുന്ന ഐക്കൺ"
+  },
+  "dynamicIconDesc": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റിൽ ചുവപ്പ്. അതിലെ മുന്നറിയിപ്പുകൾ നിർത്തിയിട്ടുണ്ടെങ്കിൽ ചാരനിറം."
+  },
+  "showBadge": {
+    "message": "ഐക്കണിൽ എണ്ണം"
+  },
+  "badgeContentLabel": {
+    "message": "ഏതു കണക്ക് കാണിക്കണം"
+  },
+  "badgeContentDesc": {
+    "message": "ഫലമനുസരിച്ച് നിറം മാറും. പരിചയമില്ലാത്ത സൈറ്റിന്റെ മുന്നറിയിപ്പുകൾ നിർത്തിയാൽ ചാരനിറം. പരിചയ നിയമങ്ങളിൽ ഓഫാക്കിയ നിബന്ധന ഇവിടെ തിരഞ്ഞെടുക്കാനാവില്ല."
+  },
+  "badgeContentVisits": {
+    "message": "സന്ദർശനങ്ങൾ"
+  },
+  "badgeContentActiveDays": {
+    "message": "ഉപയോഗിച്ച ദിവസങ്ങൾ"
+  },
+  "badgeContentAge": {
+    "message": "ആദ്യ സന്ദർശനം മുതൽ"
+  },
+  "badgeContentChecks": {
+    "message": "പാലിച്ച നിബന്ധനകൾ"
+  },
+  "showBadgeDesc": {
+    "message": "നിലവിലെ സൈറ്റിന്റെ ഒരു കണക്ക് ഐക്കണിൽ കാണിക്കും."
+  },
+  "notificationSettings": {
+    "message": "മുന്നറിയിപ്പുകൾ"
+  },
+  "showWarningNotification": {
+    "message": "മുന്നറിയിപ്പുകൾ കാണിക്കുക"
+  },
+  "showWarningNotificationDesc": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റുകളിൽ താഴെ തിരഞ്ഞെടുത്ത സമയങ്ങളിൽ മാത്രം."
+  },
+  "notificationStyle": {
+    "message": "മുന്നറിയിപ്പുകൾ എവിടെ കാണണം"
+  },
+  "browserNotifications": {
+    "message": "സിസ്റ്റം അറിയിപ്പ്"
+  },
+  "browserNotificationsDesc": {
+    "message": "സൈറ്റിന് ഇടപെടാനാകാത്ത വിധം പേജിനു പുറത്ത് സിസ്റ്റം കാണിക്കുന്നു. “ശല്യപ്പെടുത്തരുത്” മോഡിൽ ഇവ നിശ്ശബ്ദമാകും."
+  },
+  "inPageNotifications": {
+    "message": "പേജിൽ"
+  },
+  "inPageNotificationsDesc": {
+    "message": "പേജിൽ തന്നെ കാണാം. സിസ്റ്റത്തിന് നിർത്താനാകില്ലെങ്കിലും വ്യാജ സൈറ്റ് മറയ്ക്കാൻ ശ്രമിക്കാം."
+  },
+  "bothNotifications": {
+    "message": "രണ്ടിടത്തും"
+  },
+  "notificationStylePinNote": {
+    "message": "ഏതു തിരഞ്ഞെടുത്താലും Visilant ഐക്കൺ പേജിനു പുറത്താണ്. സൈറ്റുകൾക്ക് അതു നിർത്താനോ നീക്കാനോ മുകളിൽ വ്യാജ ഐക്കൺ കാണിക്കാനോ കഴിയില്ല. കമ്പ്യൂട്ടറിൽ ടൂൾബാറിൽ പിൻ ചെയ്തു വയ്ക്കുക."
+  },
+  "databaseManagement": {
+    "message": "നിങ്ങളുടെ ഡാറ്റ"
+  },
+  "importing": {
+    "message": "ഇറക്കുമതി ചെയ്യുന്നു…"
+  },
+  "importHistoryIntro": {
+    "message": "നിങ്ങൾ ഉപയോഗിക്കുന്ന സൈറ്റുകൾ അറിയാൻ ഈ ഉപകരണത്തിൽ തന്നെ ബ്രൗസിങ് ചരിത്രം വായിക്കുന്നു. ഒന്നും എവിടേക്കും അയയ്ക്കില്ല."
+  },
+  "importStatusNever": {
+    "message": "ഇനിയും ഒന്നും ഇറക്കുമതി ചെയ്തിട്ടില്ല. താഴെ ആരംഭിക്കുക."
+  },
+  "importStatusRunning": {
+    "message": "ഇപ്പോൾ ഇറക്കുമതി നടക്കുന്നു."
+  },
+  "importStatusComplete": {
+    "message": "തീയതികൾ ഉൾപ്പെടെ പൂർണമായി ഇറക്കുമതി ചെയ്തു."
+  },
+  "importStatusPartial": {
+    "message": "സന്ദർശനങ്ങളുടെ എണ്ണം കിട്ടി. ആദ്യ സന്ദർശന തീയതികളും ഉപയോഗിച്ച ദിവസങ്ങളും ചേർക്കാൻ ഇറക്കുമതി നടത്തുക."
+  },
+  "importStatusInterrupted": {
+    "message": "ഇറക്കുമതി ഇടയ്ക്കു നിന്നു. വീണ്ടും ആരംഭിച്ചിട്ടില്ല. വീണ്ടും തുടങ്ങിയാൽ നിർത്തിയിടത്തു നിന്നു തുടരും."
+  },
+  "importStatusCancelled": {
+    "message": "തീരും മുമ്പ് ഇറക്കുമതി നിർത്തി. സന്ദർശനങ്ങളുടെ കണക്ക് പൂർണമാകണമെന്നില്ല. വീണ്ടും നടത്തുക."
+  },
+  "importStatusFailed": {
+    "message": "കഴിഞ്ഞ ഇറക്കുമതിയിൽ പിശകുണ്ടായി. വീണ്ടും ശ്രമിക്കുക."
+  },
+  "importStatusUnsupported": {
+    "message": "ഈ ബ്രൗസർ എക്സ്റ്റൻഷനുകൾക്ക് ചരിത്രം നൽകില്ല. അതിനാൽ ഇറക്കുമതി ചെയ്യാൻ ഒന്നുമില്ല. സന്ദർശിക്കുമ്പോൾ സൈറ്റുകൾ പരിചിതമാകും."
+  },
+  "importLastRun": {
+    "message": "അവസാന ഇറക്കുമതി"
+  },
+  "importSitesStored": {
+    "message": "സൈറ്റുകൾ"
+  },
+  "importHistoryRun": {
+    "message": "ചരിത്രം വീണ്ടും ഇറക്കുമതി ചെയ്യുക"
+  },
+  "importHistoryFirstRun": {
+    "message": "ചരിത്രം ഇറക്കുമതി ചെയ്യുക"
+  },
+  "importHistoryRunDesc": {
+    "message": "വീണ്ടും നടത്താം. എണ്ണം ഒത്തുനോക്കും, കൂട്ടിച്ചേർക്കില്ല. വലിയ ചരിത്രത്തിന് സമയമെടുക്കും. റദ്ദാക്കിയാലും വായിച്ച വിവരങ്ങൾ നഷ്ടമാകില്ല."
+  },
+  "statsUnknown": {
+    "message": "രേഖപ്പെടുത്തിയിട്ടില്ല"
+  },
+  "statsNoneYet": {
+    "message": "ഇല്ല"
+  },
+  "statsImportHint": {
+    "message": "ഈ വിവരം ലഭിക്കാൻ ബ്രൗസിങ് ചരിത്രം ഇറക്കുമതി ചെയ്യുക"
+  },
+  "untrackedHostBadge": {
+    "message": "എണ്ണുന്നില്ല"
+  },
+  "untrackedHostTitle": {
+    "message": "ഇവിടെ സന്ദർശനങ്ങൾ എണ്ണില്ല"
+  },
+  "untrackedHostText": {
+    "message": "localhost അല്ലെങ്കിൽ printer.lan പോലുള്ള പേര് ഒരു നെറ്റ്‌വർക്കിൽ മാത്രം പ്രവർത്തിക്കും. ഇന്റർനെറ്റിൽ ആർക്കും അതു രജിസ്റ്റർ ചെയ്യാനാകില്ല. അതിനാൽ മറ്റൊരു സൈറ്റിന്റെ വ്യാജപതിപ്പാകില്ല. Visilant ഇവിടെ സന്ദർശനങ്ങൾ എണ്ണുകയോ മുന്നറിയിപ്പ് നൽകുകയോ ചെയ്യില്ല."
+  },
+  "untrackedIpBadge": {
+    "message": "IP വിലാസം"
+  },
+  "untrackedIpTitle": {
+    "message": "ഇത് IP വിലാസമാണ്, ഡൊമെയ്ൻ പേരല്ല"
+  },
+  "untrackedIpText": {
+    "message": "വീട്ടിലെ റൗട്ടർ പോലുള്ള സ്വകാര്യ നെറ്റ്‌വർക്ക് വിലാസം. ഇന്റർനെറ്റിൽ ആർക്കും ഇതിന്റെ ഉടമയാകാനാവില്ല. Visilant ഇവിടെ സന്ദർശനങ്ങൾ എണ്ണുകയോ മുന്നറിയിപ്പ് നൽകുകയോ ചെയ്യില്ല."
+  },
+  "resetData": {
+    "message": "ഡാറ്റ പുനഃസജ്ജമാക്കുക"
+  },
+  "visitsInfo": {
+    "message": "സൈറ്റ് സന്ദർശനങ്ങളുടെ എല്ലാ വിവരങ്ങളും"
+  },
+  "allSettings": {
+    "message": "എല്ലാ ക്രമീകരണങ്ങളും"
+  },
+  "resetSelectedData": {
+    "message": "തിരഞ്ഞെടുത്ത ഡാറ്റ പുനഃസജ്ജമാക്കുക"
+  },
+  "confirmReset": {
+    "message": "പുനഃസജ്ജീകരണം ഉറപ്പാക്കുക"
+  },
+  "confirmResetMessage": {
+    "message": "താഴെയുള്ള ഡാറ്റ തീർച്ചയായും പുനഃസജ്ജമാക്കണോ?"
+  },
+  "cannotBeUndone": {
+    "message": "ഇതു പഴയപടിയാക്കാനാകില്ല"
+  },
+  "cancel": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "reset": {
+    "message": "പുനഃസജ്ജമാക്കുക"
+  },
+  "languageSettings": {
+    "message": "ഭാഷാ ക്രമീകരണങ്ങൾ"
+  },
+  "selectLanguage": {
+    "message": "ഭാഷ തിരഞ്ഞെടുക്കുക"
+  },
+  "languageEnglish": {
+    "message": "ഇംഗ്ലീഷ്"
+  },
+  "languageRussian": {
+    "message": "റഷ്യൻ"
+  },
+  "languageUkrainian": {
+    "message": "യുക്രേനിയൻ"
+  },
+  "showInputWarning": {
+    "message": "ടൈപ്പ് ചെയ്യുമ്പോഴോ ഒട്ടിക്കുമ്പോഴോ"
+  },
+  "showInputWarningDesc": {
+    "message": "പാസ്‌വേഡോ കാർഡ് നമ്പറോ കോഡോ തെറ്റായ സൈറ്റിൽ എത്തുന്നത് തടയാൻ മുന്നറിയിപ്പു നൽകാനുള്ള അവസാന അവസരം."
+  },
+  "showCopyWarning": {
+    "message": "നിങ്ങളോ നിങ്ങൾക്കായി സൈറ്റോ എന്തെങ്കിലും പകർത്തുമ്പോൾ"
+  },
+  "showCopyWarningDesc": {
+    "message": "തിരഞ്ഞെടുത്തതിനു പകരം ടെർമിനൽ കമാൻഡ് പോലെ മറ്റെന്തെങ്കിലും ക്ലിപ്ബോർഡിൽ എത്താം. ബട്ടൺ അമർത്തുമ്പോൾ സൈറ്റ് സ്വയം പകർത്തിയാലും ഇതു ബാധകമാണ്."
+  },
+  "bothWarningTriggers": {
+    "message": "രണ്ടു സന്ദർഭങ്ങളിലും"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റിൽ ഒട്ടിക്കുന്നത് തടയുക"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "വിലാസം നോക്കാൻ ആദ്യമായി ഒട്ടിക്കുന്നത് തടയും. അനുവദിച്ച് വീണ്ടും ഒട്ടിക്കുക. ഈ പേജിൽ വീണ്ടും ചോദിക്കില്ല. മുകളിലെ മുന്നറിയിപ്പുകൾ നിർത്തിയാലും ഇതു പ്രവർത്തിക്കും."
+  },
+  "pasteInterceptTitle": {
+    "message": "ഒട്ടിക്കുന്നത് തടഞ്ഞു"
+  },
+  "pasteInterceptMessage": {
+    "message": "ഒന്നും ഒട്ടിച്ചിട്ടില്ല. ഇത് പരിചയമില്ലാത്ത സൈറ്റാണ്. പാസ്‌വേഡോ കാർഡ് നമ്പറോ കോഡോ ആണെങ്കിൽ ഉദ്ദേശിച്ച സൈറ്റ് ഇതു തന്നെയെന്ന് ആദ്യം ഉറപ്പാക്കുക."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "“ഒട്ടിക്കാൻ അനുവദിക്കുക” അമർത്തിയ ശേഷം വീണ്ടും ഒട്ടിക്കുക. ഈ പേജിൽ വീണ്ടും ചോദിക്കില്ല."
+  },
+  "pasteInterceptAllow": {
+    "message": "ഒട്ടിക്കാൻ അനുവദിക്കുക"
+  },
+  "pasteInterceptCancel": {
+    "message": "ഒട്ടിക്കേണ്ട"
+  },
+  "pasteInterceptReveal": {
+    "message": "ഉള്ളടക്കം കാണിക്കുക"
+  },
+  "pasteInterceptHide": {
+    "message": "ഉള്ളടക്കം മറയ്ക്കുക"
+  },
+  "pasteInterceptChars": {
+    "message": "അക്ഷരങ്ങൾ"
+  },
+  "pasteInterceptKindText": {
+    "message": "എഴുത്ത്"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "വെബ് വിലാസം"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "ഇമെയിൽ വിലാസം"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "അക്കങ്ങൾ, ഉദാ. കാർഡ് നമ്പറോ കോഡോ"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "എപ്പോൾ മുന്നറിയിപ്പു നൽകണം"
+  },
+  "currentDomain": {
+    "message": "ഈ വിലാസം"
+  },
+  "checkedDomain": {
+    "message": "പരിശോധിച്ച വിലാസം"
+  },
+  "baseDomain": {
+    "message": "സൈറ്റ്"
+  },
+  "relatedDomains": {
+    "message": "ഈ സൈറ്റിലെ വിലാസങ്ങൾ"
+  },
+  "foldTotal": {
+    "message": "ആകെ"
+  },
+  "foldMax": {
+    "message": "ഏറ്റവും കൂടുതൽ"
+  },
+  "familySummaryTitle": {
+    "message": "ഈ സൈറ്റിലെ എല്ലാ വിലാസങ്ങളും കൂടി"
+  },
+  "shortenerHostNotice": {
+    "message": "ലിങ്ക് ചുരുക്കുന്ന സേവനം. ഇതിന്റെ ലിങ്കുകൾ ഏതു സൈറ്റിലേക്കും നയിക്കാം. അതിനാൽ ഇവിടത്തെ സന്ദർശനങ്ങൾ അവയുടെ ലക്ഷ്യത്തെക്കുറിച്ച് ഒന്നും പറയുന്നില്ല."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "ഈ സൈറ്റിൽ മറ്റൊന്നും രേഖപ്പെടുത്തിയിട്ടില്ല."
+  },
+  "listNumberLabel": {
+    "message": "എണ്ണം"
+  },
+  "listShowLabel": {
+    "message": "കാണിക്കുക"
+  },
+  "listSortLabel": {
+    "message": "ക്രമം"
+  },
+  "sortByName": {
+    "message": "പേര്"
+  },
+  "sortToName": {
+    "message": "പേരനുസരിച്ച് ക്രമീകരിക്കുക. ഇപ്പോൾ കാണുന്ന എണ്ണമനുസരിച്ചാണ്"
+  },
+  "sortToNumber": {
+    "message": "കാണുന്ന എണ്ണമനുസരിച്ച് ക്രമീകരിക്കുക. ഇപ്പോൾ പേരനുസരിച്ചാണ്"
+  },
+  "firstVisitOn": {
+    "message": "ആദ്യ സന്ദർശന തീയതി"
+  },
+  "sortOrderToAsc": {
+    "message": "ആരോഹണക്രമത്തിലാക്കുക. ഇപ്പോൾ അവരോഹണക്രമം"
+  },
+  "sortOrderToDesc": {
+    "message": "അവരോഹണക്രമത്തിലാക്കുക. ഇപ്പോൾ ആരോഹണക്രമം"
+  },
+  "caseToUpper": {
+    "message": "വലിയ അക്ഷരത്തിൽ കാണിക്കുക. ഇപ്പോൾ ചെറിയ അക്ഷരം"
+  },
+  "caseToLower": {
+    "message": "ചെറിയ അക്ഷരത്തിൽ കാണിക്കുക. ഇപ്പോൾ വലിയ അക്ഷരം"
+  },
+  "punycodeShowAscii": {
+    "message": "കോഡ് രൂപം കാണിക്കുക (Punycode). ഇപ്പോൾ വായിക്കാവുന്ന രൂപം"
+  },
+  "punycodeShowUnicode": {
+    "message": "വായിക്കാവുന്ന രൂപം കാണിക്കുക. ഇപ്പോൾ കോഡ് രൂപം (Punycode)"
+  },
+  "domainOriginal": {
+    "message": "വായിക്കാവുന്ന രൂപം"
+  },
+  "domainPunycode": {
+    "message": "കോഡ് രൂപം (Punycode)"
+  },
+  "current": {
+    "message": "നിലവിലുള്ളത്"
+  },
+  "noVisitData": {
+    "message": "ഈ സൈറ്റിൽ സന്ദർശനങ്ങൾ ഇതുവരെ രേഖപ്പെടുത്തിയിട്ടില്ല."
+  },
+  "visitWebsite": {
+    "message": "ഒരു സൈറ്റിനെക്കുറിച്ച് Visilant അറിയുന്നത് കാണാൻ അതു തുറക്കുക"
+  },
+  "logoAlt": {
+    "message": "Visilant ലോഗോ"
+  },
+  "tamperingMessage": {
+    "message": "ഈ പേജ് Visilant മുന്നറിയിപ്പുകൾ മറയ്ക്കാൻ ശ്രമിച്ചു. വ്യാജ സൈറ്റുകൾ ഇതു ചെയ്യാറുണ്ട്. ചില യഥാർത്ഥ സൈറ്റുകളിൽ അബദ്ധത്തിലും സംഭവിക്കാം. ഇവിടെ എന്തെങ്കിലും ടൈപ്പ് ചെയ്യും മുമ്പ് ബ്രൗസറിന്റെ ടൂൾബാറിലോ എക്സ്റ്റൻഷൻ മെനുവിലോ Visilant തുറന്ന് സൈറ്റ് പരിശോധിക്കുക."
+  },
+  "linkSafetySettings": {
+    "message": "ലിങ്ക് പരിശോധന"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "തുറക്കും മുമ്പ് ലിങ്ക് എവിടെ എത്തിക്കുമെന്ന് കാണിക്കുന്നു."
+  },
+  "linkSafetyEnabled": {
+    "message": "ലിങ്കുകൾ പരിശോധിക്കുക"
+  },
+  "linkTooltipTrigger": {
+    "message": "ലിങ്ക് പരിശോധന എപ്പോൾ കാണിക്കണം"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "പോയിന്റർ വയ്ക്കുമ്പോൾ"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "ലിങ്കിനു മുകളിൽ പോയിന്റർ നിൽക്കുമ്പോൾ കാണാം. ചുരുക്കിയ ലിങ്കുകൾ ഉടൻ പിന്തുടരാൻ തിരഞ്ഞെടുത്താൽ അപ്പോൾത്തന്നെ അഭ്യർത്ഥന അയയ്ക്കും."
+  },
+  "linkHoverDelay": {
+    "message": "പരിശോധന കാണാനുള്ള കാത്തിരിപ്പ്"
+  },
+  "linkHoverDelayDesc": {
+    "message": "ലിങ്കിനു മുകളിൽ എത്ര നേരം പോയിന്റർ വയ്ക്കണം."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "സെ."
+  },
+  "linkHoverDelayInstant": {
+    "message": "ഉടൻ"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "വലതു ക്ലിക്കിൽ (സന്ദർഭ മെനു)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "ലിങ്കിൽ വലതു ക്ലിക്ക് ചെയ്യുമ്പോൾ മെനുവിൽ “ഈ ലിങ്ക് പരിശോധിക്കുക” കാണാം."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "ലിങ്കിനു മുകളിൽ വയ്ക്കാൻ പോയിന്റർ ഇല്ലാത്തതിനാൽ ഫോണിൽ ലഭ്യമല്ല."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android നുള്ള Firefox ൽ അമർത്തിപ്പിടിക്കുമ്പോൾ വരുന്ന മെനുവിൽ എക്സ്റ്റൻഷനുകൾക്ക് ഇനങ്ങൾ ചേർക്കാനാവില്ല."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "ഈ ഉപകരണത്തിൽ പോയിന്ററോ വലതു ക്ലിക്കോ ഇല്ല. തടഞ്ഞ ലിങ്കുകൾക്കു മാത്രമേ പരിശോധന കാണൂ. ഏതൊക്കെ തടയണമെന്ന് താഴെ തിരഞ്ഞെടുക്കുക."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "അമർത്തിപ്പിടിക്കുമ്പോൾ വരുന്ന മെനുവിൽ ഇനങ്ങൾ ചേർക്കാൻ ഈ ബ്രൗസർ എക്സ്റ്റൻഷനുകളെ അനുവദിക്കില്ല. അതിനാൽ ലിങ്കിനു മുകളിൽ പോയിന്റർ നിർത്തുമ്പോൾ പരിശോധന കാണാം."
+  },
+  "linkShowVisitCount": {
+    "message": "ലിങ്ക് പരിശോധിക്കുമ്പോൾ പരിചയത്തിന്റെ വിവരങ്ങൾ കാണിക്കുക"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "ഫലത്തോടൊപ്പം സന്ദർശനങ്ങൾ, ഉപയോഗിച്ച ദിവസങ്ങൾ, ആദ്യ സന്ദർശനം മുതൽ കഴിഞ്ഞ ദിവസങ്ങൾ എന്നിവ എപ്പോൾ കാണിക്കണം."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "എപ്പോഴും"
+  },
+  "linkShowVisitCountNever": {
+    "message": "ഒരിക്കലുമില്ല"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റുകൾക്ക് മാത്രം"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "പരിചിത സൈറ്റുകൾക്ക് മാത്രം"
+  },
+  "linkShortUrlSection": {
+    "message": "ചുരുക്കിയ ലിങ്കുകൾ"
+  },
+  "linkShortUrlModeOff": {
+    "message": "ഒരിക്കലും പിന്തുടരരുത്"
+  },
+  "linkShortUrlModeButton": {
+    "message": "ബട്ടൺ അമർത്തുമ്പോൾ പിന്തുടരുക"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "ലിങ്ക് പരിശോധനയിലെ ബട്ടൺ അമർത്തും വരെ അഭ്യർത്ഥന അയയ്ക്കില്ല."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "ഉടൻ പിന്തുടരുക"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "നിങ്ങൾ കാണുന്ന ഓരോ ചുരുക്കിയ ലിങ്കിന്റെയും വഴിയിലുള്ള അവസാന സൈറ്റ് ഉൾപ്പെടെ എല്ലായിടത്തേക്കും ഉടൻ അഭ്യർത്ഥന പോകും. ക്ലിക്ക് ചെയ്തില്ലെങ്കിലും ഇത് നടക്കും."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "സൈറ്റ് പേരിനൊപ്പം എത്തുന്നിടത്തെ മുഴുവൻ വിലാസവും കാണിക്കുക"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "വഴിയിലെ ഓരോ ഘട്ടവും കാണിക്കുക"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "അറിയാവുന്ന ചുരുക്കിയ ലിങ്കുകൾക്കു പുറമേ ഏതു ലിങ്കും പിന്തുടരാൻ അവസരം നൽകുക"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "ഉൾപ്പെടുത്തിയ പട്ടികയിൽ വിട്ടുപോയ സേവനങ്ങൾക്കായി. “ഉടൻ പിന്തുടരുക” തിരഞ്ഞെടുത്താൽ നിങ്ങൾ കാണുന്ന എല്ലാ ലിങ്കിലേക്കും അഭ്യർത്ഥന പോകും."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "ലിങ്ക് ചുരുക്കുന്ന സേവനങ്ങളുടെ പട്ടികകൾ"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "വരിയിൽ ഒരു വിലാസം. ഓരോന്നിലും സേവനങ്ങളുടെ സാധാരണ ടെക്സ്റ്റ് പട്ടിക വേണം. ബട്ടൺ അമർത്തുമ്പോൾ ഡൗൺലോഡ് ചെയ്യും."
+  },
+  "linkScopeMode": {
+    "message": "സജീവമാകുന്നിടം"
+  },
+  "linkScopeModeDesc": {
+    "message": "ലിങ്കുകൾ എവിടെ പരിശോധിക്കണം. പ്രതീക്ഷിക്കാത്ത ലിങ്ക് എവിടെയും വരാം, അതിനാൽ എല്ലാ സൈറ്റിലും പരിശോധിക്കാൻ ശുപാർശ ചെയ്യുന്നു."
+  },
+  "linkScopeEverywhere": {
+    "message": "എല്ലാ സൈറ്റിലും"
+  },
+  "linkScopeWhitelist": {
+    "message": "ഈ സൈറ്റുകളിൽ മാത്രം"
+  },
+  "linkScopeBlacklist": {
+    "message": "ഈ സൈറ്റുകൾ ഒഴികെ എല്ലായിടത്തും"
+  },
+  "linkScopeDomains": {
+    "message": "വരിയിൽ ഒരു ഡൊമെയ്ൻ"
+  },
+  "linkScopeDomainsNote": {
+    "message": "വരിയിൽ ഒന്ന്. ഉപഡൊമെയ്നുകളും ഉൾപ്പെടും."
+  },
+  "linkTooltipFamiliar": {
+    "message": "പരിചിത സൈറ്റ്"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റ്"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "ഇതുവരെ സന്ദർശിച്ചിട്ടില്ല"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "ലിങ്ക് ഒരു സൈറ്റ് കാണിച്ച് മറ്റൊന്നിലേക്ക് നയിക്കുന്നു."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "കാണിക്കുന്നത്"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "എത്തിക്കുന്നത്"
+  },
+  "addressMeantToReadAs": {
+    "message": "വായിച്ചാൽ തോന്നുന്നത്"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ മുൻപുള്ളത് തെറ്റിദ്ധരിപ്പിക്കുന്ന പേരാണ്, അവഗണിക്കുക"
+  },
+  "domainMarkerIpHost": {
+    "message": "IP വിലാസം, ഡൊമെയ്ൻ പേരല്ല"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} വഴി ആർക്കും സൈറ്റ് ഉണ്ടാക്കാം. ഈ സൈറ്റ് നടത്തുന്നത് ആ പ്ലാറ്റ്ഫോം തന്നെയല്ല."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} പോലെ കാണിച്ചിട്ടുണ്ടെങ്കിലും യഥാർത്ഥ സൈറ്റ് {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "ഉപഡൊമെയ്നുകൾക്ക് വളരെയധികം തലങ്ങൾ"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "വിലാസത്തിന്റെ ഒരേ ഭാഗത്ത് പല ലിപികൾ"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "എല്ലാം ലാറ്റിൻ പോലെ തോന്നുന്ന {alphabet} അക്ഷരങ്ങൾ"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "വായിച്ചാൽ ലാറ്റിൻ പേരാണെന്ന് തോന്നുമെങ്കിലും വിലാസം വേറെയാണ്."
+  },
+  "domainMarkerNonLatin": {
+    "message": "ലാറ്റിനിലെ {ending} എന്ന അവസാന ഭാഗത്തിനു മുമ്പ് {alphabet} ലിപിയിൽ {name} ഉണ്ട്"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{endingAlphabet} ലിപിയിലെ {ending} എന്ന അവസാന ഭാഗത്തിനു മുമ്പ് {alphabet} ലിപിയിൽ {name} ഉണ്ട്"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "മറ്റൊരു ലിപിയിലെ {ending} എന്ന അവസാന ഭാഗത്തിനു മുമ്പ് {alphabet} ലിപിയിൽ {name} ഉണ്ട്"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "പേരും അവസാന ഭാഗവും ഒരേ ലിപിയിലാവുമെന്ന് Visilant പ്രതീക്ഷിക്കുന്നു."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "{alphabet} ലിപിയിലെ പേരിന് അവസാന ഭാഗവും അതേ ലിപിയിലാവുമെന്ന് Visilant പ്രതീക്ഷിക്കുന്നു, ഉദാ. {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "സിറിലിക്"
+  },
+  "scriptGreek": {
+    "message": "ഗ്രീക്ക്"
+  },
+  "scriptArmenian": {
+    "message": "അർമേനിയൻ"
+  },
+  "scriptGeorgian": {
+    "message": "ജോർജിയൻ"
+  },
+  "scriptHebrew": {
+    "message": "ഹീബ്രു"
+  },
+  "scriptArabic": {
+    "message": "അറബി"
+  },
+  "scriptDevanagari": {
+    "message": "ദേവനാഗരി"
+  },
+  "scriptBengali": {
+    "message": "ബംഗാളി"
+  },
+  "scriptThai": {
+    "message": "തായ്"
+  },
+  "scriptCjk": {
+    "message": "ചൈനീസ്, ജാപ്പനീസ് അല്ലെങ്കിൽ കൊറിയൻ"
+  },
+  "scriptOther": {
+    "message": "ലാറ്റിൻ അല്ലാത്ത"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "പരിചിതമായ സൈറ്റ്"
+  },
+  "lookalikeWhoProvider": {
+    "message": "പ്രശസ്ത ഇമെയിൽ സേവനം"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "{who} {site} പോലെ തോന്നിക്കാൻ ചില അക്ഷരങ്ങൾക്കു പകരം സമാനമായവ ഉപയോഗിച്ചതാവാം"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "{who} {site} പോലെ തോന്നിക്കാൻ ഒന്നോ രണ്ടോ അക്ഷരം മാറ്റിയതാവാം"
+  },
+  "lookalikeReasonContains": {
+    "message": "{who} {site} പോലെ തോന്നിക്കാൻ കൂടുതൽ എഴുത്ത് ചേർത്തതാവാം"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "{who} {site} പോലെ തോന്നിച്ചതാവാം പക്ഷേ യഥാർത്ഥ സൈറ്റ് {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "{who} {site} പോലെ തോന്നിക്കാൻ അതേ പേരിന് മറ്റൊരു അവസാന ഭാഗം നൽകിയതാവാം"
+  },
+  "verdictUnchecked": {
+    "message": "പരിശോധിച്ചിട്ടില്ല"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "ലിങ്ക് പരിശോധിച്ചിട്ടില്ല"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ന് ഇപ്പോൾ ഈ സൈറ്റ് പരിശോധിക്കാനായില്ല. നിങ്ങൾ മുമ്പ് വന്നിട്ടുണ്ടോ എന്നു പറയാനാകില്ല. പേജ് വീണ്ടും ലോഡ് ചെയ്താൽ സാധാരണ പരിഹാരമാകും."
+  },
+  "linkInterceptOpen": {
+    "message": "ലിങ്ക് തുറക്കുക"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "പുതിയ ടാബിൽ തുറക്കുക"
+  },
+  "linkInterceptAllowLink": {
+    "message": "ഈ ലിങ്ക് അനുവദിക്കുക"
+  },
+  "mismatchVisitsHidden": {
+    "message": "ക്രമീകരണം കാരണം മറച്ചിരിക്കുന്നു"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "നിങ്ങളുടെ പ്രാദേശിക നെറ്റ്‌വർക്കിലേക്കുള്ള ലിങ്ക്"
+  },
+  "linkInterceptLocalHint": {
+    "message": "ഈ ലിങ്ക് ഇന്റർനെറ്റിലെ സൈറ്റിനു പകരം നിങ്ങളുടെ കമ്പ്യൂട്ടറിലേക്കോ നെറ്റ്‌വർക്കിലെ റൗട്ടർ പോലുള്ള ഉപകരണത്തിലേക്കോ പോകുന്നു. വെബ് പേജിന് ഇത്തരം ലിങ്കുപയോഗിച്ച് അതിന്റെ ക്രമീകരണങ്ങൾ മാറ്റാം."
+  },
+  "linkInterceptTitle": {
+    "message": "അടുത്തത് പരിചയമില്ലാത്ത സൈറ്റ്"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "ചുരുക്കിയ ലിങ്ക്"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "ലിങ്ക് പരിശോധന"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "നിങ്ങൾ പോകാൻ ഉദ്ദേശിച്ചത് പതിവുള്ള സൈറ്റിലേക്കാണെങ്കിൽ ഇത് പാസ്‌വേഡോ പണമോ തട്ടാൻ ഉണ്ടാക്കിയ വ്യാജമായിരിക്കാം. പതിവുപോലെ ബുക്ക്മാർക്കിൽ നിന്നോ വിലാസം ടൈപ്പ് ചെയ്തോ ആ സൈറ്റ് തുറക്കുക."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "സൈറ്റ് വിവരങ്ങൾ"
+  },
+  "linkInterceptContinue": {
+    "message": "എങ്കിലും തുറക്കുക"
+  },
+  "linkInterceptStatus": {
+    "message": "നില"
+  },
+  "linkTooltipDestination": {
+    "message": "ലക്ഷ്യം"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "പുതിയ ടാബിൽ സൈറ്റ് വിവരങ്ങൾ"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "ഈ ലിങ്ക് പരിശോധിക്കുക"
+  },
+  "linkTooltipShortener": {
+    "message": "ചുരുക്കിയ ലിങ്ക്"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "യഥാർത്ഥ ലക്ഷ്യം"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "ലിങ്ക് പിന്തുടരുന്നു…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "ഈ ലിങ്ക് നിങ്ങളുടെ നെറ്റ്‌വർക്കിലെ റൗട്ടറിലേക്കോ കമ്പ്യൂട്ടറിലേക്കോ പോകുന്നു. Visilant അവിടെ നിർത്തുന്നതിനാൽ അവസാനം എവിടെയെത്തുമെന്ന് അറിയില്ല."
+  },
+  "linkTooltipResolveError": {
+    "message": "ലിങ്ക് എവിടെയെത്തുമെന്ന് കണ്ടെത്താനായില്ല"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant പിന്തുടർന്നപ്പോൾ ലിങ്ക് അതേ സൈറ്റിൽ തന്നെ നിന്നു."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "ചുരുക്കിയ ലിങ്കിന്റെ ലക്ഷ്യം കണ്ടെത്താനായില്ല. ലിങ്ക് പ്രവർത്തിക്കാതിരിക്കാം അല്ലെങ്കിൽ സേവനം പരിശോധന തടഞ്ഞിരിക്കാം."
+  },
+  "linkResolveTry": {
+    "message": "എവിടെയെത്തുമെന്ന് നോക്കുക"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "ചുരുക്കിയ ലിങ്ക് പിന്തുടരുമ്പോൾ അവസാനത്തേതുൾപ്പെടെ വഴിയിലെ എല്ലാ സൈറ്റിലേക്കും അഭ്യർത്ഥന പോകും. നിങ്ങളുടെ ഇന്റർനെറ്റ് വിലാസത്തിൽ നിന്നുള്ള സന്ദർശനം ഓരോന്നും കാണും. ഒറ്റത്തവണ ഉപയോഗിക്കാവുന്ന ലിങ്ക് പിന്നെ പ്രവർത്തിക്കാതിരിക്കാം. പേജ് കാണിക്കില്ല, സ്ക്രിപ്റ്റ് പ്രവർത്തിക്കില്ല."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "വീണ്ടും ശ്രമിക്കുക"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "ലിങ്ക് ശരിക്കും എവിടെയെത്തുമെന്ന് മറച്ചിരിക്കുന്നു."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "വഴിയിലെ ഘട്ടങ്ങൾ"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "മിക്കവാറും"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant സൈൻ ഇൻ ചെയ്യാതെയാണ് ലിങ്ക് തുറന്നത്. സൈൻ ഇൻ ചെയ്തവർക്ക് സൈറ്റ് മറ്റൊരു പേജ് കാണിക്കാം. അതിനാൽ നിങ്ങൾ മറ്റിടത്ത് എത്തിയേക്കാം. ചില പേജുകൾ യഥാർത്ഥ ബ്രൗസറിൽ തുറന്നാലേ മുന്നോട്ടു വിടൂ. Visilant അങ്ങനെ തുറക്കുന്നില്ല."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "ലിങ്ക് ചുരുക്കുന്ന സേവനമായി അടയാളപ്പെടുത്തുക"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "ലിങ്ക് ചുരുക്കുന്ന നിങ്ങളുടെ സേവനങ്ങൾ"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "വരിയിൽ ഒന്ന്. ഉപഡൊമെയ്നുകൾ ഉൾപ്പെടെ നിലവിലെ പട്ടികയിൽ ചേർക്കും."
+  },
+  "antiTamperingSettings": {
+    "message": "കൈകടത്തൽ തടയൽ"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "പേജ് Visilant മുന്നറിയിപ്പുകൾ മറച്ചാൽ അറിയിക്കും. തെറ്റായ സൂചന നൽകുന്ന യഥാർത്ഥ സൈറ്റുകൾ താഴെ ചേർക്കാം. പിന്നെ അവയ്ക്ക് നിങ്ങൾ അറിയാതെ മുന്നറിയിപ്പുകൾ മറയ്ക്കാം. ഉറപ്പുള്ളവ മാത്രം ചേർക്കുക."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "ഒഴിവാക്കിയ ഡൊമെയ്നുകൾ"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "വരിയിൽ ഒന്ന്. ഉപഡൊമെയ്നുകൾ ഉൾപ്പെടെ ഈ സൈറ്റുകളിൽ കൈകടത്തൽ തടയൽ ഓഫാണ്."
+  },
+  "antiTamperingProtected": {
+    "message": "സൈറ്റ് Visilant മുന്നറിയിപ്പുകൾ മറയ്ക്കുന്നുണ്ടോ എന്ന് ശ്രദ്ധിക്കുന്നു"
+  },
+  "antiTamperingNotProtected": {
+    "message": "സൈറ്റ് Visilant മുന്നറിയിപ്പുകൾ മറയ്ക്കുന്നുണ്ടോ എന്ന് ശ്രദ്ധിക്കുന്നില്ല"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "നിർത്തുക"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "ഓണാക്കുക"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "പേജ് തന്റെ മുന്നറിയിപ്പുകൾ മറയ്ക്കുന്നുണ്ടോ എന്ന് Visilant ശ്രദ്ധിക്കുന്നു. വ്യാജ സൈറ്റ് അതു ചെയ്തേക്കാം."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant ഈ സൈറ്റ് നിരീക്ഷിക്കുന്നു. മുന്നറിയിപ്പ് മറച്ചാൽ അറിയിക്കും. നന്നായി അറിയുന്ന സൈറ്റിൽ തെറ്റായ സൂചന വന്നാൽ മാത്രം നിർത്തുക. വ്യാജ സൈറ്റും നിങ്ങൾ അതു നിർത്തണമെന്ന് ആഗ്രഹിക്കും."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ഈ സൈറ്റ് നിരീക്ഷിക്കാത്തതിനാൽ മുന്നറിയിപ്പുകൾ മറച്ചാൽ അറിയില്ല. തെറ്റായ സൂചനകൾ വരാതായാൽ ഉടൻ വീണ്ടും ഓണാക്കുക."
+  },
+  "themeSettings": {
+    "message": "തീം"
+  },
+  "themeSystem": {
+    "message": "സിസ്റ്റം അനുസരിച്ച്"
+  },
+  "themeLight": {
+    "message": "ഇളം നിറം"
+  },
+  "themeDark": {
+    "message": "ഇരുണ്ട നിറം"
+  },
+  "emailTooltipTitle": {
+    "message": "ഇമെയിൽ വിലാസം"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "ലിങ്ക് ഒരു വിലാസം കാണിക്കുന്നു പക്ഷേ ഇമെയിൽ മറ്റൊന്നിലേക്ക് പോകുന്നു."
+  },
+  "emailTooltipActualAddress": {
+    "message": "പോകുന്നത്"
+  },
+  "emailMismatchHowTo": {
+    "message": "വ്യത്യാസമുള്ളിടത്ത് ഓരോന്നിനും പ്രത്യേക നിര. ഒരുപോലെയുള്ളത് രണ്ട് നിരയിലും കൂടി ഒരിക്കൽ കാണാം."
+  },
+  "emailUsernameLabel": {
+    "message": "ഉപയോക്തൃനാമം"
+  },
+  "emailMismatchNoUsername": {
+    "message": "ലിങ്കിലെ എഴുത്തിലില്ല"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "പോകുന്നത് ({total} പേരിൽ #{n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "ഈ ഡൊമെയ്ൻ ആരും തുറക്കാത്തതിനാൽ സന്ദർശനങ്ങൾ നോക്കി വിലയിരുത്തില്ല"
+  },
+  "emailTooltipParams": {
+    "message": "മുൻകൂട്ടി പൂരിപ്പിച്ച സന്ദേശ വിവരങ്ങൾ"
+  },
+  "emailSuspiciousPattern": {
+    "message": "ഡൊമെയ്നിന്റെ നടുവിൽ പരിചിതമായ അവസാന ഭാഗം കാണുന്നു"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "ഉപയോക്തൃനാമത്തിൽ കാണാനാകാത്ത ഒരക്ഷരമുണ്ട്. അതില്ലാതെ കാഴ്ചയിൽ ഒന്നുപോലെയാണെങ്കിലും വിലാസം വേറെയാണ്."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "ഉപയോക്തൃനാമത്തിൽ കാണാനാകാത്ത {n} അക്ഷരങ്ങളുണ്ട്. അവയില്ലാതെ കാഴ്ചയിൽ ഒന്നുപോലെയാണെങ്കിലും വിലാസം വേറെയാണ്."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "ഉപയോക്തൃനാമത്തിൽ ഒരക്ഷരം ലാറ്റിൻ പോലെയാണെങ്കിലും {alphabet} ലിപിയിലാണ്."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "ഉപയോക്തൃനാമത്തിൽ {n} അക്ഷരങ്ങൾ ലാറ്റിൻ പോലെയാണെങ്കിലും {alphabet} ലിപിയിലാണ്."
+  },
+  "emailLocalReadsAs": {
+    "message": "വായിച്ചാൽ {reads} എന്നു തോന്നുമെങ്കിലും വിലാസം വേറെയാണ്."
+  },
+  "emailLocalPassesFor": {
+    "message": "ലാറ്റിൻ അക്ഷരങ്ങളുള്ള ഉപയോക്തൃനാമം പോലെ തോന്നുമെങ്കിലും വേറെയാണ്."
+  },
+  "emailLocalStyled": {
+    "message": "ഉപയോക്തൃനാമത്തിൽ സാധാരണ അക്ഷരങ്ങളുടെയോ അക്കങ്ങളുടെയോ വീതി കൂടിയതോ അലങ്കരിച്ചതോ ആയ രൂപങ്ങളുണ്ട്. വായിച്ചാൽ {reads} എന്നു തോന്നുമെങ്കിലും വിലാസം വേറെയാണ്."
+  },
+  "emailLocalMixed": {
+    "message": "ഉപയോക്തൃനാമത്തിൽ ലാറ്റിൻ, {alphabet} ലിപികൾ കലർന്നിരിക്കുന്നു. ചില മെയിൽ സേവനങ്ങൾക്ക് ഇങ്ങനെ അയയ്ക്കാനാകില്ല."
+  },
+  "emailLocalMarks": {
+    "message": "ഉപയോക്തൃനാമത്തിലെ അക്ഷരങ്ങൾക്ക് സാധാരണ a മുതൽ z വരെയില്ലാത്ത ചിഹ്നങ്ങളുണ്ട്. അവയില്ലെങ്കിൽ {plain} വേറെ വിലാസമാണ്."
+  },
+  "emailLocalScript": {
+    "message": "ഉപയോക്തൃനാമം ലാറ്റിനു പകരം {alphabet} ലിപിയിലാണ്. ചില മെയിൽ സേവനങ്ങൾക്ക് ഇത്തരം വിലാസത്തിലേക്ക് അയയ്ക്കാനാകില്ല."
+  },
+  "emailLocalOther": {
+    "message": "ഉപയോക്തൃനാമത്തിൽ സാധാരണ ലാറ്റിൻ അക്ഷരങ്ങൾ, അക്കങ്ങൾ, ചിഹ്നങ്ങൾ എന്നിവയ്ക്കു പുറമേ മറ്റു പ്രതീകങ്ങളുണ്ട്. ചില മെയിൽ സേവനങ്ങൾക്ക് ഇത്തരം വിലാസത്തിലേക്ക് അയയ്ക്കാനാകില്ല."
+  },
+  "emailOpenMailApp": {
+    "message": "ഇമെയിൽ ആപ്പ് തുറക്കുക"
+  },
+  "contextMenuCheckSelection": {
+    "message": "തിരഞ്ഞെടുത്ത എഴുത്ത് Visilant വഴി പരിശോധിക്കുക"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Visilant വഴി QR കോഡ് സ്കാൻ ചെയ്യുക"
+  },
+  "qrNotFound": {
+    "message": "ചിത്രത്തിൽ QR കോഡ് കണ്ടെത്തിയില്ല"
+  },
+  "qrDecodeError": {
+    "message": "ചിത്രം വായിക്കാനായില്ല"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant ന് ഇവിടെ കോഡ് പരിശോധിക്കാനായില്ല. പേജ് വീണ്ടും ലോഡ് ചെയ്ത് സ്കാൻ ചെയ്യുക. കോഡിലുള്ളത്:"
+  },
+  "qrPayloadType": {
+    "message": "ഉള്ളടക്ക തരം"
+  },
+  "qrTypeTel": {
+    "message": "ഫോൺ നമ്പർ"
+  },
+  "qrTypeWifi": {
+    "message": "വൈഫൈ നെറ്റ്‌വർക്ക്"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "സ്ഥലം"
+  },
+  "qrTypeText": {
+    "message": "എഴുത്ത്"
+  },
+  "checkFieldTitle": {
+    "message": "ലിങ്ക്, ഇമെയിൽ വിലാസം അല്ലെങ്കിൽ QR കോഡ് പരിശോധിക്കുക"
+  },
+  "checkFieldPlaceholder": {
+    "message": "ലിങ്കോ ഡൊമെയ്നോ ഇമെയിൽ വിലാസമോ ഒട്ടിക്കുക"
+  },
+  "checkFieldButton": {
+    "message": "പരിശോധിക്കുക"
+  },
+  "checkFieldPasteHint": {
+    "message": "അല്ലെങ്കിൽ QR കോഡിന്റെ ചിത്രം ഇവിടെ ഒട്ടിക്കുകയോ വലിച്ചിടുകയോ ചെയ്യുക"
+  },
+  "checkFieldInvalid": {
+    "message": "പരിശോധിക്കാൻ ഒന്നുമില്ല. ലിങ്കോ ഡൊമെയ്നോ ഇമെയിൽ വിലാസമോ നൽകുക"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR കോഡ് ചിത്രം തിരഞ്ഞെടുക്കുക"
+  },
+  "emailPublicProvider": {
+    "message": "പൊതു ഇമെയിൽ സേവനം"
+  },
+  "emailPublicProviderHint": {
+    "message": "ഇവിടെ ആർക്കും വിലാസം രജിസ്റ്റർ ചെയ്യാം. ഡൊമെയ്നിനു പകരം ഉപയോക്തൃനാമം നോക്കി വിലയിരുത്തുക."
+  },
+  "emailDisposableDomain": {
+    "message": "താൽക്കാലിക ഇമെയിൽ സേവനം"
+  },
+  "emailDisposableHint": {
+    "message": "ആർക്കും പേരില്ലാതെ നിമിഷങ്ങൾക്കുള്ളിൽ ഇവിടെ വിലാസം ഉണ്ടാക്കാം. യഥാർത്ഥ കമ്പനികൾ ഇവ ഉപയോഗിക്കുന്നത് അപൂർവമാണ്."
+  },
+  "emailCaveatTitle": {
+    "message": "ഇമെയിലിൽ സംശയം തോന്നിയതാണോ? ആദ്യം ഇതു വായിക്കുക"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "വിലാസം മാത്രമാണ് പരിശോധിച്ചത്. സന്ദേശമോ അതയച്ച സെർവറോ പരിശോധിച്ചിട്ടില്ല. മുകളിലെ വിവരങ്ങൾ സന്ദേശം സുരക്ഷിതമാണെന്ന് ഉറപ്പു നൽകില്ല."
+  },
+  "emailCaveatReadAddress": {
+    "message": "ഉപയോക്തൃനാമത്തിൽ ഒരക്ഷരം മാറ്റിയാൽ മതി. ഈ വ്യക്തിയുടെ പഴയ സന്ദേശമുണ്ടെങ്കിൽ രണ്ട് വിലാസവും ഒത്തുനോക്കുക."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "യഥാർത്ഥ അയച്ചയാളുടെ അക്കൗണ്ടും ഹാക്ക് ചെയ്യാം. സന്ദേശം എന്താണ് ചെയ്യാൻ പറയുന്നതെന്നു ചിന്തിക്കുക."
+  },
+  "emailCaveatLinks": {
+    "message": "സന്ദേശത്തിലെ ലിങ്കോ QR കോഡോ Visilant വഴി പരിശോധിക്കാം. പുതിയ സൈറ്റ് തുറക്കും മുമ്പ് {virustotal-url} അല്ലെങ്കിൽ {urlscan} വഴി ആരെങ്കിലും അത് അപകടകരമെന്ന് അറിയിച്ചിട്ടുണ്ടോ എന്നു നോക്കുക."
+  },
+  "emailCaveatAttachments": {
+    "message": "സംശയമുള്ള അനുബന്ധ ഫയൽ തുറക്കരുത്. വിശ്വസിക്കുന്ന ആരോടെങ്കിലും ചോദിക്കുകയോ {virustotal-file} ലേക്ക് അയയ്ക്കുകയോ ചെയ്യുക. സംശയം ബാക്കിയുണ്ടെങ്കിൽ ഡൗൺലോഡ് പോലും ചെയ്യരുത്."
+  },
+  "addressCompareTitle": {
+    "message": "വിശ്വാസമുള്ള വിലാസവുമായി ഒത്തുനോക്കുക"
+  },
+  "addressCompareHint": {
+    "message": "ശരിയെന്ന് അറിയുന്ന വിലാസം, ഉദാഹരണത്തിന് പഴയ സന്ദേശത്തിൽ നിന്ന്, ഒട്ടിക്കുക. ഓരോ വ്യത്യാസവും അടയാളപ്പെടുത്തും."
+  },
+  "addressComparePlaceholder": {
+    "message": "പഴയ സന്ദേശത്തിലെ വിലാസം"
+  },
+  "addressCompareChecked": {
+    "message": "പരിശോധിച്ചത്"
+  },
+  "addressCompareKnown": {
+    "message": "വിശ്വസിക്കുന്നത്"
+  },
+  "addressCompareIdentical": {
+    "message": "വിലാസങ്ങൾ ഒരുപോലെയാണ്"
+  },
+  "addressCompareCaseOnly": {
+    "message": "വിലാസങ്ങൾ ഒന്നാണ്. വലിയതും ചെറിയതുമായ അക്ഷരങ്ങളുടെ വ്യത്യാസം മാത്രം. ഡൊമെയ്നിന് ഇത് പ്രശ്നമില്ല. മെയിൽ സെർവറുകളും പേര് അങ്ങനെതന്നെ പരിഗണിക്കും."
+  },
+  "addressCompareDiffers": {
+    "message": "വിലാസങ്ങൾ വേറെയാണ്. {n} അക്ഷരങ്ങൾ വ്യത്യസ്തമാണ്"
+  },
+  "addressCompareDiffersOne": {
+    "message": "വിലാസങ്ങൾ വേറെയാണ്. ഒരക്ഷരം വ്യത്യസ്തമാണ്"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "എഴുത്തിൽ ഇമെയിൽ വിലാസം കണ്ടെത്തിയില്ല"
+  },
+  "emailListsTitle": {
+    "message": "ഇമെയിൽ വിലാസങ്ങൾ"
+  },
+  "emailListsDesc": {
+    "message": "ഇമെയിൽ വിലാസം പരിശോധിക്കാനുള്ള നിലവിലെ പട്ടികകളിൽ നിങ്ങൾ ചേർത്തവ."
+  },
+  "emailCustomPublicLabel": {
+    "message": "പൊതു ഇമെയിൽ സേവനങ്ങൾ"
+  },
+  "emailCustomPublicDesc": {
+    "message": "വരിയിൽ ഒന്ന്, ഉപഡൊമെയ്നുകൾ ഉൾപ്പെടെ. ഇവിടത്തെ വിലാസം പൊതു ഇമെയിൽ സേവനം എന്ന് കാണിക്കും. സന്ദർശനങ്ങൾ നോക്കി വിലയിരുത്തില്ല."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "താൽക്കാലിക ഇമെയിൽ സേവനങ്ങൾ"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "വരിയിൽ ഒന്ന്, ഉപഡൊമെയ്നുകൾ ഉൾപ്പെടെ. ഇവിടത്തെ വിലാസം താൽക്കാലിക ഇമെയിൽ സേവനം എന്ന് കാണിക്കും. സന്ദർശനങ്ങൾ നോക്കി വിലയിരുത്തില്ല."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "താൽക്കാലിക ഇമെയിൽ സേവനങ്ങളുടെ പട്ടികകൾ"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "വരിയിൽ ഒരു വിലാസം. ഓരോന്നിലും ഡൊമെയ്നുകളുടെ സാധാരണ ടെക്സ്റ്റ് പട്ടിക വേണം."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "പൊതു ഇമെയിൽ സേവനങ്ങളുടെ പട്ടികകൾ"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "വരിയിൽ ഒരു സാധാരണ ടെക്സ്റ്റ് ഡൊമെയ്ൻ പട്ടികയുടെ വിലാസം. ഈ പട്ടികകളിൽ മാത്രമുള്ളവ സന്ദർശനം നോക്കിത്തന്നെ വിലയിരുത്തും. അവിടെ ആർക്കും രജിസ്റ്റർ ചെയ്യാമെന്നും കാണിക്കും."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "ഇപ്പോൾ പുതുക്കുക"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "ഡൊമെയ്നുകൾ ലോഡ് ചെയ്തു"
+  },
+  "emailDisposableUpdateError": {
+    "message": "പട്ടിക ലോഡ് ചെയ്യാനായില്ല. വിലാസം പരിശോധിക്കുക"
+  },
+  "checkPanelTitle": {
+    "message": "വിലാസ പരിശോധന"
+  },
+  "closeDialog": {
+    "message": "അടയ്ക്കുക"
+  },
+  "emailDomainLabel": {
+    "message": "ഡൊമെയ്ൻ"
+  },
+  "externalLookupsTitle": {
+    "message": "മറ്റിടത്ത് പരിശോധിക്കുക"
+  },
+  "externalLookupsCaveat": {
+    "message": "ഓരോന്നും പശ്ചാത്തല ടാബിൽ മറ്റൊരു സൈറ്റ് തുറക്കും. ആ സൈറ്റിന് ഡൊമെയ്നും നിങ്ങളുടെ ഇന്റർനെറ്റ് വിലാസവും കാണാം."
+  },
+  "lookupServicesDesc": {
+    "message": "വരിയിൽ ഒന്ന്, ഉദാ. പേര് = https://example.com/check/{domain}. {domain} ഉള്ള https ലിങ്കുകൾ മാത്രമേ സ്വീകരിക്കൂ. ലിങ്കുകൾ വേണ്ടെങ്കിൽ ഒഴിച്ചിടുക."
+  },
+  "lookupServicesNote": {
+    "message": "ലിങ്കുകൾ മാത്രമാണ്. ക്ലിക്ക് ചെയ്യുന്നതുവരെ അഭ്യർത്ഥന അയയ്ക്കില്ല."
+  },
+  "optionsVerbose": {
+    "message": "വിശദീകരണങ്ങൾ"
+  },
+  "optionsVerboseDesc": {
+    "message": "ഈ പേജിലെ ഓരോ ക്രമീകരണത്തിനും താഴെ ഇതുപോലെ ഒരു വരി കാണിക്കും."
+  },
+  "sectionReset": {
+    "message": "ഈ വിഭാഗത്തിന്റെ ആദ്യ ക്രമീകരണങ്ങൾ തിരികെ കൊണ്ടുവരുക"
+  },
+  "emailDisposableSources": {
+    "message": "ഉറവിടങ്ങൾ"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "പരാജയം"
+  },
+  "welcomeTitle": {
+    "message": "Visilant തയ്യാർ"
+  },
+  "welcomeSubtitle": {
+    "message": "നിങ്ങൾക്കായി ഒരു കാര്യം ഒരുക്കിയിട്ടുണ്ട്."
+  },
+  "welcomeWhyTitle": {
+    "message": "ചരിത്രം വായിച്ചത് എന്തിന്"
+  },
+  "welcomeWhyBody": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റുകളെക്കുറിച്ച് Visilant മുന്നറിയിപ്പ് നൽകുന്നു. അതിനാൽ ഏതെല്ലാം പരിചിതമാണെന്ന് ആദ്യം അറിയണം. അതിന് ഒരിക്കൽ ബ്രൗസിങ് ചരിത്രം വായിക്കുന്നു."
+  },
+  "welcomeStatusReading": {
+    "message": "ബ്രൗസിങ് ചരിത്രം വായിക്കുന്നു…"
+  },
+  "welcomeStatusSaving": {
+    "message": "ലഭിച്ച വിവരം സൂക്ഷിക്കുന്നു…"
+  },
+  "welcomeStatusDone": {
+    "message": "പതിവായി ഉപയോഗിക്കുന്ന സൈറ്റുകളിൽ മുന്നറിയിപ്പുണ്ടാവില്ല. പുതിയതും അപൂർവമായി ഉപയോഗിക്കുന്നതുമായ സൈറ്റുകളിൽ ഉണ്ടാകും."
+  },
+  "welcomeStatusFailed": {
+    "message": "ഇറക്കുമതി തീർന്നില്ല. Visilant ഇപ്പോഴും എല്ലാ സൈറ്റും പുതിയതായി കരുതുന്നു. വീണ്ടും ശ്രമിക്കാം."
+  },
+  "welcomeStatusCancelled": {
+    "message": "ഇറക്കുമതി തീരും മുമ്പ് നിർത്തി. വീണ്ടും നടത്താം."
+  },
+  "welcomeDetailsRunning": {
+    "message": "സൈറ്റുകൾ എണ്ണി. ആദ്യ സന്ദർശന തീയതികളും ഉപയോഗിച്ച ദിവസങ്ങളും ചേർക്കുകയാണ്. അതുവരെ പരിചിത സൈറ്റുകളിലും മുന്നറിയിപ്പു വരാം."
+  },
+  "welcomeKeepOpen": {
+    "message": "ഈ പേജ് അടച്ച് ബ്രൗസിങ് തുടരാം. ബ്രൗസർ അടച്ചാൽ അടുത്ത തവണ നിർത്തിയിടത്തു നിന്ന് ഇറക്കുമതി തുടരും."
+  },
+  "welcomeTabDone": {
+    "message": "ഇറക്കുമതി പൂർത്തിയായി"
+  },
+  "welcomeDetailsFailed": {
+    "message": "സൈറ്റുകൾ എണ്ണി. ആദ്യ സന്ദർശന തീയതികളും ഉപയോഗിച്ച ദിവസങ്ങളും ചേർക്കുന്നത് പൂർത്തിയായില്ല. അതുവരെ പരിചിത സൈറ്റുകളിലും മുന്നറിയിപ്പു വരാം."
+  },
+  "welcomeSavedTitle": {
+    "message": "സൂക്ഷിച്ച വിവരങ്ങൾ"
+  },
+  "welcomeSavedHostname": {
+    "message": "സൈറ്റിന്റെ ഹോസ്റ്റ് പേര്, ഉദാ. example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "എത്ര തവണ അവിടെ പോയി"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "ആദ്യം രേഖപ്പെടുത്തിയ സന്ദർശന തീയതി"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "അവസാനം അവിടെ പോയത് എപ്പോൾ"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "എത്ര വ്യത്യസ്ത ദിവസങ്ങളിൽ പോയി"
+  },
+  "welcomeSavedRetention": {
+    "message": "ബ്രൗസറുകൾ പഴയ ചരിത്രം നീക്കും. വർഷങ്ങളായി ഉപയോഗിക്കുന്ന സൈറ്റിനും സന്ദർശനം കുറവായും ആദ്യ തീയതി പ്രതീക്ഷിച്ചതിലും പിന്നീടുള്ളതായും കാണാം. ഇനി Visilant സ്വന്തം കണക്ക് സൂക്ഷിക്കും."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "ഒന്നും വായിച്ചില്ല, ആവശ്യമുണ്ടായിരുന്നില്ല."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "ആദ്യം ഒന്നും സംഭവിക്കാത്തത് എന്തുകൊണ്ട്"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റുകളിൽ Visilant മുന്നറിയിപ്പു നൽകുന്നു. ഈ ബ്രൗസർ എക്സ്റ്റൻഷനുകൾക്ക് ചരിത്രം നൽകില്ല. വേണ്ടത്ര തവണ പോകുന്നതുവരെ നിങ്ങളുടെ ബാങ്ക് ഉൾപ്പെടെ വർഷങ്ങളായി ഉപയോഗിക്കുന്ന സൈറ്റുകളും പരിചയമില്ലാത്തതായി കാണാം."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "ബ്രൗസ് ചെയ്യുമ്പോൾ രേഖപ്പെടുത്തുന്നത്"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "നിങ്ങൾ ആദ്യം സൈറ്റ് തുറക്കുമ്പോൾ മുതൽ മാത്രം. അതിനു മുമ്പത്തെ ഒന്നുമില്ല."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "സൂക്ഷിക്കാത്തവ"
+  },
+  "welcomeNotSaved": {
+    "message": "പേജ് വിലാസങ്ങൾ, തലക്കെട്ടുകൾ, തിരച്ചിലുകൾ, നിങ്ങൾ ടൈപ്പ് ചെയ്ത എന്തും."
+  },
+  "welcomeStorageTitle": {
+    "message": "എവിടെ സൂക്ഷിക്കുന്നു"
+  },
+  "welcomeStorageBody": {
+    "message": "ഈ ഉപകരണത്തിൽ ഈ ബ്രൗസറിൽ തന്നെ. Visilant ന് സെർവറോ അക്കൗണ്ടോ ഇല്ല. ക്രമീകരണങ്ങളിൽ എല്ലാം മായ്ക്കാം."
+  },
+  "welcomeOpenSettings": {
+    "message": "ക്രമീകരണങ്ങൾ തുറക്കുക"
+  },
+  "welcomeDone": {
+    "message": "കഴിഞ്ഞു"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "ക്രമീകരണങ്ങൾ ഒന്നു നോക്കൂ"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant ഉപയോഗ വിവരങ്ങൾ ശേഖരിക്കില്ല. മിക്കവർക്കും എന്ത് ചേരുമെന്ന ഒരാളുടെ അനുമാനത്തിലാണ് ആദ്യ ക്രമീകരണങ്ങൾ. എന്തിന്, എപ്പോൾ, എങ്ങനെ മുന്നറിയിപ്പു നൽകണമെന്ന് മാറ്റാം."
+  },
+  "emailMailSitesLabel": {
+    "message": "ഇമെയിൽ സേവന സൈറ്റുകൾ"
+  },
+  "emailMailSitesDesc": {
+    "message": "വിലാസത്തിലെ ഡൊമെയ്നിന്റെ മെയിൽ എവിടെ വായിക്കുന്നു. വരിയിൽ ഒരു ജോടി, ഉദാ. gmail.com = mail.google.com. പ്രശസ്ത സേവനങ്ങൾ നേരത്തേ ചേർത്തിട്ടുണ്ട്."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "ഇമെയിൽ സേവന സൈറ്റുകളുടെ പട്ടികകൾ"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "വരിയിൽ ഒരു വിലാസം. ഓരോന്നിലും ഇതേ രീതിയിലുള്ള ജോടികളുടെ പട്ടിക വേണം."
+  },
+  "mailSiteLabel": {
+    "message": "മെയിൽ വായിക്കുന്നത്"
+  },
+  "mailSiteNote": {
+    "message": "ഈ ഡൊമെയ്നിലെ മെയിൽ ഇവിടെ പറഞ്ഞ സൈറ്റിലാണ് വായിക്കുന്നത്. അതിനാൽ ഡൊമെയ്നിലെ സന്ദർശനങ്ങളെക്കാൾ ആ സൈറ്റിലെ സന്ദർശനങ്ങൾ പ്രയോജനപ്പെടും."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "ചില സൈറ്റുകളുടെ വിവരം ബ്രൗസർ ഓർക്കുന്നതിലും പഴയതാണ്"
+  },
+  "familiarityNoDatesText": {
+    "message": "സൈറ്റുകൾക്ക് ഉപയോഗിച്ച ദിവസങ്ങളോ ആദ്യ സന്ദർശന തീയതിയോ ഇല്ല. ബ്രൗസർ ചരിത്രത്തിലും ഇപ്പോൾ ഇല്ല. ഈ സൈറ്റുകൾ ആ രണ്ടു നിബന്ധനകളും പാലിക്കില്ല."
+  },
+  "familiarityNoImportTitle": {
+    "message": "ചില സൈറ്റുകൾ Visilant നു മുമ്പേ ഉണ്ടായിരുന്നു"
+  },
+  "familiarityNoImportText": {
+    "message": "സൈറ്റുകൾക്ക് ഉപയോഗിച്ച ദിവസങ്ങളോ ആദ്യ സന്ദർശന തീയതിയോ ഇല്ല. ഈ ബ്രൗസർ എക്സ്റ്റൻഷനുകൾക്ക് ചരിത്രം നൽകില്ല. ഈ സൈറ്റുകൾ ആ രണ്ടു നിബന്ധനകളും പാലിക്കില്ല."
+  },
+  "settingsNotSaved": {
+    "message": "മാറ്റം സൂക്ഷിച്ചില്ല. ബ്രൗസർ നിരസിച്ച കാരണം: {reason}. വീണ്ടും ശ്രമിക്കുക."
+  },
+  "settingsNotSavedFull": {
+    "message": "മാറ്റം സൂക്ഷിച്ചില്ല. സമന്വയിപ്പിച്ച ക്രമീകരണങ്ങൾക്കുള്ള സ്ഥലം നിറഞ്ഞു. താഴെ ഏതെങ്കിലും പട്ടിക ചുരുക്കി വീണ്ടും ശ്രമിക്കുക."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "മാറ്റം സൂക്ഷിച്ചില്ല. കുറഞ്ഞ സമയത്ത് നിശ്ചിത എണ്ണം മാറ്റങ്ങളേ ബ്രൗസർ സ്വീകരിക്കൂ. കുറച്ചു മിനിറ്റു കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "മാറ്റം സൂക്ഷിച്ചില്ല. ബ്രൗസർ കാരണം പറഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "മാറ്റം സൂക്ഷിച്ചില്ല. ക്രമീകരണങ്ങൾ സൂക്ഷിക്കുന്ന Visilant ഭാഗം പ്രതികരിച്ചില്ല. പേജ് വീണ്ടും ലോഡ് ചെയ്യുക. ശരിയാകുന്നില്ലെങ്കിൽ ബ്രൗസറിന്റെ എക്സ്റ്റൻഷൻ പേജിൽ Visilant ഓഫാക്കി വീണ്ടും ഓണാക്കുക."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "എണ്ണം കൂടി ഇമെയിൽ വിലാസം പോലെ തോന്നാത്തതിനാൽ പരിശോധിച്ചില്ല"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} സ്വീകർത്താക്കൾ · {domains} ഡൊമെയ്നുകൾ"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} സ്വീകർത്താക്കൾ · 1 ഡൊമെയ്ൻ"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "ഉപയോക്തൃനാമം @ ഡൊമെയ്ൻ"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "ഡൊമെയ്നിൽ പോയിന്റർ വയ്ക്കുക അല്ലെങ്കിൽ വിലാസം തുറക്കുക. അതേ ഡൊമെയ്നുള്ള എല്ലാ വിലാസങ്ങളിലും ഡൊമെയ്നിനു ചുറ്റും {frame} കാണും. എങ്ങും കാണുന്നില്ലെങ്കിൽ മറ്റു വിലാസങ്ങളിൽ ആ ഡൊമെയ്ൻ ഇല്ല."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "വയലറ്റ് ചട്ടക്കൂട്"
+  },
+  "emailRecipientsChoose": {
+    "message": "വലുതായി കണ്ട് വിശ്വാസമുള്ള വിലാസവുമായി ഒത്തുനോക്കാൻ മുകളിൽ വിലാസം തിരഞ്ഞെടുക്കുക."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · {total} സ്വീകർത്താക്കളിൽ #{n}"
+  },
+  "emailFieldToHelp": {
+    "message": "പ്രധാന സ്വീകർത്താവ്. സന്ദേശം ലഭിക്കുന്ന എല്ലാവർക്കും ഈ വിലാസം കാണാം."
+  },
+  "emailFieldCcHelp": {
+    "message": "പകർപ്പ്. അറിയാനായി സന്ദേശം കിട്ടും. എല്ലാവർക്കും ഈ വിലാസം കാണാം."
+  },
+  "emailFieldBccHelp": {
+    "message": "രഹസ്യ പകർപ്പ്. സന്ദേശം കിട്ടും പക്ഷേ മറ്റു സ്വീകർത്താക്കൾക്ക് ഈ വിലാസം കാണാനാകില്ല."
+  },
+  "cautionsOne": {
+    "message": "ശ്രദ്ധിക്കേണ്ട 1 കാര്യം"
+  },
+  "cautionsMany": {
+    "message": "ശ്രദ്ധിക്കേണ്ട {n} കാര്യങ്ങൾ"
+  },
+  "emailFieldTo": {
+    "message": "സ്വീകർത്താവ്"
+  },
+  "emailFieldCc": {
+    "message": "പകർപ്പ്"
+  },
+  "emailFieldBcc": {
+    "message": "രഹസ്യ പകർപ്പ്"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "സൈറ്റ് പരിശോധിക്കുന്നു"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "സൈറ്റ് പരിശോധിക്കുമ്പോൾ ഒട്ടിക്കുന്നത് അൽപനേരം നിർത്തിയിരിക്കുന്നു. ഇനിയും ഒന്നും ഒട്ടിച്ചിട്ടില്ല."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Visilant ന് ഈ സൈറ്റ് പരിചയമില്ലാത്തതിനാൽ ഒട്ടിക്കുന്നത് തടഞ്ഞു. ഒന്നും ഒട്ടിച്ചിട്ടില്ല. നിങ്ങളുടെ സന്ദർശനങ്ങളാൽ ഇപ്പോൾ പരിചിതമാണ്. വീണ്ടും ഒട്ടിക്കുക."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "ഉപകരണത്തിന് സമയത്ത് സൈറ്റ് പരിശോധിക്കാനായില്ല. ഒട്ടിക്കുന്നത് തടഞ്ഞതിനാൽ ഒന്നും ഒട്ടിച്ചില്ല. പരിചിത സൈറ്റാണ്. വീണ്ടും ഒട്ടിക്കുക."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "ഉപകരണത്തിന് സമയത്ത് സൈറ്റ് പരിശോധിക്കാനായില്ല. ഒട്ടിക്കുന്നത് തടഞ്ഞതിനാൽ ഒന്നും ഒട്ടിച്ചില്ല. ഈ സൈറ്റിൽ മുന്നറിയിപ്പുകൾ ഓഫാണ്. വീണ്ടും ഒട്ടിക്കുക."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "നിങ്ങൾ ഇപ്പോഴുള്ള പേജ്"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "സൈറ്റ് പരിശോധിക്കാനായില്ല"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "ഒന്നും ഒട്ടിച്ചിട്ടില്ല. Visilant ന് ഇപ്പോൾ സൈറ്റ് പരിശോധിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കാൻ പേജ് റീലോഡ് ചെയ്യുക. ഇവിടെ ടൈപ്പ് ചെയ്തവ നഷ്ടമായേക്കാം. ശരിയായ സൈറ്റെന്ന് ഉറപ്പുണ്ടെങ്കിൽ “ഒട്ടിക്കാൻ അനുവദിക്കുക” അമർത്തി വീണ്ടും ഒട്ടിക്കുക."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "മനസ്സിലായി"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant എവിടെയും സൈൻ ഇൻ ചെയ്യാതെ പശ്ചാത്തലത്തിൽ ലിങ്ക് തുറക്കുന്നു. നിങ്ങളുടെ ലോഗിൻ വിവരങ്ങൾ അയയ്ക്കില്ല. എന്നാൽ അവസാനത്തേതുൾപ്പെടെ വഴിയിലെ എല്ലാ സൈറ്റിനും നിങ്ങളുടെ ഇന്റർനെറ്റ് വിലാസത്തിൽ നിന്നുള്ള സന്ദർശനം കാണാം. തുറന്ന ഉടൻ ഇമെയിൽ സ്ഥിരീകരിക്കുകയോ സബ്സ്ക്രിപ്ഷൻ റദ്ദാക്കുകയോ പോലുള്ള പ്രവർത്തനം നടക്കുന്ന ലിങ്കാണെങ്കിൽ അതു കഴിഞ്ഞിട്ടുണ്ടാകും. ഒറ്റത്തവണ ഉപയോഗിക്കാവുന്ന ലിങ്ക് പിന്നെ പ്രവർത്തിക്കാതിരിക്കാം. ചില പേജുകൾ ആദ്യം യഥാർത്ഥ ബ്രൗസറിൽ തുറക്കേണ്ടതിനാൽ ചിലപ്പോൾ ലക്ഷ്യം കണ്ടെത്താൻ Visilant ന് കഴിയില്ല."
+  },
+  "addressSpellingHelp": {
+    "message": "സാധാരണ ലാറ്റിൻ a മുതൽ z വരെയല്ലാത്ത അക്ഷരങ്ങളുള്ള വിലാസത്തിന് രണ്ടു രൂപമുണ്ട്. ഒന്ന് വായിക്കാവുന്നത്. മറ്റേത് xn-- ഉൾപ്പെടുന്ന Punycode എന്ന കോഡ് രൂപം. വിലാസം ഒന്നു തന്നെ. മറ്റൊരു ലിപിയിലെ അക്ഷരങ്ങൾ ലാറ്റിൻ പോലെ തോന്നാം. അങ്ങനെ വ്യാജ സൈറ്റ് പരിചിത സൈറ്റ് പോലെ കാണാം. ആ ഭാഷയിലുള്ള സൈറ്റിൽ xn-- വിലാസം സാധാരണമാണ്."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "ഈ ഇമെയിൽ ലിങ്ക് പരിശോധിക്കുക"
+  },
+  "antiTamperingParentRule": {
+    "message": "സൈറ്റ് മുഴുവൻ ഓഫാണ്. വീണ്ടും ഓണാക്കിയാൽ സൈറ്റ് മുഴുവൻ ബാധകമാകും:"
+  },
+  "ignoredSiteNotice": {
+    "message": "ഈ സൈറ്റിലെ മുന്നറിയിപ്പുകൾ ഓഫാണ്"
+  },
+  "ignoredSiteResume": {
+    "message": "ഓണാക്കുക"
+  },
+  "ignoredSiteTooltip": {
+    "message": "ഈ സൈറ്റിൽ വീണ്ടും മുന്നറിയിപ്പ് വേണ്ടെന്ന് തീരുമാനിച്ചു. ഓണാക്കിയാൽ ടൈപ്പ് ചെയ്യുമ്പോഴും പകർത്തുമ്പോഴും ഒട്ടിക്കുമ്പോഴും മുന്നറിയിപ്പ് വരും."
+  },
+  "warningsActiveNotice": {
+    "message": "ഈ സൈറ്റിലെ മുന്നറിയിപ്പുകൾ സജീവമാണ്"
+  },
+  "warningsActiveTooltip": {
+    "message": "ഇവിടെ ടൈപ്പ് ചെയ്യാനും പകർത്താനും ഒട്ടിക്കാനുമുള്ള മുന്നറിയിപ്പുകൾ സജീവമാണ്. നിർത്തിയാൽ ഈ വിൻഡോയിൽ നിന്ന് ഓണാക്കും വരെ ഇവിടെ എല്ലാം നിൽക്കും."
+  },
+  "ignoredSiteSilence": {
+    "message": "നിർത്തുക"
+  },
+  "silencedSitesTitle": {
+    "message": "മുന്നറിയിപ്പുകൾ നിർത്തിയ സൈറ്റുകൾ"
+  },
+  "silencedFamiliarNote": {
+    "message": "ഇപ്പോൾ പരിചിതമായതിനാൽ ഏതായാലും മുന്നറിയിപ്പുണ്ടാകില്ല:"
+  },
+  "silencedFamiliarClear": {
+    "message": "പട്ടികയിൽ നിന്നു നീക്കുക"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "പരിചിതമാകുമ്പോൾ പട്ടികയിൽ നിന്നു സൈറ്റുകൾ നീക്കുക"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "ഇപ്പോൾ പരിചിതമായവയെ നീക്കും. ബാക്കി പരിചിതമായാൽ അടുത്ത സന്ദർശനത്തിൽ നീക്കും. പിന്നീട് നിയമങ്ങൾ കടുപ്പിച്ചാൽ വീണ്ടും മുന്നറിയിപ്പ് വരും. മുന്നറിയിപ്പു നിർത്തുമ്പോഴേ പരിചിതമായ സൈറ്റ് പട്ടികയിൽ തുടരും."
+  },
+  "silencedSitesDesc": {
+    "message": "Visilant വിൻഡോയിൽ മുന്നറിയിപ്പ് നിർത്തിയ സൈറ്റുകൾ, വരിയിൽ ഒന്ന്. മുന്നറിയിപ്പ് തിരികെ ലഭിക്കാൻ വരി മായ്ക്കുക."
+  },
+  "silencedSitesRejected": {
+    "message": "സൂക്ഷിച്ചില്ല. ഇവ സൈറ്റ് പേരുകളല്ല:"
+  },
+  "addressCharInvisible": {
+    "message": "അദൃശ്യ അക്ഷരം $1 വിലാസത്തിലുണ്ട് പക്ഷേ കാണാനാകില്ല."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 എന്നത് a മുതൽ z, 0 മുതൽ 9, ഹൈഫൻ എന്നിവയിൽ ഒന്നുമല്ല"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 സാധാരണ ലാറ്റിൻ അക്ഷരമോ അക്കമോ ചിഹ്നമോ അല്ല"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 കുത്തുപോലെ തോന്നുമെങ്കിലും വേറെ ചിഹ്നമാണ്"
+  },
+  "addressTrailingDot": {
+    "message": "ഏറ്റവും ഒടുവിൽ കുത്തുണ്ട്. അതേ സൈറ്റിലെത്തും."
+  },
+  "familiarityFactPassed": {
+    "message": "പാലിച്ചു"
+  },
+  "familiarityFactFailed": {
+    "message": "പാലിച്ചില്ല"
+  },
+  "familiarityFactResult": {
+    "message": "ഫലം"
+  },
+  "framesTurnOff": {
+    "message": "വിലാസ ഭാഗങ്ങളുടെ ചട്ടക്കൂട് ഓഫാക്കുക. ഇപ്പോൾ ഓണാണ്"
+  },
+  "framesTurnOn": {
+    "message": "വിലാസ ഭാഗങ്ങളുടെ ചട്ടക്കൂട് ഓണാക്കുക. ഇപ്പോൾ ഓഫാണ്"
+  },
+  "addressDisplayGroup": {
+    "message": "വിലാസങ്ങൾ കാണിക്കുന്ന രീതി"
+  },
+  "linkInterceptCancel": {
+    "message": "തുറക്കേണ്ട"
+  },
+  "statusChecking": {
+    "message": "പരിശോധിക്കുന്നു"
+  },
+  "popupTextSize": {
+    "message": "എഴുത്തിന്റെ വലുപ്പം"
+  },
+  "popupTextSmaller": {
+    "message": "എഴുത്ത് ചെറുതാക്കുക"
+  },
+  "popupTextLarger": {
+    "message": "എഴുത്ത് വലുതാക്കുക"
+  },
+  "addressFramesLabel": {
+    "message": "വിലാസ ഭാഗങ്ങൾക്കു ചുറ്റും ചട്ടക്കൂട്"
+  },
+  "addressPartsAsk": {
+    "message": "വിലാസത്തിലെ ഓരോ ഭാഗത്തിന്റെയും അർത്ഥം"
+  },
+  "addressPartUserText": {
+    "message": "ഡൊമെയ്ൻ ഉടമയാണ് ഇവ നൽകുന്നത്. പൊതു ഇമെയിൽ സേവനത്തിൽ ആർക്കും സ്വന്തം പേര് തിരഞ്ഞെടുക്കാം."
+  },
+  "addressPartLevelsTitle": {
+    "message": "സൈറ്റിന്റെ പേരിനു മുമ്പുള്ള തലങ്ങൾ"
+  },
+  "addressPartLevelsText": {
+    "message": "സൈറ്റ് ഉടമയ്ക്ക് ഇവിടെ എന്തും എഴുതി എപ്പോൾ വേണമെങ്കിലും മാറ്റാം. ഇവിടെ പരിചിതമായ പേര് കണ്ടാൽ ഒന്നും തെളിയില്ല."
+  },
+  "addressPartNameTitle": {
+    "message": "സൈറ്റിന്റെ സ്വന്തം പേര്"
+  },
+  "addressPartNameText": {
+    "message": "ആരോ സ്വന്തം പേരിൽ രജിസ്റ്റർ ചെയ്തതാണ്. കൈവശം വയ്ക്കുന്ന കാലത്തോളം {ending} എന്നതിനു കീഴിൽ മറ്റാർക്കും ആ പേര് എടുക്കാനാകില്ല."
+  },
+  "addressPartEndingTitle": {
+    "message": "അവസാന ഭാഗം"
+  },
+  "addressPartEndingText": {
+    "message": "പേര് രജിസ്റ്റർ ചെയ്യുന്നയാൾ ഒരു പട്ടികയിൽ നിന്ന് തിരഞ്ഞെടുക്കുന്നു. സൈറ്റിന്റെ ഉടമ ആരെന്നു പറയില്ല."
+  },
+  "addressPartPlatformTitle": {
+    "message": "ആർക്കും സൈറ്റ് ഉണ്ടാക്കാവുന്ന പ്ലാറ്റ്ഫോം"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} അതിലെ ഒരു ഉപയോക്താവാണ്, പ്ലാറ്റ്ഫോം തന്നെയല്ല."
+  },
+  "addressFramesLegend": {
+    "message": "വിലാസം പല ഭാഗങ്ങളായി കാണാം. ഏതു ഭാഗം ആരുടേതെന്ന് ചട്ടക്കൂട് പറയും:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "മുറിഞ്ഞ വര സൈറ്റിനു മുമ്പുള്ള തലങ്ങൾക്ക്."
+  },
+  "addressFramesLegendName": {
+    "message": "ഇളം നിറത്തിൽ തുടർച്ചയായ വര സൈറ്റിന്റെ സ്വന്തം പേരിന്."
+  },
+  "addressFramesLegendEnding": {
+    "message": "ചാരനിറത്തിലുള്ള ദീർഘവൃത്തം അവസാന ഭാഗത്തിന്."
+  },
+  "addressFramesLegendTones": {
+    "message": "ചുവന്ന ചട്ടക്കൂട് അപകടസൂചനയുള്ള ഭാഗത്തിനും ഓറഞ്ച് ശ്രദ്ധിക്കേണ്ട ഭാഗത്തിനുമാണ്."
+  },
+  "addressFramesDesc": {
+    "message": "വിലാസത്തിലെ ഓരോ ഭാഗത്തിനും ചട്ടക്കൂട് ഉണ്ടാകും. ഉടമയെ സൂചിപ്പിക്കുന്ന ഭാഗത്തിന് കട്ടി കൂടും. ഓഫാക്കിയാൽ ആ ഭാഗം കട്ടിയുള്ള അക്ഷരത്തിൽ കാണും."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "ഇത്ര നീളമുള്ള നിരയിൽ ശരിയായ സൈറ്റ് പേര് കാഴ്ചയിൽ നിന്നു മറഞ്ഞേക്കാം."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "തിരിച്ചറിയാൻ സൈറ്റിന്റെ പേരില്ല."
+  },
+  "emailFieldSubject": {
+    "message": "വിഷയം"
+  },
+  "emailFieldBody": {
+    "message": "സന്ദേശം"
+  },
+  "emailRemotePublicHint": {
+    "message": "ഡൗൺലോഡ് ചെയ്ത പട്ടികയിൽ ഇത് ആർക്കും രജിസ്റ്റർ ചെയ്യാവുന്ന പൊതു ഇമെയിൽ സേവനമാണ്. എന്നാലും നിങ്ങളുടെ സന്ദർശനങ്ങൾ നോക്കിത്തന്നെ വിലയിരുത്തും."
+  },
+  "redFlagsOne": {
+    "message": "1 അപകടസൂചന"
+  },
+  "redFlagsMany": {
+    "message": "{n} അപകടസൂചനകൾ"
+  },
+  "linkInterceptHeading": {
+    "message": "ലിങ്ക് തുറക്കും മുമ്പ് നിർത്തി ചോദിക്കുക"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "തുറക്കും മുമ്പ് ലിങ്കിനെക്കുറിച്ച് Visilant അറിയുന്നത് വിൻഡോയിൽ കാണാം. തിരഞ്ഞെടുത്ത കാരണങ്ങളൊന്നും ബാധകമല്ലെങ്കിൽ ഉടൻ തുറക്കും."
+  },
+  "linkInterceptRedFlags": {
+    "message": "കുറഞ്ഞത് {n} അപകടസൂചനകളുണ്ടെങ്കിൽ"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "അപകടസൂചന ലിങ്കിലെ തന്നെ ഒരു തന്ത്രമാണ്. ഉദാ. @ മുമ്പുള്ള തെറ്റിദ്ധരിപ്പിക്കുന്ന പേര്, മറ്റൊരു ഡൊമെയ്നിനുള്ളിൽ പ്രശസ്ത ഡൊമെയ്ൻ, കലർന്ന ലിപികൾ, പൊതു IP വിലാസം മാത്രം, പരിചിത സൈറ്റ് പോലുള്ള പേര് അല്ലെങ്കിൽ മറ്റൊരു സൈറ്റ് കാണിക്കുന്ന എഴുത്ത്. പരിചിത സൈറ്റിൽ എത്തിച്ചാലും ലിങ്ക് തടയും."
+  },
+  "linkInterceptShortLinks": {
+    "message": "ലിങ്ക് ചുരുക്കുന്ന സേവനം വഴി പോയാൽ"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "ചുരുക്കിയ ലിങ്ക് ലക്ഷ്യം മറയ്ക്കുന്നു. പരിശോധനാ വിൻഡോയിൽ പിന്തുടർന്ന് യഥാർത്ഥ ലക്ഷ്യം കാണാം."
+  },
+  "linkInterceptClickAgain": {
+    "message": "ഈ ലിങ്ക് പേജിലെ പ്രത്യേക പെട്ടിയിലാണ്. Visilant ന് അവിടെ നിന്നു തുറക്കാനാകില്ല. അനുവദിച്ചാൽ ഉടൻ തുറക്കില്ല. ഒരു മിനിറ്റിനുള്ളിൽ വീണ്ടും ലിങ്കിൽ ക്ലിക്ക് ചെയ്യുക."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "സേവനത്തിന്റെ സ്വന്തം സൈറ്റിലും"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "ചില സൈറ്റുകൾ എല്ലാ ലിങ്കുകളും സ്വന്തം സേവനം വഴി അയയ്ക്കുന്നു, ഉദാ. X ഉപയോഗിക്കുന്ന t.co. തിരഞ്ഞെടുപ്പ് നീക്കിയാൽ അവിടെ അപകടസൂചനയുണ്ടെങ്കിൽ മാത്രമേ ഇത്തരം ലിങ്കുകൾ തടയൂ."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "പരിചയമില്ലാത്ത സൈറ്റിൽ എത്തിച്ചാൽ"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "പുതിയ പേജിൽ മിക്ക ലിങ്കുകളും ഇങ്ങനെയാകാം. ഇത് ഓഫാക്കിയാലും പരിചയമില്ലാത്ത സൈറ്റിൽ ടൈപ്പ് ചെയ്യുമ്പോൾ മുന്നറിയിപ്പ് വരും."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "ഈ ലിങ്കിലെ അപകടസൂചനകൾ"
+  },
+  "listOr": {
+    "message": "അല്ലെങ്കിൽ"
+  },
+  "mailLinkHeading": {
+    "message": "ഇമെയിൽ ലിങ്ക്"
+  },
+  "mailLinkNoAddress": {
+    "message": "പരിശോധിക്കാൻ വിലാസമില്ല. ഇതിലുള്ളത്:"
+  },
+  "helpButtonLabel": {
+    "message": "കൂടുതൽ അറിയുക"
+  },
+  "emailForwardingDomain": {
+    "message": "ഇമെയിൽ കൈമാറുന്ന സേവനം"
+  },
+  "emailForwardingHint": {
+    "message": "ഈ വിലാസത്തിലയയ്ക്കുന്ന മെയിൽ മറ്റൊരു മെയിൽബോക്സിൽ എത്തും. വിലാസത്തിനു പിന്നിലുള്ളത് ആരെന്നറിയില്ല."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "ഇമെയിൽ കൈമാറുന്ന സേവനങ്ങൾ"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "വരിയിൽ ഒന്ന്, ഉപഡൊമെയ്നുകൾ ഉൾപ്പെടെ. ഇവിടത്തെ വിലാസം ഇമെയിൽ കൈമാറുന്ന സേവനം എന്നു കാണിക്കും. സന്ദർശനങ്ങൾ നോക്കി വിലയിരുത്തില്ല."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "ഇങ്ങോട്ട് എഴുതുകയാണോ? വിലാസം നൽകിയയാൾ യഥാർത്ഥ വിലാസം സ്വകാര്യമായി വയ്ക്കുന്നു, പലപ്പോഴും സ്പാം ഒഴിവാക്കാൻ മാത്രം. പക്ഷേ നിങ്ങളുടെ സന്ദേശം ആര് വായിക്കുമെന്ന് അറിയാനാകില്ല."
+  },
+  "emailAddressDetails": {
+    "message": "വിലാസ വിവരങ്ങൾ"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "പുതിയ ടാബിൽ വിലാസ വിവരങ്ങൾ"
+  }
+}

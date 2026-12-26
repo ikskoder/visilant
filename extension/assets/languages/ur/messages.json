@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "آپ کی ذاتی براؤزنگ ہسٹری کی مدد سے ملتے جلتے نام یا نقل شدہ شکل والی جعلی سائٹوں سے تحفظ"
+  },
+  "securityWarning": {
+    "message": "غیر مانوس سائٹ"
+  },
+  "inputWarningMessage": {
+    "message": "آپ ایک غیر مانوس سائٹ پر لکھ رہے ہیں۔ پاس ورڈ یا کارڈ کی تفصیلات دینے سے پہلے براؤزر کی ٹول بار یا ایکسٹینشنز کے مینو سے Visilant کھول کر دیکھیں کہ آپ مطلوبہ سائٹ ہی پر ہیں۔"
+  },
+  "copyAction": {
+    "message": "کاپی کریں"
+  },
+  "copyDone": {
+    "message": "کاپی ہو گیا"
+  },
+  "copyFailed": {
+    "message": "یہاں کاپی نہ ہو سکا"
+  },
+  "copyWarningMessage": {
+    "message": "ابھی ایک غیر مانوس سائٹ پر کچھ کاپی ہوا ہے۔ ممکن ہے یہ آپ کے منتخب کردہ مواد سے مختلف ہو۔ کسی اہم جگہ پیسٹ کرنے سے پہلے اسے دیکھ لیں۔"
+  },
+  "avoidShell": {
+    "message": "اگر سائٹ کہے کہ کچھ بٹن دبائیں اور پھر مثلاً Run کی ونڈو یا ٹرمینل میں پیسٹ کریں تو ایسا نہ کریں۔ اس سے ایسی کمانڈ چل سکتی ہے جو آپ کے کمپیوٹر کا کنٹرول کسی اور کو دے دے۔"
+  },
+  "verifyContent": {
+    "message": "پہلے کسی نوٹ میں پیسٹ کر کے دیکھیں کہ اصل میں کیا کاپی ہوا ہے۔"
+  },
+  "warningSilenceHint": {
+    "message": "اس سائٹ کے لیے یہ انتباہات بند کرنے کے لیے براؤزر کی ٹول بار یا ایکسٹینشنز کے مینو سے Visilant کھولیں۔ اگر کوئی سائٹ آپ سے انہیں بند کرنے کو کہے تو یہ دھوکا ہے۔"
+  },
+  "settings": {
+    "message": "ترتیبات"
+  },
+  "onThisPage": {
+    "message": "اس صفحے پر"
+  },
+  "generalSettings": {
+    "message": "عمومی"
+  },
+  "familiaritySettings": {
+    "message": "مانوس سائٹ کے معیار"
+  },
+  "familiarityIntro": {
+    "message": "یہاں طے کریں کہ سائٹ کب مانوس سمجھی جائے۔ انتباہات، آئیکن کا رنگ، لنک کی جانچ اور پیسٹ روکنے کا فیصلہ اسی پر منحصر ہے۔"
+  },
+  "familiarityVisits": {
+    "message": "دورے"
+  },
+  "familiarityVisitsDesc": {
+    "message": "سائٹ استعمال کرنے کی تعداد۔ کلک، ٹچ، ٹائپ یا اسکرول کرنے پر دورہ شمار ہوتا ہے، صرف صفحہ کھولنے یا دوبارہ لوڈ کرنے پر نہیں۔ ایک منٹ کے اندر کیے گئے دورے ایک گنے جاتے ہیں۔"
+  },
+  "familiarityActiveDays": {
+    "message": "استعمال کے دن"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "وہ الگ الگ دن جب آپ نے سائٹ استعمال کی۔ ایک دوپہر میں دس دورے ایک دن شمار ہوں گے۔"
+  },
+  "familiarityAge": {
+    "message": "پہلے دورے سے دن"
+  },
+  "familiarityVisitsCompact": {
+    "message": "کم از کم {n} دورے"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "کم از کم {n} دن استعمال"
+  },
+  "familiarityAgeCompact": {
+    "message": "پہلے دورے کو کم از کم {n} دن"
+  },
+  "familiarityAgeDesc": {
+    "message": "پہلے ریکارڈ شدہ دورے سے اب تک کے دن۔"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "کم از کم"
+  },
+  "familiarityVisitsUnit": {
+    "message": "دورے"
+  },
+  "familiarityDaysUnit": {
+    "message": "دن"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "کم از کم درکار:"
+  },
+  "familiarityModeLabel": {
+    "message": "کتنی شرطیں پوری ہونی چاہئیں؟"
+  },
+  "familiarityModeAll": {
+    "message": "تمام فعال شرطیں"
+  },
+  "familiarityModeAny": {
+    "message": "ان میں سے کوئی ایک"
+  },
+  "familiarityModeAtLeast": {
+    "message": "ان میں سے مقررہ تعداد"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "لازمی شرطوں کی تعداد"
+  },
+  "familiarityKeepOne": {
+    "message": "کم از کم ایک شرط فعال رکھنا ضروری ہے۔"
+  },
+  "familiarityShowThresholds": {
+    "message": "ہر شرط کے لیے درکار تعداد دکھائیں"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "ہر شرط کی مطلوبہ تعداد سائٹ کی اصل تعداد کے ساتھ دکھاتا ہے۔"
+  },
+  "familiarityFactCheck": {
+    "message": "شرط"
+  },
+  "familiarityFactValue": {
+    "message": "یہ سائٹ"
+  },
+  "familiarityFactNeeded": {
+    "message": "کم از کم درکار"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "کچھ سائٹوں کی تاریخیں ریکارڈ نہیں ہیں"
+  },
+  "familiarityNeedsImportText": {
+    "message": "سائٹوں کے استعمال کے دن یا پہلے دورے کی تاریخ درج نہیں، اس لیے یہ شرطیں پوری نہیں ہوتیں۔ مکمل ہسٹری درآمد کر کے کمی پوری کریں۔"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "ہسٹری درآمد کرنے والے حصے میں جائیں"
+  },
+  "displaySettings": {
+    "message": "ٹول بار کا آئیکن"
+  },
+  "displaySettingsPinNote": {
+    "message": "دونوں اختیارات کے لیے Visilant کا آئیکن براؤزر کی ٹول بار پر پن کریں۔"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "اس براؤزر میں Visilant کا آئیکن مینو کے ایکسٹینشنز والے حصے میں ہے۔ دونوں ترتیبات کا اثر وہیں دکھائی دے گا۔"
+  },
+  "dynamicIcon": {
+    "message": "رنگ بدلتا آئیکن"
+  },
+  "dynamicIconDesc": {
+    "message": "غیر مانوس سائٹ پر سرخ، اور اگر آپ نے اس کے انتباہات بند کیے ہیں تو سرمئی۔"
+  },
+  "showBadge": {
+    "message": "آئیکن پر گنتی"
+  },
+  "badgeContentLabel": {
+    "message": "گنتی میں کیا دکھائیں؟"
+  },
+  "badgeContentDesc": {
+    "message": "دکھائی جانے والی تعداد منتخب کریں۔ رنگ نتیجے کے مطابق ہوتا ہے۔ غیر مانوس سائٹ کے انتباہات بند ہوں تو سرمئی ہے۔ غیر فعال شرطیں فہرست میں نہیں آتیں۔"
+  },
+  "badgeContentVisits": {
+    "message": "دورے"
+  },
+  "badgeContentActiveDays": {
+    "message": "استعمال کے دن"
+  },
+  "badgeContentAge": {
+    "message": "پہلے دورے سے دن"
+  },
+  "badgeContentChecks": {
+    "message": "پوری ہونے والی شرطیں"
+  },
+  "showBadgeDesc": {
+    "message": "موجودہ سائٹ کا ایک عدد آئیکن پر دکھاتا ہے۔"
+  },
+  "notificationSettings": {
+    "message": "انتباہات"
+  },
+  "showWarningNotification": {
+    "message": "انتباہات دکھائیں"
+  },
+  "showWarningNotificationDesc": {
+    "message": "صرف غیر مانوس سائٹوں پر، نیچے منتخب کردہ مواقع پر۔"
+  },
+  "notificationStyle": {
+    "message": "انتباہ کہاں دکھائی دیں؟"
+  },
+  "browserNotifications": {
+    "message": "سسٹم کی اطلاع"
+  },
+  "browserNotificationsDesc": {
+    "message": "سسٹم صفحے کے باہر دکھاتا ہے جہاں سائٹ مداخلت نہیں کر سکتی۔ «ڈسٹرب نہ کریں» موڈ میں خاموش رہتی ہے۔"
+  },
+  "inPageNotifications": {
+    "message": "صفحے پر"
+  },
+  "inPageNotificationsDesc": {
+    "message": "صفحے کے اندر دکھائی دیتا ہے۔ سسٹم اسے خاموش نہیں کر سکتا، مگر جعلی سائٹ اسے چھپانے کی کوشش کر سکتی ہے۔"
+  },
+  "bothNotifications": {
+    "message": "دونوں"
+  },
+  "notificationStylePinNote": {
+    "message": "دونوں صورتوں میں Visilant کا آئیکن صفحے سے باہر ہے، اس لیے سائٹ اسے خاموش، غائب یا جعلی آئیکن سے ڈھانپ نہیں سکتی۔ کمپیوٹر پر اسے ٹول بار پر پن رکھیں۔"
+  },
+  "databaseManagement": {
+    "message": "آپ کا ڈیٹا"
+  },
+  "importing": {
+    "message": "درآمد جاری ہے…"
+  },
+  "importHistoryIntro": {
+    "message": "آپ کی استعمال کردہ سائٹیں جاننے کے لیے براؤزر کی ہسٹری اسی آلے پر پڑھی جاتی ہے۔ کچھ بھی باہر نہیں بھیجا جاتا۔"
+  },
+  "importStatusNever": {
+    "message": "ابھی کچھ درآمد نہیں ہوا۔ نیچے سے درآمد شروع کریں۔"
+  },
+  "importStatusRunning": {
+    "message": "اس وقت ہسٹری درآمد ہو رہی ہے۔"
+  },
+  "importStatusComplete": {
+    "message": "تاریخوں سمیت مکمل درآمد ہو گئی۔"
+  },
+  "importStatusPartial": {
+    "message": "دورے گن لیے گئے، مگر پہلے دورے کی تاریخ اور استعمال کے دن باقی ہیں۔ انہیں مکمل کرنے کے لیے ہسٹری درآمد کریں۔"
+  },
+  "importStatusInterrupted": {
+    "message": "درآمد بیچ میں رک گئی اور پھر شروع نہیں ہوئی۔ دوبارہ چلائیں، وہیں سے جاری ہو گی جہاں رکی تھی۔"
+  },
+  "importStatusCancelled": {
+    "message": "درآمد مکمل ہونے سے پہلے روک دی گئی۔ دوروں کی تعداد نامکمل ہو سکتی ہے، دوبارہ درآمد کریں۔"
+  },
+  "importStatusFailed": {
+    "message": "پچھلی درآمد میں خرابی پیش آئی۔ دوبارہ کوشش کریں۔"
+  },
+  "importStatusUnsupported": {
+    "message": "یہ براؤزر ایکسٹینشنز کو ہسٹری پڑھنے نہیں دیتا، اس لیے درآمد کرنے کو کچھ نہیں۔ آپ کے دوروں سے سائٹیں مانوس ہوتی جائیں گی۔"
+  },
+  "importLastRun": {
+    "message": "آخری درآمد"
+  },
+  "importSitesStored": {
+    "message": "سائٹیں"
+  },
+  "importHistoryRun": {
+    "message": "ہسٹری دوبارہ درآمد کریں"
+  },
+  "importHistoryFirstRun": {
+    "message": "ہسٹری درآمد کریں"
+  },
+  "importHistoryRunDesc": {
+    "message": "دہرانا محفوظ ہے۔ اعداد ملائے جاتے ہیں، جمع نہیں کیے جاتے۔ طویل ہسٹری میں وقت لگتا ہے۔ منسوخ کرنے پر پڑھی ہوئی معلومات ضائع نہیں ہوں گی۔"
+  },
+  "statsUnknown": {
+    "message": "درج نہیں"
+  },
+  "statsNoneYet": {
+    "message": "کوئی نہیں"
+  },
+  "statsImportHint": {
+    "message": "ان معلومات کے لیے براؤزر کی ہسٹری درآمد کریں"
+  },
+  "untrackedHostBadge": {
+    "message": "شمار نہیں ہوتا"
+  },
+  "untrackedHostTitle": {
+    "message": "یہاں دورے نہیں گنے جاتے"
+  },
+  "untrackedHostText": {
+    "message": "localhost یا printer.lan جیسا نام صرف ایک نیٹ ورک میں کام کرتا ہے۔ اسے انٹرنیٹ پر کوئی رجسٹر نہیں کر سکتا، اس لیے یہ دوسری سائٹ کی نقل نہیں ہو سکتا۔ Visilant یہاں دورے نہیں گنتا اور انتباہ نہیں دیتا۔"
+  },
+  "untrackedIpBadge": {
+    "message": "IP پتہ"
+  },
+  "untrackedIpTitle": {
+    "message": "یہ IP پتہ ہے، ڈومین کا نام نہیں"
+  },
+  "untrackedIpText": {
+    "message": "یہ نجی نیٹ ورک کا پتہ ہے، جیسے گھر کے راؤٹر کا۔ انٹرنیٹ پر کوئی اس کا مالک نہیں بن سکتا، لہٰذا Visilant نہ اس کے دورے گنتا ہے نہ انتباہ دیتا ہے۔"
+  },
+  "resetData": {
+    "message": "ڈیٹا ری سیٹ کریں"
+  },
+  "visitsInfo": {
+    "message": "سائٹوں کے دوروں کی تمام معلومات"
+  },
+  "allSettings": {
+    "message": "تمام ترتیبات"
+  },
+  "resetSelectedData": {
+    "message": "منتخب ڈیٹا ری سیٹ کریں"
+  },
+  "confirmReset": {
+    "message": "ری سیٹ کی تصدیق"
+  },
+  "confirmResetMessage": {
+    "message": "کیا آپ واقعی یہ ڈیٹا ری سیٹ کرنا چاہتے ہیں؟"
+  },
+  "cannotBeUndone": {
+    "message": "یہ عمل واپس نہیں لیا جا سکتا"
+  },
+  "cancel": {
+    "message": "منسوخ کریں"
+  },
+  "reset": {
+    "message": "ری سیٹ کریں"
+  },
+  "languageSettings": {
+    "message": "زبان کی ترتیبات"
+  },
+  "selectLanguage": {
+    "message": "زبان منتخب کریں"
+  },
+  "languageEnglish": {
+    "message": "انگریزی"
+  },
+  "languageRussian": {
+    "message": "روسی"
+  },
+  "languageUkrainian": {
+    "message": "یوکرینی"
+  },
+  "showInputWarning": {
+    "message": "ٹائپ یا پیسٹ کرتے وقت"
+  },
+  "showInputWarningDesc": {
+    "message": "پاس ورڈ، کارڈ نمبر یا کوڈ غلط سائٹ پر جانے سے روکنے کے لیے انتباہ کا آخری موقع۔"
+  },
+  "showCopyWarning": {
+    "message": "کاپی کرتے وقت، یا جب سائٹ آپ کے لیے کچھ کاپی کرے"
+  },
+  "showCopyWarningDesc": {
+    "message": "کلپ بورڈ میں آپ کی منتخب چیز کے بجائے کچھ اور آ سکتا ہے، مثلاً ٹرمینل کی کمانڈ۔ اگر سائٹ بٹن دبانے پر خود کچھ کاپی کرے تو بھی یہ انتباہ ملتا ہے۔"
+  },
+  "bothWarningTriggers": {
+    "message": "دونوں صورتوں میں"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "غیر مانوس سائٹوں پر پیسٹ عارضی طور پر روکیں"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "پہلی بار پیسٹ روک دیا جاتا ہے تاکہ آپ پتہ دیکھ لیں۔ اجازت دے کر دوبارہ پیسٹ کریں، اس صفحے پر پھر نہیں پوچھا جائے گا۔ اوپر کے انتباہات بند ہوں تب بھی یہ کام کرتا ہے۔"
+  },
+  "pasteInterceptTitle": {
+    "message": "پیسٹ روک دیا گیا"
+  },
+  "pasteInterceptMessage": {
+    "message": "کچھ پیسٹ نہیں ہوا۔ یہ غیر مانوس سائٹ ہے۔ اگر یہ پاس ورڈ، کارڈ نمبر یا کوڈ ہے تو پہلے تصدیق کر لیں کہ آپ نے مطلوبہ سائٹ ہی کھولی ہے۔"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "«پیسٹ کی اجازت دیں» دبانے سے اگلی بار پیسٹ ہو سکے گا۔ بٹن دبانے کے بعد دوبارہ پیسٹ کریں۔ اس صفحے پر پھر نہیں پوچھا جائے گا۔"
+  },
+  "pasteInterceptAllow": {
+    "message": "پیسٹ کی اجازت دیں"
+  },
+  "pasteInterceptCancel": {
+    "message": "پیسٹ نہ کریں"
+  },
+  "pasteInterceptReveal": {
+    "message": "مواد دکھائیں"
+  },
+  "pasteInterceptHide": {
+    "message": "مواد چھپائیں"
+  },
+  "pasteInterceptChars": {
+    "message": "حروف"
+  },
+  "pasteInterceptKindText": {
+    "message": "متن"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "ویب پتہ"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "ای میل پتہ"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "ہندسے، جیسے کارڈ نمبر یا کوڈ"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "کب خبردار کریں؟"
+  },
+  "currentDomain": {
+    "message": "یہ پتہ"
+  },
+  "checkedDomain": {
+    "message": "جانچا گیا پتہ"
+  },
+  "baseDomain": {
+    "message": "سائٹ"
+  },
+  "relatedDomains": {
+    "message": "اس سائٹ کے پتے"
+  },
+  "foldTotal": {
+    "message": "کل"
+  },
+  "foldMax": {
+    "message": "سب سے زیادہ"
+  },
+  "familySummaryTitle": {
+    "message": "اس سائٹ کے سب پتے ملا کر"
+  },
+  "shortenerHostNotice": {
+    "message": "یہ لنک مختصر کرنے والی سروس ہے۔ اس کے لنک کسی بھی سائٹ پر لے جا سکتے ہیں۔ یہاں آپ کے دوروں کی تفصیل سے ان کی منزل معلوم نہیں ہوتی۔"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "اس سائٹ پر اور کچھ درج نہیں ہے۔"
+  },
+  "listNumberLabel": {
+    "message": "تعداد"
+  },
+  "listShowLabel": {
+    "message": "دکھائیں"
+  },
+  "listSortLabel": {
+    "message": "ترتیب"
+  },
+  "sortByName": {
+    "message": "نام"
+  },
+  "sortToName": {
+    "message": "نام سے ترتیب دیں، ابھی دکھائی گئی تعداد کے مطابق ہے"
+  },
+  "sortToNumber": {
+    "message": "دکھائی گئی تعداد سے ترتیب دیں، ابھی نام کے مطابق ہے"
+  },
+  "firstVisitOn": {
+    "message": "پہلے دورے کی تاریخ"
+  },
+  "sortOrderToAsc": {
+    "message": "صعودی ترتیب دیں، ابھی نزولی ہے"
+  },
+  "sortOrderToDesc": {
+    "message": "نزولی ترتیب دیں، ابھی صعودی ہے"
+  },
+  "caseToUpper": {
+    "message": "بڑے حروف دکھائیں، ابھی چھوٹے ہیں"
+  },
+  "caseToLower": {
+    "message": "چھوٹے حروف دکھائیں، ابھی بڑے ہیں"
+  },
+  "punycodeShowAscii": {
+    "message": "کوڈ والی شکل (Punycode) دکھائیں، ابھی پڑھنے والی شکل ہے"
+  },
+  "punycodeShowUnicode": {
+    "message": "پڑھنے والی شکل دکھائیں، ابھی کوڈ والی شکل (Punycode) ہے"
+  },
+  "domainOriginal": {
+    "message": "پڑھنے والی شکل"
+  },
+  "domainPunycode": {
+    "message": "کوڈ والی شکل (Punycode)"
+  },
+  "current": {
+    "message": "موجودہ"
+  },
+  "noVisitData": {
+    "message": "اس سائٹ کا کوئی دورہ ابھی درج نہیں ہوا۔"
+  },
+  "visitWebsite": {
+    "message": "سائٹ کھول کر دیکھیں کہ Visilant اس کے بارے میں کیا جانتا ہے"
+  },
+  "logoAlt": {
+    "message": "Visilant کا لوگو"
+  },
+  "tamperingMessage": {
+    "message": "اس صفحے نے Visilant کے انتباہات چھپانے کی کوشش کی۔ جعلی سائٹیں ایسا کرتی ہیں، کبھی اصلی سائٹوں پر بھی غلطی سے ایسا ہو جاتا ہے۔ کچھ لکھنے سے پہلے براؤزر کی ٹول بار یا ایکسٹینشنز کے مینو سے Visilant کھول کر سائٹ جانچ لیں۔"
+  },
+  "linkSafetySettings": {
+    "message": "لنک کی جانچ"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "لنک کھولنے سے پہلے اس کی منزل دکھاتا ہے۔"
+  },
+  "linkSafetyEnabled": {
+    "message": "لنک جانچیں"
+  },
+  "linkTooltipTrigger": {
+    "message": "لنک کی جانچ دکھائیں"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "کرسر رکھنے پر"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "لنک پر کرسر روکنے سے دکھائی دیتا ہے۔ اگر مختصر لنک فوراً کھوجنے کا انتخاب کیا تو اسی وقت درخواست بھیجی جاتی ہے۔"
+  },
+  "linkHoverDelay": {
+    "message": "لنک کی جانچ دکھانے میں تاخیر"
+  },
+  "linkHoverDelayDesc": {
+    "message": "کرسر کتنی دیر لنک پر رکھنا ہوگا۔"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "سیکنڈ"
+  },
+  "linkHoverDelayInstant": {
+    "message": "فوراً"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "رائٹ کلک پر (سیاقی مینو)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "لنک پر رائٹ کلک کرنے سے مینو میں «یہ لنک جانچیں» آتا ہے۔"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "فون پر دستیاب نہیں کیونکہ لنک پر رکھنے کے لیے کرسر نہیں ہے۔"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android کے Firefox میں دستیاب نہیں۔ اس میں ایکسٹینشنز دیر تک دبانے والے مینو میں اختیارات شامل نہیں کر سکتیں۔"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "اس آلے پر کرسر اور رائٹ کلک نہیں، اس لیے جانچ صرف تب نظر آتی ہے جب لنک کھلنے سے روکا جائے۔ نیچے طے کریں کہ کون سے لنک روکنے ہیں۔"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "یہ براؤزر ایکسٹینشنز کو دیر تک دبانے والے مینو میں اختیارات شامل نہیں کرنے دیتا، اس لیے جانچ لنک پر کرسر روکنے سے دکھائی دیتی ہے۔"
+  },
+  "linkShowVisitCount": {
+    "message": "لنک جانچتے وقت مانوس ہونے کی تفصیل دکھائیں"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "کب نتیجے کی بنیاد بھی دکھائی جائے، یعنی دورے، استعمال کے دن اور پہلے دورے سے گزرے دن۔"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "ہمیشہ"
+  },
+  "linkShowVisitCountNever": {
+    "message": "کبھی نہیں"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "صرف غیر مانوس سائٹوں کے لیے"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "صرف مانوس سائٹوں کے لیے"
+  },
+  "linkShortUrlSection": {
+    "message": "مختصر لنک"
+  },
+  "linkShortUrlModeOff": {
+    "message": "کبھی منزل نہ کھوجیں"
+  },
+  "linkShortUrlModeButton": {
+    "message": "بٹن دبانے پر منزل کھوجیں"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "جب تک آپ لنک کی جانچ میں بٹن نہ دبائیں کوئی درخواست نہیں جاتی۔"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "فوراً منزل کھوجیں"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "آپ جو مختصر لنک دیکھیں، اس کے راستے میں آخری سائٹ سمیت ہر سائٹ کو فوراً درخواست جاتی ہے، چاہے آپ کلک نہ بھی کریں۔"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "منزل کی سائٹ کے ساتھ مکمل پتہ بھی دکھائیں"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "راستے کا ہر مرحلہ دکھائیں"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "ہر لنک کی منزل کھوجنے کا اختیار دیں، چاہے وہ مختصر شمار نہ ہو"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "ایسی لنک مختصر کرنے والی سروس کے لیے جو پہلے سے فہرست میں نہ ہو۔ «فوراً منزل کھوجیں» کے ساتھ آپ کے دیکھے ہر لنک کو درخواست جائے گی۔"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "لنک مختصر کرنے والی سروسز کی فہرستیں"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "ہر سطر پر سادہ متن میں ایسی سروسز کی فہرست کا ایک پتہ دیں۔ بٹن دبانے پر فہرستیں ڈاؤن لوڈ ہوں گی۔"
+  },
+  "linkScopeMode": {
+    "message": "کہاں فعال ہو"
+  },
+  "linkScopeModeDesc": {
+    "message": "لنک کہاں جانچے جائیں۔ ہر سائٹ بہتر ہے کیونکہ غیر متوقع لنک کہیں بھی آ سکتا ہے۔"
+  },
+  "linkScopeEverywhere": {
+    "message": "ہر سائٹ"
+  },
+  "linkScopeWhitelist": {
+    "message": "صرف ان سائٹوں پر"
+  },
+  "linkScopeBlacklist": {
+    "message": "ان سائٹوں کے سوا ہر جگہ"
+  },
+  "linkScopeDomains": {
+    "message": "ہر سطر پر ایک ڈومین"
+  },
+  "linkScopeDomainsNote": {
+    "message": "ہر سطر پر ایک ڈومین، اس کے ذیلی ڈومین بھی شامل ہیں۔"
+  },
+  "linkTooltipFamiliar": {
+    "message": "مانوس سائٹ"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "غیر مانوس سائٹ"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "کبھی نہیں کھولی"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "لنک ایک سائٹ دکھاتا ہے مگر کسی اور پر لے جاتا ہے۔"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "دکھائی گئی سائٹ"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "منزل"
+  },
+  "addressMeantToReadAs": {
+    "message": "یوں پڑھا جاتا ہے"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ سے پہلے گمراہ کن نام کو نظر انداز کریں"
+  },
+  "domainMarkerIpHost": {
+    "message": "ڈومین کے نام کی جگہ IP پتہ"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} پر کوئی بھی سائٹ بنا سکتا ہے۔ یہ سائٹ پلیٹ فارم خود نہیں چلاتا۔"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "یہ {domain} جیسا بنایا گیا ہے مگر اصل سائٹ {site} ہے"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "ذیلی ڈومینوں کی بہت زیادہ سطحیں"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "پتے کے ایک ہی حصے میں مختلف رسم الخط"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "صرف {alphabet} حروف جو لاطینی حروف جیسے دکھتے ہیں"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "نام لاطینی لگتا ہے مگر پتہ مختلف ہے۔"
+  },
+  "domainMarkerNonLatin": {
+    "message": "لاطینی لاحقے {ending} سے پہلے {alphabet} حروف میں {name}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{alphabet} حروف میں {name} اور اس کے بعد {endingAlphabet} حروف میں {ending}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "{alphabet} حروف میں {name} اور اس کے بعد دوسرے رسم الخط میں {ending}"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant کے مطابق نام اور اس کا لاحقہ ایک ہی رسم الخط میں ہونے چاہئیں۔"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant کو {alphabet} حروف والے نام کے ساتھ اسی رسم الخط کا لاحقہ متوقع ہوتا ہے، جیسے {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "سیریلک"
+  },
+  "scriptGreek": {
+    "message": "یونانی"
+  },
+  "scriptArmenian": {
+    "message": "آرمینیائی"
+  },
+  "scriptGeorgian": {
+    "message": "جارجیائی"
+  },
+  "scriptHebrew": {
+    "message": "عبرانی"
+  },
+  "scriptArabic": {
+    "message": "عربی"
+  },
+  "scriptDevanagari": {
+    "message": "دیوناگری"
+  },
+  "scriptBengali": {
+    "message": "بنگالی"
+  },
+  "scriptThai": {
+    "message": "تھائی"
+  },
+  "scriptCjk": {
+    "message": "چینی، جاپانی یا کوریائی"
+  },
+  "scriptOther": {
+    "message": "غیر لاطینی"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "مانوس سائٹ"
+  },
+  "lookalikeWhoProvider": {
+    "message": "معروف ای میل سروس"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "شاید کچھ حروف بدل کر ہم شکل حروف لگائے گئے ہیں تاکہ پتہ {who} {site} جیسا لگے"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "شاید ایک دو حروف بدلے گئے ہیں تاکہ پتہ {who} {site} جیسا لگے"
+  },
+  "lookalikeReasonContains": {
+    "message": "شاید اضافی متن لگا کر اسے {who} {site} جیسا بنایا گیا ہے"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "شاید اسے {who} {site} جیسا بنایا گیا ہے مگر اصل سائٹ {real} ہے"
+  },
+  "lookalikeReasonSameName": {
+    "message": "شاید مختلف لاحقے کے ساتھ اسے {who} {site} جیسا بنایا گیا ہے"
+  },
+  "verdictUnchecked": {
+    "message": "جانچ نہیں ہوئی"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "لنک کی جانچ نہیں ہوئی"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ابھی اس سائٹ کو جانچ نہ سکا، اس لیے معلوم نہیں کہ آپ یہاں پہلے آئے ہیں یا نہیں۔ عموماً صفحہ دوبارہ لوڈ کرنے سے مسئلہ حل ہو جاتا ہے۔"
+  },
+  "linkInterceptOpen": {
+    "message": "لنک کھولیں"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "نئے ٹیب میں کھولیں"
+  },
+  "linkInterceptAllowLink": {
+    "message": "اس لنک کی اجازت دیں"
+  },
+  "mismatchVisitsHidden": {
+    "message": "ترتیبات کی وجہ سے پوشیدہ"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "آپ کے مقامی نیٹ ورک کا لنک"
+  },
+  "linkInterceptLocalHint": {
+    "message": "یہ لنک آپ کے کمپیوٹر یا نیٹ ورک کے کسی آلے جیسے راؤٹر پر لے جاتا ہے، انٹرنیٹ کی کسی سائٹ پر نہیں۔ کوئی ویب صفحہ اس سے آلے کی ترتیبات بدل سکتا ہے۔"
+  },
+  "linkInterceptTitle": {
+    "message": "آگے غیر مانوس سائٹ ہے"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "مختصر لنک"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "لنک کی جانچ"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "اگر آپ اپنی معمول کی سائٹ پر جانا چاہتے تھے تو یہ آپ کا پاس ورڈ یا رقم چرانے والی نقل ہو سکتی ہے۔ اصل سائٹ حسب معمول بُک مارک سے یا پتہ لکھ کر کھولیں۔"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "سائٹ کی تفصیل"
+  },
+  "linkInterceptContinue": {
+    "message": "پھر بھی کھولیں"
+  },
+  "linkInterceptStatus": {
+    "message": "کیفیت"
+  },
+  "linkTooltipDestination": {
+    "message": "منزل"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "نئے ٹیب میں سائٹ کی تفصیل"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "یہ لنک جانچیں"
+  },
+  "linkTooltipShortener": {
+    "message": "مختصر لنک"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "اصل منزل"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "لنک کی منزل کھوج رہے ہیں…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "لنک آپ کے نیٹ ورک میں راؤٹر یا قریبی کمپیوٹر تک پہنچتا ہے۔ Visilant وہیں رک جاتا ہے، اس لیے آخری منزل معلوم نہیں۔"
+  },
+  "linkTooltipResolveError": {
+    "message": "لنک کی منزل معلوم نہ ہو سکی"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant نے لنک کا راستہ دیکھا۔ یہ اسی سائٹ پر رہا۔"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "مختصر لنک کی منزل نہ ملی۔ ممکن ہے لنک خراب ہو یا سروس نے جانچ روک دی ہو۔"
+  },
+  "linkResolveTry": {
+    "message": "منزل معلوم کرنے کی کوشش کریں"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "مختصر لنک کی منزل کھوجنے پر راستے کی ہر سائٹ، حتیٰ کہ آخری کو بھی درخواست جاتی ہے۔ ہر سائٹ کو آپ کا انٹرنیٹ پتہ دکھتا ہے۔ ایک بار کا لنک بیکار ہو سکتا ہے۔ نہ صفحہ دکھایا جاتا ہے نہ اسکرپٹ چلتا ہے۔"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "دوبارہ کوشش کریں"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "لنک کی اصل منزل چھپی ہوئی ہے۔"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "راستے کے مراحل"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "غالباً"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant نے لنک ایسے مہمان کی طرح کھولا جو سائن اِن نہیں ہے۔ سائن اِن صارف کو سائٹ دوسرا صفحہ دکھا سکتی ہے، اس لیے آپ کسی اور جگہ پہنچ سکتے ہیں۔ کچھ صفحات تبھی آگے بھیجتے ہیں جب اصل براؤزر میں کھلیں، جو Visilant نہیں کرتا۔"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "لنک مختصر کرنے والی سروس قرار دیں"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "آپ کی لنک مختصر کرنے والی سروسز"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "ہر سطر پر ایک، ذیلی ڈومین سمیت۔ پہلے سے موجود فہرست میں شامل ہوں گی۔"
+  },
+  "antiTamperingSettings": {
+    "message": "چھیڑ چھاڑ سے تحفظ"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "اگر صفحہ Visilant کے انتباہات چھپائے تو اطلاع ملے گی۔ کچھ اصلی سائٹوں پر غلط اطلاع آ سکتی ہے۔ انہیں نیچے شامل کر سکتے ہیں، مگر پھر وہ چپکے سے انتباہات چھپا سکیں گی۔ صرف قابل اعتماد سائٹیں شامل کریں۔"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "مستثنیٰ ڈومین"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "ہر سطر پر ایک، ذیلی ڈومین سمیت۔ ان سائٹوں پر چھیڑ چھاڑ سے تحفظ بند ہے۔"
+  },
+  "antiTamperingProtected": {
+    "message": "نگرانی جاری ہے کہ یہ سائٹ Visilant کے انتباہات چھپاتی ہے یا نہیں"
+  },
+  "antiTamperingNotProtected": {
+    "message": "سائٹ کی جانب سے Visilant کے انتباہات چھپانے کی نگرانی بند ہے"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "بند کریں"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "چالو کریں"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant دیکھتا ہے کہ صفحہ اس کے انتباہات تو نہیں چھپا رہا۔ جعلی سائٹ ایسا کر سکتی ہے۔"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant اس سائٹ کی نگرانی کر رہا ہے۔ انتباہات چھپانے پر آپ کو بتایا جائے گا۔ صرف ایسی جانی پہچانی سائٹ پر نگرانی بند کریں جو غلط اطلاع کا باعث بنے۔ جعلی سائٹ بھی یہی چاہے گی کہ آپ نگرانی بند کر دیں۔"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant اس سائٹ کی نگرانی نہیں کر رہا، اس لیے انتباہات چھپانے کا پتا نہیں چلے گا۔ غلط اطلاعات آنا بند ہوں تو نگرانی دوبارہ چالو کریں۔"
+  },
+  "themeSettings": {
+    "message": "تھیم"
+  },
+  "themeSystem": {
+    "message": "سسٹم کے مطابق"
+  },
+  "themeLight": {
+    "message": "روشن"
+  },
+  "themeDark": {
+    "message": "تاریک"
+  },
+  "emailTooltipTitle": {
+    "message": "ای میل پتہ"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "لنک ایک پتہ دکھاتا ہے مگر ای میل کسی اور پتے پر جائے گی۔"
+  },
+  "emailTooltipActualAddress": {
+    "message": "وصول کنندہ"
+  },
+  "emailMismatchHowTo": {
+    "message": "مختلف حصے الگ الگ کالموں میں ہیں۔ مشترک حصے دونوں کالموں پر ایک بار دکھائے جاتے ہیں۔"
+  },
+  "emailUsernameLabel": {
+    "message": "صارف نام"
+  },
+  "emailMismatchNoUsername": {
+    "message": "لنک کے متن میں نہیں"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "وصول کنندہ ({total} میں سے {n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "دوروں سے فیصلہ نہیں ہوتا، یہ ڈومین کوئی نہیں کھولتا"
+  },
+  "emailTooltipParams": {
+    "message": "پیغام کے پہلے سے بھرے ہوئے خانے"
+  },
+  "emailSuspiciousPattern": {
+    "message": "معروف لاحقہ ڈومین کے درمیان میں ہے"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "صارف نام میں ایک پوشیدہ حرف ہے۔ اس کے بغیر ویسا ہی نظر آنے والا پتہ الگ ہے۔"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "صارف نام میں {n} پوشیدہ حروف ہیں۔ ان کے بغیر ویسا ہی نظر آنے والا پتہ الگ ہے۔"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "صارف نام کا ایک حرف لاطینی لگتا ہے مگر {alphabet} ہے۔"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "صارف نام کے {n} حروف لاطینی لگتے ہیں مگر {alphabet} ہیں۔"
+  },
+  "emailLocalReadsAs": {
+    "message": "یہ {reads} پڑھا جاتا ہے مگر پتہ الگ ہے۔"
+  },
+  "emailLocalPassesFor": {
+    "message": "یہ لاطینی حروف والے صارف نام جیسا دکھتا ہے مگر نام الگ ہے۔"
+  },
+  "emailLocalStyled": {
+    "message": "صارف نام میں عام حروف یا ہندسوں کی چوڑی یا آرائشی شکلیں ہیں۔ یہ {reads} پڑھا جاتا ہے مگر پتہ الگ ہے۔"
+  },
+  "emailLocalMixed": {
+    "message": "صارف نام میں لاطینی اور {alphabet} حروف ملے ہوئے ہیں۔ کچھ ای میل سروسز ایسے پتے پر پیغام نہیں بھیج سکتیں۔"
+  },
+  "emailLocalMarks": {
+    "message": "صارف نام کے حروف پر ایسے نشان ہیں جو سادہ a سے z پر نہیں ہوتے۔ ان کے بغیر {plain} ایک الگ پتہ ہے۔"
+  },
+  "emailLocalScript": {
+    "message": "صارف نام لاطینی کی بجائے {alphabet} حروف میں ہے۔ کچھ ای میل سروسز ایسے پتے پر پیغام نہیں بھیج سکتیں۔"
+  },
+  "emailLocalOther": {
+    "message": "صارف نام میں عام لاطینی حروف، ہندسوں اور نشانوں کے علاوہ بھی علامات ہیں۔ کچھ ای میل سروسز ایسے پتے پر پیغام نہیں بھیج سکتیں۔"
+  },
+  "emailOpenMailApp": {
+    "message": "ای میل ایپ کھولیں"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Visilant سے منتخب متن جانچیں"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Visilant سے QR کوڈ اسکین کریں"
+  },
+  "qrNotFound": {
+    "message": "تصویر میں QR کوڈ نہیں ملا"
+  },
+  "qrDecodeError": {
+    "message": "یہ تصویر پڑھی نہ جا سکی"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant یہاں کوڈ جانچ نہ سکا۔ صفحہ دوبارہ لوڈ کر کے پھر اسکین کریں۔ کوڈ میں یہ ہے:"
+  },
+  "qrPayloadType": {
+    "message": "مواد کی قسم"
+  },
+  "qrTypeTel": {
+    "message": "فون نمبر"
+  },
+  "qrTypeWifi": {
+    "message": "Wi-Fi نیٹ ورک"
+  },
+  "qrTypeSms": {
+    "message": "ایس ایم ایس"
+  },
+  "qrTypeGeo": {
+    "message": "مقام"
+  },
+  "qrTypeText": {
+    "message": "متن"
+  },
+  "checkFieldTitle": {
+    "message": "لنک، ای میل پتہ یا QR کوڈ جانچیں"
+  },
+  "checkFieldPlaceholder": {
+    "message": "لنک، ڈومین یا ای میل پتہ پیسٹ کریں"
+  },
+  "checkFieldButton": {
+    "message": "جانچیں"
+  },
+  "checkFieldPasteHint": {
+    "message": "یا QR کوڈ کی تصویر یہاں پیسٹ کریں یا گھسیٹ کر چھوڑیں"
+  },
+  "checkFieldInvalid": {
+    "message": "جانچنے کے لیے لنک، ڈومین یا ای میل پتہ درج کریں"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR کوڈ کی تصویر منتخب کریں"
+  },
+  "emailPublicProvider": {
+    "message": "عوامی ای میل سروس"
+  },
+  "emailPublicProviderHint": {
+    "message": "یہاں کوئی بھی پتہ بنا سکتا ہے، اس لیے ڈومین پر بھروسا کرنے کے بجائے صارف نام دیکھیں۔"
+  },
+  "emailDisposableDomain": {
+    "message": "عارضی ای میل سروس"
+  },
+  "emailDisposableHint": {
+    "message": "یہاں کوئی بھی لمحوں میں نام بتائے بغیر پتہ بنا سکتا ہے۔ حقیقی کمپنیاں شاذ ہی ایسا پتہ استعمال کرتی ہیں۔"
+  },
+  "emailCaveatTitle": {
+    "message": "کسی مشکوک ای میل کی وجہ سے جانچ رہے ہیں؟ پہلے یہ پڑھیں"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "صرف پتے کی جانچ ہوئی ہے۔ پیغام یا بھیجنے والے سرور کی نہیں۔ اوپر کی کسی بات سے پیغام کا محفوظ ہونا ثابت نہیں ہوتا۔"
+  },
+  "emailCaveatReadAddress": {
+    "message": "صارف نام میں ایک حرف بدلنا کافی ہے۔ اگر اس شخص کا کوئی پرانا پیغام ہے تو دونوں پتے ملا کر دیکھیں۔"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "اصلی بھیجنے والے کا اکاؤنٹ بھی ہیک ہو سکتا ہے۔ غور کریں کہ پیغام آپ سے کیا چاہتا ہے۔"
+  },
+  "emailCaveatLinks": {
+    "message": "پیغام کا لنک یا QR کوڈ بھی Visilant سے جانچ سکتے ہیں۔ نئی سائٹ کھولنے سے پہلے {virustotal-url} یا {urlscan} پر دیکھیں کہ اسے خطرناک تو رپورٹ نہیں کیا گیا۔"
+  },
+  "emailCaveatAttachments": {
+    "message": "مشکوک منسلکہ نہ کھولیں۔ کسی قابل اعتماد شخص سے پوچھیں یا فائل {virustotal-file} کو بھیجیں۔ شک ہو تو ڈاؤن لوڈ ہی نہ کریں۔"
+  },
+  "addressCompareTitle": {
+    "message": "قابل اعتماد پتے سے موازنہ کریں"
+  },
+  "addressCompareHint": {
+    "message": "ایسا پتہ پیسٹ کریں جو آپ کے علم میں درست ہے، مثلاً کسی پرانے پیغام سے۔ ہر فرق نمایاں ہو جائے گا۔"
+  },
+  "addressComparePlaceholder": {
+    "message": "پرانے پیغام کا پتہ"
+  },
+  "addressCompareChecked": {
+    "message": "زیر جانچ"
+  },
+  "addressCompareKnown": {
+    "message": "قابل اعتماد"
+  },
+  "addressCompareIdentical": {
+    "message": "دونوں پتے بالکل ایک جیسے ہیں"
+  },
+  "addressCompareCaseOnly": {
+    "message": "دونوں پتوں میں فرق صرف بڑے اور چھوٹے حروف کا ہے۔ ڈومین پر اس کا اثر نہیں پڑتا اور میل سرور بھی نام اسی طرح پڑھتے ہیں۔"
+  },
+  "addressCompareDiffers": {
+    "message": "دونوں پتوں میں {n} حروف کا فرق ہے"
+  },
+  "addressCompareDiffersOne": {
+    "message": "دونوں پتوں میں ایک حرف کا فرق ہے"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "اس متن میں ای میل پتہ نہیں ملا"
+  },
+  "emailListsTitle": {
+    "message": "ای میل پتے"
+  },
+  "emailListsDesc": {
+    "message": "ای میل پتہ جانچنے والی موجودہ فہرستوں میں آپ کے اضافے۔"
+  },
+  "emailCustomPublicLabel": {
+    "message": "عوامی ای میل سروسز"
+  },
+  "emailCustomPublicDesc": {
+    "message": "ہر سطر پر ایک ڈومین، ذیلی ڈومین سمیت۔ یہ پتے عوامی ای میل سروس کے طور پر دکھائے جائیں گے اور آپ کے دوروں سے نہیں جانچے جائیں گے۔"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "عارضی ای میل سروسز"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "ہر سطر پر ایک ڈومین، ذیلی ڈومین سمیت۔ یہ پتے عارضی ای میل سروس کے طور پر دکھائے جائیں گے اور آپ کے دوروں سے نہیں جانچے جائیں گے۔"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "عارضی ای میل سروسز کی فہرستیں"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "ہر سطر پر ڈومینوں کی سادہ متن والی فہرست کا ایک پتہ دیں۔"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "عوامی ای میل سروسز کی فہرستیں"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "ہر سطر پر ڈومینوں کی سادہ متن والی فہرست کا ایک پتہ۔ صرف ان فہرستوں والے ڈومین اب بھی دوروں سے جانچے جائیں گے، ساتھ یہ نوٹ ہو گا کہ وہاں کوئی بھی اکاؤنٹ بنا سکتا ہے۔"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "ابھی اپ ڈیٹ کریں"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "ڈومین لوڈ ہوئے"
+  },
+  "emailDisposableUpdateError": {
+    "message": "فہرست لوڈ نہ ہو سکی، پتہ جانچیں"
+  },
+  "checkPanelTitle": {
+    "message": "پتے کی جانچ"
+  },
+  "closeDialog": {
+    "message": "بند کریں"
+  },
+  "emailDomainLabel": {
+    "message": "ڈومین"
+  },
+  "externalLookupsTitle": {
+    "message": "دوسری جگہ جانچیں"
+  },
+  "externalLookupsCaveat": {
+    "message": "ہر لنک پس منظر کے ٹیب میں دوسری سائٹ کھولتا ہے۔ اسے ڈومین اور آپ کا انٹرنیٹ پتہ نظر آئے گا۔"
+  },
+  "lookupServicesDesc": {
+    "message": "ہر سطر میں ایک اندراج یوں لکھیں: نام = https://example.com/check/{domain}۔ صرف {domain} والے https لنک قبول ہیں۔ سب لنک چھپانے کے لیے خانہ خالی کریں۔"
+  },
+  "lookupServicesNote": {
+    "message": "یہ صرف لنک ہیں۔ کلک کرنے سے پہلے کوئی درخواست نہیں بھیجی جاتی۔"
+  },
+  "optionsVerbose": {
+    "message": "وضاحتیں"
+  },
+  "optionsVerboseDesc": {
+    "message": "اس صفحے پر ہر ترتیب کے نیچے اسی طرح کی وضاحت دکھاتا ہے۔"
+  },
+  "sectionReset": {
+    "message": "اس حصے کی ابتدائی ترتیبات بحال کریں"
+  },
+  "emailDisposableSources": {
+    "message": "ذرائع"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "ناکام"
+  },
+  "welcomeTitle": {
+    "message": "Visilant تیار ہے"
+  },
+  "welcomeSubtitle": {
+    "message": "ایک کام آپ کے لیے کر دیا گیا ہے۔"
+  },
+  "welcomeWhyTitle": {
+    "message": "آپ کی ہسٹری کیوں پڑھی گئی؟"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant آپ کو غیر مانوس سائٹوں سے خبردار کرتا ہے، اس لیے پہلے اسے جاننا ہے کہ آپ کون سی سائٹیں استعمال کرتے ہیں۔ اسی لیے براؤزر کی ہسٹری ایک بار پڑھی جاتی ہے۔"
+  },
+  "welcomeStatusReading": {
+    "message": "براؤزر کی ہسٹری پڑھی جا رہی ہے…"
+  },
+  "welcomeStatusSaving": {
+    "message": "ملی ہوئی معلومات محفوظ ہو رہی ہیں…"
+  },
+  "welcomeStatusDone": {
+    "message": "باقاعدہ استعمال والی سائٹوں پر انتباہ نہیں ملے گا۔ نئی یا کم استعمال والی سائٹوں پر ملے گا۔"
+  },
+  "welcomeStatusFailed": {
+    "message": "درآمد مکمل نہیں ہوئی۔ Visilant اب بھی ہر سائٹ کو نئی سمجھتا ہے۔ آپ دوبارہ کوشش کر سکتے ہیں۔"
+  },
+  "welcomeStatusCancelled": {
+    "message": "درآمد مکمل ہونے سے پہلے روک دی گئی۔ آپ دوبارہ چلا سکتے ہیں۔"
+  },
+  "welcomeDetailsRunning": {
+    "message": "دورے گنے جا چکے ہیں۔ پہلے دورے کی تاریخیں اور استعمال کے دن درج ہو رہے ہیں۔ تب تک مانوس سائٹوں پر بھی انتباہ مل سکتا ہے۔"
+  },
+  "welcomeKeepOpen": {
+    "message": "یہ صفحہ بند کر کے براؤزنگ جاری رکھ سکتے ہیں۔ براؤزر بند کریں گے تو اگلی بار درآمد وہیں سے چلے گی جہاں رکی تھی۔"
+  },
+  "welcomeTabDone": {
+    "message": "درآمد مکمل ہوئی"
+  },
+  "welcomeDetailsFailed": {
+    "message": "دورے گنے گئے، مگر پہلے دورے کی تاریخیں اور استعمال کے دن درج ہونے کا کام مکمل نہیں ہوا۔ تب تک مانوس سائٹوں پر بھی انتباہ مل سکتا ہے۔"
+  },
+  "welcomeSavedTitle": {
+    "message": "کیا محفوظ کیا گیا؟"
+  },
+  "welcomeSavedHostname": {
+    "message": "سائٹ کے ہوسٹ کا نام، جیسے example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "آپ کتنی بار وہاں گئے"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "آپ کے پہلے درج شدہ دورے کی تاریخ"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "آپ آخری بار کب وہاں گئے"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "آپ کتنے الگ الگ دن وہاں گئے"
+  },
+  "welcomeSavedRetention": {
+    "message": "براؤزر پرانی ہسٹری مٹا دیتے ہیں، اس لیے برسوں سے استعمال ہونے والی سائٹ کے دورے کم اور پہلے دورے کی تاریخ بعد کی دکھ سکتی ہے۔ اب سے Visilant خود گنتی رکھے گا۔"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "کچھ نہیں پڑھا گیا، ضرورت بھی نہیں تھی۔"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "شروع میں معلومات کیوں نہیں ہوتیں؟"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant غیر مانوس سائٹوں سے خبردار کرتا ہے اور یہ براؤزر ایکسٹینشنز کو ہسٹری نہیں دیتا۔ کچھ عرصہ آپ کا بینک اور برسوں سے استعمال ہونے والی دوسری سائٹیں بھی غیر مانوس رہیں گی، یہاں تک کہ آپ انہیں کافی بار کھول لیں۔"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "براؤزنگ کے دوران کیا ریکارڈ ہوتا ہے؟"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "پہلی بار سائٹ کھولنے سے لے کر، اس سے پہلے کا کچھ نہیں۔"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "کیا محفوظ نہیں کیا گیا؟"
+  },
+  "welcomeNotSaved": {
+    "message": "صفحات کے پتے، عنوانات، تلاش کے الفاظ اور جو کچھ آپ نے ٹائپ کیا۔"
+  },
+  "welcomeStorageTitle": {
+    "message": "کہاں محفوظ ہے؟"
+  },
+  "welcomeStorageBody": {
+    "message": "اسی آلے کے اسی براؤزر میں۔ Visilant کا کوئی سرور یا اکاؤنٹ نہیں۔ ترتیبات میں جا کر سب کچھ مٹا سکتے ہیں۔"
+  },
+  "welcomeOpenSettings": {
+    "message": "ترتیبات کھولیں"
+  },
+  "welcomeDone": {
+    "message": "ہو گیا"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "ترتیبات پر ایک نظر ڈالیں"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant استعمال کے اعداد جمع نہیں کرتا۔ ابتدائی ترتیبات صرف ایک شخص کا اندازہ ہیں کہ زیادہ تر لوگوں کو کیا مناسب لگے گا۔ انتباہ کب، کیوں اور کیسے ملے، سب بدل سکتے ہیں۔"
+  },
+  "emailMailSitesLabel": {
+    "message": "ای میل سروس کی سائٹیں"
+  },
+  "emailMailSitesDesc": {
+    "message": "ہر ڈومین کی ای میل کہاں پڑھی جاتی ہے۔ ہر سطر میں ایک جوڑا، جیسے gmail.com = mail.google.com۔ معروف سروسز پہلے ہی شامل ہیں۔"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "ای میل سروس کی سائٹوں کی فہرستیں"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "ہر سطر پر ایک پتہ، جو اسی طرز کی فہرست کا ہو۔"
+  },
+  "mailSiteLabel": {
+    "message": "ای میل یہاں پڑھی جاتی ہے"
+  },
+  "mailSiteNote": {
+    "message": "اس ڈومین کی ای میل یہاں درج سائٹ پر پڑھی جاتی ہے، اس لیے اس سائٹ کے دورے ڈومین کے دوروں سے زیادہ مفید ہیں۔"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "کچھ سائٹیں براؤزر کی محفوظ ہسٹری سے بھی پرانی ہیں"
+  },
+  "familiarityNoDatesText": {
+    "message": "سائٹوں کے استعمال کے دن یا پہلے دورے کی تاریخ درج نہیں اور براؤزر کی ہسٹری میں بھی باقی نہیں۔ یہ دونوں شرطیں ان سائٹوں کے لیے نامکمل رہیں گی۔"
+  },
+  "familiarityNoImportTitle": {
+    "message": "کچھ سائٹیں Visilant سے پہلے سے موجود تھیں"
+  },
+  "familiarityNoImportText": {
+    "message": "سائٹوں کے استعمال کے دن یا پہلے دورے کی تاریخ درج نہیں۔ براؤزر ایکسٹینشنز کو ہسٹری نہیں دیتا۔ یہ دونوں شرطیں ان سائٹوں کے لیے نامکمل رہیں گی۔"
+  },
+  "settingsNotSaved": {
+    "message": "تبدیلی محفوظ نہیں ہوئی۔ براؤزر نے یہ وجہ بتائی: {reason}۔ دوبارہ کوشش کریں۔"
+  },
+  "settingsNotSavedFull": {
+    "message": "تبدیلی محفوظ نہیں ہوئی۔ ہم وقت ترتیبات کی جگہ بھر گئی ہے۔ نیچے کی کوئی فہرست مختصر کر کے دوبارہ کوشش کریں۔"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "تبدیلی محفوظ نہیں ہوئی۔ براؤزر تھوڑے وقت میں محدود تبدیلیاں ہی قبول کرتا ہے۔ چند منٹ بعد دوبارہ کوشش کریں۔"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "تبدیلی محفوظ نہیں ہوئی اور براؤزر نے وجہ نہیں بتائی۔ دوبارہ کوشش کریں۔"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "تبدیلی محفوظ نہیں ہوئی۔ Visilant کے ترتیبات محفوظ کرنے والے حصے نے جواب نہیں دیا۔ صفحہ دوبارہ لوڈ کریں۔ مسئلہ باقی رہے تو براؤزر کے ایکسٹینشنز صفحے پر Visilant بند کر کے پھر چالو کریں۔"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "مزید اندراج ای میل پتہ نہیں لگے، اس لیے جانچے نہیں گئے"
+  },
+  "emailRecipientsSummary": {
+    "message": "وصول کنندگان {recipients} · ڈومین {domains}"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "وصول کنندگان {recipients} · ایک ڈومین"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "صارف نام @ ڈومین"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "ڈومین پر کرسر رکھیں یا پتہ کھولیں۔ اسی ڈومین کے تمام پتوں میں ڈومین کے گرد {frame} بنے گا۔ اگر نہ بنے تو کسی اور پتے کا یہ ڈومین نہیں۔"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "جامنی فریم"
+  },
+  "emailRecipientsChoose": {
+    "message": "اوپر سے پتہ منتخب کر کے اسے بڑا دیکھیں اور کسی قابل اعتماد پتے سے ملائیں۔"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · وصول کنندہ {n} از {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "بنیادی وصول کنندہ۔ پیغام ملنے والے ہر شخص کو یہ پتہ نظر آتا ہے۔"
+  },
+  "emailFieldCcHelp": {
+    "message": "نقل برائے اطلاع۔ پیغام ملنے والے ہر شخص کو یہ پتہ نظر آتا ہے۔"
+  },
+  "emailFieldBccHelp": {
+    "message": "پوشیدہ نقل۔ پیغام یہاں بھی جاتا ہے مگر باقی وصول کنندگان یہ پتہ نہیں دیکھ سکتے۔"
+  },
+  "cautionsOne": {
+    "message": "ایک قابل توجہ بات"
+  },
+  "cautionsMany": {
+    "message": "{n} قابل توجہ باتیں"
+  },
+  "emailFieldTo": {
+    "message": "بنام"
+  },
+  "emailFieldCc": {
+    "message": "نقل"
+  },
+  "emailFieldBcc": {
+    "message": "پوشیدہ نقل"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "سائٹ کی جانچ جاری ہے"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "سائٹ کی جانچ کے دوران پیسٹ تھوڑی دیر کے لیے روکا گیا ہے۔ ابھی کچھ پیسٹ نہیں ہوا۔"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "سائٹ Visilant کے لیے غیر مانوس تھی، اس لیے پیسٹ روکا گیا اور کچھ پیسٹ نہیں ہوا۔ آپ کے دوروں سے اب یہ مانوس ہو گئی ہے۔ پھر پیسٹ کریں۔"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "اس آلے پر جانچ بروقت نہیں ہو سکی، اس لیے پیسٹ روکا گیا اور کچھ پیسٹ نہیں ہوا۔ یہ مانوس سائٹ ہے۔ دوبارہ پیسٹ کریں۔"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "اس آلے پر جانچ بروقت نہیں ہو سکی، اس لیے پیسٹ روکا گیا اور کچھ پیسٹ نہیں ہوا۔ اس سائٹ کے انتباہات بند ہیں۔ دوبارہ پیسٹ کریں۔"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "آپ کا موجودہ صفحہ"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "سائٹ کی جانچ نہ ہو سکی"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "کچھ پیسٹ نہیں ہوا۔ Visilant ابھی سائٹ جانچ نہیں سکا۔ صفحہ دوبارہ لوڈ کر کے کوشش کریں۔ آپ کا لکھا ہوا متن ضائع ہو سکتا ہے۔ اگر سائٹ کا یقین ہے تو «پیسٹ کی اجازت دیں» دبا کر پھر پیسٹ کریں۔"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "سمجھ گیا"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant پس منظر میں لنک خود کھولتا ہے، ایسے مہمان کی طرح جو کہیں سائن اِن نہیں۔ آپ کی لاگ اِن معلومات نہیں بھیجی جاتیں، مگر آخری سائٹ سمیت راستے کی ہر سائٹ کو آپ کے انٹرنیٹ پتے سے دورہ نظر آتا ہے۔ اگر لنک کھلتے ہی کوئی کام کرتا ہے، جیسے ای میل کی تصدیق یا رکنیت ختم کرنا، تو وہ کام ہو جائے گا۔ ایک بار کا لنک شاید پھر آپ کے لیے نہ چلے۔ کبھی منزل جاننے کے لیے پہلے اصل براؤزر میں صفحہ کھولنا پڑتا ہے، اس لیے Visilant منزل نہیں جان پاتا۔"
+  },
+  "addressSpellingHelp": {
+    "message": "اگر پتے میں عام لاطینی a سے z کے علاوہ حروف ہوں تو اس کی دو شکلیں ہوتی ہیں۔ ایک پڑھنے والی اور ایک کوڈ والی جس میں ‎xn--‎ ہوتا ہے اور جسے Punycode کہتے ہیں۔ پتہ ایک ہی ہے۔ دوسری زبان کے حروف بالکل لاطینی جیسے لگ سکتے ہیں، یوں جعلی سائٹ کسی مانوس سائٹ جیسی دکھ سکتی ہے۔ اس زبان کی سائٹ میں ‎xn--‎ ہونا معمول ہے۔"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "یہ ای میل لنک جانچیں"
+  },
+  "antiTamperingParentRule": {
+    "message": "یہ پوری سائٹ کے لیے بند ہے اور دوبارہ پوری سائٹ کے لیے چالو ہوگا:"
+  },
+  "ignoredSiteNotice": {
+    "message": "اس سائٹ کے لیے انتباہات بند ہیں"
+  },
+  "ignoredSiteResume": {
+    "message": "چالو کریں"
+  },
+  "ignoredSiteTooltip": {
+    "message": "آپ نے اس سائٹ پر انتباہات بند کیے ہیں۔ چالو کرنے سے ٹائپ، کاپی اور پیسٹ کے انتباہات واپس آ جائیں گے۔"
+  },
+  "warningsActiveNotice": {
+    "message": "اس سائٹ کے لیے انتباہات چالو ہیں"
+  },
+  "warningsActiveTooltip": {
+    "message": "یہاں ٹائپ، کاپی اور پیسٹ کے انتباہات فعال ہیں۔ بند کرنے پر سب اس وقت تک بند رہیں گے جب تک اسی ونڈو سے دوبارہ چالو نہ کریں۔"
+  },
+  "ignoredSiteSilence": {
+    "message": "بند کریں"
+  },
+  "silencedSitesTitle": {
+    "message": "وہ سائٹیں جن کے انتباہات بند ہیں"
+  },
+  "silencedFamiliarNote": {
+    "message": "اب مانوس ہیں، اس لیے ویسے بھی انتباہ نہیں آئے گا:"
+  },
+  "silencedFamiliarClear": {
+    "message": "فہرست سے ہٹائیں"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "مانوس ہونے پر سائٹوں کو فہرست سے ہٹا دیں"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "مانوس سائٹیں ابھی ہٹیں گی، باقی مانوس ہونے کے بعد اگلے دورے پر، تاکہ بعد میں سخت معیار پر دوبارہ انتباہ مل سکے۔ جس سائٹ کے انتباہات مانوس ہونے کے بعد بند کیے، وہ رہتی ہے۔"
+  },
+  "silencedSitesDesc": {
+    "message": "جن سائٹوں کے انتباہات آپ نے Visilant کی ونڈو میں بند کیے، ہر سطر پر ایک۔ انتباہات بحال کرنے کے لیے اس کی سطر مٹا دیں۔"
+  },
+  "silencedSitesRejected": {
+    "message": "یہ سائٹوں کے نام نہیں، اس لیے محفوظ نہیں ہوئے:"
+  },
+  "addressCharInvisible": {
+    "message": "پوشیدہ حرف $1۔ یہ پتے کا حصہ ہے مگر دکھائی نہیں دیتا۔"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 نہ a سے z کا حرف ہے، نہ 0 سے 9 کا ہندسہ، نہ ہائفن"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 عام لاطینی حرف، ہندسہ یا علامت نہیں"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 نقطے جیسا لگتا ہے مگر الگ حرف ہے"
+  },
+  "addressTrailingDot": {
+    "message": "بالکل آخر میں ایک نقطہ ہے۔ پتہ اسی سائٹ پر جاتا ہے۔"
+  },
+  "familiarityFactPassed": {
+    "message": "پوری ہوئی"
+  },
+  "familiarityFactFailed": {
+    "message": "پوری نہیں ہوئی"
+  },
+  "familiarityFactResult": {
+    "message": "نتیجہ"
+  },
+  "framesTurnOff": {
+    "message": "پتے کے حصوں کے فریم بند کریں، ابھی چالو ہیں"
+  },
+  "framesTurnOn": {
+    "message": "پتے کے حصوں کے فریم چالو کریں، ابھی بند ہیں"
+  },
+  "addressDisplayGroup": {
+    "message": "پتے دکھانے کا طریقہ"
+  },
+  "linkInterceptCancel": {
+    "message": "نہ کھولیں"
+  },
+  "statusChecking": {
+    "message": "جانچ جاری ہے"
+  },
+  "popupTextSize": {
+    "message": "متن کا سائز"
+  },
+  "popupTextSmaller": {
+    "message": "متن چھوٹا کریں"
+  },
+  "popupTextLarger": {
+    "message": "متن بڑا کریں"
+  },
+  "addressFramesLabel": {
+    "message": "پتے کے حصوں کے گرد فریم"
+  },
+  "addressPartsAsk": {
+    "message": "اس پتے کے ہر حصے کا مطلب"
+  },
+  "addressPartUserText": {
+    "message": "ڈومین کا مالک یہ نام دیتا ہے۔ عوامی ای میل سروس میں کوئی بھی ایک نام منتخب کر سکتا ہے۔"
+  },
+  "addressPartLevelsTitle": {
+    "message": "سائٹ کے نام سے پہلے کی سطحیں"
+  },
+  "addressPartLevelsText": {
+    "message": "مالک یہاں کچھ بھی لکھ سکتا ہے اور جب چاہے بدل سکتا ہے۔ یہاں مانوس نام سے کچھ ثابت نہیں ہوتا۔"
+  },
+  "addressPartNameTitle": {
+    "message": "سائٹ کا اپنا نام"
+  },
+  "addressPartNameText": {
+    "message": "کسی نے یہ اپنے لیے رجسٹر کیا ہے۔ جب تک یہ اس کے پاس ہے کوئی اور اسے {ending} کے تحت نہیں لے سکتا۔"
+  },
+  "addressPartEndingTitle": {
+    "message": "لاحقہ"
+  },
+  "addressPartEndingText": {
+    "message": "نام رجسٹر کرنے والا اسے فہرست سے منتخب کرتا ہے۔ اس سے مالک کا پتا نہیں چلتا۔"
+  },
+  "addressPartPlatformTitle": {
+    "message": "پلیٹ فارم جہاں کوئی بھی سائٹ بنا سکتا ہے"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} اس کا ایک صارف ہے، خود پلیٹ فارم نہیں۔"
+  },
+  "addressFramesLegend": {
+    "message": "ہر پتہ حصوں میں دکھایا جاتا ہے۔ فریم بتاتا ہے کہ ہر حصہ کس کا ہے:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "ٹوٹی لکیر: سائٹ کے نام سے پہلے کی سطحیں۔"
+  },
+  "addressFramesLegendName": {
+    "message": "رنگین پس منظر پر مسلسل لکیر: سائٹ کا اپنا نام۔"
+  },
+  "addressFramesLegendEnding": {
+    "message": "سرمئی بیضوی خانہ: لاحقہ۔"
+  },
+  "addressFramesLegendTones": {
+    "message": "سرخ فریم خطرے کی علامت والے حصے کو اور نارنجی فریم قابل توجہ حصے کو نمایاں کرتا ہے۔"
+  },
+  "addressFramesDesc": {
+    "message": "پتے کے ہر حصے کے گرد فریم ہوتا ہے۔ مالک ظاہر کرنے والے حصے کا فریم موٹا ہے۔ بند کرنے پر وہ حصہ موٹے حروف میں ہو گا۔"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "اتنی لمبی قطار سے سائٹ کا اصل نام نظر سے اوجھل ہو سکتا ہے۔"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "اس میں پہچاننے کے لیے سائٹ کا کوئی نام نہیں۔"
+  },
+  "emailFieldSubject": {
+    "message": "موضوع"
+  },
+  "emailFieldBody": {
+    "message": "پیغام کا متن"
+  },
+  "emailRemotePublicHint": {
+    "message": "آپ کی ڈاؤن لوڈ کردہ فہرست کے مطابق یہ عوامی ای میل سروس ہے، جہاں کوئی بھی رجسٹر کر سکتا ہے۔ فیصلہ اب بھی آپ کے دوروں سے ہے۔"
+  },
+  "redFlagsOne": {
+    "message": "خطرے کی ایک علامت"
+  },
+  "redFlagsMany": {
+    "message": "خطرے کی {n} علامات"
+  },
+  "linkInterceptHeading": {
+    "message": "لنک کھولنے سے پہلے رک کر پوچھیں"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "کھلنے سے پہلے ایک ونڈو میں لنک کے بارے میں Visilant کی معلومات دکھتی ہیں۔ منتخب وجوہات میں سے کوئی لاگو نہ ہو تو لنک فوراً کھلتا ہے۔"
+  },
+  "linkInterceptRedFlags": {
+    "message": "جب خطرے کی علامات {n} یا زیادہ ہوں"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "خطرے کی علامت خود لنک کی چال ہے، جیسے @ سے پہلے گمراہ کن نام، کسی ڈومین کے اندر معروف ڈومین، مختلف رسم الخط، صرف عوامی IP، مانوس سائٹ کی نقل یا متن میں کسی دوسری سائٹ کا نام۔ منزل مانوس ہو تب بھی لنک رک جاتا ہے۔"
+  },
+  "linkInterceptShortLinks": {
+    "message": "جب لنک مختصر کرنے والی سروس سے گزرے"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "مختصر لنک اپنی منزل چھپاتا ہے۔ جانچ کی ونڈو اس کا راستہ کھوج کر اصل منزل دکھا سکتی ہے۔"
+  },
+  "linkInterceptClickAgain": {
+    "message": "لنک صفحے کے ایک الگ خانے میں ہے۔ Visilant وہاں سے اسے کھول نہیں سکتا۔ اجازت سے ابھی کچھ نہیں کھلے گا۔ ایک منٹ کے اندر لنک پر دوبارہ کلک کریں۔"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "سروس کی اپنی سائٹ پر بھی"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "کچھ سائٹیں ہر لنک اپنی سروس سے گزارتی ہیں، جیسے X پر t.co۔ یہ اختیار ہٹائیں تو وہاں یہ لنک صرف خطرے کی علامت پر رکیں گے۔"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "جب غیر مانوس سائٹ پر لے جائے"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "نئے صفحے کے اکثر لنک ایسے ہو سکتے ہیں۔ یہ بند ہو تب بھی غیر مانوس سائٹ پر لکھتے وقت انتباہ ملے گا۔"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "لنک میں خطرے کی علامات"
+  },
+  "listOr": {
+    "message": "یا"
+  },
+  "mailLinkHeading": {
+    "message": "ای میل لنک"
+  },
+  "mailLinkNoAddress": {
+    "message": "جانچنے کے لیے پتہ نہیں ہے۔ لنک کا مواد یہ ہے:"
+  },
+  "helpButtonLabel": {
+    "message": "مزید معلومات"
+  },
+  "emailForwardingDomain": {
+    "message": "ای میل آگے بھیجنے کی سروس"
+  },
+  "emailForwardingHint": {
+    "message": "اس پتے پر بھیجی گئی ای میل دوسرے میل باکس میں جاتی ہے۔ پتے سے اصل شخص معلوم نہیں ہوتا۔"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "ای میل آگے بھیجنے کی سروسز"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "ہر سطر پر ایک ڈومین، ذیلی ڈومین سمیت۔ یہ پتے ای میل آگے بھیجنے کی سروس کے طور پر دکھائے جائیں گے اور دوروں سے نہیں جانچے جائیں گے۔"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "پیغام بھیجنا چاہتے ہیں؟ یہ پتہ دینے والے نے اپنا اصلی پتہ چھپایا ہے، اکثر صرف فضول میل سے بچنے کے لیے۔ مگر آپ نہیں جان سکتے کہ پیغام کون پڑھے گا۔"
+  },
+  "emailAddressDetails": {
+    "message": "پتے کی تفصیل"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "نئے ٹیب میں پتے کی تفصیل"
+  }
+}

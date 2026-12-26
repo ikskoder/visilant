@@ -235,6 +235,12 @@ export function createWebExtensionStorage<T>(
           // no-op, and nothing was ever saved
           settled = serialized
         }
+        else if (commitVia && rawInit !== null) {
+          // A page opened during installation may read an empty store before
+          // the background saves the detected language. Treat the defaults
+          // as its edit baseline so hydration cannot send them back as a patch.
+          settled = await serializer.write(rawInit)
+        }
       }
       else if (mergeDefaults) {
         const value = await serializer.read(rawValue) as T

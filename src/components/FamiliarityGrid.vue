@@ -36,7 +36,7 @@ const props = defineProps<{
   verdictBeside?: boolean
 }>()
 
-const { t, factsFor, summaryFor, withThresholds } = useFamiliarityFacts()
+const { t, languageTag, factsFor, summaryFor, withThresholds } = useFamiliarityFacts()
 
 function foldLabel(metric: DomainMetric) {
   if (!props.aggregated)
@@ -72,7 +72,7 @@ const ageTitle = computed(() => {
   if (!firstSeen || !fact)
     return fact?.title
 
-  const date = new Date(firstSeen).toLocaleDateString(undefined, {
+  const date = new Date(firstSeen).toLocaleDateString(languageTag.value, {
     year: 'numeric',
     month: 'short',
     day: 'numeric',

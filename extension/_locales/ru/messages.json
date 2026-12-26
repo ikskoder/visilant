@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Visilant распознаёт сайты-двойники по истории посещений и предупреждает о подмене символов и копиях знакомых страниц"
+  },
+  "securityWarning": {
+    "message": "Незнакомый сайт"
+  },
+  "inputWarningMessage": {
+    "message": "Вы вводите текст на незнакомом сайте. Прежде чем указывать пароль или данные карты, откройте Visilant на панели инструментов или в меню расширений браузера и убедитесь, что вы на нужном сайте."
+  },
+  "copyAction": {
+    "message": "Копировать"
+  },
+  "copyDone": {
+    "message": "Скопировано"
+  },
+  "copyFailed": {
+    "message": "Здесь не удалось скопировать"
+  },
+  "copyWarningMessage": {
+    "message": "На незнакомом сайте что-то скопировано в буфер обмена. Содержимое может отличаться от того, что вы выделили. Проверьте его перед вставкой в важные поля."
+  },
+  "avoidShell": {
+    "message": "Если сайт просит нажать несколько клавиш, а затем вставить текст, например в окно «Выполнить» или в терминал, не делайте этого. Так можно запустить команду, которая передаст управление компьютером злоумышленнику."
+  },
+  "verifyContent": {
+    "message": "Чтобы увидеть, что именно скопировано, сначала вставьте текст в заметку."
+  },
+  "warningSilenceHint": {
+    "message": "Чтобы отключить предупреждения для этого сайта, откройте Visilant на панели инструментов или в меню расширений браузера. Если сам сайт просит отключить их, это мошенничество."
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "onThisPage": {
+    "message": "На этой странице"
+  },
+  "generalSettings": {
+    "message": "Основные"
+  },
+  "familiaritySettings": {
+    "message": "Знакомые сайты"
+  },
+  "familiarityIntro": {
+    "message": "По этим правилам Visilant определяет, знаком ли вам сайт. От этого зависят предупреждения, цвет значка, проверка ссылок и приостановка вставки."
+  },
+  "familiarityVisits": {
+    "message": "Посещения"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Посещение засчитывается, когда вы нажимаете на что-либо, вводите текст или прокручиваете страницу. Просто загрузить или обновить её недостаточно. Несколько посещений за минуту считаются одним."
+  },
+  "familiarityActiveDays": {
+    "message": "Дни активности"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Сколько дней вы пользовались сайтом. Десять посещений за вечер считаются одним днём."
+  },
+  "familiarityAge": {
+    "message": "Дней с первого посещения"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Минимум посещений: {n}"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Минимум дней активности: {n}"
+  },
+  "familiarityAgeCompact": {
+    "message": "Дней с первого посещения: не менее {n}"
+  },
+  "familiarityAgeDesc": {
+    "message": "Сколько дней прошло с первого учтённого посещения."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "не менее"
+  },
+  "familiarityVisitsUnit": {
+    "message": "посещ."
+  },
+  "familiarityDaysUnit": {
+    "message": "дн."
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Минимум:"
+  },
+  "familiarityModeLabel": {
+    "message": "Сколько критериев нужно выполнить"
+  },
+  "familiarityModeAll": {
+    "message": "Все включённые"
+  },
+  "familiarityModeAny": {
+    "message": "Хотя бы один"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Заданное количество"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Минимальное число критериев"
+  },
+  "familiarityKeepOne": {
+    "message": "Оставьте включённым хотя бы один критерий."
+  },
+  "familiarityShowThresholds": {
+    "message": "Показывать пороги"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Рядом с каждым показателем сайта будет видно, сколько нужно для выполнения критерия."
+  },
+  "familiarityFactCheck": {
+    "message": "Критерий"
+  },
+  "familiarityFactValue": {
+    "message": "На сайте"
+  },
+  "familiarityFactNeeded": {
+    "message": "Минимум"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Для некоторых сайтов нет дат"
+  },
+  "familiarityNeedsImportText": {
+    "message": "для этих сайтов нет данных о днях активности или первом посещении. Соответствующие критерии не выполнены. Полный импорт истории добавит недостающие данные."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Перейти к импорту истории"
+  },
+  "displaySettings": {
+    "message": "Значок на панели инструментов"
+  },
+  "displaySettingsPinNote": {
+    "message": "Для обеих настроек закрепите значок Visilant на панели инструментов браузера."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "В этом браузере значок Visilant находится в меню «Расширения». Обе настройки меняют его вид там."
+  },
+  "dynamicIcon": {
+    "message": "Менять цвет значка"
+  },
+  "dynamicIconDesc": {
+    "message": "На незнакомом сайте значок красный. Если вы отключили для него предупреждения, значок серый."
+  },
+  "showBadge": {
+    "message": "Счётчик на значке"
+  },
+  "badgeContentLabel": {
+    "message": "Что показывает счётчик"
+  },
+  "badgeContentDesc": {
+    "message": "Цвет числа зависит от того, знаком ли вам сайт. На незнакомом сайте с отключёнными предупреждениями число серое. Здесь доступны только включённые критерии."
+  },
+  "badgeContentVisits": {
+    "message": "Посещения"
+  },
+  "badgeContentActiveDays": {
+    "message": "Дни активности"
+  },
+  "badgeContentAge": {
+    "message": "Дней с первого посещения"
+  },
+  "badgeContentChecks": {
+    "message": "Выполнено критериев"
+  },
+  "showBadgeDesc": {
+    "message": "На значке появится число для текущего сайта."
+  },
+  "notificationSettings": {
+    "message": "Предупреждения"
+  },
+  "showWarningNotification": {
+    "message": "Показывать предупреждения"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Только на незнакомых сайтах и только в выбранных ниже случаях."
+  },
+  "notificationStyle": {
+    "message": "Где показывать предупреждения"
+  },
+  "browserNotifications": {
+    "message": "Системное уведомление"
+  },
+  "browserNotificationsDesc": {
+    "message": "Появляется за пределами страницы, где сайт не может его скрыть. В режиме «Не беспокоить» уведомления отключены."
+  },
+  "inPageNotifications": {
+    "message": "На странице"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Появляется прямо на странице. Режим «Не беспокоить» ему не мешает, но поддельный сайт может попытаться его скрыть."
+  },
+  "bothNotifications": {
+    "message": "Оба варианта"
+  },
+  "notificationStylePinNote": {
+    "message": "Значок Visilant всегда за пределами страницы. Сайт не может отключить его, убрать или закрыть поддельным значком. На компьютере закрепите его на панели инструментов."
+  },
+  "databaseManagement": {
+    "message": "Ваши данные"
+  },
+  "importing": {
+    "message": "Идёт импорт…"
+  },
+  "importHistoryIntro": {
+    "message": "Visilant читает историю браузера на этом устройстве, чтобы узнать, какими сайтами вы уже пользуетесь. Данные никуда не отправляются."
+  },
+  "importStatusNever": {
+    "message": "История ещё не импортирована. Запустите импорт ниже."
+  },
+  "importStatusRunning": {
+    "message": "Сейчас идёт импорт."
+  },
+  "importStatusComplete": {
+    "message": "История импортирована полностью, включая даты."
+  },
+  "importStatusPartial": {
+    "message": "Число посещений уже известно. Чтобы добавить даты первых посещений и дни активности, запустите импорт."
+  },
+  "importStatusInterrupted": {
+    "message": "Импорт прервался. Запустите его снова, чтобы продолжить с места остановки."
+  },
+  "importStatusCancelled": {
+    "message": "Импорт остановлен досрочно. Некоторые посещения могли не попасть в статистику. Запустите импорт снова."
+  },
+  "importStatusFailed": {
+    "message": "При последнем импорте произошла ошибка. Попробуйте ещё раз."
+  },
+  "importStatusUnsupported": {
+    "message": "В этом браузере у расширений нет доступа к истории. Сайты станут знакомыми по мере посещения."
+  },
+  "importLastRun": {
+    "message": "Последний импорт"
+  },
+  "importSitesStored": {
+    "message": "сайтов"
+  },
+  "importHistoryRun": {
+    "message": "Импортировать историю повторно"
+  },
+  "importHistoryFirstRun": {
+    "message": "Импортировать историю"
+  },
+  "importHistoryRunDesc": {
+    "message": "Повторный импорт сверяет числа, поэтому посещения не задвоятся. Большая история займёт время. Импорт можно отменить, уже прочитанные данные сохранятся."
+  },
+  "statsUnknown": {
+    "message": "нет данных"
+  },
+  "statsNoneYet": {
+    "message": "нет"
+  },
+  "statsImportHint": {
+    "message": "Импортируйте историю браузера, чтобы добавить эти данные"
+  },
+  "untrackedHostBadge": {
+    "message": "без учёта"
+  },
+  "untrackedHostTitle": {
+    "message": "Здесь посещения не учитываются"
+  },
+  "untrackedHostText": {
+    "message": "Имена вроде localhost или printer.lan работают только внутри сети. Их нельзя зарегистрировать в интернете и выдать за другой сайт. Visilant не считает посещения и не предупреждает о них."
+  },
+  "untrackedIpBadge": {
+    "message": "IP-адрес"
+  },
+  "untrackedIpTitle": {
+    "message": "Это IP-адрес, а не доменное имя"
+  },
+  "untrackedIpText": {
+    "message": "Адрес в частной сети, например у вашего домашнего роутера. Его нельзя присвоить извне. Visilant не считает посещения и не показывает предупреждений."
+  },
+  "resetData": {
+    "message": "Сброс данных"
+  },
+  "visitsInfo": {
+    "message": "Все сведения о посещениях сайтов"
+  },
+  "allSettings": {
+    "message": "Все настройки"
+  },
+  "resetSelectedData": {
+    "message": "Сбросить выбранные данные"
+  },
+  "confirmReset": {
+    "message": "Подтвердите сброс"
+  },
+  "confirmResetMessage": {
+    "message": "Сбросить следующие данные?"
+  },
+  "cannotBeUndone": {
+    "message": "Это действие нельзя отменить"
+  },
+  "cancel": {
+    "message": "Отмена"
+  },
+  "reset": {
+    "message": "Сбросить"
+  },
+  "languageSettings": {
+    "message": "Настройки языка"
+  },
+  "selectLanguage": {
+    "message": "Язык интерфейса"
+  },
+  "languageEnglish": {
+    "message": "Английский"
+  },
+  "languageRussian": {
+    "message": "Русский"
+  },
+  "languageUkrainian": {
+    "message": "Украинский"
+  },
+  "showInputWarning": {
+    "message": "При вводе или вставке"
+  },
+  "showInputWarningDesc": {
+    "message": "Последняя возможность заметить ошибку до того, как пароль, номер карты или код попадут на чужой сайт."
+  },
+  "showCopyWarning": {
+    "message": "Когда вы или сайт что-то копируете"
+  },
+  "showCopyWarningDesc": {
+    "message": "В буфере обмена может оказаться совсем не то, что вы выделили, например команда для терминала. Предупреждение появится и в том случае, если сайт сам что-то скопирует при нажатии кнопки."
+  },
+  "bothWarningTriggers": {
+    "message": "В обоих случаях"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Приостанавливать вставку на незнакомых сайтах"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "При первой вставке у вас будет время проверить адрес. Разрешите вставку и повторите её. На этой странице запрос больше не появится. Работает и при отключённых предупреждениях."
+  },
+  "pasteInterceptTitle": {
+    "message": "Вставка приостановлена"
+  },
+  "pasteInterceptMessage": {
+    "message": "Ничего не вставлено. Сайт незнакомый. Прежде чем вставить пароль, номер карты или код, убедитесь, что открыли нужный сайт."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "Нажмите «Разрешить вставку» и вставьте ещё раз. На этой странице разрешение больше не понадобится."
+  },
+  "pasteInterceptAllow": {
+    "message": "Разрешить вставку"
+  },
+  "pasteInterceptCancel": {
+    "message": "Не вставлять"
+  },
+  "pasteInterceptReveal": {
+    "message": "Показать"
+  },
+  "pasteInterceptHide": {
+    "message": "Скрыть"
+  },
+  "pasteInterceptChars": {
+    "message": "симв."
+  },
+  "pasteInterceptKindText": {
+    "message": "Текст"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Веб-адрес"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Адрес почты"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Цифры, например номер карты или код"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Когда предупреждать"
+  },
+  "currentDomain": {
+    "message": "Этот адрес"
+  },
+  "checkedDomain": {
+    "message": "Проверяемый адрес"
+  },
+  "baseDomain": {
+    "message": "Сайт"
+  },
+  "relatedDomains": {
+    "message": "Адреса этого сайта"
+  },
+  "foldTotal": {
+    "message": "всего"
+  },
+  "foldMax": {
+    "message": "максимум"
+  },
+  "familySummaryTitle": {
+    "message": "По всем адресам этого сайта"
+  },
+  "shortenerHostNotice": {
+    "message": "Сервис коротких ссылок. Его ссылки могут вести куда угодно. История посещений сервиса ничего не говорит о конечном сайте."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Для этого сайта других записей нет."
+  },
+  "listNumberLabel": {
+    "message": "Число"
+  },
+  "listShowLabel": {
+    "message": "Показатель"
+  },
+  "listSortLabel": {
+    "message": "Сортировка"
+  },
+  "sortByName": {
+    "message": "Имя"
+  },
+  "sortToName": {
+    "message": "Сортировать по имени. Сейчас по выбранному показателю"
+  },
+  "sortToNumber": {
+    "message": "Сортировать по выбранному показателю. Сейчас по имени"
+  },
+  "firstVisitOn": {
+    "message": "Первое посещение"
+  },
+  "sortOrderToAsc": {
+    "message": "По возрастанию. Сейчас по убыванию"
+  },
+  "sortOrderToDesc": {
+    "message": "По убыванию. Сейчас по возрастанию"
+  },
+  "caseToUpper": {
+    "message": "Показать прописными буквами. Сейчас строчные"
+  },
+  "caseToLower": {
+    "message": "Показать строчными буквами. Сейчас прописные"
+  },
+  "punycodeShowAscii": {
+    "message": "Показать кодированную запись (Punycode). Сейчас обычная"
+  },
+  "punycodeShowUnicode": {
+    "message": "Показать обычную запись. Сейчас кодированная (Punycode)"
+  },
+  "domainOriginal": {
+    "message": "Обычная запись"
+  },
+  "domainPunycode": {
+    "message": "Кодированная запись (Punycode)"
+  },
+  "current": {
+    "message": "Текущий"
+  },
+  "noVisitData": {
+    "message": "Посещений этого сайта пока нет."
+  },
+  "visitWebsite": {
+    "message": "Откройте сайт, чтобы увидеть, что о нём известно Visilant"
+  },
+  "logoAlt": {
+    "message": "Логотип Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Страница попыталась скрыть предупреждения Visilant. Так делают поддельные сайты, иногда и настоящие по ошибке. Прежде чем что-то вводить, откройте Visilant на панели инструментов или в меню расширений браузера и проверьте сайт."
+  },
+  "linkSafetySettings": {
+    "message": "Проверка ссылок"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Показывает, куда ведёт ссылка, до перехода по ней."
+  },
+  "linkSafetyEnabled": {
+    "message": "Проверять ссылки"
+  },
+  "linkTooltipTrigger": {
+    "message": "Показывать результат проверки"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "При наведении"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Когда вы задержите указатель над ссылкой. Если включена немедленная проверка коротких ссылок, запрос отправится уже в этот момент."
+  },
+  "linkHoverDelay": {
+    "message": "Задержка перед показом"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Сколько времени держать указатель над ссылкой."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "с"
+  },
+  "linkHoverDelayInstant": {
+    "message": "сразу"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "По правой кнопке мыши"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "В контекстном меню ссылки появится пункт «Проверить ссылку»."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "На телефоне нет указателя, который можно задержать над ссылкой."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Firefox для Android не позволяет расширениям добавлять пункты в меню долгого нажатия."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "На этом устройстве нет указателя и правой кнопки мыши. Результат проверки виден только при приостановке перехода. Выберите ниже, когда его приостанавливать."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Браузер не позволяет менять меню долгого нажатия. Результат проверки появится при наведении указателя на ссылку."
+  },
+  "linkShowVisitCount": {
+    "message": "Показывать статистику при проверке ссылок"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Когда показывать число посещений, дни активности и время с первого посещения вместе с результатом проверки."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Всегда"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Никогда"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Только для незнакомых сайтов"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Только для знакомых сайтов"
+  },
+  "linkShortUrlSection": {
+    "message": "Короткие ссылки"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Не раскрывать"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Раскрывать по нажатию кнопки"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Запрос отправится, только когда вы нажмёте кнопку в окне проверки ссылки."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Раскрывать сразу"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Как только вы проверяете короткую ссылку, запрос уходит на все сайты в цепочке, включая конечный. Даже если вы не переходите по ссылке."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Показывать полный конечный адрес, включая путь"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Показывать все перенаправления"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Предлагать раскрыть любую ссылку, даже если сервис неизвестен"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Помогает, если сервиса нет во встроенном списке. В режиме «Раскрывать сразу» запрос будет отправляться для каждой проверяемой ссылки."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Списки сервисов коротких ссылок"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "По одному адресу в строке. Каждый должен вести на текстовый список сервисов. Загрузка начнётся по нажатию кнопки."
+  },
+  "linkScopeMode": {
+    "message": "Где проверять ссылки"
+  },
+  "linkScopeModeDesc": {
+    "message": "Рекомендуем проверять на всех сайтах. Неожиданная ссылка может встретиться где угодно."
+  },
+  "linkScopeEverywhere": {
+    "message": "На всех сайтах"
+  },
+  "linkScopeWhitelist": {
+    "message": "Только на этих сайтах"
+  },
+  "linkScopeBlacklist": {
+    "message": "Везде, кроме этих сайтов"
+  },
+  "linkScopeDomains": {
+    "message": "По одному домену в строке"
+  },
+  "linkScopeDomainsNote": {
+    "message": "По одному в строке. Правило действует и для поддоменов."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Знакомый сайт"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Незнакомый сайт"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Вы здесь не бывали"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "В тексте ссылки указан один сайт, а ведёт она на другой."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "В тексте"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Куда ведёт"
+  },
+  "addressMeantToReadAs": {
+    "message": "Можно принять за"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Имя перед @ отвлекает внимание. Не учитывайте его"
+  },
+  "domainMarkerIpHost": {
+    "message": "IP-адрес вместо доменного имени"
+  },
+  "domainMarkerHostedOn": {
+    "message": "На платформе {platform} каждый может создать сайт. Этот сайт ведёт один из пользователей платформы."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "Под видом {domain} вам показывают адрес сайта {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Слишком много уровней поддоменов"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "В одной части адреса смешаны разные алфавиты"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Все буквы выглядят как латинские, но здесь используется другая письменность ({alphabet})"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Имя читается как латинское, хотя адрес другой."
+  },
+  "domainMarkerNonLatin": {
+    "message": "В имени {name} используется {alphabet} при латинском окончании {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "В имени {name} используется {alphabet}, а в окончании {ending} используется {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "В имени {name} используется {alphabet}, а в окончании {ending} другая письменность"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Обычно имя и окончание домена пишут одним алфавитом."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Если для имени используется {alphabet}, Visilant ожидает такое же написание окончания, например {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "кириллица"
+  },
+  "scriptGreek": {
+    "message": "греческое письмо"
+  },
+  "scriptArmenian": {
+    "message": "армянское письмо"
+  },
+  "scriptGeorgian": {
+    "message": "грузинское письмо"
+  },
+  "scriptHebrew": {
+    "message": "еврейское письмо"
+  },
+  "scriptArabic": {
+    "message": "арабское письмо"
+  },
+  "scriptDevanagari": {
+    "message": "деванагари"
+  },
+  "scriptBengali": {
+    "message": "бенгальское письмо"
+  },
+  "scriptThai": {
+    "message": "тайское письмо"
+  },
+  "scriptCjk": {
+    "message": "китайская, японская или корейская письменность"
+  },
+  "scriptOther": {
+    "message": "нелатинская письменность"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "знакомый вам сайт"
+  },
+  "lookalikeWhoProvider": {
+    "message": "известный почтовый сервис"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Возможно, символы заменили на похожие, чтобы вы приняли этот адрес за {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Возможно, одну или две буквы изменили, чтобы вы приняли этот адрес за {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Возможно, к адресу добавили текст, чтобы вы приняли его за {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Возможно, за {who} {site} пытаются выдать сайт {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Возможно, окончание изменили, чтобы вы приняли этот адрес за {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "Нет результата"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Ссылка не проверена"
+  },
+  "linkUncheckedNotice": {
+    "message": "Сейчас Visilant не смог проверить сайт и выяснить, бывали ли вы здесь раньше. Обычно помогает перезагрузка страницы."
+  },
+  "linkInterceptOpen": {
+    "message": "Открыть ссылку"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Открыть в новой вкладке"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Разрешить переход"
+  },
+  "mismatchVisitsHidden": {
+    "message": "скрыто в настройках"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Ссылка на устройство в вашей сети"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Ссылка ведёт на ваш компьютер или другое устройство в локальной сети, например роутер. Веб-страница может использовать её, чтобы изменить настройки устройства."
+  },
+  "linkInterceptTitle": {
+    "message": "Ссылка на незнакомый сайт"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Короткая ссылка"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Проверка ссылок"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Если вы хотели попасть на знакомый сайт, перед вами может быть подделка для кражи пароля или денег. Откройте нужный сайт привычным способом, например из закладок или введя адрес вручную."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "О сайте"
+  },
+  "linkInterceptContinue": {
+    "message": "Всё равно открыть"
+  },
+  "linkInterceptStatus": {
+    "message": "Статус"
+  },
+  "linkTooltipDestination": {
+    "message": "Куда ведёт ссылка"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Сведения о сайте в новой вкладке"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Проверить ссылку"
+  },
+  "linkTooltipShortener": {
+    "message": "Короткая ссылка"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Конечный адрес"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Проверяем, куда ведёт ссылка…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Ссылка ведёт в вашу сеть, например к роутеру или компьютеру. Visilant остановил проверку на этом шаге, поэтому конечный адрес неизвестен."
+  },
+  "linkTooltipResolveError": {
+    "message": "Не удалось узнать, куда ведёт ссылка"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant проверил ссылку. Она ведёт на тот же сайт."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "Не удалось раскрыть короткую ссылку. Возможно, она не работает или сервис заблокировал проверку."
+  },
+  "linkResolveTry": {
+    "message": "Узнать, куда ведёт ссылка"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "При раскрытии ссылки запрос уходит на все сайты в цепочке, включая конечный. Они видят ваш IP-адрес. Одноразовая ссылка может перестать работать. Страницы не отображаются, скрипты не выполняются."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Повторить"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Конечный адрес этой ссылки скрыт."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Цепочка перенаправлений"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "вероятно"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant открыл ссылку без входа в аккаунт. Если вы вошли в аккаунт, сайт может показать вам другую страницу. Некоторые страницы перенаправляют посетителя только после открытия в полноценном браузере. Visilant их так не открывает."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Отметить как сервис коротких ссылок"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Ваши сервисы коротких ссылок"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "По одному в строке. Добавляются во встроенный список вместе с поддоменами."
+  },
+  "antiTamperingSettings": {
+    "message": "Защита от скрытия предупреждений"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Если страница скроет предупреждения Visilant, вы об этом узнаете. При ложных срабатываниях добавляйте в исключения только проверенные сайты. Они смогут скрыть предупреждения незаметно."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Домены-исключения"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "По одному в строке. Защита от скрытия выключена на этих доменах и их поддоменах."
+  },
+  "antiTamperingProtected": {
+    "message": "Visilant следит, не скрывает ли сайт предупреждения"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Контроль скрытия предупреждений выключен"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Выключить"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Включить"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant следит, не пытается ли страница скрыть его предупреждения. Так могут поступать поддельные сайты."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Если сайт скроет предупреждения, Visilant сообщит об этом. Отключайте контроль только при ложных срабатываниях на хорошо знакомом сайте. Поддельному сайту выгодно, чтобы вы его отключили."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Сейчас Visilant не заметит, если этот сайт скроет предупреждения. Когда ложные срабатывания прекратятся, включите контроль снова."
+  },
+  "themeSettings": {
+    "message": "Тема"
+  },
+  "themeSystem": {
+    "message": "Как в системе"
+  },
+  "themeLight": {
+    "message": "Светлая"
+  },
+  "themeDark": {
+    "message": "Тёмная"
+  },
+  "emailTooltipTitle": {
+    "message": "Адрес почты"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "В ссылке указан один адрес, а письмо уйдёт на другой."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Кому уйдёт"
+  },
+  "emailMismatchHowTo": {
+    "message": "Различия показаны в отдельных столбцах. Совпадающие части объединены."
+  },
+  "emailUsernameLabel": {
+    "message": "Имя пользователя"
+  },
+  "emailMismatchNoUsername": {
+    "message": "В тексте ссылки нет"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Кому уйдёт (№ {n} из {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Посещения не учитываются. Этот домен обычно не открывают в браузере"
+  },
+  "emailTooltipParams": {
+    "message": "Заполненные поля письма"
+  },
+  "emailSuspiciousPattern": {
+    "message": "В середине домена встречается распространённое доменное окончание"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "В имени пользователя есть невидимый символ. Если его убрать, адрес будет выглядеть так же, но это уже другой адрес."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Невидимых символов в имени пользователя: {n}. Если их убрать, адрес будет выглядеть так же, но это уже другой адрес."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Одна буква в имени выглядит как латинская. На самом деле это {alphabet}."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "В имени есть буквы из другой системы письма ({alphabet}). Похожих на латинские: {n}."
+  },
+  "emailLocalReadsAs": {
+    "message": "Это другой адрес, который легко принять за {reads}"
+  },
+  "emailLocalPassesFor": {
+    "message": "Имя выглядит так, будто записано латиницей, но это другое имя."
+  },
+  "emailLocalStyled": {
+    "message": "В имени есть широкие или стилизованные буквы или цифры. Из-за них другой адрес легко принять за {reads}"
+  },
+  "emailLocalMixed": {
+    "message": "В имени смешаны латиница и другая письменность ({alphabet}). Некоторые почтовые сервисы не смогут отправить сюда письмо."
+  },
+  "emailLocalMarks": {
+    "message": "В имени есть буквы с дополнительными знаками. Если их убрать, получится другой адрес: {plain}"
+  },
+  "emailLocalScript": {
+    "message": "В имени используется {alphabet} вместо латиницы. Некоторые почтовые сервисы не смогут отправить сюда письмо."
+  },
+  "emailLocalOther": {
+    "message": "В имени есть символы за пределами обычной латиницы, цифр и знаков. Некоторые почтовые сервисы не смогут отправить сюда письмо."
+  },
+  "emailOpenMailApp": {
+    "message": "Открыть почту"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Проверить выделенное в Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Сканировать QR-код в Visilant"
+  },
+  "qrNotFound": {
+    "message": "На изображении не найден QR-код"
+  },
+  "qrDecodeError": {
+    "message": "Не удалось прочитать изображение"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant не смог проверить код на этой странице. Обновите её и отсканируйте код ещё раз. В коде записано:"
+  },
+  "qrPayloadType": {
+    "message": "Тип содержимого"
+  },
+  "qrTypeTel": {
+    "message": "Телефон"
+  },
+  "qrTypeWifi": {
+    "message": "Сеть Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Местоположение"
+  },
+  "qrTypeText": {
+    "message": "Текст"
+  },
+  "checkFieldTitle": {
+    "message": "Проверить ссылку, адрес почты или QR-код"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Вставьте ссылку, домен или адрес почты"
+  },
+  "checkFieldButton": {
+    "message": "Проверить"
+  },
+  "checkFieldPasteHint": {
+    "message": "Можно вставить или перетащить сюда изображение QR-кода"
+  },
+  "checkFieldInvalid": {
+    "message": "Введите ссылку, домен или адрес почты для проверки"
+  },
+  "checkFieldSelectFile": {
+    "message": "Выбрать изображение QR-кода"
+  },
+  "emailPublicProvider": {
+    "message": "Общедоступная почта"
+  },
+  "emailPublicProviderHint": {
+    "message": "Здесь каждый может зарегистрировать адрес. Обратите внимание на имя пользователя. Сам домен мало что говорит об отправителе."
+  },
+  "emailDisposableDomain": {
+    "message": "Временная почта"
+  },
+  "emailDisposableHint": {
+    "message": "Здесь за секунды можно создать анонимный адрес. Настоящие компании почти никогда не используют такую почту."
+  },
+  "emailCaveatTitle": {
+    "message": "Письмо кажется подозрительным? Сначала прочтите это"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Проверен только адрес. Visilant не видит ни письма, ни сервера, с которого оно пришло. Даже если адрес в порядке, письмо может быть опасным."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Достаточно подменить один символ в имени. Если у вас осталось прошлое письмо от этого человека, сравните адреса."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Даже настоящий почтовый ящик могут взломать. Подумайте, о чём вас просят в письме."
+  },
+  "emailCaveatLinks": {
+    "message": "Ссылку или QR-код из письма тоже можно проверить в Visilant. Перед переходом на новый сайт узнайте на {virustotal-url} или {urlscan}, поступали ли жалобы на него."
+  },
+  "emailCaveatAttachments": {
+    "message": "Если сомневаетесь, не открывайте вложение. Спросите совета у того, кому доверяете, или отправьте файл на {virustotal-file}. Если ещё не скачали его, лучше воздержаться."
+  },
+  "addressCompareTitle": {
+    "message": "Сравнить с адресом, которому вы доверяете"
+  },
+  "addressCompareHint": {
+    "message": "Вставьте проверенный адрес, например из прошлого письма. Visilant выделит все различия."
+  },
+  "addressComparePlaceholder": {
+    "message": "Адрес из прошлого письма"
+  },
+  "addressCompareChecked": {
+    "message": "Проверяемый"
+  },
+  "addressCompareKnown": {
+    "message": "Надёжный"
+  },
+  "addressCompareIdentical": {
+    "message": "Адреса совпадают"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Адреса отличаются только регистром букв. Для домена регистр не важен, а почтовые серверы обычно так же обрабатывают и имя."
+  },
+  "addressCompareDiffers": {
+    "message": "Адреса различаются. Несовпадающих символов: {n}"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Адреса различаются на один символ"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "В тексте нет адреса почты"
+  },
+  "emailListsTitle": {
+    "message": "Адреса почты"
+  },
+  "emailListsDesc": {
+    "message": "Ваши дополнения к встроенным спискам для проверки почтовых адресов."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Общедоступные почтовые сервисы"
+  },
+  "emailCustomPublicDesc": {
+    "message": "По одному в строке, включая поддомены. Такие адреса считаются общедоступными. Посещения не учитываются."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Сервисы временной почты"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "По одному в строке, включая поддомены. Такие адреса считаются временными. Посещения не учитываются."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Списки сервисов временной почты"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "По одному адресу в строке. Каждый должен вести на текстовый список доменов."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Списки общедоступных почтовых сервисов"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "По одному адресу текстового списка доменов в строке. Для доменов только из этих списков сохраняется оценка по посещениям с пометкой о свободной регистрации."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Обновить"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Домены загружены"
+  },
+  "emailDisposableUpdateError": {
+    "message": "Не удалось загрузить список. Проверьте адрес"
+  },
+  "checkPanelTitle": {
+    "message": "Проверка адреса"
+  },
+  "closeDialog": {
+    "message": "Закрыть"
+  },
+  "emailDomainLabel": {
+    "message": "Домен"
+  },
+  "externalLookupsTitle": {
+    "message": "Проверить в других сервисах"
+  },
+  "externalLookupsCaveat": {
+    "message": "Каждая ссылка откроет сторонний сайт в фоновой вкладке. Он увидит проверяемый домен и ваш IP-адрес."
+  },
+  "lookupServicesDesc": {
+    "message": "По одному сервису в строке, например Имя = https://example.com/check/{domain}. Подходят только ссылки https с меткой {domain}. Очистите поле, чтобы скрыть ссылки."
+  },
+  "lookupServicesNote": {
+    "message": "Запрос отправится, только если вы нажмёте на ссылку."
+  },
+  "optionsVerbose": {
+    "message": "Пояснения"
+  },
+  "optionsVerboseDesc": {
+    "message": "Под каждой настройкой на этой странице появится пояснение, как это."
+  },
+  "sectionReset": {
+    "message": "Восстановить исходные настройки раздела"
+  },
+  "emailDisposableSources": {
+    "message": "источников"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "с ошибкой"
+  },
+  "welcomeTitle": {
+    "message": "Visilant готов к работе"
+  },
+  "welcomeSubtitle": {
+    "message": "Первоначальная настройка уже выполнена."
+  },
+  "welcomeWhyTitle": {
+    "message": "Зачем понадобилась история браузера"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant предупреждает о незнакомых сайтах. Чтобы узнать, какими сайтами вы уже пользуетесь, он один раз читает историю браузера."
+  },
+  "welcomeStatusReading": {
+    "message": "Чтение истории браузера…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Сохранение данных…"
+  },
+  "welcomeStatusDone": {
+    "message": "Предупреждения появятся на новых и редко посещаемых сайтах. На сайтах, где вы бываете регулярно, их не будет."
+  },
+  "welcomeStatusFailed": {
+    "message": "Импорт не завершён. Пока Visilant считает все сайты новыми. Вы можете запустить импорт ещё раз."
+  },
+  "welcomeStatusCancelled": {
+    "message": "Импорт остановлен до завершения. Его можно запустить снова."
+  },
+  "welcomeDetailsRunning": {
+    "message": "Посещения подсчитаны. Даты первых посещений и дни активности ещё добавляются, поэтому пока предупреждения могут появляться и на знакомых сайтах."
+  },
+  "welcomeKeepOpen": {
+    "message": "Можете закрыть эту страницу и продолжить работу. Если закрыть сам браузер, при следующем запуске импорт продолжится с места остановки."
+  },
+  "welcomeTabDone": {
+    "message": "Импорт завершён"
+  },
+  "welcomeDetailsFailed": {
+    "message": "Посещения подсчитаны, но даты первых посещений и дни активности загружены не полностью. Пока это так, предупреждения могут появляться и на знакомых сайтах."
+  },
+  "welcomeSavedTitle": {
+    "message": "Что сохранено"
+  },
+  "welcomeSavedHostname": {
+    "message": "имя хоста, например example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "сколько раз вы там бывали"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "дата первого учтённого посещения"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "когда вы заходили в последний раз"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "сколько дней вы пользовались сайтом"
+  },
+  "welcomeSavedRetention": {
+    "message": "Браузер удаляет старые записи. Поэтому у давно знакомого сайта посещений может быть меньше, а дата первого визита позже, чем вы ожидали. Дальше Visilant будет вести свой счёт."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Читать историю браузера не потребовалось."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Как Visilant узнаёт ваши сайты"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant предупреждает о незнакомых сайтах. Этот браузер не даёт расширениям доступа к истории, поэтому первое время Visilant будет считать незнакомыми даже сайты, которыми вы пользуетесь годами, в том числе сайт банка. Это изменится, когда накопится достаточно посещений."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Что записывается при просмотре сайтов"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Только начиная с момента, когда вы впервые откроете сайт с Visilant."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Что не сохраняется"
+  },
+  "welcomeNotSaved": {
+    "message": "Адреса и заголовки страниц, поисковые запросы и всё, что вы вводите."
+  },
+  "welcomeStorageTitle": {
+    "message": "Где хранятся данные"
+  },
+  "welcomeStorageBody": {
+    "message": "В этом браузере на этом устройстве. У Visilant нет сервера и учётных записей. Все данные можно удалить в настройках."
+  },
+  "welcomeOpenSettings": {
+    "message": "Открыть настройки"
+  },
+  "welcomeDone": {
+    "message": "Готово"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Загляните в настройки"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant не собирает телеметрию. Настройки по умолчанию отражают представление разработчика о том, что удобно большинству. Вы можете выбрать, о чём, когда и как вас предупреждать."
+  },
+  "emailMailSitesLabel": {
+    "message": "Сайты почтовых сервисов"
+  },
+  "emailMailSitesDesc": {
+    "message": "На каком сайте читают почту каждого домена. По одной паре в строке, например gmail.com = mail.google.com. Известные сервисы уже добавлены."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Списки сайтов почтовых сервисов"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "По одному адресу в строке. Каждый должен вести на список в том же формате."
+  },
+  "mailSiteLabel": {
+    "message": "Где читают почту"
+  },
+  "mailSiteNote": {
+    "message": "Почту этого домена читают на указанном сайте, поэтому его посещения показательнее, чем посещения самого домена."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Браузер уже забыл некоторые посещения"
+  },
+  "familiarityNoDatesText": {
+    "message": "для этих сайтов нет данных о днях активности или первом посещении. В истории браузера их уже нет. Оба критерия останутся невыполненными."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Некоторые сайты вы посещали до установки Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "для этих сайтов нет данных о днях активности или первом посещении. Браузер не даёт доступа к истории. Оба критерия останутся невыполненными."
+  },
+  "settingsNotSaved": {
+    "message": "Изменение не сохранено. Браузер указал причину: {reason}. Попробуйте ещё раз."
+  },
+  "settingsNotSavedFull": {
+    "message": "Изменение не сохранено. В хранилище синхронизируемых настроек нет места. Сократите один из списков ниже и повторите попытку."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Изменение не сохранено. Браузер ограничивает частоту изменений. Подождите несколько минут и повторите попытку."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Изменение не сохранено. Браузер не указал причину. Попробуйте ещё раз."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Изменение не сохранено. Компонент Visilant, который сохраняет настройки, не ответил. Обновите страницу. Если это не поможет, выключите и снова включите Visilant на странице расширений браузера."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "не проверено, так как не удалось распознать адреса почты"
+  },
+  "emailRecipientsSummary": {
+    "message": "Получателей: {recipients} · Доменов: {domains}"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "Получателей: {recipients} · 1 домен"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Имя @ Домен"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Наведите указатель на домен или откройте адрес. Такой же домен в других адресах выделит {frame}. Если выделения нет, других адресов с этим доменом нет."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "фиолетовая рамка"
+  },
+  "emailRecipientsChoose": {
+    "message": "Выберите адрес выше, чтобы рассмотреть его и сравнить с проверенным адресом."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · Получатель {n} из {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Основной получатель. Этот адрес виден всем получателям письма."
+  },
+  "emailFieldCcHelp": {
+    "message": "Копия для сведения. Этот адрес виден всем получателям письма."
+  },
+  "emailFieldBccHelp": {
+    "message": "Скрытая копия. Письмо придёт и на этот адрес, но другие получатели его не увидят."
+  },
+  "cautionsOne": {
+    "message": "Обратите внимание на 1 деталь"
+  },
+  "cautionsMany": {
+    "message": "Деталей, на которые стоит обратить внимание: {n}"
+  },
+  "emailFieldTo": {
+    "message": "Кому"
+  },
+  "emailFieldCc": {
+    "message": "Копия"
+  },
+  "emailFieldBcc": {
+    "message": "Скрытая копия"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Проверяем сайт"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "Вставка ненадолго приостановлена для проверки сайта. Пока ничего не вставлено."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Вставка была приостановлена, потому что сайт был незнакомым. Ничего не вставлено. Теперь посещений достаточно, чтобы считать сайт знакомым. Повторите вставку."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Устройство не успело проверить сайт вовремя. Вставка была приостановлена, ничего не вставлено. Сайт знакомый. Повторите вставку."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Устройство не успело проверить сайт вовремя. Вставка была приостановлена, ничего не вставлено. Предупреждения для этого сайта выключены. Повторите вставку."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Открытая страница"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "Не удалось проверить сайт"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Ничего не вставлено. Visilant не смог проверить сайт. Обновите страницу, чтобы повторить проверку. Введённые данные могут пропасть. Если уверены в адресе, нажмите «Разрешить вставку» и вставьте ещё раз."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Понятно"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant открывает ссылку в фоне без входа в аккаунты. Данные для входа не передаются. Все сайты в цепочке, включая последний, видят ваш IP-адрес. Если переход сразу выполняет действие, например подтверждает адрес почты или отменяет подписку, оно произойдёт при проверке. Одноразовая ссылка может перестать работать. Иногда конечный адрес можно узнать, только открыв страницу в полноценном браузере. В таких случаях Visilant не сможет его определить."
+  },
+  "addressSpellingHelp": {
+    "message": "Если в адресе есть буквы помимо латинских a–z, его можно записать в обычном виде или в кодировке Punycode с префиксом xn--. Адрес один и тот же. Буквы других алфавитов могут выглядеть как латинские, и поддельный сайт легко спутать со знакомым. Для сайтов на таких языках запись с xn-- обычна."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Проверить почтовую ссылку"
+  },
+  "antiTamperingParentRule": {
+    "message": "Контроль выключен на всём сайте. При включении он тоже будет действовать на весь сайт:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Предупреждения для сайта выключены"
+  },
+  "ignoredSiteResume": {
+    "message": "Включить"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Вы отключили предупреждения для этого сайта. Включите их снова, чтобы получать предупреждения при вводе, копировании и вставке."
+  },
+  "warningsActiveNotice": {
+    "message": "Предупреждения для сайта включены"
+  },
+  "warningsActiveTooltip": {
+    "message": "Здесь действуют предупреждения при вводе, копировании и вставке. Если их выключить, они не появятся на этом сайте, пока вы не включите их снова в этом окне."
+  },
+  "ignoredSiteSilence": {
+    "message": "Выключить"
+  },
+  "silencedSitesTitle": {
+    "message": "Сайты с отключёнными предупреждениями"
+  },
+  "silencedFamiliarNote": {
+    "message": "Эти сайты уже знакомы, поэтому и без исключений предупреждений не будет:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Убрать из списка"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Убирать сайты из списка, когда они станут знакомыми"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Уже знакомые сайты исчезнут из списка сразу, остальные по мере знакомства. Тогда при ужесточении правил предупреждения вернутся. Если отключить предупреждения на уже знакомом сайте, он останется в списке."
+  },
+  "silencedSitesDesc": {
+    "message": "Сайты, для которых вы отключили предупреждения в окне Visilant. По одному в строке. Удалите строку, чтобы вернуть предупреждения."
+  },
+  "silencedSitesRejected": {
+    "message": "Не сохранено. Эти записи не похожи на имена сайтов:"
+  },
+  "addressCharInvisible": {
+    "message": "Невидимый символ $1. Он входит в адрес, хотя вы его не видите."
+  },
+  "addressCharNotPlain": {
+    "message": "Символ $1 за пределами набора a–z, 0–9 и дефиса"
+  },
+  "addressCharNotAscii": {
+    "message": "Символ $1 отличается от обычных латинских букв, цифр и знаков"
+  },
+  "addressNotPlainDot": {
+    "message": "Символ $1 похож на точку, но это другой символ"
+  },
+  "addressTrailingDot": {
+    "message": "Точка в самом конце. Адрес ведёт на тот же сайт."
+  },
+  "familiarityFactPassed": {
+    "message": "Выполнен"
+  },
+  "familiarityFactFailed": {
+    "message": "Не выполнен"
+  },
+  "familiarityFactResult": {
+    "message": "Результат"
+  },
+  "framesTurnOff": {
+    "message": "Убрать рамки вокруг частей адреса. Сейчас они видны"
+  },
+  "framesTurnOn": {
+    "message": "Показать рамки вокруг частей адреса. Сейчас они скрыты"
+  },
+  "addressDisplayGroup": {
+    "message": "Отображение адресов"
+  },
+  "linkInterceptCancel": {
+    "message": "Не открывать"
+  },
+  "statusChecking": {
+    "message": "Идёт проверка"
+  },
+  "popupTextSize": {
+    "message": "Размер текста"
+  },
+  "popupTextSmaller": {
+    "message": "Уменьшить текст"
+  },
+  "popupTextLarger": {
+    "message": "Увеличить текст"
+  },
+  "addressFramesLabel": {
+    "message": "Рамки вокруг частей адреса"
+  },
+  "addressPartsAsk": {
+    "message": "Что означает каждая часть адреса"
+  },
+  "addressPartUserText": {
+    "message": "Такие имена выдаёт владелец домена. В общедоступном почтовом сервисе имя может выбрать любой желающий."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Поддомены перед именем сайта"
+  },
+  "addressPartLevelsText": {
+    "message": "Владелец сайта может написать здесь что угодно и в любой момент изменить текст. Знакомое имя в этой части ничего не доказывает."
+  },
+  "addressPartNameTitle": {
+    "message": "Имя самого сайта"
+  },
+  "addressPartNameText": {
+    "message": "Пока регистрация действует, никто другой не может зарегистрировать это имя в зоне {ending}"
+  },
+  "addressPartEndingTitle": {
+    "message": "Окончание домена"
+  },
+  "addressPartEndingText": {
+    "message": "При регистрации имени его выбирают из списка. По окончанию нельзя узнать, кому принадлежит сайт."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Платформа, где каждый может создать сайт"
+  },
+  "addressPartPlatformText": {
+    "message": "За именем {name} стоит пользователь платформы, а не сама платформа."
+  },
+  "addressFramesLegend": {
+    "message": "Рамки показывают, кто отвечает за каждую часть адреса:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Пунктирная рамка обозначает поддомены."
+  },
+  "addressFramesLegendName": {
+    "message": "Сплошная рамка с заливкой обозначает имя сайта."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Серый овал обозначает окончание."
+  },
+  "addressFramesLegendTones": {
+    "message": "Красная рамка отмечает признак обмана, оранжевая привлекает внимание к детали, которую стоит проверить."
+  },
+  "addressFramesDesc": {
+    "message": "Каждая часть адреса выделена рамкой. Самая заметная рамка у части, которая указывает на владельца сайта. Если выключить рамки, эта часть будет выделена жирным."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Из-за длинной цепочки настоящее имя сайта может оказаться за пределами видимой области."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "В адресе нет имени сайта, которое можно узнать."
+  },
+  "emailFieldSubject": {
+    "message": "Тема"
+  },
+  "emailFieldBody": {
+    "message": "Текст письма"
+  },
+  "emailRemotePublicHint": {
+    "message": "В загруженном вами списке этот сервис указан как общедоступный. Здесь может зарегистрироваться кто угодно. Оценка по посещениям сохраняется."
+  },
+  "redFlagsOne": {
+    "message": "1 признак обмана"
+  },
+  "redFlagsMany": {
+    "message": "Признаков обмана: {n}"
+  },
+  "linkInterceptHeading": {
+    "message": "Спрашивать перед переходом по ссылке"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Перед переходом появится окно со сведениями о ссылке. Если ни одно из выбранных условий не выполнено, ссылка откроется сразу."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Если признаков обмана не меньше {n}"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Признаки обмана в ссылке: ложное имя перед @, известный домен внутри другого, смешение алфавитов, IP-адрес вместо имени, имитация знакомого сайта или несовпадение с текстом ссылки. Проверка действует и для знакомых сайтов."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Если ссылка проходит через сервис коротких ссылок"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Короткая ссылка скрывает конечный адрес. В окне проверки можно раскрыть её и узнать, куда она ведёт."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Ссылка находится во встроенном блоке страницы. Visilant не может открыть её оттуда. После разрешения перехода нажмите на ссылку ещё раз в течение минуты."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "В том числе на сайте самого сервиса"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Некоторые сайты пропускают все ссылки через свой сервис, например X через t.co. Если снять флажок, на самом сайте такие переходы будут приостанавливаться только при признаках обмана."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Если ссылка ведёт на незнакомый сайт"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "На новой для вас странице под это условие может попасть большинство ссылок. Даже если его выключить, при вводе текста на незнакомом сайте появится предупреждение."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "В ссылке есть признаки обмана"
+  },
+  "listOr": {
+    "message": "или"
+  },
+  "mailLinkHeading": {
+    "message": "Почтовая ссылка"
+  },
+  "mailLinkNoAddress": {
+    "message": "В ссылке нет адреса для проверки. Вот что в ней указано:"
+  },
+  "helpButtonLabel": {
+    "message": "Подробнее"
+  },
+  "emailForwardingDomain": {
+    "message": "Сервис пересылки почты"
+  },
+  "emailForwardingHint": {
+    "message": "Письма на этот адрес пересылаются в другой ящик. По адресу нельзя определить, кто получит письмо."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Сервисы пересылки почты"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "По одному в строке, включая поддомены. Такие адреса отмечаются как адреса пересылки. Посещения не учитываются."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Собираетесь написать? Владелец адреса скрывает свой настоящий ящик, часто просто ради защиты от спама. Кто прочтёт ваше письмо, узнать нельзя."
+  },
+  "emailAddressDetails": {
+    "message": "Сведения об адресе"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Сведения об адресе в новой вкладке"
+  }
+}

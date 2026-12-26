@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "रउआ के ब्राउजिंग इतिहास के आधार पर एके नियर लउके वाला पता आ नकली साइट से होखे वाली ठगी से बचाव"
+  },
+  "securityWarning": {
+    "message": "अनचिन्हार साइट"
+  },
+  "inputWarningMessage": {
+    "message": "रउआ अनचिन्हार साइट पर लिखत बानी। पासवर्ड भा कार्ड के जानकारी देवे से पहिले ब्राउजर के टूलबार भा एक्सटेंशन मेन्यू से Visilant खोलीं आ देख लीं कि ई उहे साइट ह जे रउआ बुझत बानी।"
+  },
+  "copyAction": {
+    "message": "कॉपी करीं"
+  },
+  "copyDone": {
+    "message": "कॉपी हो गइल"
+  },
+  "copyFailed": {
+    "message": "इहाँ कॉपी ना हो पावल"
+  },
+  "copyWarningMessage": {
+    "message": "अनचिन्हार साइट पर अभी कुछ कॉपी भइल बा। हो सकेला रउआ कुछ अउरी चुनले होखीं। कवनो जरूरी जगह पेस्ट करे से पहिले एक बेर देख लीं।"
+  },
+  "avoidShell": {
+    "message": "साइट कुछ बटन दबा के कहीं पेस्ट करे के कहे, जइसे Run बॉक्स भा टर्मिनल में, त अइसन मत करीं। एहसे अइसन कमांड चल सकेला जे रउआ कंप्यूटर के काबू में ले लेव।"
+  },
+  "verifyContent": {
+    "message": "असल में का कॉपी भइल बा, ई देखे खातिर पहिले कवनो नोट में पेस्ट करीं।"
+  },
+  "warningSilenceHint": {
+    "message": "एह साइट के चेतावनी बंद करे खातिर ब्राउजर के टूलबार भा एक्सटेंशन मेन्यू से Visilant खोलीं। कवनो साइट खुद एकरा के बंद करे के कहे त ई ठगी ह।"
+  },
+  "settings": {
+    "message": "सेटिंग"
+  },
+  "onThisPage": {
+    "message": "एह पन्ना पर"
+  },
+  "generalSettings": {
+    "message": "आम सेटिंग"
+  },
+  "familiaritySettings": {
+    "message": "चिन्हार साइट के नियम"
+  },
+  "familiarityIntro": {
+    "message": "कवनो साइट के कब चिन्हार मानल जाई। चेतावनी, आइकन के रंग, लिंक के जाँच आ पेस्ट रोके के फैसला एही पर टिकल बा।"
+  },
+  "familiarityVisits": {
+    "message": "भेंट"
+  },
+  "familiarityVisitsDesc": {
+    "message": "रउआ कतना बेर साइट इस्तेमाल कइनी। पन्ना पर क्लिक, टैप, टाइप भा स्क्रोल कइला परे भेंट गिनाला। खाली लोड भा रीलोड कइला पर ना। एक मिनट के भीतर के भेंट एके गिनाला।"
+  },
+  "familiarityActiveDays": {
+    "message": "इस्तेमाल के दिन"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "रउआ कतना अलग-अलग दिन साइट पर गइनी। एके दुपहरिया दस बेर गइला पर भी एके दिन गिनाला।"
+  },
+  "familiarityAge": {
+    "message": "पहिली भेंट से दिन"
+  },
+  "familiarityVisitsCompact": {
+    "message": "कम से कम {n} बेर भेंट"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "कम से कम {n} दिन इस्तेमाल"
+  },
+  "familiarityAgeCompact": {
+    "message": "पहिली भेंट भइला के कम से कम {n} दिन"
+  },
+  "familiarityAgeDesc": {
+    "message": "पहिली दर्ज भेंट के बाद बीतल दिन।"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "कम से कम"
+  },
+  "familiarityVisitsUnit": {
+    "message": "बेर भेंट"
+  },
+  "familiarityDaysUnit": {
+    "message": "दिन"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "कम से कम चाहीं:"
+  },
+  "familiarityModeLabel": {
+    "message": "कतना शर्त पूरा होखे के चाहीं"
+  },
+  "familiarityModeAll": {
+    "message": "चालू सभे शर्त"
+  },
+  "familiarityModeAny": {
+    "message": "ओह में से कवनो एक"
+  },
+  "familiarityModeAtLeast": {
+    "message": "तय गिनती भर"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "पूरा करे के जरूरी शर्त के गिनती"
+  },
+  "familiarityKeepOne": {
+    "message": "कम से कम एक शर्त चालू राखे के पड़ी।"
+  },
+  "familiarityShowThresholds": {
+    "message": "हर शर्त खातिर का चाहीं, देखाईं"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "साइट के आँकड़ा के बगल में शर्त पूरा करे खातिर जरूरी गिनती भी लउकी।"
+  },
+  "familiarityFactCheck": {
+    "message": "शर्त"
+  },
+  "familiarityFactValue": {
+    "message": "ई साइट"
+  },
+  "familiarityFactNeeded": {
+    "message": "कम से कम"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "कुछ साइट के तारीख दर्ज नइखे"
+  },
+  "familiarityNeedsImportText": {
+    "message": "साइट पर इस्तेमाल के दिन भा पहिली भेंट के तारीख दर्ज नइखे, एसे ऊ शर्त पूरा नइखे होत। पूरा इतिहास इंपोर्ट कइला से ई जानकारी मिल जाई।"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "इतिहास इंपोर्ट पर जाईं"
+  },
+  "displaySettings": {
+    "message": "टूलबार के आइकन"
+  },
+  "displaySettingsPinNote": {
+    "message": "दुनो सेटिंग खातिर Visilant के आइकन ब्राउजर के टूलबार पर पिन करीं।"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "एह ब्राउजर के मेन्यू में एक्सटेंशन के नीचे Visilant के आइकन रहेला। दुनो सेटिंग के असर ओहिजे लउकी।"
+  },
+  "dynamicIcon": {
+    "message": "रंग बदले वाला आइकन"
+  },
+  "dynamicIconDesc": {
+    "message": "अनचिन्हार साइट पर लाल। ओकर चेतावनी बंद कइले होखीं त मटमैला।"
+  },
+  "showBadge": {
+    "message": "आइकन पर गिनती"
+  },
+  "badgeContentLabel": {
+    "message": "कवन आँकड़ा लउकी"
+  },
+  "badgeContentDesc": {
+    "message": "नतीजा के हिसाब से गिनती के रंग बदलत बा। अनचिन्हार साइट के चेतावनी बंद होखे त मटमैला होला। नियम में बंद शर्त इहाँ ना चुन सकीं।"
+  },
+  "badgeContentVisits": {
+    "message": "भेंट"
+  },
+  "badgeContentActiveDays": {
+    "message": "इस्तेमाल के दिन"
+  },
+  "badgeContentAge": {
+    "message": "पहिली भेंट से दिन"
+  },
+  "badgeContentChecks": {
+    "message": "पूरा भइल शर्त"
+  },
+  "showBadgeDesc": {
+    "message": "आइकन पर अभी वाली साइट के एगो आँकड़ा लउकी।"
+  },
+  "notificationSettings": {
+    "message": "चेतावनी"
+  },
+  "showWarningNotification": {
+    "message": "चेतावनी देखाईं"
+  },
+  "showWarningNotificationDesc": {
+    "message": "खाली अनचिन्हार साइट पर, नीचे चुनल मौका पर।"
+  },
+  "notificationStyle": {
+    "message": "चेतावनी कहाँ लउकी"
+  },
+  "browserNotifications": {
+    "message": "सिस्टम के सूचना"
+  },
+  "browserNotificationsDesc": {
+    "message": "सिस्टम पन्ना से बाहर देखावेला जहाँ कवनो साइट एह में हाथ ना लगा सके। “परेशान मत करीं” मोड में ई चुप रहेली।"
+  },
+  "inPageNotifications": {
+    "message": "पन्ना पर"
+  },
+  "inPageNotificationsDesc": {
+    "message": "पन्ना परे लउकेली। सिस्टम एकरा के रोक ना सके बाकिर नकली साइट लुकावे के कोशिश कर सकेली।"
+  },
+  "bothNotifications": {
+    "message": "दुनो जगह"
+  },
+  "notificationStylePinNote": {
+    "message": "कुछऊ चुनीं, Visilant के आइकन पन्ना से बाहर रहेला। कवनो साइट एकरा के बंद ना कर सके, हटा ना सके भा ऊपर नकली आइकन ना देखावे सके। कंप्यूटर पर टूलबार में पिन राखीं।"
+  },
+  "databaseManagement": {
+    "message": "रउआ के डेटा"
+  },
+  "importing": {
+    "message": "इंपोर्ट हो रहल बा…"
+  },
+  "importHistoryIntro": {
+    "message": "रउआ कवन-कवन साइट इस्तेमाल करेनी, ई जाने खातिर ब्राउजर के इतिहास एही डिवाइस पर पढ़ल जाला। कहीं कुछ ना भेजल जाला।"
+  },
+  "importStatusNever": {
+    "message": "अभी ले कुछ इंपोर्ट नइखे भइल। नीचे से शुरू करीं।"
+  },
+  "importStatusRunning": {
+    "message": "अभी इंपोर्ट चलत बा।"
+  },
+  "importStatusComplete": {
+    "message": "तारीख समेत पूरा इतिहास इंपोर्ट हो गइल।"
+  },
+  "importStatusPartial": {
+    "message": "भेंट गिना गइल बा। पहिली भेंट के तारीख आ इस्तेमाल के दिन जोड़े खातिर इंपोर्ट चलाईं।"
+  },
+  "importStatusInterrupted": {
+    "message": "इंपोर्ट बीच में रुक गइल आ फेर शुरू नइखे भइल। दुबारा चलाईं, जहाँ रुकल रहे ओहिजा से आगे बढ़ी।"
+  },
+  "importStatusCancelled": {
+    "message": "इंपोर्ट पूरा होखे से पहिले रोक दिहल गइल। भेंट के गिनती अधूरा हो सकेला। फेर चलाईं।"
+  },
+  "importStatusFailed": {
+    "message": "पिछिला इंपोर्ट में गड़बड़ी भइल रहे। फेर इंपोर्ट करीं।"
+  },
+  "importStatusUnsupported": {
+    "message": "ई ब्राउजर एक्सटेंशन के इतिहास पढ़े ना देला, एसे इंपोर्ट करे लायक कुछ नइखे। जइसे-जइसे जाईब साइट चिन्हार होत जाई।"
+  },
+  "importLastRun": {
+    "message": "पिछिला इंपोर्ट"
+  },
+  "importSitesStored": {
+    "message": "साइट"
+  },
+  "importHistoryRun": {
+    "message": "इतिहास फेर इंपोर्ट करीं"
+  },
+  "importHistoryFirstRun": {
+    "message": "इतिहास इंपोर्ट करीं"
+  },
+  "importHistoryRunDesc": {
+    "message": "फेर चलावे में दिक्कत नइखे। गिनती मिलावल जाला, जोड़ल ना जाला। बड़ इतिहास में समय लागी। रद्द कइला पर पढ़ल जानकारी ना जाई।"
+  },
+  "statsUnknown": {
+    "message": "दर्ज नइखे"
+  },
+  "statsNoneYet": {
+    "message": "एकहू ना"
+  },
+  "statsImportHint": {
+    "message": "ई जानकारी खातिर ब्राउजर के इतिहास इंपोर्ट करीं"
+  },
+  "untrackedHostBadge": {
+    "message": "गिनती ना होला"
+  },
+  "untrackedHostTitle": {
+    "message": "इहाँ भेंट ना गिनाला"
+  },
+  "untrackedHostText": {
+    "message": "localhost भा printer.lan नियर नाम एके नेटवर्क में चलेला। इंटरनेट पर केहू ई नाम दर्ज ना करा सके, एसे ई दोसरा साइट के नकल ना हो सके। Visilant इहाँ ना भेंट गिनेला, ना चेतावनी देला।"
+  },
+  "untrackedIpBadge": {
+    "message": "IP पता"
+  },
+  "untrackedIpTitle": {
+    "message": "ई IP पता ह, डोमेन नाम ना"
+  },
+  "untrackedIpText": {
+    "message": "निजी नेटवर्क के पता, जइसे रउआ घर के राउटर। इंटरनेट पर केहू एकर मालिक ना बन सके। एसे Visilant इहाँ भेंट ना गिनेला आ चेतावनी ना देला।"
+  },
+  "resetData": {
+    "message": "डेटा रीसेट करीं"
+  },
+  "visitsInfo": {
+    "message": "साइट पर भेंट के सभ जानकारी"
+  },
+  "allSettings": {
+    "message": "सभ सेटिंग"
+  },
+  "resetSelectedData": {
+    "message": "चुनल डेटा रीसेट करीं"
+  },
+  "confirmReset": {
+    "message": "रीसेट के पुष्टि करीं"
+  },
+  "confirmResetMessage": {
+    "message": "रउआ सच में नीचे के डेटा रीसेट कइल चाहत बानी?"
+  },
+  "cannotBeUndone": {
+    "message": "ई काम वापस ना लिहल जा सके"
+  },
+  "cancel": {
+    "message": "रद्द करीं"
+  },
+  "reset": {
+    "message": "रीसेट करीं"
+  },
+  "languageSettings": {
+    "message": "भाषा के सेटिंग"
+  },
+  "selectLanguage": {
+    "message": "भाषा चुनीं"
+  },
+  "languageEnglish": {
+    "message": "अंगरेजी"
+  },
+  "languageRussian": {
+    "message": "रूसी"
+  },
+  "languageUkrainian": {
+    "message": "यूक्रेनी"
+  },
+  "showInputWarning": {
+    "message": "टाइप भा पेस्ट करत घरी"
+  },
+  "showInputWarningDesc": {
+    "message": "पासवर्ड, कार्ड नंबर भा कोड गलत साइट पर जाए से रोके खातिर चेतावे के आखिरी मौका।"
+  },
+  "showCopyWarning": {
+    "message": "जब रउआ भा रउआ खातिर साइट कुछ कॉपी करे"
+  },
+  "showCopyWarningDesc": {
+    "message": "रउआ चुनल चीज के जगह क्लिपबोर्ड में दोसर चीज आ सकेला, जइसे टर्मिनल के कमांड। बटन दबवला पर साइट अपने कुछ कॉपी करे तबहूँ ई लागू बा।"
+  },
+  "bothWarningTriggers": {
+    "message": "दुनो बेर"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "अनचिन्हार साइट पर पेस्ट रोकीं"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "पता देखे खातिर पहिला बेर पेस्ट रोकल जाला। इजाजत देके फेर पेस्ट करीं। एह पन्ना पर फेर ना पूछल जाई। ऊपर के चेतावनी बंद होखला पर भी ई काम करेला।"
+  },
+  "pasteInterceptTitle": {
+    "message": "पेस्ट रोक दिहल गइल"
+  },
+  "pasteInterceptMessage": {
+    "message": "कुछऊ पेस्ट नइखे भइल। ई अनचिन्हार साइट ह। पासवर्ड, कार्ड नंबर भा कोड होखे त पहिले देख लीं कि रउआ एही साइट के खोलल चाहत रहनी।"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "“पेस्ट करे दीं” दबा के फेर पेस्ट करीं। एह पन्ना पर फेर ना पूछल जाई।"
+  },
+  "pasteInterceptAllow": {
+    "message": "पेस्ट करे दीं"
+  },
+  "pasteInterceptCancel": {
+    "message": "पेस्ट मत करीं"
+  },
+  "pasteInterceptReveal": {
+    "message": "देखाईं का बा"
+  },
+  "pasteInterceptHide": {
+    "message": "लुकाईं"
+  },
+  "pasteInterceptChars": {
+    "message": "अक्षर"
+  },
+  "pasteInterceptKindText": {
+    "message": "लिखाई"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "वेब पता"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "ईमेल पता"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "अंक, जइसे कार्ड नंबर भा कोड"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "कब चेतावे के बा"
+  },
+  "currentDomain": {
+    "message": "ई पता"
+  },
+  "checkedDomain": {
+    "message": "जाँचल पता"
+  },
+  "baseDomain": {
+    "message": "साइट"
+  },
+  "relatedDomains": {
+    "message": "एह साइट के पता"
+  },
+  "foldTotal": {
+    "message": "कुल"
+  },
+  "foldMax": {
+    "message": "सभसे ढेर"
+  },
+  "familySummaryTitle": {
+    "message": "एह साइट के सभ पता मिला के"
+  },
+  "shortenerHostNotice": {
+    "message": "लिंक छोट करे वाली सेवा। एकर लिंक कवनो साइट पर ले जा सकेला। एसे इहाँ के भेंट से ना पता चली कि लिंक कहाँ जाला।"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "एह साइट पर अउरी कुछ दर्ज नइखे।"
+  },
+  "listNumberLabel": {
+    "message": "गिनती"
+  },
+  "listShowLabel": {
+    "message": "देखाईं"
+  },
+  "listSortLabel": {
+    "message": "क्रम"
+  },
+  "sortByName": {
+    "message": "नाम"
+  },
+  "sortToName": {
+    "message": "नाम से सजाईं। अभी देखावल गिनती के हिसाब से बा"
+  },
+  "sortToNumber": {
+    "message": "देखावल गिनती से सजाईं। अभी नाम के हिसाब से बा"
+  },
+  "firstVisitOn": {
+    "message": "पहिली भेंट के तारीख"
+  },
+  "sortOrderToAsc": {
+    "message": "छोट से बड़ सजाईं। अभी बड़ से छोट बा"
+  },
+  "sortOrderToDesc": {
+    "message": "बड़ से छोट सजाईं। अभी छोट से बड़ बा"
+  },
+  "caseToUpper": {
+    "message": "बड़ अक्षर देखाईं। अभी छोट बा"
+  },
+  "caseToLower": {
+    "message": "छोट अक्षर देखाईं। अभी बड़ बा"
+  },
+  "punycodeShowAscii": {
+    "message": "कोड वाला रूप (Punycode) देखाईं। अभी पढ़े लायक रूप बा"
+  },
+  "punycodeShowUnicode": {
+    "message": "पढ़े लायक रूप देखाईं। अभी कोड वाला रूप (Punycode) बा"
+  },
+  "domainOriginal": {
+    "message": "पढ़े लायक रूप"
+  },
+  "domainPunycode": {
+    "message": "कोड वाला रूप (Punycode)"
+  },
+  "current": {
+    "message": "अभी वाला"
+  },
+  "noVisitData": {
+    "message": "एह साइट पर अभी ले कवनो भेंट दर्ज नइखे।"
+  },
+  "visitWebsite": {
+    "message": "साइट का बारे में Visilant का जानेला ई देखे खातिर साइट खोलीं"
+  },
+  "logoAlt": {
+    "message": "Visilant के लोगो"
+  },
+  "tamperingMessage": {
+    "message": "ई पन्ना Visilant के चेतावनी लुकावे के कोशिश कइलस। नकली साइट अइसन करेली, कुछ असली साइट पर भी गलती से हो जाला। इहाँ कुछ लिखे से पहिले ब्राउजर के टूलबार भा एक्सटेंशन मेन्यू से Visilant खोल के साइट जाँचीं।"
+  },
+  "linkSafetySettings": {
+    "message": "लिंक के जाँच"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "लिंक खोले से पहिले देखावेला कि ई कहाँ ले जाला।"
+  },
+  "linkSafetyEnabled": {
+    "message": "लिंक जाँचीं"
+  },
+  "linkTooltipTrigger": {
+    "message": "लिंक के जाँच कब देखाईं"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "पॉइंटर रखला पर"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "लिंक पर पॉइंटर ठहरला पर लउकेला। छोट लिंक के तुरते पता लगावे के सेटिंग होखे त ओही घरी अनुरोध भेजल जाला।"
+  },
+  "linkHoverDelay": {
+    "message": "जाँच लउके में देरी"
+  },
+  "linkHoverDelayDesc": {
+    "message": "लिंक पर पॉइंटर कतना देर ठहरावे के पड़ी।"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "सेकंड"
+  },
+  "linkHoverDelayInstant": {
+    "message": "तुरते"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "राइट-क्लिक पर (संदर्भ मेन्यू)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "लिंक पर राइट-क्लिक कइला पर मेन्यू में “ई लिंक जाँचीं” लउकेला।"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "फोन पर लिंक पर ठहरावे खातिर पॉइंटर ना होला, एसे ई सुविधा नइखे।"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android के Firefox में दबा के रखला पर खुले वाला मेन्यू में एक्सटेंशन कुछ जोड़ ना सके।"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "एह डिवाइस पर पॉइंटर आ राइट-क्लिक नइखे। एसे खाली रोकल लिंक के जाँच लउकी। कवन लिंक रोके के बा, नीचे चुनीं।"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "ई ब्राउजर दबा के रखला पर खुले वाला मेन्यू में एक्सटेंशन के कुछ जोड़े ना देला। एसे लिंक पर पॉइंटर ठहरला पर जाँच लउकी।"
+  },
+  "linkShowVisitCount": {
+    "message": "लिंक जाँचत घरी पहचान के आँकड़ा देखाईं"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "नतीजा के साथे भेंट, इस्तेमाल के दिन आ पहिली भेंट से बीतल दिन कब देखावल जाव।"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "हरदम"
+  },
+  "linkShowVisitCountNever": {
+    "message": "कबहूँ ना"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "खाली अनचिन्हार साइट खातिर"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "खाली चिन्हार साइट खातिर"
+  },
+  "linkShortUrlSection": {
+    "message": "छोट लिंक"
+  },
+  "linkShortUrlModeOff": {
+    "message": "कबहूँ पता मत लगाईं"
+  },
+  "linkShortUrlModeButton": {
+    "message": "बटन दबवला पर पता लगाईं"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "लिंक के जाँच में बटन दबवला ले कवनो अनुरोध ना जाला।"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "तुरते पता लगाईं"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "रउआ जवनो छोट लिंक देखीं ओकरा राह के सभ साइट पर आखिरी साइट समेत तुरते अनुरोध जाला, भले क्लिक ना करीं।"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "साइट के नाम संगे जहाँ जाला उहाँ के पूरा पता देखाईं"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "राह के हर पड़ाव देखाईं"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "खाली चिन्हल छोट लिंक ना, कवनो लिंक के पता लगावे के सुविधा दीं"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "पहिले से बनल सूची में कवनो सेवा छूट गइल होखे त काम आई। “तुरते पता लगाईं” चुनला पर रउआ देखल हर लिंक पर अनुरोध जाई।"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "लिंक छोट करे वाली सेवा सभ के सूची"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "हर लाइन में एगो पता, जहाँ सेवा सभ के सादा लिखाई वाली सूची होखे। बटन दबवला पर डाउनलोड होई।"
+  },
+  "linkScopeMode": {
+    "message": "कहाँ चालू राखीं"
+  },
+  "linkScopeModeDesc": {
+    "message": "कहाँ लिंक जाँचल जाव। अनसोचल लिंक कहीं मिल सकेला, एसे हर साइट पर जाँच ठीक रही।"
+  },
+  "linkScopeEverywhere": {
+    "message": "हर साइट पर"
+  },
+  "linkScopeWhitelist": {
+    "message": "खाली एह साइट सभ पर"
+  },
+  "linkScopeBlacklist": {
+    "message": "एह साइट सभ के छोड़ के सभ जगह"
+  },
+  "linkScopeDomains": {
+    "message": "हर लाइन में एगो डोमेन"
+  },
+  "linkScopeDomainsNote": {
+    "message": "हर लाइन में एगो। सबडोमेन भी शामिल बा।"
+  },
+  "linkTooltipFamiliar": {
+    "message": "चिन्हार साइट"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "अनचिन्हार साइट"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "कबहूँ नइखीं गइल"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "लिंक में एगो साइट लउकेली बाकिर ई दोसरा पर ले जाला।"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "लउकेला"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "ले जाला"
+  },
+  "addressMeantToReadAs": {
+    "message": "पढ़ला पर अइसन लागेला"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ से पहिले बहकावे वाला नाम बा, ओकरा पर ध्यान मत दीं"
+  },
+  "domainMarkerIpHost": {
+    "message": "IP पता ह, डोमेन नाम ना"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} पर केहू साइट बना सकेला। ई साइट खुद प्लेटफार्म ना चलावेला।"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} जइसन देखावल गइल बा बाकिर असल साइट ह {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "सबडोमेन के बहुते तह बा"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "पता के एके हिस्सा में अलग-अलग लिपि"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "सभ अक्षर {alphabet} लिपि के बा जे लैटिन नियर लउकेला"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "पढ़ला पर लैटिन नाम लागेला बाकिर पता दोसर बा।"
+  },
+  "domainMarkerNonLatin": {
+    "message": "लैटिन में लिखल {ending} से पहिले {alphabet} में लिखल {name} बा"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{endingAlphabet} में लिखल {ending} से पहिले {alphabet} में लिखल {name} बा"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "दोसर लिपि में लिखल {ending} से पहिले {alphabet} में लिखल {name} बा"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant के हिसाब से नाम आ ओकर आखिरी हिस्सा एके लिपि में होखे के चाहीं।"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant के हिसाब से {alphabet} में लिखल नाम के आखिरी हिस्सा भी ओही लिपि में होखे के चाहीं, जइसे {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "सिरिलिक"
+  },
+  "scriptGreek": {
+    "message": "यूनानी"
+  },
+  "scriptArmenian": {
+    "message": "आर्मेनियाई"
+  },
+  "scriptGeorgian": {
+    "message": "जॉर्जियाई"
+  },
+  "scriptHebrew": {
+    "message": "हिब्रू"
+  },
+  "scriptArabic": {
+    "message": "अरबी"
+  },
+  "scriptDevanagari": {
+    "message": "देवनागरी"
+  },
+  "scriptBengali": {
+    "message": "बंगाली"
+  },
+  "scriptThai": {
+    "message": "थाई"
+  },
+  "scriptCjk": {
+    "message": "चीनी, जापानी भा कोरियाई"
+  },
+  "scriptOther": {
+    "message": "गैर-लैटिन"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "चिन्हार साइट"
+  },
+  "lookalikeWhoProvider": {
+    "message": "मशहूर ईमेल सेवा"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "हो सकेला {who} {site} नियर देखावे खातिर कुछ अक्षर के जगह ओइसने लउके वाला अक्षर लगावल होखे"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "हो सकेला {who} {site} नियर देखावे खातिर एक-दू गो अक्षर बदलल होखे"
+  },
+  "lookalikeReasonContains": {
+    "message": "हो सकेला {who} {site} नियर देखावे खातिर अउरी कुछ लिखल होखे"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "हो सकेला {who} {site} नियर देखावल होखे बाकिर असल साइट ह {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "हो सकेला {who} {site} नियर देखावे खातिर उहे नाम के आखिरी हिस्सा बदलल होखे"
+  },
+  "verdictUnchecked": {
+    "message": "जाँच नइखे भइल"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "लिंक के जाँच नइखे भइल"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant अभी साइट ना जाँच पवलस, एसे ना बता सके कि रउआ पहिले आइल बानी कि ना। पन्ना फेर लोड कइला से आम तौर पर ठीक हो जाला।"
+  },
+  "linkInterceptOpen": {
+    "message": "लिंक खोलीं"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "नया टैब में खोलीं"
+  },
+  "linkInterceptAllowLink": {
+    "message": "एह लिंक के इजाजत दीं"
+  },
+  "mismatchVisitsHidden": {
+    "message": "सेटिंग से लुकावल बा"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "रउआ लोकल नेटवर्क के लिंक"
+  },
+  "linkInterceptLocalHint": {
+    "message": "ई लिंक इंटरनेट के साइट पर ना जाके रउआ कंप्यूटर भा नेटवर्क के कवनो डिवाइस, जइसे राउटर पर जाला। वेब पन्ना अइसन लिंक से ओकर सेटिंग बदल सकेला।"
+  },
+  "linkInterceptTitle": {
+    "message": "आगे अनचिन्हार साइट बा"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "छोट लिंक"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "लिंक के जाँच"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "रउआ कवनो चिन्हार साइट पर जाए चाहत रहनी त ई पासवर्ड भा पइसा चोरावे खातिर बनावल नकली साइट हो सकेली। उहे साइट रोज नियर बुकमार्क से भा पता टाइप करके खोलीं।"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "साइट के जानकारी"
+  },
+  "linkInterceptContinue": {
+    "message": "तबहूँ खोलीं"
+  },
+  "linkInterceptStatus": {
+    "message": "हाल"
+  },
+  "linkTooltipDestination": {
+    "message": "मंजिल"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "नया टैब में साइट के जानकारी"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "ई लिंक जाँचीं"
+  },
+  "linkTooltipShortener": {
+    "message": "छोट लिंक"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "असल मंजिल"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "लिंक के पता लगावल जात बा…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "ई लिंक रउआ नेटवर्क के राउटर भा कंप्यूटर पर जाला। Visilant ओहिजे रुक जाला, एसे आखिरी मंजिल नइखे मालूम।"
+  },
+  "linkTooltipResolveError": {
+    "message": "लिंक कहाँ जाला, पता ना चलल"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant पता लगवलस कि लिंक ओही साइट पर रहल।"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "छोट लिंक कहाँ जाला, पता ना चलल। लिंक खराब हो सकेला भा सेवा जाँच रोकले होखी।"
+  },
+  "linkResolveTry": {
+    "message": "पता लगाईं कि कहाँ जाला"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "छोट लिंक के पता लगावत घरी आखिरी साइट समेत राह के हर साइट पर अनुरोध जाला। सभका रउआ इंटरनेट पता से भेंट लउकेली। एके बेर चले वाला लिंक फेर ना चल सकेला। ना पन्ना देखावल जाला, ना स्क्रिप्ट चलेला।"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "फेर कोशिश करीं"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "लिंक असल में कहाँ जाला ई लुकावल बा।"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "राह के पड़ाव"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "बहुत उमेद बा"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant बिना साइन इन कइले ई लिंक खोललस। साइन इन कइला पर साइट दोसर पन्ना देखा सकेली, एसे रउआ अउरी कहीं पहुँच सकीं। कुछ पन्ना असली ब्राउजर में खुलला परे आगे भेजेला। Visilant ओइसन ना करेला।"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "लिंक छोट करे वाली सेवा के रूप में चिन्ह लगाईं"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "रउआ के लिंक छोट करे वाली सेवा"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "हर लाइन में एगो। सबडोमेन समेत पहिले से बनल सूची में जुड़ी।"
+  },
+  "antiTamperingSettings": {
+    "message": "छेड़छाड़ से बचाव"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "पन्ना Visilant के चेतावनी लुकावे त खबर देला। गलत इशारा देवे वाली असली साइट नीचे जोड़ सकीं। फेर ऊ बिना पता चलले चेतावनी लुका सकेली, एसे भरोसा होखे तबे जोड़ीं।"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "छोड़ल डोमेन"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "हर लाइन में एगो। सबडोमेन समेत एह साइट सभ पर छेड़छाड़ से बचाव बंद बा।"
+  },
+  "antiTamperingProtected": {
+    "message": "नजर बा कि ई साइट Visilant के चेतावनी लुकावत बिया कि ना"
+  },
+  "antiTamperingNotProtected": {
+    "message": "नजर नइखे कि ई साइट Visilant के चेतावनी लुकावत बिया कि ना"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "बंद करीं"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "चालू करीं"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant देखेला कि पन्ना ओकर चेतावनी लुकावत बा कि ना। नकली साइट अइसन कर सकेली।"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant एह साइट पर नजर रखले बा। चेतावनी लुकइला पर खबर मिली। बढ़िया से चिन्हल साइट पर गलत इशारा मिले तबे बंद करीं। नकली साइट भी चाही कि रउआ एकरा के बंद कर दीं।"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant एह साइट पर नजर नइखे रखले। चेतावनी लुकाई त पता ना चली। गलत इशारा आइल बंद होखे त फेर चालू कर दीं।"
+  },
+  "themeSettings": {
+    "message": "थीम"
+  },
+  "themeSystem": {
+    "message": "सिस्टम के हिसाब से"
+  },
+  "themeLight": {
+    "message": "हलुक"
+  },
+  "themeDark": {
+    "message": "गाढ़"
+  },
+  "emailTooltipTitle": {
+    "message": "ईमेल पता"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "लिंक एगो पता देखावेला बाकिर ईमेल दोसरा पर जाला।"
+  },
+  "emailTooltipActualAddress": {
+    "message": "जाला"
+  },
+  "emailMismatchHowTo": {
+    "message": "जहाँ फरक बा ओहिजा अलग-अलग कॉलम बा। जवन एके बा ऊ दुनो में मिला के एक बेर लउकेला।"
+  },
+  "emailUsernameLabel": {
+    "message": "यूजरनेम"
+  },
+  "emailMismatchNoUsername": {
+    "message": "लिंक के लिखाई में नइखे"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "जाला ({total} में से #{n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "ई डोमेन केहू ना खोलेला, एसे भेंट से पहचान ना होला"
+  },
+  "emailTooltipParams": {
+    "message": "संदेस के पहिले से भरल खाना"
+  },
+  "emailSuspiciousPattern": {
+    "message": "डोमेन के बीच में चिन्हार आखिरी हिस्सा लउकेला"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "यूजरनेम में एगो अदृश्य अक्षर बा। ओकरा बिना पता एके नियर लउकेला बाकिर ह दोसर।"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "यूजरनेम में {n} गो अदृश्य अक्षर बा। ओहनी बिना पता एके नियर लउकेला बाकिर ह दोसर।"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "यूजरनेम में एगो अक्षर लैटिन नियर लउकेला बाकिर ह {alphabet} लिपि के।"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "यूजरनेम में {n} गो अक्षर लैटिन नियर लउकेला बाकिर ह {alphabet} लिपि के।"
+  },
+  "emailLocalReadsAs": {
+    "message": "पढ़ला पर {reads} लागेला बाकिर पता दोसर बा।"
+  },
+  "emailLocalPassesFor": {
+    "message": "लैटिन अक्षर वाला यूजरनेम लागेला बाकिर ह दोसर।"
+  },
+  "emailLocalStyled": {
+    "message": "यूजरनेम में सादा अक्षर भा अंक के चाकर भा सजावल रूप बा। पढ़ला पर {reads} लागेला बाकिर पता दोसर बा।"
+  },
+  "emailLocalMixed": {
+    "message": "यूजरनेम में लैटिन आ {alphabet} लिपि मिलल बा। कुछ मेल सेवा अइसन पता पर ना भेज पावेली।"
+  },
+  "emailLocalMarks": {
+    "message": "यूजरनेम के अक्षर पर अइसन निशान बा जे सादा a से z में ना होला। ओहनी बिना {plain} दोसर पता ह।"
+  },
+  "emailLocalScript": {
+    "message": "यूजरनेम लैटिन के जगह {alphabet} लिपि में बा। कुछ मेल सेवा अइसन पता पर ना भेज पावेली।"
+  },
+  "emailLocalOther": {
+    "message": "यूजरनेम में सादा लैटिन अक्षर, अंक आ निशान से अलग वर्ण बा। कुछ मेल सेवा अइसन पता पर ना भेज पावेली।"
+  },
+  "emailOpenMailApp": {
+    "message": "ईमेल ऐप खोलीं"
+  },
+  "contextMenuCheckSelection": {
+    "message": "चुनल लिखाई Visilant से जाँचीं"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Visilant से QR कोड स्कैन करीं"
+  },
+  "qrNotFound": {
+    "message": "तस्वीर में QR कोड ना मिलल"
+  },
+  "qrDecodeError": {
+    "message": "तस्वीर पढ़ल ना जा सकल"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant इहाँ कोड ना जाँच पवलस। पन्ना फेर लोड करके स्कैन करीं। कोड में ई बा:"
+  },
+  "qrPayloadType": {
+    "message": "जानकारी के किसिम"
+  },
+  "qrTypeTel": {
+    "message": "फोन नंबर"
+  },
+  "qrTypeWifi": {
+    "message": "वाई-फाई नेटवर्क"
+  },
+  "qrTypeSms": {
+    "message": "एसएमएस"
+  },
+  "qrTypeGeo": {
+    "message": "जगह"
+  },
+  "qrTypeText": {
+    "message": "लिखाई"
+  },
+  "checkFieldTitle": {
+    "message": "लिंक, ईमेल पता भा QR कोड जाँचीं"
+  },
+  "checkFieldPlaceholder": {
+    "message": "लिंक, डोमेन भा ईमेल पता पेस्ट करीं"
+  },
+  "checkFieldButton": {
+    "message": "जाँचीं"
+  },
+  "checkFieldPasteHint": {
+    "message": "भा QR कोड के तस्वीर इहाँ पेस्ट करीं चाहे खींच के छोड़ीं"
+  },
+  "checkFieldInvalid": {
+    "message": "जाँचे खातिर कुछ नइखे। लिंक, डोमेन भा ईमेल पता डालीं"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR कोड के तस्वीर चुनीं"
+  },
+  "emailPublicProvider": {
+    "message": "सभका खातिर खुलल ईमेल सेवा"
+  },
+  "emailPublicProviderHint": {
+    "message": "इहाँ केहू पता बना सकेला, एसे डोमेन के जगह यूजरनेम देख के पहिचानीं।"
+  },
+  "emailDisposableDomain": {
+    "message": "थोड़ा दिन खातिर ईमेल सेवा"
+  },
+  "emailDisposableHint": {
+    "message": "इहाँ केहू बिना नाम बतवले कुछ सेकंड में पता बना सकेला। असली कंपनी अइसन पता बिरले इस्तेमाल करेली।"
+  },
+  "emailCaveatTitle": {
+    "message": "ईमेल पर शक भइल त जाँचत बानी? पहिले ई पढ़ीं"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "खाली पता के जाँच भइल बा। संदेस भा भेजे वाला सर्वर के ना। ऊपर के जानकारी से संदेस सुरक्षित होखे के सबूत ना मिले।"
+  },
+  "emailCaveatReadAddress": {
+    "message": "यूजरनेम में एके अक्षर बदलल काफी बा। ई आदमी के पुरान संदेस होखे त दुनो पता मिला के देखीं।"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "असली भेजे वाला के खाता भी हैक हो सकेला। सोच लीं कि संदेस रउआ से का करे के कहत बा।"
+  },
+  "emailCaveatLinks": {
+    "message": "संदेस के लिंक भा QR कोड भी Visilant से जाँच सकीं। नया साइट खोले से पहिले {virustotal-url} भा {urlscan} पर देखीं कि केहू ओकरा के खतरनाक बतवले बा कि ना।"
+  },
+  "emailCaveatAttachments": {
+    "message": "शक होखे त साथे आइल फाइल मत खोलीं। कवनो भरोसेमंद से पूछीं भा फाइल {virustotal-file} पर भेजीं। संदेह होखे त डाउनलोडो मत करीं।"
+  },
+  "addressCompareTitle": {
+    "message": "भरोसा वाला पुरान पता से मिलाईं"
+  },
+  "addressCompareHint": {
+    "message": "सही होखे के भरोसा होखे त ऊ पता पेस्ट करीं, जइसे पुरान संदेस से। हर फरक पर निशान लाग जाई।"
+  },
+  "addressComparePlaceholder": {
+    "message": "पुरान संदेस के पता"
+  },
+  "addressCompareChecked": {
+    "message": "जाँचल"
+  },
+  "addressCompareKnown": {
+    "message": "भरोसा वाला"
+  },
+  "addressCompareIdentical": {
+    "message": "दुनो पता एकदम एके बा"
+  },
+  "addressCompareCaseOnly": {
+    "message": "पता एके बा। खाली बड़ आ छोट अक्षर के फरक बा। डोमेन में एहसे फरक ना पड़े आ मेल सर्वर भी नाम के एके मानेला।"
+  },
+  "addressCompareDiffers": {
+    "message": "पता अलग बा। {n} गो अक्षर नइखे मिलत"
+  },
+  "addressCompareDiffersOne": {
+    "message": "पता अलग बा। एगो अक्षर नइखे मिलत"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "लिखाई में ईमेल पता ना मिलल"
+  },
+  "emailListsTitle": {
+    "message": "ईमेल पता सभ"
+  },
+  "emailListsDesc": {
+    "message": "ईमेल पता जाँचे खातिर पहिले से बनल सूची में रउआ जोड़ल नाम।"
+  },
+  "emailCustomPublicLabel": {
+    "message": "सभका खातिर खुलल ईमेल सेवा सभ"
+  },
+  "emailCustomPublicDesc": {
+    "message": "हर लाइन में एगो, सबडोमेन समेत। इहाँ के पता सभका खातिर खुलल ईमेल सेवा बतावल जाई। भेंट से पहचान ना होई।"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "थोड़ा दिन खातिर ईमेल सेवा सभ"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "हर लाइन में एगो, सबडोमेन समेत। इहाँ के पता थोड़ा दिन खातिर ईमेल सेवा बतावल जाई। भेंट से पहचान ना होई।"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "थोड़ा दिन खातिर ईमेल सेवा के सूची"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "हर लाइन में एगो पता, जहाँ डोमेन के सादा लिखाई वाली सूची होखे।"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "सभका खातिर खुलल ईमेल सेवा के सूची"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "हर लाइन में डोमेन के सादा लिखाई वाली सूची के एगो पता। खाली एह सूची में मिलल डोमेन के पहचान भेंट से होई। साथे लिखल रही कि इहाँ केहू खाता बना सकेला।"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "अभी अपडेट करीं"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "डोमेन लोड हो गइल"
+  },
+  "emailDisposableUpdateError": {
+    "message": "सूची लोड ना भइल। पता जाँचीं"
+  },
+  "checkPanelTitle": {
+    "message": "पता के जाँच"
+  },
+  "closeDialog": {
+    "message": "बंद करीं"
+  },
+  "emailDomainLabel": {
+    "message": "डोमेन"
+  },
+  "externalLookupsTitle": {
+    "message": "दोसरा जगह जाँचीं"
+  },
+  "externalLookupsCaveat": {
+    "message": "हर लिंक पीछे वाला टैब में दोसर साइट खोलेला। ऊ साइट डोमेन आ रउआ इंटरनेट पता देख सकी।"
+  },
+  "lookupServicesDesc": {
+    "message": "हर लाइन में एगो, जइसे नाम = https://example.com/check/{domain}. खाली {domain} वाला https लिंक चली। लिंक ना देखावे खातिर खाना खाली राखीं।"
+  },
+  "lookupServicesNote": {
+    "message": "खाली लिंक बा। क्लिक कइला ले कवनो अनुरोध ना जाला।"
+  },
+  "optionsVerbose": {
+    "message": "समझावन"
+  },
+  "optionsVerboseDesc": {
+    "message": "एह पन्ना के हर सेटिंग के नीचे अइसन एगो लाइन लउकेला।"
+  },
+  "sectionReset": {
+    "message": "एह हिस्सा के मूल सेटिंग वापस लीं"
+  },
+  "emailDisposableSources": {
+    "message": "स्रोत"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "नाकाम"
+  },
+  "welcomeTitle": {
+    "message": "Visilant तइयार बा"
+  },
+  "welcomeSubtitle": {
+    "message": "रउआ खातिर एगो काम हो गइल बा।"
+  },
+  "welcomeWhyTitle": {
+    "message": "इतिहास काहे पढ़ल गइल"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant अनचिन्हार साइट खातिर चेतावनी देला। एसे पहिले जाने के पड़ी कि रउआ कवन साइट पहिचानीं। एही खातिर ब्राउजर के इतिहास एक बेर पढ़ल जाला।"
+  },
+  "welcomeStatusReading": {
+    "message": "ब्राउजर के इतिहास पढ़ल जात बा…"
+  },
+  "welcomeStatusSaving": {
+    "message": "मिलल जानकारी सहेजल जात बा…"
+  },
+  "welcomeStatusDone": {
+    "message": "रोज इस्तेमाल करे वाली साइट पर चेतावनी ना मिली। नया आ कबो-कभार इस्तेमाल वाली पर मिली।"
+  },
+  "welcomeStatusFailed": {
+    "message": "इंपोर्ट पूरा ना भइल, एसे Visilant अभी हर साइट के नया मानत बा। फेर चलाईं।"
+  },
+  "welcomeStatusCancelled": {
+    "message": "इंपोर्ट पूरा होखे से पहिले रोक दिहल गइल। फेर चला सकीं।"
+  },
+  "welcomeDetailsRunning": {
+    "message": "साइट गिना गइल बा। पहिली भेंट के तारीख आ इस्तेमाल के दिन अभी जोड़ल जात बा। तब ले चिन्हार साइट पर भी चेतावनी मिल सकेला।"
+  },
+  "welcomeKeepOpen": {
+    "message": "ई पन्ना बंद करके ब्राउजिंग चालू राख सकीं। ब्राउजर बंद करब त अगिला बेर इंपोर्ट जहाँ रुकल रहे ओहिजा से आगे बढ़ी।"
+  },
+  "welcomeTabDone": {
+    "message": "इंपोर्ट पूरा भइल"
+  },
+  "welcomeDetailsFailed": {
+    "message": "साइट गिना गइल बा बाकिर पहिली भेंट के तारीख आ इस्तेमाल के दिन जोड़ल पूरा नइखे भइल। तब ले चिन्हार साइट पर भी चेतावनी मिल सकेला।"
+  },
+  "welcomeSavedTitle": {
+    "message": "का सहेजल गइल"
+  },
+  "welcomeSavedHostname": {
+    "message": "साइट के होस्ट नाम, जइसे example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "रउआ ओहिजा कतना बेर गइनी"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "पहिली दर्ज भेंट के तारीख"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "पिछिला बेर कब गइनी"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "कतना अलग-अलग दिन गइनी"
+  },
+  "welcomeSavedRetention": {
+    "message": "ब्राउजर पुरान इतिहास मेटा देला। एसे बरिसन से इस्तेमाल करत साइट पर भी कम भेंट आ पहिली भेंट के बाद वाली तारीख लउक सकेला। अब से Visilant खुद हिसाब राखी।"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "कुछऊ ना पढ़ल गइल, जरूरत भी ना रहे।"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "शुरू में कुछ काहे ना भइल"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant अनचिन्हार साइट पर चेतावनी देला। ई ब्राउजर एक्सटेंशन के इतिहास ना देला। एसे जब ले रउआ काफी बेर ना जाईब, रउआ बैंक समेत बरिसन से इस्तेमाल करत साइट भी अनचिन्हार लउकी।"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "ब्राउजिंग करत घरी का दर्ज होला"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "रउआ पहिला बेर साइट खोलब तब से। ओकरा पहिले के कुछऊ ना।"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "का ना सहेजल गइल"
+  },
+  "welcomeNotSaved": {
+    "message": "पन्ना के पता, शीर्षक, खोजल शब्द आ रउआ टाइप कइल कुछऊ।"
+  },
+  "welcomeStorageTitle": {
+    "message": "कहाँ राखल जाला"
+  },
+  "welcomeStorageBody": {
+    "message": "एही डिवाइस पर एही ब्राउजर में। Visilant के ना सर्वर बा ना खाता। सेटिंग से सभ मेटा सकीं।"
+  },
+  "welcomeOpenSettings": {
+    "message": "सेटिंग खोलीं"
+  },
+  "welcomeDone": {
+    "message": "हो गइल"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "सेटिंग पर एक नजर डालीं"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant इस्तेमाल के जानकारी ना जुटावेला। एसे शुरू के सेटिंग एगो आदमी के अनुमान पर बा कि ढेर लोग के का ठीक लागी। कवना बात पर, कब आ कइसे चेतावनी मिली, सभ बदल सकीं।"
+  },
+  "emailMailSitesLabel": {
+    "message": "ईमेल सेवा के साइट"
+  },
+  "emailMailSitesDesc": {
+    "message": "कवना डोमेन के मेल कहाँ पढ़ल जाला। हर लाइन में एगो जोड़ी, जइसे gmail.com = mail.google.com. मशहूर सेवा पहिले से शामिल बा।"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "ईमेल सेवा के साइट के सूची"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "हर लाइन में एगो पता, जहाँ अइसने जोड़ी सभ के सूची होखे।"
+  },
+  "mailSiteLabel": {
+    "message": "मेल इहाँ पढ़ल जाला"
+  },
+  "mailSiteNote": {
+    "message": "एह डोमेन के मेल इहाँ बतावल साइट पर पढ़ल जाला। एसे डोमेन के अपना भेंट से बेसी ओह साइट के भेंट काम आवेला।"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "कुछ साइट के जानकारी ब्राउजर के इतिहास से भी पुरान बा"
+  },
+  "familiarityNoDatesText": {
+    "message": "साइट पर इस्तेमाल के दिन भा पहिली भेंट के तारीख नइखे। ब्राउजर के इतिहास में भी अब नइखे। एह साइट सभ पर ऊ दुनो शर्त अधूरे रही।"
+  },
+  "familiarityNoImportTitle": {
+    "message": "कुछ साइट Visilant से पहिले से रहे"
+  },
+  "familiarityNoImportText": {
+    "message": "साइट पर इस्तेमाल के दिन भा पहिली भेंट के तारीख नइखे। ई ब्राउजर एक्सटेंशन के इतिहास ना देला। एह साइट सभ पर ऊ दुनो शर्त अधूरे रही।"
+  },
+  "settingsNotSaved": {
+    "message": "बदलाव ना सहेजल गइल। ब्राउजर मना करे के ई वजह बतवलस: {reason}। फेर कोशिश करीं।"
+  },
+  "settingsNotSavedFull": {
+    "message": "बदलाव ना सहेजल गइल। सिंक भइल सेटिंग के जगह भर गइल बा। नीचे कवनो सूची छोट करके फेर कोशिश करीं।"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "बदलाव ना सहेजल गइल। ब्राउजर थोड़ा समय में गिनले-चुनल बदलाव माने ला। कुछ मिनट बाद फेर कोशिश करीं।"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "बदलाव ना सहेजल गइल। ब्राउजर वजह ना बतवलस। फेर कोशिश करीं।"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "बदलाव ना सहेजल गइल। Visilant के सेटिंग सहेजे वाला हिस्सा जवाब ना दिहलस। पन्ना फेर लोड करीं। बात ना बने त ब्राउजर के एक्सटेंशन पन्ना पर Visilant बंद करके फेर चालू करीं।"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "गो अउरी लिखाई ईमेल पता नियर नइखे लउकत, एसे जाँच ना भइल"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} गो पावे वाला · {domains} गो डोमेन"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} गो पावे वाला · १ गो डोमेन"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "यूजरनेम @ डोमेन"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "डोमेन पर पॉइंटर राखीं भा पता खोलीं। ओही डोमेन वाला सभ पता में डोमेन के चारों ओर {frame} लउकी। कहीं ना लउके त दोसरा कवनो पता में ऊ डोमेन नइखे।"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "बैंगनी घेरा"
+  },
+  "emailRecipientsChoose": {
+    "message": "ऊपर एगो पता चुनीं। बड़ करके देखीं आ भरोसा वाला पता से मिलाईं।"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · {total} गो पावे वाला में से #{n}"
+  },
+  "emailFieldToHelp": {
+    "message": "मुख्य पावे वाला। ई पता संदेस पावे वाला सभके लउकेला।"
+  },
+  "emailFieldCcHelp": {
+    "message": "नकल। जानकारी खातिर संदेस मिलेला। ई पता सभके लउकेला।"
+  },
+  "emailFieldBccHelp": {
+    "message": "गुप्त नकल। संदेस मिलेला बाकिर दोसरा कवनो पावे वाला के ई पता ना लउके।"
+  },
+  "cautionsOne": {
+    "message": "एगो बात पर ध्यान दीं"
+  },
+  "cautionsMany": {
+    "message": "{n} गो बात पर ध्यान दीं"
+  },
+  "emailFieldTo": {
+    "message": "जेकरा के"
+  },
+  "emailFieldCc": {
+    "message": "नकल"
+  },
+  "emailFieldBcc": {
+    "message": "गुप्त नकल"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "साइट के जाँच होत बा"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "साइट जाँचल जाए ले थोड़ी देर पेस्ट रोकल बा। अभी ले कुछऊ पेस्ट नइखे भइल।"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Visilant खातिर ई साइट अनचिन्हार रहे एसे पेस्ट रोकल गइल। कुछऊ पेस्ट ना भइल। अब रउआ भेंट से साइट चिन्हार हो गइल बिया। फेर पेस्ट करीं।"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "डिवाइस समय पर जाँच ना कर पवलस त पेस्ट रोकल गइल। कुछऊ पेस्ट ना भइल। ई साइट चिन्हार बिया। फेर पेस्ट करीं।"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "डिवाइस समय पर जाँच ना कर पवलस त पेस्ट रोकल गइल। कुछऊ पेस्ट ना भइल। एह साइट के चेतावनी बंद बा। फेर पेस्ट करीं।"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "रउआ जवना पन्ना पर बानी"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "साइट के जाँच ना हो पावल"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "कुछऊ पेस्ट नइखे भइल। Visilant अभी साइट ना जाँच पवलस। फेर कोशिश खातिर पन्ना रीलोड करीं। इहाँ लिखल चीज मेटा सकेला। सही साइट पर होखे के भरोसा बा त “पेस्ट करे दीं” दबा के फेर पेस्ट करीं।"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "समझ गइनी"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant पीछे से खुद लिंक खोलेला, कहीं साइन इन कइले बिना। रउआ लॉगिन के जानकारी ना जाला। बाकिर आखिरी साइट समेत राह के हर साइट के रउआ इंटरनेट पता से भेंट लउकेली। लिंक खुलते कवनो काम करे, जइसे ईमेल के पुष्टि भा सदस्यता रद्द कइल, त ऊ हो चुकल रही। एके बेर चले वाला लिंक फेर ना चल सकेला। कुछ पन्ना पहिले असली ब्राउजर में खोले के पड़ेला। एसे कबो-कबो Visilant ना बता पावेला कि लिंक कहाँ जाला।"
+  },
+  "addressSpellingHelp": {
+    "message": "सादा लैटिन a से z के अलावा दोसर अक्षर वाला पता के दू रूप होला। एगो पढ़े लायक, दोसर xn-- वाला कोड जेकरा के Punycode कहल जाला। पता एके ह। दोसर लिपि के अक्षर एकदम लैटिन नियर लउक सकेला। एहसे नकली साइट चिन्हार साइट नियर लउक सकेली। ओह भाषा के साइट पर xn-- वाला पता आम बात ह।"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "ई ईमेल लिंक जाँचीं"
+  },
+  "antiTamperingParentRule": {
+    "message": "पूरा साइट खातिर बंद बा। फेर चालू करब त पूरा साइट खातिर होई:"
+  },
+  "ignoredSiteNotice": {
+    "message": "एह साइट के चेतावनी बंद बा"
+  },
+  "ignoredSiteResume": {
+    "message": "चालू करीं"
+  },
+  "ignoredSiteTooltip": {
+    "message": "रउआ एह साइट के चेतावनी बंद कइले बानी। चालू कइला पर टाइप, कॉपी आ पेस्ट करत घरी फेर चेतावनी मिली।"
+  },
+  "warningsActiveNotice": {
+    "message": "एह साइट के चेतावनी चालू बा"
+  },
+  "warningsActiveTooltip": {
+    "message": "इहाँ टाइप, कॉपी आ पेस्ट के चेतावनी चालू बा। बंद कइला पर जब ले एही विंडो से फेर चालू ना करब तब ले एह साइट खातिर सभ बंद रही।"
+  },
+  "ignoredSiteSilence": {
+    "message": "बंद करीं"
+  },
+  "silencedSitesTitle": {
+    "message": "जवना साइट के चेतावनी बंद बा"
+  },
+  "silencedFamiliarNote": {
+    "message": "अब चिन्हार बाड़ी स, एसे ओहिजा वैसे भी चेतावनी ना मिली:"
+  },
+  "silencedFamiliarClear": {
+    "message": "सूची से हटाईं"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "साइट चिन्हार होते सूची से हटाईं"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "अभी के सभ चिन्हार साइट हट जइहें। बाकी चिन्हार भइला पर अगिला भेंट में हटिहें, ताकि बाद में नियम कड़ा कइला पर फेर चेतावनी मिले। चेतावनी बंद करत घरी जे पहिले से चिन्हार बिया ऊ रही।"
+  },
+  "silencedSitesDesc": {
+    "message": "Visilant के विंडो से जवना साइट के चेतावनी बंद कइनी ऊ हर लाइन में एगो। चेतावनी वापस पावे खातिर ऊ लाइन मेटाईं।"
+  },
+  "silencedSitesRejected": {
+    "message": "ना सहेजल गइल। ई साइट के नाम ना ह:"
+  },
+  "addressCharInvisible": {
+    "message": "अदृश्य अक्षर $1 पता में बा बाकिर लउके ना।"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 ना त a से z के अक्षर ह, ना 0 से 9 के अंक, ना हाइफन"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 सादा लैटिन अक्षर, अंक भा निशान ना ह"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 बिंदी नियर लउकेला बाकिर दोसर निशान ह"
+  },
+  "addressTrailingDot": {
+    "message": "एकदम आखिर में बिंदी बा। उहे साइट पर ले जाला।"
+  },
+  "familiarityFactPassed": {
+    "message": "पूरा भइल"
+  },
+  "familiarityFactFailed": {
+    "message": "पूरा ना भइल"
+  },
+  "familiarityFactResult": {
+    "message": "नतीजा"
+  },
+  "framesTurnOff": {
+    "message": "पता के हिस्सा के घेरा बंद करीं। अभी चालू बा"
+  },
+  "framesTurnOn": {
+    "message": "पता के हिस्सा के घेरा चालू करीं। अभी बंद बा"
+  },
+  "addressDisplayGroup": {
+    "message": "पता कइसे लउकी"
+  },
+  "linkInterceptCancel": {
+    "message": "मत खोलीं"
+  },
+  "statusChecking": {
+    "message": "जाँच चलत बा"
+  },
+  "popupTextSize": {
+    "message": "लिखाई के आकार"
+  },
+  "popupTextSmaller": {
+    "message": "लिखाई छोट करीं"
+  },
+  "popupTextLarger": {
+    "message": "लिखाई बड़ करीं"
+  },
+  "addressFramesLabel": {
+    "message": "पता के हिस्सा के चारों ओर घेरा"
+  },
+  "addressPartsAsk": {
+    "message": "एह पता के हर हिस्सा के मतलब"
+  },
+  "addressPartUserText": {
+    "message": "डोमेन के मालिक ई नाम देला। सभका खातिर खुलल ईमेल सेवा में केहू आपन नाम चुन सकेला।"
+  },
+  "addressPartLevelsTitle": {
+    "message": "साइट के नाम से पहिले के तह"
+  },
+  "addressPartLevelsText": {
+    "message": "साइट के मालिक इहाँ कुछऊ लिख सकेला आ कबो बदल सकेला। इहाँ चिन्हार नाम देखला से कुछ साबित ना होखे।"
+  },
+  "addressPartNameTitle": {
+    "message": "साइट के आपन नाम"
+  },
+  "addressPartNameText": {
+    "message": "केहू अपना खातिर दर्ज करवले बा। जब ले ओकरा पास बा तब ले {ending} में दोसरा के ई नाम ना मिली।"
+  },
+  "addressPartEndingTitle": {
+    "message": "आखिरी हिस्सा"
+  },
+  "addressPartEndingText": {
+    "message": "नाम दर्ज करावे वाला सूची से चुनेला। एहसे ना बुझाई कि साइट के मालिक के ह।"
+  },
+  "addressPartPlatformTitle": {
+    "message": "अइसन प्लेटफार्म जहाँ केहू साइट बना सकेला"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} एकरा के इस्तेमाल करे वाला ह, खुद प्लेटफार्म ना ह।"
+  },
+  "addressFramesLegend": {
+    "message": "हर पता टुकड़ा में लउकेला। घेरा बतावेला कि कवन हिस्सा केकर ह:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "टूटल लकीर में साइट के नाम से पहिले के तह।"
+  },
+  "addressFramesLegendName": {
+    "message": "हलुक रंग पर पूरा लकीर में साइट के आपन नाम।"
+  },
+  "addressFramesLegendEnding": {
+    "message": "मटमैला अंडाकार में आखिरी हिस्सा।"
+  },
+  "addressFramesLegendTones": {
+    "message": "लाल घेरा खतरा के निशान वाला हिस्सा पर होला। नारंगी घेरा पर ध्यान दीं।"
+  },
+  "addressFramesDesc": {
+    "message": "पता के हर हिस्सा के घेरा होला। मालिक के पहचान वाला हिस्सा के घेरा मोट होला। बंद कइला पर ऊ हिस्सा मोट अक्षर में लउकी।"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "एतना लमहर कतार से साइट के असली नाम नजर से बाहर जा सकेला।"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "पहिचाने खातिर एह में साइट के नाव नइखे।"
+  },
+  "emailFieldSubject": {
+    "message": "विषय"
+  },
+  "emailFieldBody": {
+    "message": "संदेस"
+  },
+  "emailRemotePublicHint": {
+    "message": "रउआ डाउनलोड कइल सूची के हिसाब से ई सभका खातिर खुलल ईमेल सेवा ह जहाँ केहू खाता बना सकेला। तबहूँ पहचान रउआ भेंट से होला।"
+  },
+  "redFlagsOne": {
+    "message": "खतरा के एगो निशान"
+  },
+  "redFlagsMany": {
+    "message": "खतरा के {n} गो निशान"
+  },
+  "linkInterceptHeading": {
+    "message": "लिंक खोले से पहिले रोक के पूछीं"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "लिंक खुले से पहिले Visilant ओकरा बारे में जवन जानेला ऊ विंडो में लउकेला। चुनल कवनो वजह लागू ना होखे त लिंक तुरते खुलेला।"
+  },
+  "linkInterceptRedFlags": {
+    "message": "जब खतरा के कम से कम {n} गो निशान होखे"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "खतरा के निशान माने लिंके में कवनो चाल, जइसे @ से पहिले बहकावे वाला नाम, दोसर डोमेन में मशहूर डोमेन, मिलल-जुलल लिपि, खाली सार्वजनिक IP पता, चिन्हार साइट नियर नाम भा दोसर साइट के नाम देखावत लिखाई। चिन्हार साइट पर जाला तबहूँ अइसन लिंक रुकेला।"
+  },
+  "linkInterceptShortLinks": {
+    "message": "लिंक छोट करे वाली सेवा से होके जाए त"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "छोट लिंक मंजिल लुकावेला। जाँच वाली विंडो में पता लगा सकीं कि ई असल में कहाँ जाला।"
+  },
+  "linkInterceptClickAgain": {
+    "message": "ई लिंक पन्ना के अलग बक्सा में बा। Visilant ओहिजा से ना खोल सके। इजाजत देतहीं कुछ ना खुली। एक मिनट के भीतर लिंक पर फेर क्लिक करीं।"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "सेवा के अपना साइट पर भी"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "कुछ साइट हर लिंक अपना सेवा से भेजेली, जइसे X पर t.co. ई विकल्प हटइला पर ओहिजा अइसन लिंक खतरा के निशान होखला परे रुकी।"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "अनचिन्हार साइट पर ले जाए त"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "नया पन्ना के ढेर लिंक अइसन हो सकेला। ई बंद होखे तबहूँ अनचिन्हार साइट पर टाइप करतहीं चेतावनी मिली।"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "एह लिंक में खतरा के निशान"
+  },
+  "listOr": {
+    "message": "भा"
+  },
+  "mailLinkHeading": {
+    "message": "ईमेल लिंक"
+  },
+  "mailLinkNoAddress": {
+    "message": "जाँचे खातिर एह में कवनो पता नइखे। एह में ई बा:"
+  },
+  "helpButtonLabel": {
+    "message": "अउरी जानीं"
+  },
+  "emailForwardingDomain": {
+    "message": "ईमेल आगे भेजे वाली सेवा"
+  },
+  "emailForwardingHint": {
+    "message": "एह पता पर भेजल मेल दोसर मेलबॉक्स में जाला। एसे पता से मालूम ना पड़े कि एकरा पीछे के बा।"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "ईमेल आगे भेजे वाली सेवा सभ"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "हर लाइन में एगो, सबडोमेन समेत। इहाँ के पता ईमेल आगे भेजे वाली सेवा बतावल जाई। रउआ भेंट से पहचान ना होई।"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "एह पता पर लिखत बानी? पता देवे वाला आपन असली पता लुकवले बा, अक्सर खाली स्पैम से बचे खातिर। बाकिर रउआ ना जान सकीं कि संदेस के पढ़ी।"
+  },
+  "emailAddressDetails": {
+    "message": "पता के जानकारी"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "नया टैब में पता के जानकारी"
+  }
+}

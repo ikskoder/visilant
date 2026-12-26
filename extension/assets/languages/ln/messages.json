@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Ebatelaka yo na basite ya lokuta oyo emekolaka nkombo to lolenge ya basite mosusu, na kotalela lisolo ya botali na yo"
+  },
+  "securityWarning": {
+    "message": "Site oyo omeseni na yango te"
+  },
+  "inputWarningMessage": {
+    "message": "Ozali kokoma na site oyo omeseni na yango te. Liboso ya kotya mot de passe to makambo ya karte na yo, fungolá Visilant na barre ya bisaleli to na menu ya ba-extension ya navigateur mpe talá soki ezali site oyo olingaki."
+  },
+  "copyAction": {
+    "message": "Kopiá"
+  },
+  "copyDone": {
+    "message": "Esili kokopama"
+  },
+  "copyFailed": {
+    "message": "Ekoki kokopama awa te"
+  },
+  "copyWarningMessage": {
+    "message": "Eloko moko euti kokopama na site oyo omeseni na yango te. Ekoki kokesana na oyo oponaki. Talá yango liboso ya kosala «Coller» na esika ya ntina."
+  },
+  "avoidShell": {
+    "message": "Soki site esɛngi yo ofina ba-touche mosusu mpe osala «Coller», na ndakisa na fenɛtrɛ Run to na terminal, kosala yango te. Ekoki kobanda komande oyo ekopesa moto mosusu bokonzi likoló ya ordinatɛrɛ na yo."
+  },
+  "verifyContent": {
+    "message": "Salá «Coller» liboso na note mpo omona nini mpenza ekopamaki."
+  },
+  "warningSilenceHint": {
+    "message": "Mpo na kokanga makebisi oyo mpo na site oyo, fungolá Visilant na barre ya bisaleli to na menu ya ba-extension ya navigateur. Soki site moko esɛngi yo okanga yango, ezali bokosi."
+  },
+  "settings": {
+    "message": "Paramɛtrɛ"
+  },
+  "onThisPage": {
+    "message": "Na lokasa oyo"
+  },
+  "generalSettings": {
+    "message": "Ya nyonso"
+  },
+  "familiaritySettings": {
+    "message": "Ndenge ya koyeba site omeseni na yango"
+  },
+  "familiarityIntro": {
+    "message": "Ntango nini tokotánga site lokola oyo omeseni na yango? Makebisi, langi ya elembo, botali ya balien mpe kotelemisa «Coller» etaleli eyano yango."
+  },
+  "familiarityVisits": {
+    "message": "Botali"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Mbala boni osaleli site. Botali etángami soki ofini, osimbi, okomi to okitisi lokasa. Kofungola to kozongisa lokasa mpamba ekoki te. Botali mingi na miniti moko etángami mbala moko."
+  },
+  "familiarityActiveDays": {
+    "message": "Mikolo ya kosalela"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Mikolo ekeseni oyo okendaki kuna. Botali zomi nsima ya midi moko etángami mokolo moko."
+  },
+  "familiarityAge": {
+    "message": "Mikolo uta botali ya liboso"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Ata botali {n}"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Ata mikolo {n} ya kosalela"
+  },
+  "familiarityAgeCompact": {
+    "message": "Ata mikolo {n} uta botali ya liboso"
+  },
+  "familiarityAgeDesc": {
+    "message": "Mikolo uta mbala ya liboso oyo bakomaki ete otalaki site."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "ata"
+  },
+  "familiarityVisitsUnit": {
+    "message": "botali"
+  },
+  "familiarityDaysUnit": {
+    "message": "mikolo"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Esengeli ata:"
+  },
+  "familiarityModeLabel": {
+    "message": "Masɛngami boni esengeli kokokisama?"
+  },
+  "familiarityModeAll": {
+    "message": "Masɛngami nyonso oyo ezali kosala"
+  },
+  "familiarityModeAny": {
+    "message": "Moko na yango ekoki"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Motángo oyo oponi"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Motángo ya masɛngami oyo esengeli kokokisama"
+  },
+  "familiarityKeepOne": {
+    "message": "Esengeli kotika ata lisɛngami moko esala."
+  },
+  "familiarityShowThresholds": {
+    "message": "Lakisá oyo lisɛngami mokomoko esɛngi"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Elakisaka motángo oyo esengeli pembeni ya motángo ya site yango moko."
+  },
+  "familiarityFactCheck": {
+    "message": "Lisɛngami"
+  },
+  "familiarityFactValue": {
+    "message": "Site oyo"
+  },
+  "familiarityFactNeeded": {
+    "message": "Motángo ya nse"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Basite mosusu ezali na badati te"
+  },
+  "familiarityNeedsImportText": {
+    "message": "basite ezangi mikolo ya kosalela to dati ya botali ya liboso, yango wana ekokisi masɛngami wana te. Kotisá lisolo mobimba mpo na kobakisa oyo ezangi."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Kende na eteni ya kokotisa lisolo"
+  },
+  "displaySettings": {
+    "message": "Elembo na barre ya bisaleli"
+  },
+  "displaySettingsPinNote": {
+    "message": "Mpo na makambo nyonso mibale, kangisá elembo ya Visilant na barre ya bisaleli ya navigateur."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Navigateur oyo etyaka elembo ya Visilant na menu na nse ya Extensions. Okomona mbuma ya paramɛtrɛ nyonso mibale kuna."
+  },
+  "dynamicIcon": {
+    "message": "Elembo oyo ebongolaka langi"
+  },
+  "dynamicIconDesc": {
+    "message": "Motane na site oyo omeseni na yango te. Gris soki okangá makebisi na site ya ndenge wana."
+  },
+  "showBadge": {
+    "message": "Motángo likoló ya elembo"
+  },
+  "badgeContentLabel": {
+    "message": "Oyo motángo ekolakisa"
+  },
+  "badgeContentDesc": {
+    "message": "Poná motángo oyo ekomonana. Langi etaleli eyano. Ekozala gris na site oyo omeseni na yango te soki okangá makebisi. Masɛngami oyo okangisi ekomonana te."
+  },
+  "badgeContentVisits": {
+    "message": "Botali"
+  },
+  "badgeContentActiveDays": {
+    "message": "Mikolo ya kosalela"
+  },
+  "badgeContentAge": {
+    "message": "Mikolo uta botali ya liboso"
+  },
+  "badgeContentChecks": {
+    "message": "Masɛngami oyo ekokisami"
+  },
+  "showBadgeDesc": {
+    "message": "Elakisaka motángo moko ya site oyo ozali kotala likoló ya elembo."
+  },
+  "notificationSettings": {
+    "message": "Makebisi"
+  },
+  "showWarningNotification": {
+    "message": "Lakisá makebisi"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Kaka na basite oyo omeseni na yango te, mpe na bantango oyo oponi na nse."
+  },
+  "notificationStyle": {
+    "message": "Esika makebisi ekomonana"
+  },
+  "browserNotifications": {
+    "message": "Liyebisi ya aparɛyi"
+  },
+  "browserNotificationsDesc": {
+    "message": "Aparɛyi elakisaka yango libándá ya lokasa, esika site ekoki kosimba yango te. Mode «Kotungisa ngai te» ekitisaka mongongo na yango."
+  },
+  "inPageNotifications": {
+    "message": "Na lokasa"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Emonanaka na lokasa yango moko. Aparɛyi ekoki kokanga yango te, kasi site ya lokuta ekoki koluka kobomba yango."
+  },
+  "bothNotifications": {
+    "message": "Nyonso mibale"
+  },
+  "notificationStylePinNote": {
+    "message": "Ata oponi nini, elembo ya Visilant ezali libándá ya lokasa. Site moko te ekoki kokanga, kolongola to kozipa yango na elembo ya lokuta. Na ordinatɛrɛ, kangisá yango na barre ya bisaleli."
+  },
+  "databaseManagement": {
+    "message": "Ba-donnée na yo"
+  },
+  "importing": {
+    "message": "Ezali kokɔta…"
+  },
+  "importHistoryIntro": {
+    "message": "Totángaka lisolo ya navigateur na aparɛyi oyo kaka mpo na koyeba basite osalelaka. Totindaka eloko te na esika mosusu."
+  },
+  "importStatusNever": {
+    "message": "Eloko moko te ekɔti naino. Bandá na nse."
+  },
+  "importStatusRunning": {
+    "message": "Lisolo ezali kokɔta sikoyo."
+  },
+  "importStatusComplete": {
+    "message": "Nyonso ekɔti, ata badati."
+  },
+  "importStatusPartial": {
+    "message": "Motángo ya botali ekɔti, kasi badati ya botali ya liboso mpe mikolo ya kosalela ekɔti naino te. Kotisá lisolo mpo esila."
+  },
+  "importStatusInterrupted": {
+    "message": "Mosala ekatanaki mpe ezongelamaki te. Bandá lisusu mpo ekoba na esika etikalaki."
+  },
+  "importStatusCancelled": {
+    "message": "Mosala etɛlɛmaki liboso esila. Motángo ya botali ekoki kozala mokuse. Zongelá yango."
+  },
+  "importStatusFailed": {
+    "message": "Libunga esalemaki na kokotisa ya nsuka. Meká lisusu."
+  },
+  "importStatusUnsupported": {
+    "message": "Navigateur oyo epesaka ba-extension nzela ya kotánga lisolo te, yango wana eloko ya kokotisa ezali te. Okomesana na basite ntango ozali kotala yango."
+  },
+  "importLastRun": {
+    "message": "Kokotisa ya nsuka"
+  },
+  "importSitesStored": {
+    "message": "basite"
+  },
+  "importHistoryRun": {
+    "message": "Kotisá lisolo lisusu"
+  },
+  "importHistoryFirstRun": {
+    "message": "Kotisá lisolo"
+  },
+  "importHistoryRunDesc": {
+    "message": "Okoki kozongela yango kozanga likama. Tokokanisaka mitángo mpo tótánga mbala mibale te. Lisolo molai ezwaka ntango. Okoki kotika kozanga kobungisa oyo esili kotángama."
+  },
+  "statsUnknown": {
+    "message": "ekomami te"
+  },
+  "statsNoneYet": {
+    "message": "moko te"
+  },
+  "statsImportHint": {
+    "message": "Kotisá lisolo ya navigateur mpo na kobakisa oyo ezangi"
+  },
+  "untrackedHostBadge": {
+    "message": "etángami te"
+  },
+  "untrackedHostTitle": {
+    "message": "Botali awa etángamaka te"
+  },
+  "untrackedHostText": {
+    "message": "Nkombo lokola localhost to printer.lan esalaka kaka na réseau moko. Moto moko te akoki kokomisa yango na internet mpo na komekola site mosusu. Visilant etángaka botali wana te mpe ekebisaka yo mpo na yango te."
+  },
+  "untrackedIpBadge": {
+    "message": "Adresi IP"
+  },
+  "untrackedIpTitle": {
+    "message": "Oyo ezali adresi IP, ezali nkombo ya domaine te"
+  },
+  "untrackedIpText": {
+    "message": "Adresi ya réseau privé, lokola routeur ya ndako na yo. Moto moko na internet akoki kozwa yango te. Visilant etángaka botali wana te mpe ekebisaka yo mpo na yango te."
+  },
+  "resetData": {
+    "message": "Zongisá ba-donnée ndenge ezalaki"
+  },
+  "visitsInfo": {
+    "message": "Makambo nyonso ya botali ya basite"
+  },
+  "allSettings": {
+    "message": "Paramɛtrɛ nyonso"
+  },
+  "resetSelectedData": {
+    "message": "Zongisá ba-donnée oyo oponi ndenge ezalaki"
+  },
+  "confirmReset": {
+    "message": "Ndima ya kozongisa"
+  },
+  "confirmResetMessage": {
+    "message": "Olingi mpenza kozongisa ba-donnée oyo ndenge ezalaki?"
+  },
+  "cannotBeUndone": {
+    "message": "Okoki kozongisa nsima te soki osali yango"
+  },
+  "cancel": {
+    "message": "Tika"
+  },
+  "reset": {
+    "message": "Zongisá"
+  },
+  "languageSettings": {
+    "message": "Paramɛtrɛ ya monɔkɔ"
+  },
+  "selectLanguage": {
+    "message": "Poná monɔkɔ"
+  },
+  "languageEnglish": {
+    "message": "Lingɛlɛsa"
+  },
+  "languageRussian": {
+    "message": "Lirisi"
+  },
+  "languageUkrainian": {
+    "message": "Likrɛni"
+  },
+  "showInputWarning": {
+    "message": "Ntango ozali kokoma to kosala «Coller»"
+  },
+  "showInputWarningDesc": {
+    "message": "Libaku ya nsuka mpo likebisi etɛlɛmisa mot de passe, nimero ya karte to code ekende na site ya mabe te."
+  },
+  "showCopyWarning": {
+    "message": "Ntango okopi to site ekopi eloko mpo na yo"
+  },
+  "showCopyWarningDesc": {
+    "message": "Oyo ekɔti na presse-papiers ekoki kokesana na oyo oponi, na ndakisa komande ya terminal. Epesaka mpe likebisi soki site ekopi eloko yango moko ntango ofini butɔ moko."
+  },
+  "bothWarningTriggers": {
+    "message": "Na makambo nyonso mibale"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Telemisá «Coller» na basite oyo omeseni na yango te"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Mbala ya liboso tokozela mpo otala adresi. Pesá nzela mpe salá «Coller» lisusu. Bakotuna yo lisusu te na lokasa oyo. Esalaka ata soki okangá makebisi ya likoló."
+  },
+  "pasteInterceptTitle": {
+    "message": "«Coller» etɛlɛmi"
+  },
+  "pasteInterceptMessage": {
+    "message": "Eloko moko te ekɔti. Omeseni na site oyo te. Soki ezali mot de passe, nimero ya karte to code, talá liboso soki ezali site oyo olingaki kofungola."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "«Ndimá Coller» ekopesa nzela ya kotya oyo okopiaki mbala ya nsima. Soki ofini yango, salá «Coller» lisusu. Bakotuna yo lisusu te na lokasa oyo."
+  },
+  "pasteInterceptAllow": {
+    "message": "Ndimá Coller"
+  },
+  "pasteInterceptCancel": {
+    "message": "Kotya eloko te"
+  },
+  "pasteInterceptReveal": {
+    "message": "Lakisá oyo ezali kati"
+  },
+  "pasteInterceptHide": {
+    "message": "Bombá oyo ezali kati"
+  },
+  "pasteInterceptChars": {
+    "message": "bilembo"
+  },
+  "pasteInterceptKindText": {
+    "message": "Makomi"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Adresi ya internet"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Adresi ya email"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Mitángo, lokola nimero ya karte to code"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Ntango ya kokebisa"
+  },
+  "currentDomain": {
+    "message": "Adresi oyo"
+  },
+  "checkedDomain": {
+    "message": "Adresi oyo totalaki"
+  },
+  "baseDomain": {
+    "message": "Site"
+  },
+  "relatedDomains": {
+    "message": "Ba-adresi ya site oyo"
+  },
+  "foldTotal": {
+    "message": "nyonso"
+  },
+  "foldMax": {
+    "message": "oyo eleki monene"
+  },
+  "familySummaryTitle": {
+    "message": "Ba-adresi nyonso ya site oyo esika moko"
+  },
+  "shortenerHostNotice": {
+    "message": "Ezali service ya kokómisa balien mikuse. Balien na yango ekoki komema yo na site nyonso. Lisolo ya botali na yo awa elakisaka te esika balien wana ekendaka."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Likambo mosusu ekomami te mpo na site oyo."
+  },
+  "listNumberLabel": {
+    "message": "Motángo"
+  },
+  "listShowLabel": {
+    "message": "Lakisá"
+  },
+  "listSortLabel": {
+    "message": "Landisá"
+  },
+  "sortByName": {
+    "message": "Nkombo"
+  },
+  "sortToName": {
+    "message": "Landisá nkombo, sikoyo elandi motángo oyo emonani"
+  },
+  "sortToNumber": {
+    "message": "Landisá motángo oyo emonani, sikoyo elandi nkombo"
+  },
+  "firstVisitOn": {
+    "message": "Botali ya liboso na mokolo ya"
+  },
+  "sortOrderToAsc": {
+    "message": "Bandá na moke kino na monene, sikoyo ebandi na monene"
+  },
+  "sortOrderToDesc": {
+    "message": "Bandá na monene kino na moke, sikoyo ebandi na moke"
+  },
+  "caseToUpper": {
+    "message": "Lakisá balɛtrɛ ya minene, sikoyo ezali mike"
+  },
+  "caseToLower": {
+    "message": "Lakisá balɛtrɛ ya mike, sikoyo ezali minene"
+  },
+  "punycodeShowAscii": {
+    "message": "Lakisá ndenge ya code (punycode), sikoyo ezali ndenge ya kotánga"
+  },
+  "punycodeShowUnicode": {
+    "message": "Lakisá ndenge ya kotánga, sikoyo ezali ndenge ya code (punycode)"
+  },
+  "domainOriginal": {
+    "message": "Ndenge ya kotánga"
+  },
+  "domainPunycode": {
+    "message": "Ndenge ya code (punycode)"
+  },
+  "current": {
+    "message": "Ya sikoyo"
+  },
+  "noVisitData": {
+    "message": "Botali moko te ekomami naino na site oyo."
+  },
+  "visitWebsite": {
+    "message": "Fungolá site mpo omona oyo Visilant eyebi mpo na yango"
+  },
+  "logoAlt": {
+    "message": "Logo ya Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Lokasa oyo emekaki kobomba makebisi ya Visilant. Basite ya lokuta esalaka bongo mpe ekoki kosalema na libunga na site ya solo. Liboso okoma, fungolá Visilant na barre ya bisaleli to na menu ya ba-extension ya navigateur mpe talá site."
+  },
+  "linkSafetySettings": {
+    "message": "Botali ya lien"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Elakisaka esika lien ekokende liboso ofungola yango."
+  },
+  "linkSafetyEnabled": {
+    "message": "Talá balien"
+  },
+  "linkTooltipTrigger": {
+    "message": "Lakisá botali ya lien"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "Ntango ofandi na curseur likoló"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Emonanaka ntango otiki curseur likoló ya lien. Soki oponi kolanda balien mikuse mbala moko, lisɛngi ekotindama na ntango wana."
+  },
+  "linkHoverDelay": {
+    "message": "Ntango ya kozela liboso botali ya lien emonana"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Ntango oyo esengeli otika curseur likoló ya lien."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "s"
+  },
+  "linkHoverDelayInstant": {
+    "message": "mbala moko"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Soki ofini na lobɔkɔ ya mobali (menu)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Soki ofini na butɔ ya lobɔkɔ ya mobali likoló ya lien, okomona «Talá lien oyo» na menu."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Ezali na telefone te mpo curseur ya kotika likoló ya lien ezali te."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Ezali te na Firefox ya Android mpo epesaka ba-extension nzela te ya kobakisa biloko na menu oyo emonanaka soki ofini ntango molai."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Aparɛyi oyo ezali na curseur te mpe okoki kofina na butɔ ya lobɔkɔ ya mobali te. Botali emonanaka kaka soki batelemisi lien. Poná balien ya kotelemisa na nse."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Navigateur oyo etiki te ba-extension ebakisa biloko na menu ya kofina ntango molai. Botali emonanaka soki otiki curseur likoló ya lien."
+  },
+  "linkShowVisitCount": {
+    "message": "Lakisá bilembeteli ya koyeba site ntango ozali kotala balien"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Ntango nini botali elakisa mpe bantina ya eyano, elingi koloba botali, mikolo ya kosalela mpe mikolo uta botali ya liboso."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Ntango nyonso"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Ata mbala moko te"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Kaka mpo na basite oyo omeseni na yango te"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Kaka mpo na basite oyo omeseni na yango"
+  },
+  "linkShortUrlSection": {
+    "message": "Balien mikuse"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Kolanda ata mbala moko te"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Landá soki ofini butɔ"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Lisɛngi etindamaka te kino okofina butɔ na esika ya kotala lien."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Landá mbala moko"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Lien mokuse nyonso oyo otali ezwaka lisɛngi mbala moko, ata site ya nsuka na nzela, ezala ofini lien to te."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Lakisá adresi mobimba oyo ekendaka kuna, bakisa mpe site"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Lakisá litambe nyonso na nzela"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Pesá nzela ya kolanda lien nyonso, ata oyo eyebani lokola mokuse te"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Mpo na service ya balien mikuse oyo ezangi na liste ya ebandeli. Soki oponi «Landá mbala moko», lien nyonso oyo otali ekozwa lisɛngi."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Baliste ya ba-service ya balien mikuse"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Adresi moko na molɔngɔ moko, mokomoko ekende na liste ya ba-service ya balien mikuse na makomi mpamba. Ekozwa baliste ntango ofini butɔ."
+  },
+  "linkScopeMode": {
+    "message": "Esika ekosala"
+  },
+  "linkScopeModeDesc": {
+    "message": "Esika ya kotala balien. Topesi toli ya kopona site nyonso mpo lien ya kokamwa ekoki kobima bipai nyonso."
+  },
+  "linkScopeEverywhere": {
+    "message": "Site nyonso"
+  },
+  "linkScopeWhitelist": {
+    "message": "Kaka na basite oyo"
+  },
+  "linkScopeBlacklist": {
+    "message": "Bipai nyonso longola basite oyo"
+  },
+  "linkScopeDomains": {
+    "message": "Domaine moko na molɔngɔ moko"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Moko na molɔngɔ moko, bakisa mpe ba-sous-domaine na yango."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Site oyo omeseni na yango"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Site oyo omeseni na yango te"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Otalá yango naino te"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Lien elakisi site moko kasi ememi yo na mosusu."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Oyo elakisi"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Esika ekendaka"
+  },
+  "addressMeantToReadAs": {
+    "message": "Ndenge ya kotánga yango"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Tyá likebi te na nkombo ya bokosi liboso ya @"
+  },
+  "domainMarkerIpHost": {
+    "message": "Adresi IP na esika ya nkombo ya domaine"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Moto nyonso akoki kosala site na {platform} kasi site oyo etambwisami na plateforme yango moko te."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "Esalemi mpo ekokana na {domain} kasi site ya solo ezali {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Niveaux ya ba-sous-domaine eleki mingi"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Makomi ya lolenge ekeseni na eteni moko ya adresi"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Kaka balɛtrɛ ya {alphabet} oyo ekokani na balɛtrɛ ya Latin"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Etángami lokola nkombo ya Latin, kasi ezali adresi mosusu."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Nkombo {name} na balɛtrɛ ya {alphabet} liboso ya nsuka ya Latin {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "Nkombo {name} na balɛtrɛ ya {alphabet} liboso ya nsuka {ending} na balɛtrɛ ya {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "Nkombo {name} na balɛtrɛ ya {alphabet} liboso ya nsuka {ending} na lolenge mosusu ya makomi"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant ezelaka ete nkombo mpe nsuka na yango ekomama na lolenge moko ya makomi."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Mpo na nkombo na balɛtrɛ ya {alphabet} Visilant ezelaka nsuka na makomi yango moko, lokola {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Cyrillique"
+  },
+  "scriptGreek": {
+    "message": "Grɛki"
+  },
+  "scriptArmenian": {
+    "message": "Arménie"
+  },
+  "scriptGeorgian": {
+    "message": "Géorgie"
+  },
+  "scriptHebrew": {
+    "message": "Ebre"
+  },
+  "scriptArabic": {
+    "message": "Arabe"
+  },
+  "scriptDevanagari": {
+    "message": "Devanagari"
+  },
+  "scriptBengali": {
+    "message": "Bengali"
+  },
+  "scriptThai": {
+    "message": "Thaï"
+  },
+  "scriptCjk": {
+    "message": "Chine, Japon to Corée"
+  },
+  "scriptOther": {
+    "message": "oyo ezali ya Latin te"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "site oyo omeseni na yango"
+  },
+  "lookalikeWhoProvider": {
+    "message": "service ya email oyo eyebani mingi"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Ekoki kozala ete babongolaki bilembo mosusu na oyo ekokani na yango mpo emonana lokola {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Ekoki kozala ete babongolaki lɛtrɛ moko to mibale mpo emonana lokola {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Ekoki kozala ete babakisaki makomi mpo emonana lokola {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Ekoki kozala ete basalaki yango mpo ekokana na {who} {site} kasi site ya solo ezali {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Ekoki kozala ete batyaki nsuka mosusu mpo emonana lokola {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "Totalaki yango te"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Totalaki lien te"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ekokaki kotala site oyo te sikoyo, yango wana eyebi te soki okendá kuna liboso. Mbala mingi kozongisa lokasa ebongisaka likambo yango."
+  },
+  "linkInterceptOpen": {
+    "message": "Fungolá lien"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Fungolá na onglet ya sika"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Pesá nzela na lien oyo"
+  },
+  "mismatchVisitsHidden": {
+    "message": "ebombami na paramɛtrɛ"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Lien mpo na réseau na yo ya kati"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Lien oyo ekendi na ordinatɛrɛ na yo to na aparɛyi moko na réseau na yo lokola routeur, kasi na site ya internet te. Lokasa ya internet ekoki kosalela yango mpo na kobongola paramɛtrɛ ya aparɛyi."
+  },
+  "linkInterceptTitle": {
+    "message": "Ozali kokende na site oyo omeseni na yango te"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Lien mokuse"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Botali ya lien"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Soki olingaki kokende na site osalelaka, oyo ekoki kozala ya lokuta mpo na koyiba mot de passe to mbongo na yo. Fungolá site ndenge omeseni, na favori to na kokoma adresi."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Makambo ya site"
+  },
+  "linkInterceptContinue": {
+    "message": "Fungolá kaka"
+  },
+  "linkInterceptStatus": {
+    "message": "Ezaleli"
+  },
+  "linkTooltipDestination": {
+    "message": "Esika ekokende"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Makambo ya site na onglet ya sika"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Talá lien oyo"
+  },
+  "linkTooltipShortener": {
+    "message": "Lien mokuse"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Esika ekendaka mpenza"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Tozali kolanda lien…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Lien oyo ekɔti na réseau na yo epai ya routeur to ordinatɛrɛ ya pene. Visilant etɛlɛmaka wana, yango wana toyebi te esika ya nsuka."
+  },
+  "linkTooltipResolveError": {
+    "message": "Tokoki koyeba te esika lien oyo ekendaka"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant elandaki lien mpe etikalaki na site yango moko."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "Toyebi te esika lien mokuse oyo ekendaka. Mbala mosusu ebebi to service epekisi botali."
+  },
+  "linkResolveTry": {
+    "message": "Meká koluka esika ekendaka"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Kolanda lien mokuse etindaka lisɛngi na site nyonso oyo elekeli, ata oyo ya nsuka. Site mokomoko emonaka botali uta na adresi na yo ya internet. Lien ya kosalela mbala moko ekoki kotika kosala. Lokasa emonanaka te mpe script esalaka te."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Meká lisusu"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Lien oyo ebombi esika ekendaka mpenza."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Matambe na nzela"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "ekoki mpenza kozala"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant efungolaki lien oyo lokola mopaya oyo akɔti na compte te. Site ekoki kolakisa lokasa mosusu na moto oyo akɔti na compte, yango wana okoki kokóma esika mosusu. Nkasa mosusu etindaka yo liboso kaka soki efungwami na navigateur ya solo, oyo Visilant esalaka te."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Tyá elembo ete ezali service ya balien mikuse"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Ba-service na yo ya balien mikuse"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Moko na molɔngɔ moko, bakisa mpe ba-sous-domaine. Ekobakisama na liste ya ebandeli."
+  },
+  "antiTamperingSettings": {
+    "message": "Kokɛngɛla makebisi"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Ekebisaka yo soki lokasa ebombi makebisi ya Visilant. Basite ya solo mosusu ebimisaka likebisi na libunga. Okoki kotya yango na nse, kasi ekoki kobomba makebisi kozanga oyeba. Bakisá kaka site oyo otyeli motema."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Badomaine oyo elongolami"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Moko na molɔngɔ moko, bakisa mpe ba-sous-domaine. Tokɛngɛlaka makebisi na basite oyo te."
+  },
+  "antiTamperingProtected": {
+    "message": "Tozali kokɛngɛla soki site oyo ebombi makebisi ya Visilant"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Tozali kokɛngɛla te soki site oyo ebombi makebisi ya Visilant"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Kangá"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Fungolá"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant etalaka soki lokasa ebombi makebisi na yango. Site ya lokuta ekoki kosala yango."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant ekɛngɛlaka site oyo. Okoyeba soki ebombi makebisi. Kangá kaka mpo na site oyo oyebi malamu mpe epesaka makebisi na libunga. Site ya lokuta ekolinga okanga yango."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ekɛngɛlaka site oyo te, yango wana ekoyeba te soki ebombi makebisi. Fungolá lisusu ntango makebisi ya libunga esili."
+  },
+  "themeSettings": {
+    "message": "Lolenge ya komonana"
+  },
+  "themeSystem": {
+    "message": "Ndenge ya aparɛyi"
+  },
+  "themeLight": {
+    "message": "Pole"
+  },
+  "themeDark": {
+    "message": "Molili"
+  },
+  "emailTooltipTitle": {
+    "message": "Adresi ya email"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Lien elakisi adresi moko kasi email ekokende na mosusu."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Ekotindama epai ya"
+  },
+  "emailMismatchHowTo": {
+    "message": "Biteni oyo ekeseni ezali mokomoko na kolone na yango. Oyo ekokani emonani mbala moko na bakolone nyonso mibale."
+  },
+  "emailUsernameLabel": {
+    "message": "Nkombo ya mosaleli"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Ezali na makomi ya lien te"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Ekotindama epai ya (ya {n} na {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Totalelaka botali te mpo moto moko te afungolaka domaine oyo"
+  },
+  "emailTooltipParams": {
+    "message": "Bisika ya nsango oyo etondisami liboso"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Nsuka eyebani mingi emonani na katikati ya domaine"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "Nkombo ya mosaleli ezali na elembo moko oyo emonanaka te. Adresi oyo ekokani na yango soki olongoli elembo ezali adresi mosusu."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Nkombo ya mosaleli ezali na bilembo {n} oyo emonanaka te. Adresi oyo ekokani na yango soki olongoli yango ezali adresi mosusu."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Lɛtrɛ moko ya nkombo ya mosaleli ekokani na ya Latin kasi ezali ya {alphabet}."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "Balɛtrɛ {n} ya nkombo ya mosaleli ekokani na ya Latin kasi ezali ya {alphabet}."
+  },
+  "emailLocalReadsAs": {
+    "message": "Etángami lokola {reads} kasi ezali adresi mosusu."
+  },
+  "emailLocalPassesFor": {
+    "message": "Emonani lokola nkombo na balɛtrɛ ya Latin kasi ezali nkombo mosusu."
+  },
+  "emailLocalStyled": {
+    "message": "Nkombo ya mosaleli ezali na balɛtrɛ to mitángo ya monene to oyo ebongisami na lolenge ya kitoko. Etángami lokola {reads} kasi ezali adresi mosusu."
+  },
+  "emailLocalMixed": {
+    "message": "Nkombo ya mosaleli esangisi balɛtrɛ ya Latin mpe ya {alphabet}. Ba-service mosusu ya email ekoki kotinda na adresi ya ndenge wana te."
+  },
+  "emailLocalMarks": {
+    "message": "Balɛtrɛ ya nkombo ya mosaleli ezali na bilembo oyo ezalaka te na a kino z ya momeseno. Soki olongoli yango {plain} ezali adresi mosusu."
+  },
+  "emailLocalScript": {
+    "message": "Nkombo ya mosaleli ekomami na balɛtrɛ ya {alphabet} na esika ya Latin. Ba-service mosusu ya email ekoki kotinda na adresi ya ndenge wana te."
+  },
+  "emailLocalOther": {
+    "message": "Nkombo ya mosaleli ezali na bilembo mosusu longola balɛtrɛ ya Latin, mitángo mpe bilembo ya momeseno. Ba-service mosusu ya email ekoki kotinda na adresi ya ndenge wana te."
+  },
+  "emailOpenMailApp": {
+    "message": "Fungolá aplikasyo ya email"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Talá makomi oyo oponi na Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Tángá code QR na Visilant"
+  },
+  "qrNotFound": {
+    "message": "Code QR emonani te na elilingi oyo"
+  },
+  "qrDecodeError": {
+    "message": "Tokoki kotánga elilingi oyo te"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant ekokaki kotala code oyo awa te. Zongisá lokasa mpe tángá yango lisusu. Oyo ezali na kati ya code:"
+  },
+  "qrPayloadType": {
+    "message": "Lolenge ya makambo"
+  },
+  "qrTypeTel": {
+    "message": "Nimero ya telefone"
+  },
+  "qrTypeWifi": {
+    "message": "Réseau Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Esika"
+  },
+  "qrTypeText": {
+    "message": "Makomi"
+  },
+  "checkFieldTitle": {
+    "message": "Talá lien, adresi ya email to code QR"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Coller lien, domaine to adresi ya email"
+  },
+  "checkFieldButton": {
+    "message": "Talá"
+  },
+  "checkFieldPasteHint": {
+    "message": "To coller elilingi ya code QR awa to bendá mpe tiká yango awa"
+  },
+  "checkFieldInvalid": {
+    "message": "Eloko ya kotala ezali te. Kotisá lien, domaine to adresi ya email"
+  },
+  "checkFieldSelectFile": {
+    "message": "Poná elilingi ya code QR"
+  },
+  "emailPublicProvider": {
+    "message": "Service ya email ya bato nyonso"
+  },
+  "emailPublicProviderHint": {
+    "message": "Moto nyonso akoki kozwa adresi awa. Talá nkombo ya mosaleli, kotyela kaka domaine motema te."
+  },
+  "emailDisposableDomain": {
+    "message": "Service ya email ya mwa ntango"
+  },
+  "emailDisposableHint": {
+    "message": "Moto nyonso akoki kosala adresi awa na mwa basegɔnde kozanga kopesa nkombo. Bakompanyi ya solo esalelaka yango mpenza moke."
+  },
+  "emailCaveatTitle": {
+    "message": "Ozali kotala mpo email moko epesi yo ntembe? Tángá oyo liboso"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Totalaki kaka adresi. Tomonaki nsango te to serveur oyo etindaki yango. Eloko moko te na likoló endimisi ete nsango ezali na likama te."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Kobongola elembo moko na nkombo ya mosaleli ekoki. Soki ozali na nsango ya kala ya moto oyo, kokanisá ba-adresi nyonso mibale."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Moto mosusu akoki kozwa compte ya motindi ya solo. Kanisá malamu na oyo nsango esɛngi yo osala."
+  },
+  "emailCaveatLinks": {
+    "message": "Okoki mpe kotala lien to code QR ya nsango na Visilant. Liboso ya kofungola site oyo osalelá naino te, talá na {virustotal-url} to {urlscan} soki moto moko ayebisá ete ezali na likama."
+  },
+  "emailCaveatAttachments": {
+    "message": "Kofungola fisyé oyo ekangami na nsango te soki ozali na ntembe. Tuná moto oyo otyeli motema to tindá fisyé na {virustotal-file}. Soki ntembe ezali naino, kozwa yango ata moke te."
+  },
+  "addressCompareTitle": {
+    "message": "Kokanisá na adresi oyo otyeli motema"
+  },
+  "addressCompareHint": {
+    "message": "Coller adresi oyo oyebi ezali ya solo, na ndakisa oyo ya nsango moko ya kala. Bokeseni nyonso ekomonana."
+  },
+  "addressComparePlaceholder": {
+    "message": "Adresi ya nsango ya kala"
+  },
+  "addressCompareChecked": {
+    "message": "Oyo totalaki"
+  },
+  "addressCompareKnown": {
+    "message": "Ya kotyela motema"
+  },
+  "addressCompareIdentical": {
+    "message": "Ba-adresi nyonso mibale ezali kaka moko"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Ba-adresi ezali moko, kaka bonene ya balɛtrɛ ekeseni. Domaine ekesenisaka balɛtrɛ minene mpe mike te, ba-serveur ya email mpe esalaka bongo mpo na nkombo."
+  },
+  "addressCompareDiffers": {
+    "message": "Ba-adresi ekeseni na bilembo {n}"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Ba-adresi ekeseni na elembo moko"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "Adresi ya email emonani te na makomi wana"
+  },
+  "emailListsTitle": {
+    "message": "Ba-adresi ya email"
+  },
+  "emailListsDesc": {
+    "message": "Oyo obakisi na baliste oyo ezali mpo na kotala adresi ya email."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Ba-service ya email ya bato nyonso"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Moko na molɔngɔ moko, bakisa mpe ba-sous-domaine. Adresi wana ekomonana lokola service ya email ya bato nyonso, tokotálela botali na yo te."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Ba-service ya email ya mwa ntango"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Moko na molɔngɔ moko, bakisa mpe ba-sous-domaine. Adresi wana ekomonana lokola service ya email ya mwa ntango, tokotálela botali na yo te."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Baliste ya ba-service ya email ya mwa ntango"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Adresi moko na molɔngɔ moko, mokomoko ekende na liste ya badomaine na makomi mpamba."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Baliste ya ba-service ya email ya bato nyonso"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Adresi moko na molɔngɔ moko mpo na liste ya badomaine na makomi mpamba. Soki domaine ezali kaka na baliste oyo, tokotálela kaka botali na yo mpe tokoyebisa yo ete moto nyonso akoki kokomisa nkombo kuna."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Bongisá sikoyo"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Badomaine oyo ezwami"
+  },
+  "emailDisposableUpdateError": {
+    "message": "Liste ezwami te. Talá adresi"
+  },
+  "checkPanelTitle": {
+    "message": "Botali ya adresi"
+  },
+  "closeDialog": {
+    "message": "Kangá"
+  },
+  "emailDomainLabel": {
+    "message": "Domaine"
+  },
+  "externalLookupsTitle": {
+    "message": "Talá na esika mosusu"
+  },
+  "externalLookupsCaveat": {
+    "message": "Lien mokomoko efungolaka site mosusu na onglet ya nsima. Site wana ekomona domaine mpe adresi na yo ya internet."
+  },
+  "lookupServicesDesc": {
+    "message": "Moko na molɔngɔ moko lokola Nkombo = https://example.com/check/{domain}. Tondimaka kaka balien https oyo ezali na {domain}. Longolá nyonso mpo lien moko te emonana."
+  },
+  "lookupServicesNote": {
+    "message": "Ezali kaka balien. Lisɛngi etindamaka te liboso ofina lien moko."
+  },
+  "optionsVerbose": {
+    "message": "Bandimbola"
+  },
+  "optionsVerboseDesc": {
+    "message": "Elakisaka ndimbola lokola oyo na nse ya paramɛtrɛ mokomoko na lokasa oyo."
+  },
+  "sectionReset": {
+    "message": "Zongisá eteni oyo na paramɛtrɛ ya ebandeli"
+  },
+  "emailDisposableSources": {
+    "message": "bisika eutá"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "elongi te"
+  },
+  "welcomeTitle": {
+    "message": "Visilant ebongami"
+  },
+  "welcomeSubtitle": {
+    "message": "Tobongisi likambo moko mpo na yo."
+  },
+  "welcomeWhyTitle": {
+    "message": "Mpo na nini totángaki lisolo na yo?"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant ekebisaka yo na basite oyo oyebi te. Yango wana esengeli eyeba liboso basite oyo oyebi. Yango nde ntina oyo totángaka lisolo ya navigateur na yo mbala moko."
+  },
+  "welcomeStatusReading": {
+    "message": "Tozali kotánga lisolo ya navigateur na yo…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Tozali kobomba makambo tomoni…"
+  },
+  "welcomeStatusDone": {
+    "message": "Okozwa likebisi te mpo na basite oyo osalelaka mbala na mbala. Okozwa yango mpo na basite ya sika mpe oyo otalaka mpenza mingi te."
+  },
+  "welcomeStatusFailed": {
+    "message": "Kokotisa esili te, yango wana Visilant etalelaka site nyonso lokola ya sika. Okoki komeka lisusu."
+  },
+  "welcomeStatusCancelled": {
+    "message": "Kokotisa etɛlɛmaki liboso esila. Okoki kobanda lisusu."
+  },
+  "welcomeDetailsRunning": {
+    "message": "Totángi botali na yo. Tozali kobakisa badati ya botali ya liboso mpe mikolo ya kosalela. Liboso esila okoki kozwa likebisi ata mpo na site oyo oyebi."
+  },
+  "welcomeKeepOpen": {
+    "message": "Okoki kokanga lokasa oyo mpe kokoba kotala internet. Soki okangi navigateur yango moko, mosala ekokoba na esika etikalaki mbala ya nsima."
+  },
+  "welcomeTabDone": {
+    "message": "Kokotisa esili"
+  },
+  "welcomeDetailsFailed": {
+    "message": "Totángi botali na yo, kasi tosilisi te kobakisa badati ya botali ya liboso mpe mikolo ya kosalela. Liboso esila, okoki kozwa likebisi ata mpo na site oyo oyebi."
+  },
+  "welcomeSavedTitle": {
+    "message": "Oyo ebombami"
+  },
+  "welcomeSavedHostname": {
+    "message": "nkombo ya hôte ya site, na ndakisa example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "mbala boni okendaki kuna"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "dati ya botali ya liboso oyo ekomami"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "ntango ya nsuka oyo okendaki kuna"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "motángo ya mikolo ekeseni oyo okendaki kuna"
+  },
+  "welcomeSavedRetention": {
+    "message": "Banavigateur elongolaka lisolo ya kala. Site oyo osaleli bambula mingi ekoki kolakisa botali moke mpe dati ya liboso ya kala mingi te ndenge okanisaki. Kobanda sikoyo Visilant ekotánga yango moko."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Totángaki eloko moko te, mpo esengeli te."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Mpo na nini makambo ezali te na ebandeli?"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant ekebisaka yo mpo na basite oyo oyebi te, mpe navigateur oyo epesaka ba-extension lisolo te. Na mwa ntango, ata site ya banki na yo mpe basite oyo osaleli bambula mingi ekomonana lokola ya sika kino otala yango mbala ekoki."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Oyo ekomami ntango ozali kotala internet"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Kobanda mbala ya liboso ofungoli site. Eloko ya liboso na yango te."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Oyo ebombami te"
+  },
+  "welcomeNotSaved": {
+    "message": "Ba-adresi mpe mitó ya makambo ya nkasa, maloba olukaki mpe nyonso okomaki."
+  },
+  "welcomeStorageTitle": {
+    "message": "Esika ebombami"
+  },
+  "welcomeStorageBody": {
+    "message": "Na navigateur oyo, na aparɛyi oyo. Visilant ezali na serveur to compte te. Okoki kolongola nyonso na paramɛtrɛ."
+  },
+  "welcomeOpenSettings": {
+    "message": "Fungolá paramɛtrɛ"
+  },
+  "welcomeDone": {
+    "message": "Esili"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Talá mpe paramɛtrɛ"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant esangisaka ba-donnée ya bosaleli te. Paramɛtrɛ ya ebandeli ezali likanisi ya moto moko mpo na oyo ebongi na bato mingi. Okoki kobongola ntina ya makebisi, ntango mpe ndenge ekomonana."
+  },
+  "emailMailSitesLabel": {
+    "message": "Basite ya ba-service ya email"
+  },
+  "emailMailSitesDesc": {
+    "message": "Esika otángaka email ya domaine mokomoko, moko na molɔngɔ moko lokola gmail.com = mail.google.com. Ba-service eyebani mingi ezali na kati."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Baliste ya basite ya ba-service ya email"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Adresi moko na molɔngɔ moko, mokomoko ekende na liste ya ndenge oyo."
+  },
+  "mailSiteLabel": {
+    "message": "Esika ya kotánga email"
+  },
+  "mailSiteNote": {
+    "message": "Email ya domaine oyo etángamaka na site oyo elakisami awa. Yango wana botali ya site wana epesaka pole mingi koleka botali ya domaine yango moko."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Basite mosusu ezali ya kala koleka lisolo oyo navigateur ebombi"
+  },
+  "familiarityNoDatesText": {
+    "message": "basite ezangi mikolo ya kosalela to dati ya botali ya liboso mpe navigateur ebombi yango lisusu te. Basite yango ekokoba kozanga kokokisa masɛngami wana mibale."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Basite mosusu ezalaki awa liboso ya Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "basite ezangi mikolo ya kosalela to dati ya botali ya liboso mpe navigateur epesaka ba-extension lisolo te. Basite yango ekokoba kozanga kokokisa masɛngami wana mibale."
+  },
+  "settingsNotSaved": {
+    "message": "Mbongwana ebombami te. Navigateur eboyi kobomba yango mpo na ntina oyo: {reason}. Meká lisusu."
+  },
+  "settingsNotSavedFull": {
+    "message": "Mbongwana ebombami te. Esika ya paramɛtrɛ oyo ekokanisami etondi. Kómisá liste moko ya nse mokuse mpe meká lisusu."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Mbongwana ebombami te. Navigateur endimaka kaka motángo moko ya bambongwana na ntango mokuse. Zelá mwa miniti mpe meká lisusu."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Mbongwana ebombami te mpe navigateur epesi ntina te. Meká lisusu."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Mbongwana ebombami te. Eteni ya Visilant oyo ebombaka paramɛtrɛ eyanoli te. Zongisá lokasa. Soki esali te, kangá Visilant mpe fungolá yango lisusu na lokasa ya ba-extension ya navigateur."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "mosusu ekokani na adresi ya email te, yango wana totalaki yango te"
+  },
+  "emailRecipientsSummary": {
+    "message": "Bazwi {recipients} · Badomaine {domains}"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "Bazwi {recipients} · Domaine moko"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Nkombo ya mosaleli @ Domaine"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Tyá curseur na domaine to fungolá adresi. Adresi nyonso ya domaine yango ekozala na {frame} zingazinga ya domaine na yango. Soki emonani te, adresi mosusu ezali na domaine yango te."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "kadre ya langi violet"
+  },
+  "emailRecipientsChoose": {
+    "message": "Poná adresi na likoló mpo omona yango monene mpe okokanisa yango na oyo otyeli motema."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · mozwi ya {n} na {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Mozwi ya liboso. Moto nyonso oyo akoyamba nsango akomona adresi oyo."
+  },
+  "emailFieldCcHelp": {
+    "message": "Kopi mpo na koyebisa ye. Moto nyonso oyo akoyamba nsango akomona adresi oyo."
+  },
+  "emailFieldBccHelp": {
+    "message": "Kopi ebombami. Moto yango akozwa nsango, kasi bazwi mosusu bakomona adresi na ye te."
+  },
+  "cautionsOne": {
+    "message": "Likambo moko ya kotala malamu"
+  },
+  "cautionsMany": {
+    "message": "Makambo {n} ya kotala malamu"
+  },
+  "emailFieldTo": {
+    "message": "Epai ya"
+  },
+  "emailFieldCc": {
+    "message": "Kopi"
+  },
+  "emailFieldBcc": {
+    "message": "Kopi ebombami"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Tozali kotala site oyo"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "Tozali kozela mwa ntango mpo na kotala site oyo liboso ya kokɔtisa oyo okopiaki. Eloko moko te ekɔti naino."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Oyo okopiaki ekɔti te mpo Visilant emonaki ete omeseni na site oyo te. Sikoyo omeseni na yango mpo otalá yango mbala mingi. Coller lisusu."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Aparɛyi oyo ezwaki ntango mingi mpo na kotala site. Yango wana totelemi mpe eloko moko te ekɔti. Omeseni na site oyo. Coller lisusu."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Aparɛyi oyo ezwaki ntango mingi mpo na kotala site. Yango wana totelemi mpe eloko moko te ekɔti. Makebisi ekangami mpo na site oyo. Coller lisusu."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Lokasa oyo ozali kotala"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "Tokoki kotala site oyo te"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Eloko moko te ekɔti. Visilant ekokaki kotala site oyo te sikoyo. Zongisá lokasa mpo na komeka lisusu, kasi oyo okomaki ekoki kobunga. Soki oyebi malamu esika ozali, finá «Ndimá Coller» mpe salá «Coller» lisusu."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Nasosoli"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant efungolaka lien yango moko na nsima lokola mopaya oyo akɔti na compte moko te. Etindaka makambo ya kokɔta na yo te, kasi site nyonso na nzela, ata oyo ya nsuka, emonaka botali uta na adresi na yo ya internet. Soki lien esalaka likambo ntango efungwami, lokola kondimisa email to kotika abonema, likambo yango ekosalema. Lien ya kosalela mbala moko ekoki lisusu kosala mpo na yo te. Ntango mosusu Visilant ekoki koyeba esika lien ekendaka te mpo esengeli kofungola lokasa liboso na navigateur ya solo."
+  },
+  "addressSpellingHelp": {
+    "message": "Adresi oyo ezali na balɛtrɛ mosusu longola a kino z ya Latin ezalaka na lolenge mibale. Moko mpo na kotánga, mosusu na code oyo ezali na xn-- mpe babengaka yango punycode. Ezali adresi moko. Balɛtrɛ ya lolenge ya makomi mosusu ekoki kokokana mpenza na balɛtrɛ ya Latin mpe kosala ete site ya lokuta ekokana na site oyebi. Na site ya monɔkɔ yango, xn-- ezali likambo ya momeseno."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Talá lien ya email oyo"
+  },
+  "antiTamperingParentRule": {
+    "message": "Ekangami mpo na site mobimba mpe ekofungwama lisusu mpo na site mobimba:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Makebisi ekangami mpo na site oyo"
+  },
+  "ignoredSiteResume": {
+    "message": "Fungolá"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Oponaki ete bákebisa yo lisusu te mpo na site oyo. Soki ofungoli yango lisusu, makebisi ya kokoma, kokopi mpe ya coller ekozonga."
+  },
+  "warningsActiveNotice": {
+    "message": "Makebisi ezali kosala mpo na site oyo"
+  },
+  "warningsActiveTooltip": {
+    "message": "Makebisi ya kokoma, kokopi mpe ya coller ezali kosala awa. Soki okangi yango, nyonso ekotɛlɛma mpo na site oyo kino okofungola yango lisusu na fenɛtrɛ oyo."
+  },
+  "ignoredSiteSilence": {
+    "message": "Kangá"
+  },
+  "silencedSitesTitle": {
+    "message": "Basite oyo okangá makebisi na yango"
+  },
+  "silencedFamiliarNote": {
+    "message": "Sikoyo omeseni na yango, okokaki kozwa likebisi mpo na yango lisusu te:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Longolá yango na liste"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Longolá basite na liste ntango nameseni na yango"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Elongoli basite oyo omeseni na yango sikoyo. Elongolaka mosusu na botali oyo elandi soki omeseni na yango, mpo masɛngami ya makasi ekoka kokebisa yo lisusu. Oyo omesanaki na yango ntango okangaki makebisi etikalaka."
+  },
+  "silencedSitesDesc": {
+    "message": "Basite oyo okangaki makebisi na fenɛtrɛ ya Visilant, moko na molɔngɔ moko. Longolá molɔngɔ mpo na kozongisa makebisi ya site."
+  },
+  "silencedSitesRejected": {
+    "message": "Ebombami te, oyo ezali bankombo ya basite te:"
+  },
+  "addressCharInvisible": {
+    "message": "Elembo oyo emonanaka te $1. Ezali eteni ya adresi ata soki omoni yango te."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 ezali te lɛtrɛ ya a kino z, motángo ya 0 kino 9 to elembo ya kokangisa"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 ezali te lɛtrɛ ya Latin, motángo to elembo ya momeseno"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 ekokani na pon kasi ezali elembo mosusu"
+  },
+  "addressTrailingDot": {
+    "message": "Pon na nsuka mpenza. Adresi ekendaka na site yango moko."
+  },
+  "familiarityFactPassed": {
+    "message": "Ekokisi"
+  },
+  "familiarityFactFailed": {
+    "message": "Ekokisi te"
+  },
+  "familiarityFactResult": {
+    "message": "Eyano"
+  },
+  "framesTurnOff": {
+    "message": "Longolá bakadre ya biteni ya adresi, ezali komonana sikoyo"
+  },
+  "framesTurnOn": {
+    "message": "Lakisá bakadre ya biteni ya adresi, emonani te sikoyo"
+  },
+  "addressDisplayGroup": {
+    "message": "Ndenge ba-adresi emonanaka"
+  },
+  "linkInterceptCancel": {
+    "message": "Kofungola te"
+  },
+  "statusChecking": {
+    "message": "Tozali kotala"
+  },
+  "popupTextSize": {
+    "message": "Bonene ya makomi"
+  },
+  "popupTextSmaller": {
+    "message": "Kómisá makomi mike"
+  },
+  "popupTextLarger": {
+    "message": "Kómisá makomi minene"
+  },
+  "addressFramesLabel": {
+    "message": "Bakadre zingazinga ya biteni ya adresi"
+  },
+  "addressPartsAsk": {
+    "message": "Ndimbola ya eteni mokomoko ya adresi oyo"
+  },
+  "addressPartUserText": {
+    "message": "Nkolo ya domaine nde apesaka bankombo oyo. Na service ya email ya bato nyonso, moto nyonso akoki kopona moko."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Niveaux liboso ya nkombo ya site"
+  },
+  "addressPartLevelsText": {
+    "message": "Nkolo ya site akoki kokoma nyonso awa mpe kobongola yango ntango nyonso. Nkombo oyo oyebi awa endimisi eloko te."
+  },
+  "addressPartNameTitle": {
+    "message": "Nkombo ya site yango moko"
+  },
+  "addressPartNameText": {
+    "message": "Moto moko akomisaki yango mpo na ye. Ntango azali naino na yango, moto mosusu akoki kozwa yango na nse ya {ending} te."
+  },
+  "addressPartEndingTitle": {
+    "message": "Nsuka"
+  },
+  "addressPartEndingText": {
+    "message": "Moto oyo akomisi nkombo aponaka yango na liste. Elakisaka te nani azali nkolo ya site."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Plateforme oyo moto nyonso akoki kosala site na yango"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} ezali moko ya basaleli na yango, ezali plateforme yango moko te."
+  },
+  "addressFramesLegend": {
+    "message": "Adresi nyonso emonanaka na biteni, mpe kadre elakisaka eteni mokomoko ezali ya nani:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Molɔngɔ ekataná: niveaux liboso ya site."
+  },
+  "addressFramesLegendName": {
+    "message": "Molɔngɔ mobimba na nse ya langi: nkombo ya site yango moko."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Kadre ya gris ezingi: nsuka."
+  },
+  "addressFramesLegendTones": {
+    "message": "Kadre ya motane elakisaka eteni ya elembo ya likama. Ya langi ya lilala elakisaka eteni oyo ebongi kotala malamu."
+  },
+  "addressFramesDesc": {
+    "message": "Eteni mokomoko ya adresi ezali na kadre. Kadre ya eteni oyo elakisaka nkolo ya site ezali ya monene koleka. Soki okangi, eteni yango ekozala na makomi ya minene."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Molɔngɔ molai boye ekoki kotindika nkombo ya solo ya site libándá ya esika oyo omonaka."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "Ezali na nkombo ya site te mpo oyeba yango."
+  },
+  "emailFieldSubject": {
+    "message": "Motó ya nsango"
+  },
+  "emailFieldBody": {
+    "message": "Makomi ya nsango"
+  },
+  "emailRemotePublicHint": {
+    "message": "Liste moko oyo ozwaki elakisi ete ezali service ya email ya bato nyonso esika moto nyonso akoki kokomisa nkombo. Tokotálela kaka botali na yo."
+  },
+  "redFlagsOne": {
+    "message": "Elembo moko ya likama"
+  },
+  "redFlagsMany": {
+    "message": "Bilembo {n} ya likama"
+  },
+  "linkInterceptHeading": {
+    "message": "Telemá mpe tuná liboso ya kofungola lien"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Fenɛtrɛ elakisaka oyo Visilant eyebi mpo na lien liboso efungwama. Soki ntina moko te oyo oponi ekokani, lien efungwami mbala moko."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Soki ezali na bilembo ya likama {n} to koleka"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Elembo ya likama ezali mayele ya bokosi na kati ya lien, lokola nkombo ya bokosi liboso ya @, domaine eyebani kati na mosusu, makomi esangani, IP ya bato nyonso yango moko, nkombo oyo emekoli site oyebi, to makomi etángi site mosusu. Etelemi ata soki omeseni na esika ekendaka."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Soki eleki na service ya balien mikuse"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Lien mokuse ebombaka esika ekendaka. Fenɛtrɛ ekoki kolanda yango mpe kolakisa esika ya solo."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Lien oyo ezali na kadre ekeseni na kati ya lokasa. Visilant ekoki kofungola yango uta kuna te. Kopesa nzela efungolaka eloko moko te naino. Finá lien lisusu liboso miniti moko eleka."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Ata na site ya service yango moko"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Basite mosusu etindaka lien nyonso na service na yango moko, lokola X na t.co. Soki olongoli liponi oyo, kaka elembo ya likama nde ekotelemisa balien yango kuna."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Soki ekendi na site oyo omeseni na yango te"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "Na lokasa ya sika, balien mingi ekoki kozala ya ndenge wana. Ata soki okangi yango, okozwa likebisi ntango obandi kokoma na site oyo omeseni na yango te."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Bilembo ya likama na lien oyo"
+  },
+  "listOr": {
+    "message": "to"
+  },
+  "mailLinkHeading": {
+    "message": "Lien ya email"
+  },
+  "mailLinkNoAddress": {
+    "message": "Ezali na adresi ya kotala te. Tala oyo ezali na kati:"
+  },
+  "helpButtonLabel": {
+    "message": "Ndimbola mosusu"
+  },
+  "emailForwardingDomain": {
+    "message": "Service ya kolekisa email"
+  },
+  "emailForwardingHint": {
+    "message": "Email oyo etindami na adresi oyo elekaka na sanduku mosusu. Adresi elakisaka te nani azali nsima na yango."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Ba-service ya kolekisa email"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Moko na molɔngɔ moko, bakisa mpe ba-sous-domaine. Adresi wana ekomonana lokola service ya kolekisa email mpe tokotálela botali na yo te."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Olingi kotinda nsango? Moto oyo apesaki yo adresi oyo abombi adresi na ye ya solo, mbala mingi kaka mpo na kokima ba-email ya mpamba. Kasi okoki koyeba te nani akotánga nsango na yo."
+  },
+  "emailAddressDetails": {
+    "message": "Makambo ya adresi"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Makambo ya adresi na onglet ya sika"
+  }
+}

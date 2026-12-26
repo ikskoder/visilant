@@ -12,6 +12,7 @@ import { resolveBadgeContent } from '~/logic/badge'
 import { fetchRemoteDomainLists, parseListUrls, STORAGE_KEY_CUSTOM_DISPOSABLE, STORAGE_KEY_CUSTOM_FORWARDING, STORAGE_KEY_CUSTOM_PUBLIC, STORAGE_KEY_REMOTE_DISPOSABLE, STORAGE_KEY_REMOTE_PUBLIC, updateDisposableList, updatePublicList } from '~/logic/email-providers'
 import { enabledCriteria, FAMILIARITY_CRITERIA, normalizeFamiliarity, requiredMatches } from '~/logic/familiarity'
 import { describeImportHealth, HISTORY_IMPORT_STATE_KEY, readHistoryImportState } from '~/logic/history-import'
+import { languages } from '~/logic/languages'
 import { fetchRemoteMailSiteLists, STORAGE_KEY_CUSTOM_MAIL_SITES, STORAGE_KEY_REMOTE_MAIL_SITES, updateRemoteMailSites } from '~/logic/mail-sites'
 import { isolatePageZoom } from '~/logic/page-zoom'
 import { hasContextMenus, hasHistoryApi, isAndroidBrowser, supportsHover } from '~/logic/platform'
@@ -22,7 +23,7 @@ import { planSilenceChanges, silencedHosts } from '~/logic/visit-reset'
 import SectionNav from './SectionNav.vue'
 import SectionReset from './SectionReset.vue'
 
-const { t, setLanguage, currentLanguage, isLoaded } = useI18n()
+const { t, languageTag, currentLanguage, isLoaded } = useI18n()
 useTheme()
 
 // Edits are sent to the background rather than written here. This page and the
@@ -58,9 +59,6 @@ function updateTranslations() {
     'onThisPage',
     'languageSettings',
     'selectLanguage',
-    'languageEnglish',
-    'languageRussian',
-    'languageUkrainian',
     'familiaritySettings',
     'familiarityIntro',
     'familiarityVisits',
@@ -254,6 +252,7 @@ function updateTranslations() {
     newTranslations[key] = t.value(key)
   }
   translations.value = newTranslations
+  document.title = `Visilant - ${newTranslations.settings}`
 }
 
 // Update translations when language changes or when translations are loaded
@@ -437,7 +436,7 @@ const lastImportLabel = computed(() => {
   const state = lastImport.value
   if (!state || !state.finishedAt || !state.domains)
     return null
-  return `${new Date(state.finishedAt).toLocaleDateString()} · ${state.domains.toLocaleString()}`
+  return `${new Date(state.finishedAt).toLocaleDateString(languageTag.value)} · ${state.domains.toLocaleString(languageTag.value)}`
 })
 
 onMounted(async () => {
@@ -716,23 +715,10 @@ const resetSelections = ref({
   settings: false,
 })
 
-// Language settings. Only the locales this build ships – see the same list in
-// the background script
-const availableLanguages = [
-  { code: 'en', name: 'languageEnglish' },
-]
-
-// Function to change language
-async function changeLanguage(langCode: string) {
-  // setLanguage handles both UI update and storage persistence
-  await setLanguage(langCode)
-  updateTranslations()
-}
-
 // Milliseconds are the unit the code needs, seconds are what a person reads
 const hoverDelayLabel = computed(() => {
   const ms = settings.value.linkSafety?.hoverDelay ?? defaultSettings.linkSafety.hoverDelay
-  return ms === 0 ? translations.value.linkHoverDelayInstant : `${(ms / 1000).toFixed(2)} ${translations.value.linkHoverDelaySeconds}`
+  return ms === 0 ? translations.value.linkHoverDelayInstant : `${(ms / 1000).toLocaleString(languageTag.value, { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ${translations.value.linkHoverDelaySeconds}`
 })
 
 /** The link settings as they are read, a profile from before `intercept` included. */
@@ -1303,10 +1289,8 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
 </script>
 
 <template>
-  <!-- Left-aligned by default. The page used to centre everything and have each
-       block opt out, which meant a new description was centred until somebody
-       noticed – so the two things that really are centred say so themselves. -->
-  <main class="px-4 py-10 text-left text-ink" :class="{ 'hints-hidden': !settings.verboseOptions }">
+  <!-- Follow the language direction except for explicitly centred headings. -->
+  <main class="px-4 py-10 text-ink" :class="{ 'hints-hidden': !settings.verboseOptions }">
     <div v-if="!isLoaded || !settingsLoaded" class="flex justify-center items-center h-screen">
       <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-brand" />
     </div>
@@ -1336,19 +1320,17 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
             {{ translations.generalSettings }}
           </h2>
 
-          <!-- Language Settings. A picker with one entry is a control that
-               cannot do anything, so it stays out of the way until a second
-               language ships -->
-          <div v-if="availableLanguages.length > 1" class="flex flex-col items-start mb-6">
-            <label class="vz-heading settings-label">{{ translations.selectLanguage }}</label>
+          <div class="flex flex-col items-start mb-6">
+            <label for="language" class="vz-heading settings-label">{{ translations.selectLanguage }}</label>
             <span class="vz-selectbox w-full">
               <select
-                v-model="currentLanguage"
+                id="language"
                 class="vz-select"
-                @change="(e) => changeLanguage((e.target as HTMLSelectElement).value)"
+                :value="currentLanguage"
+                @change="settings.selectedLanguage = ($event.target as HTMLSelectElement).value"
               >
-                <option v-for="lang in availableLanguages" :key="lang.code" :value="lang.code">
-                  {{ translations[lang.name] }}
+                <option v-for="lang in languages" :key="lang.code" :value="lang.code" :lang="lang.code.replace('_', '-')" :dir="lang.rtl ? 'rtl' : 'ltr'">
+                  {{ lang.name }}
                 </option>
               </select>
             </span>
@@ -1514,14 +1496,14 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                   :title="row.criterion.enabled && familiarityEnabledCount <= 1 ? translations.familiarityKeepOne : undefined"
                   @change="toggleCriterion(row.id)"
                 >
-                <div class="flex-1">
+                <div class="flex-1 min-w-0">
                   <span v-if="settings.verboseOptions">
                     <span class="vz-heading">{{ row.title }}</span>
                     <span class="hint block vz-small mt-0.5">{{ row.description }}</span>
                   </span>
 
                   <div
-                    class="flex items-center gap-2"
+                    class="flex flex-wrap items-center gap-2"
                     :class="[{ 'opacity-45': !row.criterion.enabled }, settings.verboseOptions ? 'mt-2' : '']"
                   >
                     <span class="text-sm">
@@ -1822,7 +1804,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                  a hostname and is not would otherwise vanish on save with nothing
                  said, and the site would stay unsilenced -->
             <p v-if="silencedRejected.length" class="vz-small text-ink mt-1 break-all">
-              <VzIcon name="alert" class="tone-danger mr-1" />
+              <VzIcon name="alert" class="tone-danger me-1" />
               {{ translations.silencedSitesRejected }} {{ silencedRejected.join(', ') }}
             </p>
             <!-- Reports state, so it keeps its place on a compact page like the
@@ -1991,7 +1973,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                     <!-- Full strength while the option it belongs to is dimmed: the
                          reason is the one thing here still worth reading -->
                     <p v-if="!pointerCanHover" class="vz-small">
-                      <VzIcon name="info" class="tone-neutral mr-1" />
+                      <VzIcon name="info" class="tone-neutral me-1" />
                       {{ translations.linkTooltipTriggerHoverUnavailable }}
                     </p>
                   </span>
@@ -2007,7 +1989,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                     <span :class="{ 'opacity-45': !canRightClick }">{{ translations.linkTooltipTriggerClickRight }}</span>
                     <p class="hint vz-small" :class="{ 'opacity-45': !canRightClick }">{{ translations.linkTooltipTriggerClickRightDesc }}</p>
                     <p v-if="!canRightClick" class="vz-small">
-                      <VzIcon name="info" class="tone-neutral mr-1" />
+                      <VzIcon name="info" class="tone-neutral me-1" />
                       {{ translations.linkTooltipTriggerClickRightUnavailable }}
                     </p>
                   </span>
@@ -2247,7 +2229,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                     {{ translations.emailDisposableUpdateNow }}
                   </button>
                   <p v-if="shortenerUpdateStatus === 'success' && shortenerRemoteInfo" class="vz-small mt-1">
-                    <VzIcon :name="shortenerRemoteInfo.failed ? 'info' : 'check-mark'" class="tone-neutral mr-1" />
+                    <VzIcon :name="shortenerRemoteInfo.failed ? 'info' : 'check-mark'" class="tone-neutral me-1" />
                     {{ translations.emailDisposableUpdateSuccess }}: {{ shortenerRemoteInfo.count }}
                     <template v-if="shortenerRemoteInfo.sources">
                       · {{ translations.emailDisposableSources }}: {{ shortenerRemoteInfo.sources }}
@@ -2257,11 +2239,11 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                     </template>
                   </p>
                   <p v-else-if="shortenerUpdateStatus === 'error'" class="vz-small mt-1">
-                    <VzIcon name="info" class="tone-neutral mr-1" />
+                    <VzIcon name="info" class="tone-neutral me-1" />
                     {{ translations.emailDisposableUpdateError }}
                   </p>
                   <p v-else-if="shortenerRemoteInfo" class="vz-small mt-1">
-                    {{ translations.emailDisposableUpdateSuccess }}: {{ shortenerRemoteInfo.count }} ({{ new Date(shortenerRemoteInfo.updatedAt).toLocaleDateString() }})
+                    {{ translations.emailDisposableUpdateSuccess }}: {{ shortenerRemoteInfo.count }} ({{ new Date(shortenerRemoteInfo.updatedAt).toLocaleDateString(languageTag) }})
                   </p>
                 </div>
               </div>
@@ -2342,7 +2324,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                 {{ translations.emailDisposableUpdateNow }}
               </button>
               <p v-if="publicUpdateStatus === 'success' && publicRemoteInfo" class="vz-small mt-1">
-                <VzIcon :name="publicRemoteInfo.failed ? 'info' : 'check-mark'" class="tone-neutral mr-1" />
+                <VzIcon :name="publicRemoteInfo.failed ? 'info' : 'check-mark'" class="tone-neutral me-1" />
                 {{ translations.emailDisposableUpdateSuccess }}: {{ publicRemoteInfo.count }}
                 <template v-if="publicRemoteInfo.sources">
                   · {{ translations.emailDisposableSources }}: {{ publicRemoteInfo.sources }}
@@ -2352,11 +2334,11 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                 </template>
               </p>
               <p v-else-if="publicUpdateStatus === 'error'" class="vz-small mt-1">
-                <VzIcon name="info" class="tone-neutral mr-1" />
+                <VzIcon name="info" class="tone-neutral me-1" />
                 {{ translations.emailDisposableUpdateError }}
               </p>
               <p v-else-if="publicRemoteInfo" class="vz-small mt-1">
-                {{ translations.emailDisposableUpdateSuccess }}: {{ publicRemoteInfo.count }} ({{ new Date(publicRemoteInfo.updatedAt).toLocaleDateString() }})
+                {{ translations.emailDisposableUpdateSuccess }}: {{ publicRemoteInfo.count }} ({{ new Date(publicRemoteInfo.updatedAt).toLocaleDateString(languageTag) }})
               </p>
             </div>
 
@@ -2398,7 +2380,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                 {{ translations.emailDisposableUpdateNow }}
               </button>
               <p v-if="disposableUpdateStatus === 'success' && disposableRemoteInfo" class="vz-small mt-1">
-                <VzIcon :name="disposableRemoteInfo.failed ? 'info' : 'check-mark'" class="tone-neutral mr-1" />
+                <VzIcon :name="disposableRemoteInfo.failed ? 'info' : 'check-mark'" class="tone-neutral me-1" />
                 {{ translations.emailDisposableUpdateSuccess }}: {{ disposableRemoteInfo.count }}
                 <template v-if="disposableRemoteInfo.sources">
                   · {{ translations.emailDisposableSources }}: {{ disposableRemoteInfo.sources }}
@@ -2408,11 +2390,11 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                 </template>
               </p>
               <p v-else-if="disposableUpdateStatus === 'error'" class="vz-small mt-1">
-                <VzIcon name="info" class="tone-neutral mr-1" />
+                <VzIcon name="info" class="tone-neutral me-1" />
                 {{ translations.emailDisposableUpdateError }}
               </p>
               <p v-else-if="disposableRemoteInfo" class="vz-small mt-1">
-                {{ translations.emailDisposableUpdateSuccess }}: {{ disposableRemoteInfo.count }} ({{ new Date(disposableRemoteInfo.updatedAt).toLocaleDateString() }})
+                {{ translations.emailDisposableUpdateSuccess }}: {{ disposableRemoteInfo.count }} ({{ new Date(disposableRemoteInfo.updatedAt).toLocaleDateString(languageTag) }})
               </p>
             </div>
 
@@ -2473,7 +2455,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                 {{ translations.emailDisposableUpdateNow }}
               </button>
               <p v-if="mailSiteUpdateStatus === 'success' && mailSiteRemoteInfo" class="vz-small mt-1">
-                <VzIcon :name="mailSiteRemoteInfo.failed ? 'info' : 'check-mark'" class="tone-neutral mr-1" />
+                <VzIcon :name="mailSiteRemoteInfo.failed ? 'info' : 'check-mark'" class="tone-neutral me-1" />
                 {{ translations.emailDisposableUpdateSuccess }}: {{ mailSiteRemoteInfo.count }}
                 <template v-if="mailSiteRemoteInfo.sources">
                   · {{ translations.emailDisposableSources }}: {{ mailSiteRemoteInfo.sources }}
@@ -2483,11 +2465,11 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                 </template>
               </p>
               <p v-else-if="mailSiteUpdateStatus === 'error'" class="vz-small mt-1">
-                <VzIcon name="info" class="tone-neutral mr-1" />
+                <VzIcon name="info" class="tone-neutral me-1" />
                 {{ translations.emailDisposableUpdateError }}
               </p>
               <p v-else-if="mailSiteRemoteInfo" class="vz-small mt-1">
-                {{ translations.emailDisposableUpdateSuccess }}: {{ mailSiteRemoteInfo.count }} ({{ new Date(mailSiteRemoteInfo.updatedAt).toLocaleDateString() }})
+                {{ translations.emailDisposableUpdateSuccess }}: {{ mailSiteRemoteInfo.count }} ({{ new Date(mailSiteRemoteInfo.updatedAt).toLocaleDateString(languageTag) }})
               </p>
             </div>
           </div>
@@ -2608,7 +2590,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
              as a gap rather than as a mark. The cap is there for a translation
              with longer names, which wraps instead of reaching for the window
              edge. -->
-        <div class="hidden xl:block absolute right-full top-0 h-full w-max max-w-64 pr-8 !mt-0">
+        <div class="hidden xl:block absolute end-full top-0 h-full w-max max-w-64 pe-8 !mt-0">
           <SectionNav
             :sections="sections" :active-id="activeSection"
             :heading="translations.onThisPage" class="sticky top-10"
@@ -2630,7 +2612,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
       </div>
       <div class="grid gap-2 vz-body">
         <p>{{ translations.confirmResetMessage }}</p>
-        <ul class="list-disc pl-5">
+        <ul class="list-disc ps-5">
           <li v-if="resetSelections.visits">
             {{ translations.visitsInfo }}
           </li>

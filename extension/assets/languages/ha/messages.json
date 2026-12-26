@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Kariya daga shafukan bogi masu kwaikwayon suna ko kamannin wasu shafuka ta amfani da tarihin ziyararka"
+  },
+  "securityWarning": {
+    "message": "Shafin da ba ka saba da shi ba"
+  },
+  "inputWarningMessage": {
+    "message": "Kana rubutu a shafin da ba ka saba da shi ba. Kafin ka sa kalmar sirri ko bayanan kati, buɗe Visilant daga sandar kayan aiki ko jerin ƙarin manhajojin burauza ka tabbatar da shafin da ka nufa ne."
+  },
+  "copyAction": {
+    "message": "Kwafa"
+  },
+  "copyDone": {
+    "message": "An kwafa"
+  },
+  "copyFailed": {
+    "message": "An kasa kwafawa a nan"
+  },
+  "copyWarningMessage": {
+    "message": "Yanzu aka kwafi wani abu a shafin da ba ka saba da shi ba. Wataƙila ya bambanta da abin da ka zaɓa. Ka duba shi kafin ka liƙa a wani muhimmin wuri."
+  },
+  "avoidShell": {
+    "message": "Idan shafin ya ce ka danna wasu maɓallai sannan ka liƙa, misali a tagar Run ko tasha, kada ka yi. Hakan na iya gudanar da umarnin da zai ba wani ikon sarrafa kwamfutarka."
+  },
+  "verifyContent": {
+    "message": "Da farko ka liƙa a takardar rubutu don ka ga ainihin abin da aka kwafa."
+  },
+  "warningSilenceHint": {
+    "message": "Don kashe waɗannan gargaɗin a wannan shafi, buɗe Visilant daga sandar kayan aiki ko jerin ƙarin manhajojin burauza. Idan wani shafi ya ce ka kashe su, zamba ne."
+  },
+  "settings": {
+    "message": "Saituna"
+  },
+  "onThisPage": {
+    "message": "A wannan shafi"
+  },
+  "generalSettings": {
+    "message": "Na gama gari"
+  },
+  "familiaritySettings": {
+    "message": "Ƙa’idojin sabawa da shafi"
+  },
+  "familiarityIntro": {
+    "message": "Lokacin da za a ɗauka ka saba da shafi. Gargaɗi, launin alama, binciken mahaɗi da dakatar da liƙawa duk sun dogara da sakamakon nan."
+  },
+  "familiarityVisits": {
+    "message": "Ziyara"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Sau nawa ka yi amfani da shafin. Ana ƙirga ziyara idan ka danna, ka taɓa, ka rubuta ko ka gungura. Buɗe shafi ko sake loda shi kaɗai bai isa ba. Ziyara a cikin minti ɗaya ta zama ɗaya."
+  },
+  "familiarityActiveDays": {
+    "message": "Kwanakin amfani"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Kwanaki dabam-dabam da ka ziyarci shafin. Ziyara goma a rana ɗaya ta zama kwana ɗaya."
+  },
+  "familiarityAge": {
+    "message": "Kwanaki tun ziyarar farko"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Aƙalla ziyara {n}"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Aƙalla kwanakin amfani {n}"
+  },
+  "familiarityAgeCompact": {
+    "message": "Aƙalla kwana {n} tun ziyarar farko"
+  },
+  "familiarityAgeDesc": {
+    "message": "Kwanaki tun ziyararka ta farko da aka rubuta."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "aƙalla"
+  },
+  "familiarityVisitsUnit": {
+    "message": "ziyara"
+  },
+  "familiarityDaysUnit": {
+    "message": "kwanaki"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Mafi ƙarancin buƙata:"
+  },
+  "familiarityModeLabel": {
+    "message": "Sharuɗɗa nawa ne sai sun cika?"
+  },
+  "familiarityModeAll": {
+    "message": "Duk sharuɗɗan da ke kunne"
+  },
+  "familiarityModeAny": {
+    "message": "Ko ɗaya daga cikinsu"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Adadin da ka zaɓa"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Yawan sharuɗɗan da dole su cika"
+  },
+  "familiarityKeepOne": {
+    "message": "Dole ka bar aƙalla sharaɗi ɗaya a kunne."
+  },
+  "familiarityShowThresholds": {
+    "message": "Nuna buƙatar kowane sharaɗi"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Yana nuna adadin da ake buƙata a gefen ainihin adadin shafin."
+  },
+  "familiarityFactCheck": {
+    "message": "Sharaɗi"
+  },
+  "familiarityFactValue": {
+    "message": "Wannan shafi"
+  },
+  "familiarityFactNeeded": {
+    "message": "Mafi ƙaranci"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Wasu shafuka ba su da ranakun ziyara"
+  },
+  "familiarityNeedsImportText": {
+    "message": "shafuka ba su da bayanin kwanakin amfani ko ranar ziyarar farko, don haka ba su cika waɗannan sharuɗɗan ba. Shigo da dukan tarihi don cike bayanan."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Je ka shigo da tarihi"
+  },
+  "displaySettings": {
+    "message": "Alamar sandar kayan aiki"
+  },
+  "displaySettingsPinNote": {
+    "message": "Domin saitunan biyu su yi aiki, ka manna alamar Visilant a sandar kayan aikin burauza."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Burauzar nan tana ajiye alamar Visilant a jerin ƙarin manhajoji. A nan za ka ga tasirin saitunan biyu."
+  },
+  "dynamicIcon": {
+    "message": "Alama mai sauya launi"
+  },
+  "dynamicIconDesc": {
+    "message": "Ja idan ba ka saba da shafin ba, toka idan kuma ka kashe gargaɗin wannan shafin."
+  },
+  "showBadge": {
+    "message": "Ƙirga a kan alama"
+  },
+  "badgeContentLabel": {
+    "message": "Abin da ma’aunin zai nuna"
+  },
+  "badgeContentDesc": {
+    "message": "Zaɓi adadin da za a nuna. Launi ya danganta da sakamako. In ba ka saba da shafin ba kuma ka kashe gargaɗinsa, zai koma toka. Ba a nuna sharaɗin da ka kashe."
+  },
+  "badgeContentVisits": {
+    "message": "Ziyara"
+  },
+  "badgeContentActiveDays": {
+    "message": "Kwanakin amfani"
+  },
+  "badgeContentAge": {
+    "message": "Kwanaki tun ziyarar farko"
+  },
+  "badgeContentChecks": {
+    "message": "Sharuɗɗan da aka cika"
+  },
+  "showBadgeDesc": {
+    "message": "Yana nuna adadin da ya shafi shafin da kake kai a kan alamar."
+  },
+  "notificationSettings": {
+    "message": "Gargaɗi"
+  },
+  "showWarningNotification": {
+    "message": "Nuna gargaɗi"
+  },
+  "showWarningNotificationDesc": {
+    "message": "A shafukan da ba ka saba da su ba kawai, a lokutan da ka zaɓa a ƙasa."
+  },
+  "notificationStyle": {
+    "message": "Inda gargaɗi zai bayyana"
+  },
+  "browserNotifications": {
+    "message": "Sanarwar na’ura"
+  },
+  "browserNotificationsDesc": {
+    "message": "Na’urarka ce ke nuna ta a wajen shafin, inda shafi ba zai iya taɓa ta ba. Yanayin «Kar a dame ni» ya kan kashe sautinta."
+  },
+  "inPageNotifications": {
+    "message": "A jikin shafi"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Yana bayyana a shafin kansa. Na’urarka ba za ta kashe shi ba, amma shafin bogi na iya ƙoƙarin ɓoye shi."
+  },
+  "bothNotifications": {
+    "message": "Duka biyun"
+  },
+  "notificationStylePinNote": {
+    "message": "Ko wanne ka zaɓa, alamar Visilant tana wajen shafi. Babu shafin da zai iya kashe ta, cire ta ko rufe ta da ta bogi. A kwamfuta ka manna ta a sandar kayan aiki."
+  },
+  "databaseManagement": {
+    "message": "Bayananka"
+  },
+  "importing": {
+    "message": "Ana shigo da bayanai…"
+  },
+  "importHistoryIntro": {
+    "message": "Ana karanta tarihin burauza a na’urar nan don sanin shafukan da kake amfani da su. Ba a aika komai ko’ina."
+  },
+  "importStatusNever": {
+    "message": "Ba a shigo da komai ba tukuna. Fara daga ƙasa."
+  },
+  "importStatusRunning": {
+    "message": "Ana shigo da tarihi yanzu."
+  },
+  "importStatusComplete": {
+    "message": "An shigo da komai har da ranakun ziyara."
+  },
+  "importStatusPartial": {
+    "message": "An shigo da yawan ziyara amma babu ranar ziyarar farko da kwanakin amfani. Sake shigo da tarihi don cike bayanan."
+  },
+  "importStatusInterrupted": {
+    "message": "An katse aikin shigo da tarihi kuma ba a ci gaba ba. Sake farawa don ci gaba daga inda aka tsaya."
+  },
+  "importStatusCancelled": {
+    "message": "An dakatar kafin a gama. Yawan ziyara na iya raguwa, don haka sake shigo da tarihi."
+  },
+  "importStatusFailed": {
+    "message": "An samu kuskure a ƙoƙarin ƙarshe. Sake gwada shigo da tarihi."
+  },
+  "importStatusUnsupported": {
+    "message": "Wannan burauzar ba ta barin ƙarin manhajoji su karanta tarihi, don haka babu abin shigowa. Za ka saba da shafukan yayin da kake ziyartarsu."
+  },
+  "importLastRun": {
+    "message": "Shigowa ta ƙarshe"
+  },
+  "importSitesStored": {
+    "message": "shafuka"
+  },
+  "importHistoryRun": {
+    "message": "Sake shigo da tarihi"
+  },
+  "importHistoryFirstRun": {
+    "message": "Shigo da tarihi"
+  },
+  "importHistoryRunDesc": {
+    "message": "Maimaitawa ba matsala ba ce. Ana daidaita adadi ba tare da sake ƙirga ziyara ba. Dogon tarihi na ɗaukar lokaci. Za ka iya sokewa ba tare da rasa abin da aka karanta ba."
+  },
+  "statsUnknown": {
+    "message": "ba a rubuta ba"
+  },
+  "statsNoneYet": {
+    "message": "babu"
+  },
+  "statsImportHint": {
+    "message": "Shigo da tarihin burauza don cike wannan"
+  },
+  "untrackedHostBadge": {
+    "message": "ba a ƙirgawa"
+  },
+  "untrackedHostTitle": {
+    "message": "Ba a ƙirga ziyara a nan"
+  },
+  "untrackedHostText": {
+    "message": "Suna kamar localhost ko printer.lan a hanyar sadarwa guda yake aiki. Ba wanda zai yi rajistarsa a intanet don kwaikwayon wani shafi. Visilant ba ya ƙirga ziyararsa ko yin gargaɗi a kansa."
+  },
+  "untrackedIpBadge": {
+    "message": "Adireshin IP"
+  },
+  "untrackedIpTitle": {
+    "message": "Wannan adireshin IP ne, ba sunan yanki ba"
+  },
+  "untrackedIpText": {
+    "message": "Adireshi a hanyar sadarwa ta sirri kamar na na’urar raba intanet a gida. Ba wanda zai mallake shi a intanet. Visilant ba ya ƙirga ziyararsa ko yin gargaɗi a kansa."
+  },
+  "resetData": {
+    "message": "Mayar da bayanai yadda suke da farko"
+  },
+  "visitsInfo": {
+    "message": "Duk bayanan ziyarar shafuka"
+  },
+  "allSettings": {
+    "message": "Duk saituna"
+  },
+  "resetSelectedData": {
+    "message": "Sake saita bayanan da aka zaɓa"
+  },
+  "confirmReset": {
+    "message": "Tabbatar da sake saitawa"
+  },
+  "confirmResetMessage": {
+    "message": "Ka tabbata kana son sake saita waɗannan bayanan?"
+  },
+  "cannotBeUndone": {
+    "message": "Ba za a iya janye wannan aikin ba"
+  },
+  "cancel": {
+    "message": "Soke"
+  },
+  "reset": {
+    "message": "Sake saitawa"
+  },
+  "languageSettings": {
+    "message": "Saitin harshe"
+  },
+  "selectLanguage": {
+    "message": "Zaɓi harshe"
+  },
+  "languageEnglish": {
+    "message": "Turanci"
+  },
+  "languageRussian": {
+    "message": "Rashanci"
+  },
+  "languageUkrainian": {
+    "message": "Harshen Yukiren"
+  },
+  "showInputWarning": {
+    "message": "Lokacin rubutu ko liƙawa"
+  },
+  "showInputWarningDesc": {
+    "message": "Dama ta ƙarshe da gargaɗi zai iya hana kalmar sirri, lambar kati ko lambar tabbatarwa zuwa shafin da bai dace ba."
+  },
+  "showCopyWarning": {
+    "message": "Lokacin kwafawa ko idan shafi ya kwafi wani abu a madadinka"
+  },
+  "showCopyWarningDesc": {
+    "message": "Abin da aka ajiye don liƙawa na iya bambanta da abin da ka zaɓa, misali umarnin tasha. Ya kuma shafi kwafin da shafi ke yi da kansa idan ka danna maɓallinsa."
+  },
+  "bothWarningTriggers": {
+    "message": "A lokutan biyu"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Dakatar da liƙawa a shafukan da ba ka saba da su ba"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Za a dakatar da liƙawar farko don ka duba adireshin. Ba da izini ka sake liƙawa. Ba za a sake tambayarka a wannan shafi ba. Yana aiki ko da ka kashe gargaɗin sama."
+  },
+  "pasteInterceptTitle": {
+    "message": "An dakatar da liƙawa"
+  },
+  "pasteInterceptMessage": {
+    "message": "Ba a liƙa komai ba. Ba ka saba da wannan shafin ba. Idan kalmar sirri ce, lambar kati ko lambar tabbatarwa, da farko ka tabbatar da shafin da ka nufa ne ka buɗe."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "«Ba da izinin liƙawa» zai bar ka ka liƙa a karo na gaba. Bayan ka danna shi, sake liƙawa. Ba za a sake tambayarka a wannan shafi ba."
+  },
+  "pasteInterceptAllow": {
+    "message": "Ba da izinin liƙawa"
+  },
+  "pasteInterceptCancel": {
+    "message": "Kar a liƙa"
+  },
+  "pasteInterceptReveal": {
+    "message": "Nuna abin ciki"
+  },
+  "pasteInterceptHide": {
+    "message": "Ɓoye abin ciki"
+  },
+  "pasteInterceptChars": {
+    "message": "haruffa"
+  },
+  "pasteInterceptKindText": {
+    "message": "Rubutu"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Adireshin yanar gizo"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Adireshin imel"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Lambobi, kamar na kati ko na tabbatarwa"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Lokacin gargaɗi"
+  },
+  "currentDomain": {
+    "message": "Wannan adireshi"
+  },
+  "checkedDomain": {
+    "message": "Adireshin da aka bincika"
+  },
+  "baseDomain": {
+    "message": "Shafi"
+  },
+  "relatedDomains": {
+    "message": "Adireshin wannan shafi"
+  },
+  "foldTotal": {
+    "message": "jimilla"
+  },
+  "foldMax": {
+    "message": "mafi yawa"
+  },
+  "familySummaryTitle": {
+    "message": "Duk adireshin wannan shafi tare"
+  },
+  "shortenerHostNotice": {
+    "message": "Sabis ɗin gajarta mahaɗai ne. Mahaɗansa na iya kai ka kowane shafi, don haka tarihinka a nan ba ya nuna inda za su kai ka."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Ba a rubuta wani abu dabam a wannan shafi ba."
+  },
+  "listNumberLabel": {
+    "message": "Adadi"
+  },
+  "listShowLabel": {
+    "message": "Nuna"
+  },
+  "listSortLabel": {
+    "message": "Jera"
+  },
+  "sortByName": {
+    "message": "Suna"
+  },
+  "sortToName": {
+    "message": "Jera bisa suna, yanzu bisa adadin da aka nuna ne"
+  },
+  "sortToNumber": {
+    "message": "Jera bisa adadin da aka nuna, yanzu bisa suna ne"
+  },
+  "firstVisitOn": {
+    "message": "Ranar ziyarar farko"
+  },
+  "sortOrderToAsc": {
+    "message": "Jera daga ƙarami zuwa babba, yanzu daga babba ne"
+  },
+  "sortOrderToDesc": {
+    "message": "Jera daga babba zuwa ƙarami, yanzu daga ƙarami ne"
+  },
+  "caseToUpper": {
+    "message": "Nuna manyan haruffa, yanzu ƙanana ne"
+  },
+  "caseToLower": {
+    "message": "Nuna ƙananan haruffa, yanzu manya ne"
+  },
+  "punycodeShowAscii": {
+    "message": "Nuna sigar lamba (punycode), yanzu sigar karantawa ce"
+  },
+  "punycodeShowUnicode": {
+    "message": "Nuna sigar karantawa, yanzu sigar lamba (punycode) ce"
+  },
+  "domainOriginal": {
+    "message": "Sigar karantawa"
+  },
+  "domainPunycode": {
+    "message": "Sigar lamba (punycode)"
+  },
+  "current": {
+    "message": "Na yanzu"
+  },
+  "noVisitData": {
+    "message": "Ba a rubuta wata ziyara a wannan shafi ba tukuna."
+  },
+  "visitWebsite": {
+    "message": "Buɗe shafi don ganin abin da Visilant ya sani a kansa"
+  },
+  "logoAlt": {
+    "message": "Tambarin Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Shafin nan ya yi ƙoƙarin ɓoye gargaɗin Visilant. Shafukan bogi na yin haka, kuma a wasu sahihan shafuka yakan faru bisa kuskure. Kafin ka yi rubutu, buɗe Visilant daga sandar kayan aiki ko jerin ƙarin manhajojin burauza ka binciki shafin."
+  },
+  "linkSafetySettings": {
+    "message": "Binciken mahaɗi"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Yana nuna inda mahaɗi zai kai ka kafin ka buɗe shi."
+  },
+  "linkSafetyEnabled": {
+    "message": "Bincika mahaɗai"
+  },
+  "linkTooltipTrigger": {
+    "message": "Nuna binciken mahaɗi"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "Idan aka ɗora manuni"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Yana bayyana idan ka bar manuni a kan mahaɗi. Idan ka zaɓi bin gajerun mahaɗai nan take, a lokacin za a aika buƙata."
+  },
+  "linkHoverDelay": {
+    "message": "Jira kafin nuna binciken mahaɗi"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Tsawon lokacin da za ka bar manuni a kan mahaɗi."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "daƙ."
+  },
+  "linkHoverDelayInstant": {
+    "message": "nan take"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Da danna maɓallin dama (jerin zaɓuɓɓuka)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Idan ka danna mahaɗi da maɓallin dama za ka ga «Bincika wannan mahaɗin» a jerin zaɓuɓɓuka."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Ba ya samuwa a waya don babu manunin da za a ɗora a kan mahaɗi."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Ba ya samuwa a Firefox na Android. Ba ya barin ƙarin manhajoji su ƙara zaɓi a jerin da ke bayyana idan ka daɗe kana dannawa."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Na’urar nan ba ta da manuni ko maɓallin dama. Sai an dakatar da buɗe mahaɗi za ka ga bincike. Zaɓi mahaɗan da za a dakatar a ƙasa."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Wannan burauzar ba ta barin ƙarin manhajoji su ƙara zaɓi a jerin da ke bayyana idan ka daɗe kana dannawa. Za ka ga bincike idan ka ɗora manuni a kan mahaɗi."
+  },
+  "linkShowVisitCount": {
+    "message": "Nuna bayanan sabawa lokacin binciken mahaɗi"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Yaushe za a nuna tushen sakamako, wato ziyara, kwanakin amfani da kwanaki tun ziyarar farko."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Koyaushe"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Ko kaɗan"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Sai a shafukan da ba ka saba da su ba"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Sai a shafukan da ka saba da su"
+  },
+  "linkShortUrlSection": {
+    "message": "Gajerun mahaɗai"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Kar a taɓa bi"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Bi idan ka danna maɓallin"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Ba a aika buƙata sai ka danna maɓallin binciken mahaɗi."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Bi nan take"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Duk gajeren mahaɗin da ka kalla za a aika masa buƙata nan take, har shafin ƙarshe a hanya, ko ka danna ko ba ka danna ba."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Nuna cikakken adireshin da ya kai har da sunan shafin"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Nuna kowane mataki a hanya"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Ba da damar bin kowane mahaɗi har da wanda ba a san gajere ba ne"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Don sabis ɗin gajartawa da babu a jerin da aka tanada. Idan ka zaɓi «Bi nan take», za a aika buƙata ga duk mahaɗin da ka kalla."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Jerin sabis na gajarta mahaɗai"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Adireshi ɗaya a kowane layi, kowanne ya kai ga jerin masu gajarta mahaɗai a rubutu tsantsa. Ana sauke su idan ka danna maɓallin."
+  },
+  "linkScopeMode": {
+    "message": "Inda zai yi aiki"
+  },
+  "linkScopeModeDesc": {
+    "message": "Inda za a binciki mahaɗai. Muna ba da shawarar kowane shafi domin mahaɗin da ba a zata ba na iya bayyana ko’ina."
+  },
+  "linkScopeEverywhere": {
+    "message": "Kowane shafi"
+  },
+  "linkScopeWhitelist": {
+    "message": "A waɗannan shafuka kawai"
+  },
+  "linkScopeBlacklist": {
+    "message": "Ko’ina ban da waɗannan shafuka"
+  },
+  "linkScopeDomains": {
+    "message": "Sunan yanki ɗaya a kowane layi"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Ɗaya a kowane layi, har da ƙananan yankunansa."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Shafin da ka saba da shi"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Shafin da ba ka saba da shi ba"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Ba ka taɓa ziyarta ba"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Mahaɗin yana nuna wani shafi amma yana kai ka wani dabam."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Abin da yake nunawa"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Inda yake kaiwa"
+  },
+  "addressMeantToReadAs": {
+    "message": "Yadda ake karanta shi"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Ka ƙyale sunan gaban @, na ruɗu ne"
+  },
+  "domainMarkerIpHost": {
+    "message": "Adireshin IP ne a maimakon sunan yanki"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Kowa na iya yin shafi a {platform} kuma ba masu dandalin ne ke tafiyar da wannan shafin ba."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "An yi shi ya yi kama da {domain} amma ainihin shafin shi ne {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Matakan ƙananan yankuna sun yi yawa"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Nau’in rubutu dabam-dabam a sashe ɗaya na adireshin"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Duk haruffan {alphabet} ne masu kama da na Latin"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Ana karanta shi kamar sunan Latin, amma adireshi ne dabam."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Sunan {name} da haruffan {alphabet} kafin ƙarshen Latin {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "Sunan {name} da haruffan {alphabet} kafin ƙarshen {ending} da haruffan {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "Sunan {name} da haruffan {alphabet} kafin ƙarshen {ending} da wani nau’in rubutu"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant yana sa ran suna da ƙarshensa su kasance da nau’in rubutu ɗaya."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant yana sa ran suna da haruffan {alphabet} ya sami ƙarshe da haruffa iri ɗaya, kamar {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Sirilik"
+  },
+  "scriptGreek": {
+    "message": "Girkanci"
+  },
+  "scriptArmenian": {
+    "message": "Armeniyanci"
+  },
+  "scriptGeorgian": {
+    "message": "Jojiyanci"
+  },
+  "scriptHebrew": {
+    "message": "Ibrananci"
+  },
+  "scriptArabic": {
+    "message": "Larabci"
+  },
+  "scriptDevanagari": {
+    "message": "Devanagari"
+  },
+  "scriptBengali": {
+    "message": "Bengali"
+  },
+  "scriptThai": {
+    "message": "Thai"
+  },
+  "scriptCjk": {
+    "message": "Sinanci, Jafananci ko Koriya"
+  },
+  "scriptOther": {
+    "message": "waɗanda ba na Latin ba"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "shafin da ka saba da shi"
+  },
+  "lookalikeWhoProvider": {
+    "message": "sanannen sabis ɗin imel"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Wataƙila an sauya wasu haruffa da masu kama da su don ya yi kama da {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Wataƙila an sauya harafi ɗaya ko biyu don ya yi kama da {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Wataƙila an ƙara rubutu don ya yi kama da {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Wataƙila an yi shi ya yi kama da {who} {site} amma ainihin shafin shi ne {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Wataƙila an sa wani ƙarshe don ya yi kama da {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "Ba a bincika ba"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Ba a binciki mahaɗin ba"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ya kasa bincika shafin yanzu don haka bai san ko ka taɓa zuwa ba. Sau da yawa sake loda shafin zai magance matsalar."
+  },
+  "linkInterceptOpen": {
+    "message": "Buɗe mahaɗi"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Buɗe a sabon shafin burauza"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Amince da mahaɗin nan"
+  },
+  "mismatchVisitsHidden": {
+    "message": "saituna sun ɓoye"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Mahaɗi zuwa hanyar sadarwarka ta gida"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Mahaɗin yana kaiwa kwamfutarka ko wata na’ura a cibiyar sadarwarka kamar na’urar raba intanet, ba shafin intanet ba. Wani shafi na iya amfani da shi ya sauya saitunan na’urar."
+  },
+  "linkInterceptTitle": {
+    "message": "Za ka je shafin da ba ka saba da shi ba"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Gajeren mahaɗi"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Binciken mahaɗi"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Idan shafin da kake amfani da shi ka nufa, wannan na iya zama na bogi don satar kalmar sirrinka ko kuɗinka. Buɗe shafin kamar yadda ka saba, daga alamar da ka ajiye ko ta rubuta adireshinsa."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Bayanin shafi"
+  },
+  "linkInterceptContinue": {
+    "message": "Buɗe duk da haka"
+  },
+  "linkInterceptStatus": {
+    "message": "Matsayi"
+  },
+  "linkTooltipDestination": {
+    "message": "Makoma"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Bayanin shafi a sabon shafin burauza"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Bincika wannan mahaɗin"
+  },
+  "linkTooltipShortener": {
+    "message": "Gajeren mahaɗi"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Ainihin makoma"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Ana bin mahaɗin…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Wannan mahaɗi ya shiga hanyar sadarwarka zuwa na’urar raba intanet ko kwamfuta kusa da kai. Visilant yana tsayawa a nan, don haka ba a san makoma ta ƙarshe ba."
+  },
+  "linkTooltipResolveError": {
+    "message": "An kasa gano inda mahaɗin yake kaiwa"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant ya bi mahaɗin kuma ya tsaya a shafin nan."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "An kasa gano makomar gajeren mahaɗin. Wataƙila ya lalace ko sabis ɗin ya hana bincike."
+  },
+  "linkResolveTry": {
+    "message": "Gwada gano makoma"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Bin gajeren mahaɗi yana aika buƙata ga kowane shafin da ya bi har na ƙarshe. Kowanne zai ga ziyara daga adireshin intanet ɗinka. Mahaɗin amfani sau ɗaya na iya daina aiki. Ba a nuna shafi ko gudanar da lambar shiri."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Sake gwadawa"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Wannan mahaɗi yana ɓoye ainihin makomarsa."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Matakai a hanya"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "mai yiwuwa"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant ya buɗe mahaɗin a matsayin baƙon da bai shiga asusunsa ba. Shafi na iya nuna wani abu ga wanda ya shiga, don haka makomarka na iya bambanta. Wasu shafuka ba sa tura ka gaba sai an buɗe su a burauza ta gaske. Visilant ba ya haka."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Yi wa alama a matsayin sabis ɗin gajarta mahaɗai"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Sabis na gajarta mahaɗai da ka ƙara"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Ɗaya a kowane layi har da ƙananan yankunansa. Ana ƙara su a jerin da aka tanada."
+  },
+  "antiTamperingSettings": {
+    "message": "Kariya daga ɓoye gargaɗi"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Idan shafi ya ɓoye gargaɗin Visilant za ka san an yi. Wasu shafukan gaskiya kan sa ƙarar ƙarya. Za ka iya ware su a ƙasa amma za su iya ɓoye gargaɗi ba tare da ka sani ba. Ka ƙara waɗanda ka amince da su kawai."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Yankunan da aka ware"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Ɗaya a kowane layi har da ƙananan yankunansa. An kashe kariyar ɓoye gargaɗi a shafukan nan."
+  },
+  "antiTamperingProtected": {
+    "message": "Ana lura ko shafin yana ɓoye gargaɗin Visilant"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Ba a lura ko shafin yana ɓoye gargaɗin Visilant"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Kashe"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Kunna"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant yana lura ko shafin yana ɓoye gargaɗinsa. Shafin bogi na iya yin haka."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant yana lura da wannan shafi kuma zai sanar da kai idan ya ɓoye gargaɗi. Ka kashe kawai a shafin da ka sani sosai mai yawan ƙarar ƙarya. Shafin bogi zai so ka kashe shi."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ba ya lura da shafin nan, don haka ba zai san an ɓoye gargaɗi ba. Sake kunnawa idan an daina ƙarar ƙarya."
+  },
+  "themeSettings": {
+    "message": "Jigo"
+  },
+  "themeSystem": {
+    "message": "Na na’ura"
+  },
+  "themeLight": {
+    "message": "Haske"
+  },
+  "themeDark": {
+    "message": "Duhu"
+  },
+  "emailTooltipTitle": {
+    "message": "Adireshin imel"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Mahaɗin yana nuna adireshi ɗaya amma imel zai je wani dabam."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Zai je"
+  },
+  "emailMismatchHowTo": {
+    "message": "Inda suka bambanta, kowanne yana nasa ginshiƙi. Abin da ya yi daidai ya bayyana sau ɗaya a faɗin ginshiƙan biyu."
+  },
+  "emailUsernameLabel": {
+    "message": "Sunan mai amfani"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Babu a rubutun mahaɗi"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Zai je (na {n} cikin {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Ba a auna da ziyara, don ba wanda ke buɗe wannan yankin"
+  },
+  "emailTooltipParams": {
+    "message": "Filayen saƙon da aka riga aka cika"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Sanannen ƙarshen suna ya bayyana a tsakiyar sunan yanki"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "Sunan mai amfani yana da harafi ɗaya marar ganuwa. Adireshin da yake kama da shi idan aka cire harafin daban yake."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Sunan mai amfani yana da haruffa {n} marasa ganuwa. Adireshin da yake kama da shi idan aka cire su daban yake."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Harafi ɗaya a sunan mai amfani yana kama da na Latin amma na {alphabet} ne."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "Haruffa {n} a sunan mai amfani suna kama da na Latin amma na {alphabet} ne."
+  },
+  "emailLocalReadsAs": {
+    "message": "Ana karanta shi kamar {reads} amma adireshi ne dabam."
+  },
+  "emailLocalPassesFor": {
+    "message": "Yana kama da sunan mai amfani da haruffan Latin amma wani suna ne dabam."
+  },
+  "emailLocalStyled": {
+    "message": "Sunan mai amfani yana da haruffa ko lambobi masu faɗi ko ado. Ana karanta shi kamar {reads} amma adireshi ne dabam."
+  },
+  "emailLocalMixed": {
+    "message": "Sunan mai amfani ya haɗa haruffan Latin da na {alphabet}. Wasu sabis na imel ba sa iya aikawa irin wannan adireshin."
+  },
+  "emailLocalMarks": {
+    "message": "Haruffan sunan mai amfani suna da alamomin da babu a cikin a zuwa z na yau da kullum. Idan aka cire su {plain} adireshi ne dabam."
+  },
+  "emailLocalScript": {
+    "message": "Sunan mai amfani yana da haruffan {alphabet} a maimakon na Latin. Wasu sabis na imel ba sa iya aikawa irin wannan adireshin."
+  },
+  "emailLocalOther": {
+    "message": "Sunan mai amfani yana da wasu alamu ban da haruffan Latin, lambobi da alamomin yau da kullum. Wasu sabis na imel ba sa iya aikawa irin wannan adireshin."
+  },
+  "emailOpenMailApp": {
+    "message": "Buɗe manhajar imel"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Bincika rubutun da ka zaɓa da Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Karanta lambar QR da Visilant"
+  },
+  "qrNotFound": {
+    "message": "Ba a sami lambar QR a hoton nan ba"
+  },
+  "qrDecodeError": {
+    "message": "An kasa karanta hoton nan"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant ya kasa binciken lambar a nan. Sake loda shafin ka sake karanta ta. Abin da ke cikin lambar:"
+  },
+  "qrPayloadType": {
+    "message": "Nau’in abin ciki"
+  },
+  "qrTypeTel": {
+    "message": "Lambar waya"
+  },
+  "qrTypeWifi": {
+    "message": "Hanyar sadarwar Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "Saƙon SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Wuri"
+  },
+  "qrTypeText": {
+    "message": "Rubutu"
+  },
+  "checkFieldTitle": {
+    "message": "Bincika mahaɗi, imel ko lambar QR"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Liƙa mahaɗi, sunan yanki ko adireshin imel"
+  },
+  "checkFieldButton": {
+    "message": "Bincika"
+  },
+  "checkFieldPasteHint": {
+    "message": "Ko ka liƙa ko jefa hoton lambar QR a nan"
+  },
+  "checkFieldInvalid": {
+    "message": "Babu abin bincikawa. Saka mahaɗi, sunan yanki ko adireshin imel"
+  },
+  "checkFieldSelectFile": {
+    "message": "Zaɓi hoton lambar QR"
+  },
+  "emailPublicProvider": {
+    "message": "Sabis ɗin imel na jama’a"
+  },
+  "emailPublicProviderHint": {
+    "message": "Kowa zai iya yin rajistar adireshi a nan. Ka tantance sunan mai amfani, kada ka dogara ga sunan yanki kaɗai."
+  },
+  "emailDisposableDomain": {
+    "message": "Sabis ɗin imel na wucin gadi"
+  },
+  "emailDisposableHint": {
+    "message": "Kowa zai iya ƙirƙirar adireshi cikin daƙiƙu ba tare da faɗar sunansa ba. Kamfanonin gaske ba safai suke amfani da irin wannan ba."
+  },
+  "emailCaveatTitle": {
+    "message": "Kana bincike don ka yi zargin wani imel? Karanta wannan tukuna"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Adireshin kaɗai aka bincika. Ba a ga saƙon ko sabar da ta aiko da shi ba. Babu abin da ke sama da ya tabbatar da lafiyar saƙon."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Sauya harafi ɗaya a sunan mai amfani ya isa. Idan kana da tsohon saƙo daga mutumin nan, gwada adireshin biyu."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Ana iya satar asusun ainihin mai aikawa. Ka yi la’akari da abin da saƙon yake so ka yi."
+  },
+  "emailCaveatLinks": {
+    "message": "Visilant na iya bincika mahaɗi ko lambar QR a cikin saƙon. Kafin ka buɗe shafin da ba ka taɓa amfani da shi ba, duba {virustotal-url} ko {urlscan} don ganin ko an kai rahoton haɗarinsa."
+  },
+  "emailCaveatAttachments": {
+    "message": "Kada ka buɗe fayil ɗin da aka haɗa idan kana shakka. Tambayi wanda ka amince da shi ko ka aika fayil ɗin zuwa {virustotal-file}. Idan ba ka da tabbas, kada ka sauke shi kwata-kwata."
+  },
+  "addressCompareTitle": {
+    "message": "Kwatanta da adireshin da ka amince da shi"
+  },
+  "addressCompareHint": {
+    "message": "Liƙa adireshin da ka san sahihi ne, misali daga saƙon dā. Za a nuna kowane bambanci."
+  },
+  "addressComparePlaceholder": {
+    "message": "Adireshi daga saƙon dā"
+  },
+  "addressCompareChecked": {
+    "message": "Na bincike"
+  },
+  "addressCompareKnown": {
+    "message": "Amintacce"
+  },
+  "addressCompareIdentical": {
+    "message": "Adireshin biyu ɗaya ne tak"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Girman haruffa kaɗai ya bambanta. Ba ya da tasiri ga sunan yanki kuma sabobin imel suna ɗaukar sunan haka ma."
+  },
+  "addressCompareDiffers": {
+    "message": "Adireshin biyu sun bambanta da haruffa {n}"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Adireshin biyu sun bambanta da harafi ɗaya"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "Ba a sami adireshin imel a rubutun ba"
+  },
+  "emailListsTitle": {
+    "message": "Adireshin imel"
+  },
+  "emailListsDesc": {
+    "message": "Abubuwan da ka ƙara wa jerin da aka tanada don binciken adireshin imel."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Sabis na imel na jama’a"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Ɗaya a kowane layi har da ƙananan yankunansa. Za a nuna adireshin a matsayin sabis ɗin imel na jama’a ba tare da auna shi da ziyararka ba."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Sabis na imel na wucin gadi"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Ɗaya a kowane layi har da ƙananan yankunansa. Za a nuna adireshin a matsayin sabis ɗin imel na wucin gadi ba tare da auna shi da ziyararka ba."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Jerin sabis na imel na wucin gadi"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Adireshi ɗaya a kowane layi, kowanne ya kai ga jerin sunayen yanki a rubutu tsantsa."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Jerin sabis na imel na jama’a"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Adireshin jerin sunayen yanki a rubutu tsantsa a kowane layi. Sunan da yake cikin waɗannan jerin kawai za a ci gaba da auna shi da ziyararka tare da bayanin cewa kowa zai iya yin rajista."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Sabunta yanzu"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Yankunan da aka loda"
+  },
+  "emailDisposableUpdateError": {
+    "message": "An kasa loda jeri. Duba adireshin"
+  },
+  "checkPanelTitle": {
+    "message": "Binciken adireshi"
+  },
+  "closeDialog": {
+    "message": "Rufe"
+  },
+  "emailDomainLabel": {
+    "message": "Sunan yanki"
+  },
+  "externalLookupsTitle": {
+    "message": "Bincika a wani wuri"
+  },
+  "externalLookupsCaveat": {
+    "message": "Kowanne yana buɗe wani shafi a bayan fage. Shafin zai ga sunan yankin da adireshin intanet ɗinka."
+  },
+  "lookupServicesDesc": {
+    "message": "Ɗaya a kowane layi kamar Suna = https://example.com/check/{domain}. Sai mahaɗin https mai {domain} ake karɓa. Share filin don kada a nuna mahaɗai."
+  },
+  "lookupServicesNote": {
+    "message": "Mahaɗai kawai. Ba a aika buƙata sai ka danna ɗaya."
+  },
+  "optionsVerbose": {
+    "message": "Bayani"
+  },
+  "optionsVerboseDesc": {
+    "message": "Yana nuna bayani kamar wannan ƙarƙashin kowane saiti a shafin nan."
+  },
+  "sectionReset": {
+    "message": "Maido da saitunan wannan sashe na asali"
+  },
+  "emailDisposableSources": {
+    "message": "tushe"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "sun gaza"
+  },
+  "welcomeTitle": {
+    "message": "Visilant ya shirya"
+  },
+  "welcomeSubtitle": {
+    "message": "An yi maka saiti ɗaya."
+  },
+  "welcomeWhyTitle": {
+    "message": "Dalilin karanta tarihinka"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant yana gargaɗinka game da shafukan da ba ka saba da su ba. Don haka dole ne ya san waɗanda ka saba da su tukuna. Wannan ya sa ake karanta tarihin burauzarka sau ɗaya."
+  },
+  "welcomeStatusReading": {
+    "message": "Ana karanta tarihin burauzarka…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Ana adana abin da aka samu…"
+  },
+  "welcomeStatusDone": {
+    "message": "Ba za ka sami gargaɗi ga shafukan da kake amfani da su akai-akai ba. Za ka samu ga sababbi da waɗanda ba ka yawan ziyarta."
+  },
+  "welcomeStatusFailed": {
+    "message": "Ba a gama shigo da tarihi ba, don haka Visilant yana ɗaukar kowane shafi a matsayin sabo. Za ka iya sake gwadawa."
+  },
+  "welcomeStatusCancelled": {
+    "message": "An dakatar da aikin kafin a gama. Za ka iya sake farawa."
+  },
+  "welcomeDetailsRunning": {
+    "message": "An ƙirga ziyara. Ana cike ranakun ziyarar farko da kwanakin amfani. Kafin a gama, za ka iya samun gargaɗi a shafukan da ka saba da su."
+  },
+  "welcomeKeepOpen": {
+    "message": "Za ka iya rufe wannan shafin ka ci gaba da amfani da intanet. Idan ka rufe burauzar, za a ci gaba daga inda aka tsaya a gaba."
+  },
+  "welcomeTabDone": {
+    "message": "An gama shigo da tarihi"
+  },
+  "welcomeDetailsFailed": {
+    "message": "An ƙirga ziyara amma ba a gama cike ranakun ziyarar farko da kwanakin amfani ba. Kafin a gama, za ka iya samun gargaɗi a shafukan da ka saba da su."
+  },
+  "welcomeSavedTitle": {
+    "message": "Abin da aka adana"
+  },
+  "welcomeSavedHostname": {
+    "message": "sunan masaukin shafi kamar example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "sau nawa ka je wurin"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "ranar ziyararka ta farko da aka rubuta"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "lokacin da ka je a ƙarshe"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "yawan kwanaki dabam-dabam da ka je"
+  },
+  "welcomeSavedRetention": {
+    "message": "Burauza tana share tsohon tarihi. Don haka shafin da ka daɗe kana amfani da shi na iya nuna ziyara kaɗan da ranar farko bayan lokacin da ka zata. Daga yanzu Visilant zai yi nasa ƙirga."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Ba a karanta komai ba domin babu buƙata."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Me ya sa babu bayani da farko?"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant yana gargaɗi game da shafukan da ba ka saba da su ba. Burauzarka ba ta ba ƙarin manhajoji tarihi. Na ɗan lokaci ko shafin bankinka ko waɗanda ka daɗe kana amfani da su za su zama kamar sababbi sai ka ziyarce su isassun lokuta."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Abin da yake rubutawa yayin lilo"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Daga buɗe shafin a karon farko, babu wani abu na kafin nan."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Abin da ba a adana ba"
+  },
+  "welcomeNotSaved": {
+    "message": "Adireshin shafuka, lakabinsu, abin da ka nema da duk abin da ka rubuta."
+  },
+  "welcomeStorageTitle": {
+    "message": "Inda ake ajiyewa"
+  },
+  "welcomeStorageBody": {
+    "message": "A wannan burauzar, a wannan na’urar. Visilant ba shi da saba ko asusu. Za ka iya share komai daga saituna."
+  },
+  "welcomeOpenSettings": {
+    "message": "Buɗe saituna"
+  },
+  "welcomeDone": {
+    "message": "An gama"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Ka duba saitunan"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant ba ya tattara bayanan amfani, don haka saitunan farko hasashen mutum ɗaya ne na abin da ya dace da yawancin mutane. Za ka iya sauya dalili, lokaci da yadda ake gargaɗinka."
+  },
+  "emailMailSitesLabel": {
+    "message": "Shafukan karanta imel"
+  },
+  "emailMailSitesDesc": {
+    "message": "Inda ake karanta imel na kowane yanki, ɗaya a kowane layi kamar gmail.com = mail.google.com. An riga an saka sanannun sabis."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Jerin shafukan karanta imel"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Adireshi ɗaya a kowane layi, kowanne zuwa jeri irin na sama."
+  },
+  "mailSiteLabel": {
+    "message": "Inda ake karanta imel"
+  },
+  "mailSiteNote": {
+    "message": "A shafin da ke nan ake karanta saƙonnin yankin, don haka ziyara a nan ta fi bayyana gaskiya fiye da ta yankin."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Wasu shafuka sun fi tarihin da burauza ta riƙe daɗewa"
+  },
+  "familiarityNoDatesText": {
+    "message": "shafuka ba su da kwanakin amfani ko ranar ziyarar farko, kuma ba sa cikin tarihin burauza yanzu. Shafukan nan ba za su cika sharuɗɗan biyu ba."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Wasu shafuka sun riga Visilant zuwa"
+  },
+  "familiarityNoImportText": {
+    "message": "shafuka ba su da kwanakin amfani ko ranar ziyarar farko, kuma burauzar ba ta ba ƙarin manhajoji tarihi. Shafukan nan ba za su cika sharuɗɗan biyu ba."
+  },
+  "settingsNotSaved": {
+    "message": "Ba a ajiye canjin ba. Burauzar ta ƙi saboda {reason}. Sake gwadawa."
+  },
+  "settingsNotSavedFull": {
+    "message": "Ba a ajiye canjin ba. Wurin saitunan da ake daidaitawa ya cika. Rage ɗaya daga jerin ƙasa ka sake gwadawa."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Ba a ajiye canjin ba. Burauza tana iyakance sau nawa za a iya yin canji cikin ɗan lokaci. Jira ’yan mintoci ka sake gwadawa."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Ba a ajiye canjin ba kuma burauzar ba ta faɗi dalili ba. Sake gwadawa."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Ba a ajiye canjin ba. Sashen Visilant da ke ajiye saituna bai amsa ba. Sake loda shafin. Idan bai yi ba, kashe Visilant ka sake kunnawa a shafin ƙarin manhajojin burauza."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "wasu ba su yi kama da adireshin imel ba, don haka ba a bincike su ba"
+  },
+  "emailRecipientsSummary": {
+    "message": "Masu karɓa {recipients} · Yankuna {domains}"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "Masu karɓa {recipients} · Yanki ɗaya"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Sunan mai amfani @ Sunan yanki"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Ɗora manuni a kan yanki ko buɗe adireshi. Duk adireshin da ke yankin zai sami {frame} kewaye da sunan yankinsa. Idan ba a ga ba, babu wani adireshin yankin."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "firam mai launin shuɗin aduwa"
+  },
+  "emailRecipientsChoose": {
+    "message": "Zaɓi adireshi a sama ka gan shi a faɗaɗe ka kwatanta shi da wanda ka amince da shi."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · mai karɓa na {n} cikin {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Babban mai karɓa. Duk wanda ya karɓi saƙon zai ga adireshin."
+  },
+  "emailFieldCcHelp": {
+    "message": "Kwafi don sanarwa. Duk wanda ya karɓi saƙon zai ga adireshin."
+  },
+  "emailFieldBccHelp": {
+    "message": "Kwafin sirri. Ana aika saƙon nan ma amma sauran masu karɓa ba za su ga adireshin ba."
+  },
+  "cautionsOne": {
+    "message": "Abu ɗaya da ya kamata a duba"
+  },
+  "cautionsMany": {
+    "message": "Abubuwa {n} da ya kamata a duba"
+  },
+  "emailFieldTo": {
+    "message": "Zuwa"
+  },
+  "emailFieldCc": {
+    "message": "Kwafi"
+  },
+  "emailFieldBcc": {
+    "message": "Kwafin sirri"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Ana bincika shafin"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "An dakatar da liƙawa na ɗan lokaci don a binciki shafin. Ba a liƙa komai ba tukuna."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "An dakatar da liƙawa saboda Visilant bai san ka saba da shafin ba. Ba a liƙa komai ba. Yanzu yawan ziyararka ya nuna ka saba. Sake liƙawa."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Na’urarka ba ta gama binciken shafin a kan lokaci ba, don haka an dakatar da liƙawa. Ba a liƙa komai ba. Ka saba da shafin. Sake liƙawa."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Na’urarka ba ta gama binciken shafin a kan lokaci ba, don haka an dakatar da liƙawa. Ba a liƙa komai ba. Gargaɗi a kashe yake a nan. Sake liƙawa."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Shafin da kake kai"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "An kasa bincika shafin"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Ba a liƙa komai ba. Visilant ya kasa bincika shafin yanzu. Sake loda shafin don gwadawa, amma kana iya rasa abin da ka rubuta. Idan kana da tabbacin shafin, danna «Ba da izinin liƙawa» ka sake liƙawa."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Na gane"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant yana buɗe mahaɗin da kansa a bayan fage a matsayin baƙon da bai shiga wani asusu ba. Ba ya aika bayanan shiga, amma kowane shafi a hanya har na ƙarshe zai ga ziyara daga adireshin intanet ɗinka. Idan buɗe mahaɗin na sa a yi aiki kamar tabbatar da imel ko soke biyan kuɗi, an riga an yi shi ke nan. Mahaɗin amfani sau ɗaya na iya daina yi maka aiki. Wani lokaci Visilant ba ya iya gano inda mahaɗi zai kai sai an fara buɗe shafin a burauza ta gaske."
+  },
+  "addressSpellingHelp": {
+    "message": "Adireshin da ke da haruffa ban da Latin na yau da kullum daga a zuwa z yana da siga biyu. Akwai ta karantawa da ta lamba mai xn-- da ake kira punycode. Adireshi ɗaya ne. Haruffan wani nau’in rubutu na iya yi wa na Latin kama ƙwarai, sa’an nan shafin bogi ya yi kama da wanda ka sani. A shafin da aka rubuta da wannan harshe, xn-- abu ne na al’ada."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Bincika mahaɗin imel ɗin nan"
+  },
+  "antiTamperingParentRule": {
+    "message": "A kashe yake ga dukan shafin, zai kuma sake kunnawa ga dukan shafin:"
+  },
+  "ignoredSiteNotice": {
+    "message": "An kashe gargaɗi a shafin nan"
+  },
+  "ignoredSiteResume": {
+    "message": "Kunna"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Ka zaɓi kar a sake gargaɗinka a shafin nan. Idan ka sake kunnawa za ka sami gargaɗin rubutu, kwafa da liƙawa."
+  },
+  "warningsActiveNotice": {
+    "message": "An kunna gargaɗi a shafin nan"
+  },
+  "warningsActiveTooltip": {
+    "message": "Gargaɗin rubutu, kwafa da liƙawa yana aiki a nan. Kashewa zai dakatar da dukansu a shafin sai ka sake kunnawa daga wannan taga."
+  },
+  "ignoredSiteSilence": {
+    "message": "Kashe"
+  },
+  "silencedSitesTitle": {
+    "message": "Shafukan da ka kashe gargaɗinsu"
+  },
+  "silencedFamiliarNote": {
+    "message": "Yanzu ka saba da su don haka ko ta yaya ba za ka ga gargaɗi a nan ba:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Cire su daga jeri"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Cire shafuka daga jeri idan na saba da su"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Yana cire waɗanda ka saba da su yanzu, sauran kuma a ziyararka ta gaba bayan ka saba. Idan ka tsaurara sharudda za ka iya sake samun gargaɗi. Shafin da ka saba da shi tun kafin ka kashe gargaɗinsa zai zauna."
+  },
+  "silencedSitesDesc": {
+    "message": "Shafukan da ka kashe gargaɗinsu daga tagar Visilant, ɗaya a kowane layi. Share layin don dawo da gargaɗi."
+  },
+  "silencedSitesRejected": {
+    "message": "Ba a ajiye waɗannan ba don ba sunayen shafi ba ne:"
+  },
+  "addressCharInvisible": {
+    "message": "Harafi marar ganuwa $1. Yana cikin adireshin ko da ba ka gan shi ba."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 ba harafin a zuwa z ba ne, ko lambar 0 zuwa 9 ko alamar haɗi"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 ba harafin Latin, lamba ko alamar yau da kullum ba ne"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 yana kama da ɗigo amma wani harafi ne dabam"
+  },
+  "addressTrailingDot": {
+    "message": "Ɗigo a ƙarshen adireshi. Yana kaiwa shafin nan ɗin."
+  },
+  "familiarityFactPassed": {
+    "message": "Ya cika"
+  },
+  "familiarityFactFailed": {
+    "message": "Bai cika ba"
+  },
+  "familiarityFactResult": {
+    "message": "Sakamako"
+  },
+  "framesTurnOff": {
+    "message": "Kashe firam na sassan adireshi, yanzu suna kunne"
+  },
+  "framesTurnOn": {
+    "message": "Kunna firam na sassan adireshi, yanzu suna kashe"
+  },
+  "addressDisplayGroup": {
+    "message": "Yadda ake nuna adireshi"
+  },
+  "linkInterceptCancel": {
+    "message": "Kar a buɗe"
+  },
+  "statusChecking": {
+    "message": "Ana bincike"
+  },
+  "popupTextSize": {
+    "message": "Girman rubutu"
+  },
+  "popupTextSmaller": {
+    "message": "Rage girman rubutu"
+  },
+  "popupTextLarger": {
+    "message": "Faɗaɗa rubutu"
+  },
+  "addressFramesLabel": {
+    "message": "Firam kewaye da sassan adireshi"
+  },
+  "addressPartsAsk": {
+    "message": "Ma’anar kowane sashe na adireshin"
+  },
+  "addressPartUserText": {
+    "message": "Mai yankin ne yake bayar da su. A sabis ɗin imel na jama’a kowa zai iya zaɓar ɗaya."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Matakan da ke gaban sunan shafi"
+  },
+  "addressPartLevelsText": {
+    "message": "Mai shafin na iya rubuta duk abin da yake so a nan kuma ya sauya shi kowane lokaci. Sunan da ka sani a nan ba hujja ba ce."
+  },
+  "addressPartNameTitle": {
+    "message": "Sunan shafin kansa"
+  },
+  "addressPartNameText": {
+    "message": "Wani ya yi wa kansa rajistarsa. Muddin yana riƙe da shi ba wanda zai iya samun sunan a ƙarƙashin {ending} kuma."
+  },
+  "addressPartEndingTitle": {
+    "message": "Ƙarshen suna"
+  },
+  "addressPartEndingText": {
+    "message": "Mai rajistar suna yana zaɓarsa daga jeri. Ba ya nuna mai shafin."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Dandalin da kowa zai iya ƙirƙirar shafi a kai"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} ɗaya ne daga masu amfani da dandalin, ba dandalin kansa ba ne."
+  },
+  "addressFramesLegend": {
+    "message": "Kowane adireshi yana da sassa. Firam yana nuna mai kowane sashe:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Layin dige-dige: matakan gaban sunan shafi."
+  },
+  "addressFramesLegendName": {
+    "message": "Cikakken layi a kan launi: sunan shafin kansa."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Filin toka mai zagaye: ƙarshen suna."
+  },
+  "addressFramesLegendTones": {
+    "message": "Jan firam yana nuna sashen mai alamar haɗari. Na lemu yana nuna inda ya kamata ka duba."
+  },
+  "addressFramesDesc": {
+    "message": "Akwai firam ga kowane sashe, mai kauri a sashen da ke nuna mai shafin. Idan ka kashe sai a nuna sashen da rubutu mai kauri."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Dogon jeri haka zai iya ture ainihin sunan shafin daga gani."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "Babu sunan shafin da za ka gane a ciki."
+  },
+  "emailFieldSubject": {
+    "message": "Jigo"
+  },
+  "emailFieldBody": {
+    "message": "Rubutun saƙo"
+  },
+  "emailRemotePublicHint": {
+    "message": "Jerin da ka sauke ya ambaci wannan a matsayin sabis ɗin imel na jama’a da kowa zai iya yin rajista a kai. Har yanzu ana auna shi da ziyararka."
+  },
+  "redFlagsOne": {
+    "message": "Alamar haɗari ɗaya"
+  },
+  "redFlagsMany": {
+    "message": "Alamomin haɗari {n}"
+  },
+  "linkInterceptHeading": {
+    "message": "Dakata a tambaya kafin buɗe mahaɗi"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Taga za ta nuna abin da Visilant ya sani game da mahaɗin kafin ya buɗe. Idan babu ɗaya daga dalilan da aka zaɓa, zai buɗe nan take."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Idan yana da aƙalla alamomin haɗari {n}"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Alamar haɗari dabara ce a cikin mahaɗin. Kamar sunan ruɗu kafin @, sanannen yanki a cikin wani, rubutu gauraye, adireshin IP na jama’a shi kaɗai, kwaikwayon sunan shafin da ka sani ko rubutun da ya ambaci wani shafi. Za ta dakatar da mahaɗin ko da ka saba da makomar."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Idan ya bi sabis ɗin gajarta mahaɗai"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Gajeren mahaɗi yana ɓoye makoma. Tagar bincike na iya bin sa don nuna ainihin makoma."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Mahaɗin yana cikin wani akwati dabam a shafin. Visilant ba ya iya buɗe shi daga can. Ba da izini ba zai buɗe komai ba tukuna. Sake danna mahaɗin kafin minti ɗaya ya wuce."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Har a shafin sabis ɗin kansa"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Wasu shafuka na bi da kowane mahaɗi ta sabis nasu, kamar X da t.co. Idan ka cire zaɓin nan, sai da alamar haɗari za a dakatar da su a can."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Idan ya kai ga shafin da ba ka saba da shi ba"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "A sabon shafi wannan na iya shafar yawancin mahaɗai. Ko ka kashe zaɓin nan, za ka sami gargaɗi idan ka fara rubutu a shafin da ba ka saba da shi ba."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Alamomin haɗari a mahaɗin"
+  },
+  "listOr": {
+    "message": "ko"
+  },
+  "mailLinkHeading": {
+    "message": "Mahaɗin imel"
+  },
+  "mailLinkNoAddress": {
+    "message": "Babu adireshin da za a bincika. Ga abin da ke ciki:"
+  },
+  "helpButtonLabel": {
+    "message": "Ƙarin bayani"
+  },
+  "emailForwardingDomain": {
+    "message": "Sabis ɗin tura imel"
+  },
+  "emailForwardingHint": {
+    "message": "Ana tura saƙon wannan adireshi zuwa wani akwatin imel dabam, don haka ba ka iya gane mai shi daga adireshin."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Sabis na tura imel"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Ɗaya a kowane layi har da ƙananan yankunansa. Za a nuna adireshin a matsayin sabis ɗin tura imel ba tare da auna shi da ziyararka ba."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Kana son aika saƙo? Wanda ya ba ka adireshin ya ɓoye na gaskiya, sau da yawa don kauce wa saƙon banza kawai. Amma ba ka iya sanin wanda zai karanta saƙonka."
+  },
+  "emailAddressDetails": {
+    "message": "Bayanin adireshi"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Bayanin adireshi a sabon shafin burauza"
+  }
+}

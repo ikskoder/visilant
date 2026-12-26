@@ -63,7 +63,7 @@ export interface VerdictLabel {
 }
 
 export function useFamiliarityFacts() {
-  const { t } = useI18n()
+  const { t, languageTag } = useI18n()
 
   const rules = computed(() => normalizeFamiliarity(settings.value.familiarity))
   const withThresholds = computed(() => settings.value.showFamiliarityThresholds === true)
@@ -165,5 +165,5 @@ export function useFamiliarityFacts() {
     return { verdict: 'unfamiliar', text: t.value('linkTooltipUnfamiliar'), tone: 'danger', icon: 'shield-fail' }
   }
 
-  return { t, rules, withThresholds, verdictFor, factsFor, summaryFor, statusLabel }
+  return { t, languageTag, rules, withThresholds, verdictFor, factsFor, summaryFor, statusLabel }
 }

@@ -1,6 +1,17 @@
 import type { App } from 'vue'
+import { watchEffect } from 'vue'
+import { useI18n } from '~/composables/useI18n'
 
 export function setupApp(app: App) {
+  // Content scripts set these attributes on their own shadow tree in App.vue.
+  if (location.protocol === 'chrome-extension:' || location.protocol === 'moz-extension:') {
+    const { languageTag, direction } = useI18n()
+    watchEffect(() => {
+      document.documentElement.lang = languageTag.value
+      document.documentElement.dir = direction.value
+    })
+  }
+
   // Inject a globally available `$app` object in template
   app.config.globalProperties.$app = {
     context: '',

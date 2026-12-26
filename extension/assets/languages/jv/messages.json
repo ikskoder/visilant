@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Nganggo riwayat kunjunganmu kanggo nglindhungi saka situs palsu sing nganggo aksara saemper utawa niru kaca asli"
+  },
+  "securityWarning": {
+    "message": "Situs sing durung dikenal"
+  },
+  "inputWarningMessage": {
+    "message": "Kowe lagi ngetik ing situs sing durung kokkenal. Sadurunge ngetik tembung sandhi utawa katrangan kertu, bukak Visilant saka bilah piranti utawa menu ekstensi browser lan priksa apa iki pancen situs sing koktuju."
+  },
+  "copyAction": {
+    "message": "Salin"
+  },
+  "copyDone": {
+    "message": "Wis disalin"
+  },
+  "copyFailed": {
+    "message": "Ora bisa nyalin ing kene"
+  },
+  "copyWarningMessage": {
+    "message": "Mau ana sing disalin ing situs sing durung kokkenal. Isine bisa wae beda karo sing kokpilih. Deloken dhisik sadurunge koktempel ing panggonan sing wigati."
+  },
+  "avoidShell": {
+    "message": "Yen situs ngongkon kowe mencet tombol banjur nempelake isine, upamane ing kothak Run utawa terminal, aja dituruti. Kuwi bisa nglakokake prentah sing marakake wong liya bisa nguwasani komputermu."
+  },
+  "verifyContent": {
+    "message": "Supaya ngerti apa sing tenan disalin, tempelna dhisik ing cathetan."
+  },
+  "warningSilenceHint": {
+    "message": "Kanggo mateni pepeling ing situs iki, bukak Visilant saka bilah piranti utawa menu ekstensi browser. Yen ana situs njaluk supaya pepeling dipateni, kuwi apus-apus."
+  },
+  "settings": {
+    "message": "Setelan"
+  },
+  "onThisPage": {
+    "message": "Ing kaca iki"
+  },
+  "generalSettings": {
+    "message": "Umum"
+  },
+  "familiaritySettings": {
+    "message": "Paugeran kanggo ngenali situs"
+  },
+  "familiarityIntro": {
+    "message": "Nemtokake kapan situs dianggep wis dikenal. Pepeling, warna ikon, pamriksa pranala, lan panahan nalika nempel manut asil iki."
+  },
+  "familiarityVisits": {
+    "message": "Cacah kunjungan"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Sepira kerepe kowe nggunakake situs. Mung diitung yen kowe ngeklik, nutul, ngetik, utawa nggulung kaca, ora mung mbukak utawa ngemot ulang. Kunjungan sing let kurang saka semenit diitung sepisan."
+  },
+  "familiarityActiveDays": {
+    "message": "Dina aktif"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Cacahing dina nalika kowe mampir. Mampir ping sepuluh ing sawijine sore tetep diitung sedina."
+  },
+  "familiarityAge": {
+    "message": "Dina saka wiwitan"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Paling ora {n} kunjungan"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Paling ora {n} dina aktif"
+  },
+  "familiarityAgeCompact": {
+    "message": "Wis paling ora {n} dina wiwit kunjungan kapisan"
+  },
+  "familiarityAgeDesc": {
+    "message": "Cacahing dina wiwit kunjungan kapisan sing kacathet."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "paling ora"
+  },
+  "familiarityVisitsUnit": {
+    "message": "kunjungan"
+  },
+  "familiarityDaysUnit": {
+    "message": "dina"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Paling ora:"
+  },
+  "familiarityModeLabel": {
+    "message": "Pira sarat sing kudu kacukupan"
+  },
+  "familiarityModeAll": {
+    "message": "Kabeh sarat sing diuripake"
+  },
+  "familiarityModeAny": {
+    "message": "Salah siji wae"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Cacah tartamtu"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Cacah sarat sing kudu kacukupan"
+  },
+  "familiarityKeepOne": {
+    "message": "Paling ora siji sarat kudu tetep urip."
+  },
+  "familiarityShowThresholds": {
+    "message": "Tuduhake wates saben sarat"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Tuduhake angka sing dibutuhake jejere angka nyata saka situs iki."
+  },
+  "familiarityFactCheck": {
+    "message": "Sarat"
+  },
+  "familiarityFactValue": {
+    "message": "Situs iki"
+  },
+  "familiarityFactNeeded": {
+    "message": "Paling ora"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Ana situs sing ora kacathet tanggale"
+  },
+  "familiarityNeedsImportText": {
+    "message": "situs ora duwe cathetan dina aktif utawa tanggal kunjungan kapisan, mula ora bisa nyukupi sarat kuwi. Impor kabeh riwayat kanggo nglengkapi."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Menyang impor riwayat"
+  },
+  "displaySettings": {
+    "message": "Ikon ing bilah piranti"
+  },
+  "displaySettingsPinNote": {
+    "message": "Kanggo setelan loro iki, sematna ikon Visilant ing bilah piranti browser."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Browser iki nyelehake ikon Visilant ing bagean Ekstensi ing menu. Setelan loro iki katon ing ikon mau."
+  },
+  "dynamicIcon": {
+    "message": "Ikon ganti warna"
+  },
+  "dynamicIconDesc": {
+    "message": "Abang ing situs sing durung dikenal, klawu yen pepeling kanggo situs kuwi wis kokpateni."
+  },
+  "showBadge": {
+    "message": "Angka ing ikon"
+  },
+  "badgeContentLabel": {
+    "message": "Angka sing dituduhake"
+  },
+  "badgeContentDesc": {
+    "message": "Warnane manut asil pamriksa lan dadi klawu ing situs durung dikenal sing pepelinge kokpateni. Sarat sing dipateni ing paugeran ora bisa dipilih."
+  },
+  "badgeContentVisits": {
+    "message": "Cacah kunjungan"
+  },
+  "badgeContentActiveDays": {
+    "message": "Dina aktif"
+  },
+  "badgeContentAge": {
+    "message": "Dina saka wiwitan"
+  },
+  "badgeContentChecks": {
+    "message": "Sarat kacukupan"
+  },
+  "showBadgeDesc": {
+    "message": "Tuduhake siji angka bab situs saiki ing ikon."
+  },
+  "notificationSettings": {
+    "message": "Pepeling"
+  },
+  "showWarningNotification": {
+    "message": "Tuduhake pepeling"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Mung ing situs sing durung dikenal lan ing wektu sing dipilih ing ngisor iki."
+  },
+  "notificationStyle": {
+    "message": "Panggonan metune pepeling"
+  },
+  "browserNotifications": {
+    "message": "Notifikasi sistem"
+  },
+  "browserNotificationsDesc": {
+    "message": "Dituduhake sistem ing njaba kaca, mula situs ora bisa ngganggu. Mode Aja Ngganggu bakal nggawe notifikasi iki meneng."
+  },
+  "inPageNotifications": {
+    "message": "Ing kaca"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Katon langsung ing kaca. Sistem ora bisa nggawe meneng, nanging situs palsu bisa nyoba ndhelikake."
+  },
+  "bothNotifications": {
+    "message": "Loro-lorone"
+  },
+  "notificationStylePinNote": {
+    "message": "Apa wae pilihanmu, ikon Visilant ana ing njaba kaca. Situs ora bisa nggawe meneng, mbusak, utawa nutupi nganggo ikon palsu. Yen nganggo komputer, sematna ing bilah piranti."
+  },
+  "databaseManagement": {
+    "message": "Datamu"
+  },
+  "importing": {
+    "message": "Lagi ngimpor…"
+  },
+  "importHistoryIntro": {
+    "message": "Riwayat browser diwaca ing piranti iki kanggo ngenali situs sing wis kerep kokanggo. Ora ana data sing dikirim menyang ngendi-endi."
+  },
+  "importStatusNever": {
+    "message": "Durung ana sing diimpor. Wiwiti impor ing ngisor iki."
+  },
+  "importStatusRunning": {
+    "message": "Impor lagi lumaku."
+  },
+  "importStatusComplete": {
+    "message": "Wis diimpor kabeh, klebu tanggale."
+  },
+  "importStatusPartial": {
+    "message": "Cacah kunjungan wis ana, nanging tanggal kunjungan kapisan lan dina aktif durung ana. Impor maneh kanggo nglengkapi."
+  },
+  "importStatusInterrupted": {
+    "message": "Impor pedhot lan durung diterusake. Wiwiti maneh kanggo nerusake saka panggonan mandhege mau."
+  },
+  "importStatusCancelled": {
+    "message": "Impor diendhegake sadurunge rampung. Cacah kunjungan bisa durung pepak, mula impor maneh."
+  },
+  "importStatusFailed": {
+    "message": "Impor pungkasan gagal. Coba impor maneh."
+  },
+  "importStatusUnsupported": {
+    "message": "Browser iki ora ngidini ekstensi maca riwayat, mula ora ana sing bisa diimpor. Situs bakal dikenal sawise cukup kerep koktekani."
+  },
+  "importLastRun": {
+    "message": "Impor pungkasan"
+  },
+  "importSitesStored": {
+    "message": "situs"
+  },
+  "importHistoryRun": {
+    "message": "Impor riwayat maneh"
+  },
+  "importHistoryFirstRun": {
+    "message": "Impor riwayat"
+  },
+  "importHistoryRunDesc": {
+    "message": "Bisa dibaleni amarga cacahe dicocogake, ora ditambah maneh. Riwayat sing dawa mbutuhake wektu. Yen dibatalake, data sing wis diwaca tetep ana."
+  },
+  "statsUnknown": {
+    "message": "ora kacathet"
+  },
+  "statsNoneYet": {
+    "message": "durung ana"
+  },
+  "statsImportHint": {
+    "message": "Impor riwayat browser kanggo nglengkapi iki"
+  },
+  "untrackedHostBadge": {
+    "message": "ora diitung"
+  },
+  "untrackedHostTitle": {
+    "message": "Kunjungan ing kene ora diitung"
+  },
+  "untrackedHostText": {
+    "message": "Jeneng kaya localhost utawa printer.lan mung dienggo ing jaringan siji. Ora ana sing bisa ndhaptar jeneng kuwi ing internet kanggo niru situs liya. Visilant ora ngitung kunjungan utawa menehi pepeling ing kene."
+  },
+  "untrackedIpBadge": {
+    "message": "Alamat IP"
+  },
+  "untrackedIpTitle": {
+    "message": "Iki alamat IP, dudu jeneng domain"
+  },
+  "untrackedIpText": {
+    "message": "Alamat ing jaringan pribadi, upamane router ing omahmu. Wong liya ing internet ora bisa duwe alamat kuwi, mula Visilant ora ngitung kunjungan utawa menehi pepeling."
+  },
+  "resetData": {
+    "message": "Setel ulang data"
+  },
+  "visitsInfo": {
+    "message": "Kabeh katrangan bab kunjungan situs"
+  },
+  "allSettings": {
+    "message": "Kabeh setelan"
+  },
+  "resetSelectedData": {
+    "message": "Setel ulang data sing dipilih"
+  },
+  "confirmReset": {
+    "message": "Pesthekake arep nyetel ulang"
+  },
+  "confirmResetMessage": {
+    "message": "Tenan arep nyetel ulang data ing ngisor iki?"
+  },
+  "cannotBeUndone": {
+    "message": "Tumindak iki ora bisa dibalekake"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "reset": {
+    "message": "Setel ulang"
+  },
+  "languageSettings": {
+    "message": "Setelan basa"
+  },
+  "selectLanguage": {
+    "message": "Pilih basa"
+  },
+  "languageEnglish": {
+    "message": "Inggris"
+  },
+  "languageRussian": {
+    "message": "Rusia"
+  },
+  "languageUkrainian": {
+    "message": "Ukraina"
+  },
+  "showInputWarning": {
+    "message": "Nalika ngetik utawa nempel"
+  },
+  "showInputWarningDesc": {
+    "message": "Kesempatan pungkasan kanggo ngelingake sadurunge tembung sandhi, nomer kertu, utawa kode dikirim menyang situs sing kliru."
+  },
+  "showCopyWarning": {
+    "message": "Nalika kowe nyalin utawa situs nyalinake kanggo kowe"
+  },
+  "showCopyWarningDesc": {
+    "message": "Isi clipboard bisa beda karo sing kokpilih, upamane dadi prentah kanggo terminal. Klebu yen situs nyalin dhewe nalika kowe mencet salah siji tombole."
+  },
+  "bothWarningTriggers": {
+    "message": "Ing kedadeyan loro kuwi"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Tahan nalika nempel ing situs sing durung dikenal"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Nalika sepisanan nempel, kowe diwenehi wektu mriksa alamat. Idinana banjur tempel maneh. Kaca iki ora bakal takon maneh. Tetep lumaku senajan pepeling ing ndhuwur dipateni."
+  },
+  "pasteInterceptTitle": {
+    "message": "Tumindak nempel ditahan"
+  },
+  "pasteInterceptMessage": {
+    "message": "Durung ana sing ditempel. Iki situs sing durung kokkenal. Yen arep nempelake tembung sandhi, nomer kertu, utawa kode, priksa dhisik apa iki pancen situs sing koktuju."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "Penceten “Idini nempel” banjur tempel maneh. Kaca iki ora bakal takon maneh."
+  },
+  "pasteInterceptAllow": {
+    "message": "Idini nempel"
+  },
+  "pasteInterceptCancel": {
+    "message": "Aja ditempel"
+  },
+  "pasteInterceptReveal": {
+    "message": "Tuduhake isi"
+  },
+  "pasteInterceptHide": {
+    "message": "Dhelikake isi"
+  },
+  "pasteInterceptChars": {
+    "message": "karakter"
+  },
+  "pasteInterceptKindText": {
+    "message": "Teks"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Alamat web"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Alamat email"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Angka, kaya nomer kertu utawa kode"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Kapan menehi pepeling"
+  },
+  "currentDomain": {
+    "message": "Alamat saiki"
+  },
+  "checkedDomain": {
+    "message": "Alamat sing dipriksa"
+  },
+  "baseDomain": {
+    "message": "Situs"
+  },
+  "relatedDomains": {
+    "message": "Alamat ing situs iki"
+  },
+  "foldTotal": {
+    "message": "gunggunge"
+  },
+  "foldMax": {
+    "message": "paling dhuwur"
+  },
+  "familySummaryTitle": {
+    "message": "Gabungan kabeh alamat ing situs iki"
+  },
+  "shortenerHostNotice": {
+    "message": "Layanan kanggo nyekak pranala. Pranalane bisa tumuju menyang situs apa wae, mula riwayatmu ing kene ora bisa dadi pathokan kanggo situs tujuane."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Ora ana alamat liyane sing kacathet ing situs iki."
+  },
+  "listNumberLabel": {
+    "message": "Angka"
+  },
+  "listShowLabel": {
+    "message": "Tuduhake"
+  },
+  "listSortLabel": {
+    "message": "Urutna"
+  },
+  "sortByName": {
+    "message": "Jeneng"
+  },
+  "sortToName": {
+    "message": "Urutna manut jeneng, saiki manut angka sing dituduhake"
+  },
+  "sortToNumber": {
+    "message": "Urutna manut angka sing dituduhake, saiki manut jeneng"
+  },
+  "firstVisitOn": {
+    "message": "Kunjungan kapisan tanggal"
+  },
+  "sortOrderToAsc": {
+    "message": "Urutna saka cilik menyang gedhe, saiki kosok balene"
+  },
+  "sortOrderToDesc": {
+    "message": "Urutna saka gedhe menyang cilik, saiki kosok balene"
+  },
+  "caseToUpper": {
+    "message": "Tuduhake aksara gedhe, saiki aksara cilik"
+  },
+  "caseToLower": {
+    "message": "Tuduhake aksara cilik, saiki aksara gedhe"
+  },
+  "punycodeShowAscii": {
+    "message": "Tuduhake wujud sandhi (punycode), saiki wujud sing gampang diwaca"
+  },
+  "punycodeShowUnicode": {
+    "message": "Tuduhake wujud sing gampang diwaca, saiki wujud sandhi (punycode)"
+  },
+  "domainOriginal": {
+    "message": "Wujud sing gampang diwaca"
+  },
+  "domainPunycode": {
+    "message": "Wujud sandhi (punycode)"
+  },
+  "current": {
+    "message": "Saiki"
+  },
+  "noVisitData": {
+    "message": "Durung ana kunjungan sing kacathet ing situs iki."
+  },
+  "visitWebsite": {
+    "message": "Bukak situs kanggo ndeleng apa sing dingerteni Visilant bab situs kuwi"
+  },
+  "logoAlt": {
+    "message": "Logo Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Kaca iki nyoba ndhelikake pepeling Visilant. Situs palsu kerep nindakake iki, nanging kadhangkala situs asli uga ora sengaja nindakake. Sadurunge ngetik, bukak Visilant saka bilah piranti utawa menu ekstensi browser lan priksa situse."
+  },
+  "linkSafetySettings": {
+    "message": "Pamriksa pranala"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Tuduhake tujuane pranala sadurunge kokbukak."
+  },
+  "linkSafetyEnabled": {
+    "message": "Priksa pranala"
+  },
+  "linkTooltipTrigger": {
+    "message": "Tuduhake asil pamriksa"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "Nalika pointer diarahake"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Katon nalika pointer mandheg ing ndhuwur pranala. Yen pranala cekak langsung ditututi, panyuwunan dikirim wektu kuwi uga."
+  },
+  "linkHoverDelay": {
+    "message": "Suwene ngenteni asil katon"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Suwene pointer kudu mandheg ing ndhuwur pranala."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "dtk"
+  },
+  "linkHoverDelayInstant": {
+    "message": "langsung"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Nalika diklik tengen (menu konteks)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Klik tengen pranala supaya katon “Priksa pranala iki” ing menu."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Ora bisa ing HP amarga ora ana pointer sing bisa diarahake menyang pranala."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Ora bisa ing Firefox kanggo Android amarga ekstensi ora kena nambah pilihan ing menu pencet suwe."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Piranti iki ora duwe pointer utawa klik tengen, mula pamriksa mung katon yen pranala diendhegake. Pilih pranala sing arep diendhegake ing ngisor iki."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Browser iki ora ngidini ekstensi nambah pilihan ing menu pencet suwe. Pamriksa katon nalika pointer mandheg ing ndhuwur pranala."
+  },
+  "linkShowVisitCount": {
+    "message": "Tuduhake dhasar pangerten situs nalika mriksa pranala"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Pilih kapan katrangan bab cacah kunjungan, dina aktif, lan dina wiwit kunjungan kapisan dituduhake."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Tansah"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Ora tau"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Mung kanggo situs sing durung dikenal"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Mung kanggo situs sing wis dikenal"
+  },
+  "linkShortUrlSection": {
+    "message": "Pranala cekak"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Aja ditututi"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Tututi yen tombol dipencet"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Ora ana panyuwunan sing dikirim nganti kowe mencet tombol ing asil pamriksa pranala."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Langsung tututi"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Saben pranala cekak sing kokdeleng langsung diakses nganti situs pungkasan, senajan ora kokklik."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Tuduhake alamat tujuan sakabehe, ora mung jeneng situse"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Tuduhake saben langkah ing dalan"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Wenehana pilihan kanggo nututi kabeh pranala, ora mung pranala cekak sing wis dikenal"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Kanggo layanan sing kliwatan ing dhaptar gawan. Yen “Langsung tututi” diuripake, kabeh pranala sing kokdeleng bakal diakses."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Dhaptar layanan pranala cekak"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Siji alamat saben larik, isine dhaptar layanan pranala cekak wujud teks biasa. Diundhuh nalika tombol dipencet."
+  },
+  "linkScopeMode": {
+    "message": "Aktif ing"
+  },
+  "linkScopeModeDesc": {
+    "message": "Panggonan mriksa pranala. Becike ing kabeh situs amarga pranala sing ora dinyana bisa metu ing ngendi wae."
+  },
+  "linkScopeEverywhere": {
+    "message": "Kabeh situs"
+  },
+  "linkScopeWhitelist": {
+    "message": "Mung situs iki"
+  },
+  "linkScopeBlacklist": {
+    "message": "Kabeh kajaba situs iki"
+  },
+  "linkScopeDomains": {
+    "message": "Siji domain saben larik"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Siji saben larik, klebu subdomaine."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Situs sing wis dikenal"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Situs sing durung dikenal"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Durung tau dibukak"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Situs sing ditulis ing pranala beda karo situs sing dituju."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Tulisane"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Tumuju menyang"
+  },
+  "addressMeantToReadAs": {
+    "message": "Yen diwaca"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Jeneng sadurunge @ mung kanggo ngapusi, ora usah digatekake"
+  },
+  "domainMarkerIpHost": {
+    "message": "Alamat IP, dudu jeneng domain"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Sapa wae bisa nggawe situs ing {platform} lan situs iki ora diurus langsung dening platforme."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "Digawe saemper karo {domain} nanging situs asline yaiku {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Undhakan subdomain kakehan"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Saperangan alamat nganggo campuran aksara beda"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Kabeh aksara {alphabet} sing saemper karo aksara Latin"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Wacane kaya jeneng nganggo aksara Latin, nanging alamate beda."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Jeneng {name} nganggo aksara {alphabet} sadurunge panambang {ending} nganggo aksara Latin"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "Jeneng {name} nganggo aksara {alphabet} sadurunge panambang {ending} nganggo aksara {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "Jeneng {name} nganggo aksara {alphabet} sadurunge panambang {ending} nganggo aksara liyane"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant nganggep jeneng lan panambange lumrahe ditulis nganggo aksara sing padha."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant nganggep jeneng nganggo aksara {alphabet} lumrahe nganggo panambang sing aksarane padha, upamane {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Sirilik"
+  },
+  "scriptGreek": {
+    "message": "Yunani"
+  },
+  "scriptArmenian": {
+    "message": "Armenia"
+  },
+  "scriptGeorgian": {
+    "message": "Georgia"
+  },
+  "scriptHebrew": {
+    "message": "Ibrani"
+  },
+  "scriptArabic": {
+    "message": "Arab"
+  },
+  "scriptDevanagari": {
+    "message": "Dewanagari"
+  },
+  "scriptBengali": {
+    "message": "Bengali"
+  },
+  "scriptThai": {
+    "message": "Thai"
+  },
+  "scriptCjk": {
+    "message": "Tionghoa, Jepang, utawa Korea"
+  },
+  "scriptOther": {
+    "message": "dudu Latin"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "situs sing kokkenal"
+  },
+  "lookalikeWhoProvider": {
+    "message": "layanan email kondhang"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Bisa wae ana karakter sing diganti nganggo sing saemper kanggo niru {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Bisa wae aksara siji utawa loro diowahi kanggo niru {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Bisa wae ana tulisan sing ditambahake kanggo niru {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Bisa wae iki niru {who} {site} nanging situs asline yaiku {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Bisa wae panambange diganti kanggo niru {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "Durung dipriksa"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Pranala durung dipriksa"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant durung bisa mriksa situs iki, mula durung ngerti apa kowe wis tau mampir. Biasane bisa mari yen kaca dimuat ulang."
+  },
+  "linkInterceptOpen": {
+    "message": "Bukak pranala"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Bukak ing tab anyar"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Idini pranala iki"
+  },
+  "mismatchVisitsHidden": {
+    "message": "didhelikake manut setelan"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Pranala menyang jaringan lokal"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Pranala iki tumuju menyang komputermu utawa piranti ing jaringanmu, upamane router, dudu situs ing internet. Kaca web bisa nganggo pranala kaya iki kanggo ngowahi setelan piranti."
+  },
+  "linkInterceptTitle": {
+    "message": "Arep menyang situs sing durung dikenal"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Pranala cekak"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Pamriksa pranala"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Yen kowe arep menyang situs sing biasane kokanggo, iki bisa wae situs palsu kanggo nyolong tembung sandhi utawa dhuwitmu. Bukak situs kuwi kaya biasane, saka tetenger utawa ketik alamate dhewe."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Rincian situs"
+  },
+  "linkInterceptContinue": {
+    "message": "Tetep bukak"
+  },
+  "linkInterceptStatus": {
+    "message": "Kahanan"
+  },
+  "linkTooltipDestination": {
+    "message": "Tujuan"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Rincian situs ing tab anyar"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Priksa pranala iki"
+  },
+  "linkTooltipShortener": {
+    "message": "Pranala cekak"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Tujuan satemene"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Lagi nututi pranala…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Pranala iki mlebu jaringanmu dhewe, menyang router utawa komputer ing cedhakmu. Visilant mandheg ing kono, mula ora ngerti tujuan pungkasane."
+  },
+  "linkTooltipResolveError": {
+    "message": "Tujuane pranala iki ora ketemu"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant wis nututi pranala iki lan tetep ana ing situs sing padha."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "Tujuane pranala cekak iki ora ketemu. Bisa wae pranalane rusak utawa layanane ngalangi pamriksa."
+  },
+  "linkResolveTry": {
+    "message": "Coba goleki tujuane"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Yen pranala cekak ditututi, kabeh situs sing diliwati nganti sing pungkasan bakal nampa panyuwunan lan weruh kunjungan saka alamat IP-mu. Pranala sepisan pakai bisa ora kena dienggo maneh. Kaca ora dituduhake lan skrip ora dilakokake."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Coba maneh"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Tujuan satemene pranala iki didhelikake."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Urutan pangalihan"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "paling kamungkinan"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant mbukak pranala kaya tamu sing durung mlebu akun. Situs bisa nuduhake kaca beda yen kowe mlebu akun, mula tujuanmu bisa beda. Ana kaca sing mung bisa nerusake yen dibukak ing browser tenan. Visilant ora nindakake kuwi."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Tandhani dadi layanan pranala cekak"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Layanan pranala cekak tambahanmu"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Siji saben larik, klebu subdomaine. Ditambahake ing dhaptar gawan."
+  },
+  "antiTamperingSettings": {
+    "message": "Pangayoman saka gangguan"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Ngelingake yen kaca ndhelikake pepeling Visilant. Situs asli sing marakake weker kliru bisa disisihake ing ngisor, nanging banjur bisa ndhelikake pepeling tanpa kaweruhan. Mung lebokna situs sing tenan kokpercaya."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Domain sing disisihake"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Siji saben larik, klebu subdomaine. Pangayoman saka gangguan dipateni ing situs iki."
+  },
+  "antiTamperingProtected": {
+    "message": "Ngawasi apa situs iki ndhelikake pepeling Visilant"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Ora ngawasi apa situs iki ndhelikake pepeling Visilant"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Pateni"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Uripake"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant ngawasi apa kaca ndhelikake pepelinge. Situs palsu bisa nindakake kuwi."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant lagi ngawasi situs iki. Yen pepeling didhelikake, kowe bakal dikandhani. Mung pateni yen weker kliru ing situs sing tenan kokkenal. Situs palsu pancen kepengin kowe mateni iki."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ora ngawasi situs iki, mula ora bakal ngerti yen pepeling didhelikake. Uripake maneh yen weker wis ora kliru."
+  },
+  "themeSettings": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Manut sistem"
+  },
+  "themeLight": {
+    "message": "Padhang"
+  },
+  "themeDark": {
+    "message": "Peteng"
+  },
+  "emailTooltipTitle": {
+    "message": "Alamat email"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Alamat sing katulis ing pranala beda karo alamat sing bakal nampa email."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Dikirim menyang"
+  },
+  "emailMismatchHowTo": {
+    "message": "Sing beda dituduhake ing kolom dhewe-dhewe. Sing padha mung dituduhake sepisan ing kolom gabungan."
+  },
+  "emailUsernameLabel": {
+    "message": "Jeneng panganggo"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Ora ana ing tulisan pranala"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Dikirim menyang (kaping {n} saka {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Ora dinilai saka kunjungan amarga ora ana sing mbukak domain iki langsung"
+  },
+  "emailTooltipParams": {
+    "message": "Isen-isene email sing wis ditulis"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Panambang sing kondhang katon ing tengah domain"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "Jeneng panganggo duwe siji karakter sing ora katon. Yen dibusak, katon padha nanging dadi alamat liya."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Jeneng panganggo duwe {n} karakter sing ora katon. Yen dibusak, katon padha nanging dadi alamat liya."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Ana siji aksara ing jeneng panganggo sing saemper aksara Latin nanging sejatine aksara {alphabet}."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "Ana {n} aksara ing jeneng panganggo sing saemper aksara Latin nanging sejatine aksara {alphabet}."
+  },
+  "emailLocalReadsAs": {
+    "message": "Wacane kaya {reads} nanging alamate beda."
+  },
+  "emailLocalPassesFor": {
+    "message": "Katon kaya jeneng panganggo nganggo aksara Latin nanging sejatine beda."
+  },
+  "emailLocalStyled": {
+    "message": "Jeneng panganggo nganggo aksara utawa angka sing amba utawa digayakake. Wacane kaya {reads} nanging alamate beda."
+  },
+  "emailLocalMixed": {
+    "message": "Jeneng panganggo nyampur aksara Latin lan {alphabet}. Sawetara layanan email ora bisa ngirim menyang alamat kaya iki."
+  },
+  "emailLocalMarks": {
+    "message": "Jeneng panganggo nganggo tandha tambahan sing ora ana ing aksara a nganti z biasa. Yen tandhane dibusak, {plain} dadi alamat liya."
+  },
+  "emailLocalScript": {
+    "message": "Jeneng panganggo nganggo aksara {alphabet}, dudu Latin. Sawetara layanan email ora bisa ngirim menyang alamat kaya iki."
+  },
+  "emailLocalOther": {
+    "message": "Jeneng panganggo duwe karakter saliyane aksara Latin, angka, lan tandha biasa. Sawetara layanan email ora bisa ngirim menyang alamat kaya iki."
+  },
+  "emailOpenMailApp": {
+    "message": "Bukak aplikasi email"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Priksa teks sing dipilih nganggo Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Pindai kode QR nganggo Visilant"
+  },
+  "qrNotFound": {
+    "message": "Ora ana kode QR ing gambar iki"
+  },
+  "qrDecodeError": {
+    "message": "Gambar iki ora bisa diwaca"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant ora bisa mriksa kode iki ing kene. Muat ulang kaca lan pindai maneh. Isine kode:"
+  },
+  "qrPayloadType": {
+    "message": "Jinis isi"
+  },
+  "qrTypeTel": {
+    "message": "Nomer telpon"
+  },
+  "qrTypeWifi": {
+    "message": "Jaringan Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Panggonan"
+  },
+  "qrTypeText": {
+    "message": "Teks"
+  },
+  "checkFieldTitle": {
+    "message": "Priksa pranala, alamat email, utawa kode QR"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Tempel pranala, domain, utawa alamat email"
+  },
+  "checkFieldButton": {
+    "message": "Priksa"
+  },
+  "checkFieldPasteHint": {
+    "message": "Utawa tempel utawa seret gambar kode QR menyang kene"
+  },
+  "checkFieldInvalid": {
+    "message": "Ora ana sing bisa dipriksa. Lebokna pranala, domain, utawa alamat email"
+  },
+  "checkFieldSelectFile": {
+    "message": "Pilih gambar kode QR"
+  },
+  "emailPublicProvider": {
+    "message": "Layanan email umum"
+  },
+  "emailPublicProviderHint": {
+    "message": "Sapa wae bisa ndhaptar alamat ing kene. Priksa jeneng panganggone, aja mung domaine."
+  },
+  "emailDisposableDomain": {
+    "message": "Layanan email sauntara"
+  },
+  "emailDisposableHint": {
+    "message": "Sapa wae bisa nggawe alamat ing kene mung sawetara detik tanpa nyebut jeneng. Perusahaan tenan meh ora tau nganggo."
+  },
+  "emailCaveatTitle": {
+    "message": "Mrene merga ana email sing gawe curiga? Wacanen iki dhisik"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Sing dipriksa mung alamate, dudu isi layang utawa server sing ngirim. Asil ing ndhuwur ora njamin layange aman."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Ngganti siji karakter ing jeneng panganggo wis cukup kanggo nyamar. Yen kowe tau nampa layang saka wong iki, bandhingna alamate loro."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Akun pangirim asli uga bisa dibajak. Pikiren tenan apa sing dijaluk ing layang mau."
+  },
+  "emailCaveatLinks": {
+    "message": "Pranala lan kode QR ing layang bisa dipriksa nganggo Visilant. Sadurunge mbukak situs sing durung tau kokanggo, deloken ing {virustotal-url} utawa {urlscan} apa situs kuwi tau dilapurake mbebayani."
+  },
+  "emailCaveatAttachments": {
+    "message": "Aja mbukak lampiran yen durung yakin. Takona marang wong sing kokpercaya utawa kirim berkas menyang {virustotal-file}. Yen isih mangu, aja diundhuh babar pisan."
+  },
+  "addressCompareTitle": {
+    "message": "Bandhingna karo alamat sing kokpercaya"
+  },
+  "addressCompareHint": {
+    "message": "Tempel alamat sing mesthi bener, upamane saka layang sadurunge. Kabeh bedane bakal ditandhani."
+  },
+  "addressComparePlaceholder": {
+    "message": "Alamat saka layang sadurunge"
+  },
+  "addressCompareChecked": {
+    "message": "Sing dipriksa"
+  },
+  "addressCompareKnown": {
+    "message": "Sing dipercaya"
+  },
+  "addressCompareIdentical": {
+    "message": "Alamate padha persis"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Alamate padha, mung beda aksara gedhe lan cilik. Domain ora mbedakake gedhe cilike aksara, lan lumrahe server email uga mangkono kanggo jeneng panganggo."
+  },
+  "addressCompareDiffers": {
+    "message": "Alamate beda {n} karakter"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Alamate beda 1 karakter"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "Ora ketemu alamat email ing tulisan kuwi"
+  },
+  "emailListsTitle": {
+    "message": "Alamat email"
+  },
+  "emailListsDesc": {
+    "message": "Tambahanmu kanggo dhaptar gawan sing dienggo mriksa alamat email."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Layanan email umum"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Siji saben larik, klebu subdomaine. Alamat ing kana ditandhani dadi layanan email umum lan ora dinilai saka kunjunganmu."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Layanan email sauntara"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Siji saben larik, klebu subdomaine. Alamat ing kana ditandhani dadi layanan email sauntara lan ora dinilai saka kunjunganmu."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Dhaptar layanan email sauntara"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Siji alamat saben larik, isine dhaptar domain wujud teks biasa."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Dhaptar layanan email umum"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Siji alamat saben larik, isine dhaptar domain wujud teks biasa. Domain sing mung ana ing dhaptar iki tetep dinilai saka kunjunganmu, kanthi cathetan yen sapa wae bisa ndhaptar."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Anyari saiki"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Domain sing wis dimuat"
+  },
+  "emailDisposableUpdateError": {
+    "message": "Gagal ngemot dhaptar. Priksa alamate"
+  },
+  "checkPanelTitle": {
+    "message": "Pamriksa alamat"
+  },
+  "closeDialog": {
+    "message": "Tutup"
+  },
+  "emailDomainLabel": {
+    "message": "Domain"
+  },
+  "externalLookupsTitle": {
+    "message": "Priksa ing papan liya"
+  },
+  "externalLookupsCaveat": {
+    "message": "Saben pranala mbukak situs liya ing tab latar mburi. Situs kuwi bakal weruh domain sing dipriksa lan alamat IP-mu."
+  },
+  "lookupServicesDesc": {
+    "message": "Siji saben larik, upamane Jeneng = https://example.com/check/{domain}. Mung pranala HTTPS sing ana {domain} sing ditampa. Kosongna yen ora kepengin nuduhake pranala."
+  },
+  "lookupServicesNote": {
+    "message": "Mung pranala. Ora ana panyuwunan sing dikirim sadurunge kokklik."
+  },
+  "optionsVerbose": {
+    "message": "Katrangan"
+  },
+  "optionsVerboseDesc": {
+    "message": "Tuduhake katrangan kaya iki ing ngisor saben setelan ing kaca iki."
+  },
+  "sectionReset": {
+    "message": "Balekake setelan bagean iki kaya wiwitan"
+  },
+  "emailDisposableSources": {
+    "message": "sumber"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "gagal"
+  },
+  "welcomeTitle": {
+    "message": "Visilant wis siyap"
+  },
+  "welcomeSubtitle": {
+    "message": "Ana siji bab sing wis disetelake kanggo kowe."
+  },
+  "welcomeWhyTitle": {
+    "message": "Ngapa riwayatmu diwaca"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant ngelingake yen kowe nemoni situs sing durung kokkenal, mula kudu ngerti dhisik situs sing biasa kokanggo. Kuwi sebabe riwayat browser diwaca sepisan."
+  },
+  "welcomeStatusReading": {
+    "message": "Lagi maca riwayat browser…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Lagi nyimpen sing ditemokake…"
+  },
+  "welcomeStatusDone": {
+    "message": "Ora ana pepeling ing situs sing kerep kokanggo. Situs anyar lan sing arang koktekani bakal oleh pepeling."
+  },
+  "welcomeStatusFailed": {
+    "message": "Impor durung rampung, mula Visilant isih nganggep kabeh situs anyar. Kowe bisa ngimpor maneh."
+  },
+  "welcomeStatusCancelled": {
+    "message": "Impor diendhegake sadurunge rampung. Bisa kokbaleni."
+  },
+  "welcomeDetailsRunning": {
+    "message": "Kunjungan wis diitung. Tanggal kunjungan kapisan lan dina aktif isih dilengkapi. Sadurunge rampung, situs sing kokkenal uga bisa oleh pepeling."
+  },
+  "welcomeKeepOpen": {
+    "message": "Kowe bisa nutup kaca iki lan nerusake njelajah. Yen browser ditutup, impor bakal diterusake saka panggonan mandhege nalika dibukak maneh."
+  },
+  "welcomeTabDone": {
+    "message": "Impor rampung"
+  },
+  "welcomeDetailsFailed": {
+    "message": "Kunjungan wis diitung, nanging tanggal kunjungan kapisan lan dina aktif durung pepak. Sadurunge rampung, situs sing kokkenal uga bisa oleh pepeling."
+  },
+  "welcomeSavedTitle": {
+    "message": "Sing disimpen"
+  },
+  "welcomeSavedHostname": {
+    "message": "jeneng host situs, upamane example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "ping pira kowe wis mampir"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "tanggal kunjungan kapisan sing kacathet"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "kapan pungkasan kowe mampir"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "pira dina sing beda nalika kowe mampir"
+  },
+  "welcomeSavedRetention": {
+    "message": "Browser mbusak riwayat lawas. Sanajan situs wis kokanggo pirang-pirang taun, cacahe bisa luwih sithik lan tanggal kapisan luwih anyar tinimbang pangiramu. Wiwit saiki Visilant ngitung dhewe."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Ora ana sing diwaca amarga pancen ora perlu."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Ngapa wiwitane sepi"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant ngelingake bab situs sing durung dikenal, nanging browser iki ora menehi riwayat marang ekstensi. Sauntara, situs sing wis kokanggo pirang-pirang taun, klebu bankmu, isih dianggep durung dikenal nganti cukup kerep koktekani."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Sing dicathet nalika kowe njelajah"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Wiwit sepisanan kowe mbukak situs. Ora ana sing dijupuk saka wektu sadurunge."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Sing ora disimpen"
+  },
+  "welcomeNotSaved": {
+    "message": "Alamat kaca, judhul kaca, tembung sing digoleki, lan apa wae sing kokketik."
+  },
+  "welcomeStorageTitle": {
+    "message": "Panggonan nyimpen"
+  },
+  "welcomeStorageBody": {
+    "message": "Ing browser iki, ing piranti iki. Visilant ora duwe server utawa akun. Kowe bisa mbusak kabeh ing setelan."
+  },
+  "welcomeOpenSettings": {
+    "message": "Bukak setelan"
+  },
+  "welcomeDone": {
+    "message": "Rampung"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Coba deleng setelan"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant ora nglumpukake data panggunaan, mula setelan wiwitan mung pangirane sing nggawe ngenani apa sing cocog kanggo wong akeh. Kowe bisa ngatur sebab, wektu, lan carane menehi pepeling."
+  },
+  "emailMailSitesLabel": {
+    "message": "Situs kanggo maca email"
+  },
+  "emailMailSitesDesc": {
+    "message": "Panggonan maca layang kanggo saben domain, siji saben larik kaya gmail.com = mail.google.com. Layanan kondhang wis ana."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Dhaptar situs kanggo maca email"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Siji alamat saben larik, isine dhaptar kanthi wujud kaya ing ndhuwur."
+  },
+  "mailSiteLabel": {
+    "message": "Layang diwaca ing"
+  },
+  "mailSiteNote": {
+    "message": "Layang kanggo domain iki diwaca ing situs sing ditulis ing kene. Mula kunjungan menyang situs kuwi luwih migunani tinimbang menyang domaine dhewe."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Ana situs sing riwayate wis dibusak browser"
+  },
+  "familiarityNoDatesText": {
+    "message": "situs ora duwe cathetan dina aktif utawa tanggal kunjungan kapisan lan riwayat browser wis ora nyimpen maneh. Situs kuwi bakal tetep ora nyukupi sarat loro iki."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Ana situs sing koktekani sadurunge nganggo Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "situs ora duwe cathetan dina aktif utawa tanggal kunjungan kapisan lan browser iki ora menehi riwayat marang ekstensi. Situs kuwi bakal tetep ora nyukupi sarat loro iki."
+  },
+  "settingsNotSaved": {
+    "message": "Owah-owahan ora kasimpen. Browser ora gelem nyimpen amarga {reason}. Coba maneh."
+  },
+  "settingsNotSavedFull": {
+    "message": "Owah-owahan ora kasimpen amarga papan kanggo nyelarasake setelan wis kebak. Cekakna salah siji dhaptar ing ngisor lan coba maneh."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Owah-owahan ora kasimpen amarga browser matesi cacahing owah-owahan ing wektu cekak. Entenana sawetara menit banjur coba maneh."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Owah-owahan ora kasimpen lan browser ora menehi alesan. Coba maneh."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Owah-owahan ora kasimpen amarga bagean Visilant sing nyimpen setelan ora nanggapi. Muat ulang kaca iki. Yen isih gagal, pateni lan uripake maneh Visilant ing kaca ekstensi browser."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "liyane ora bisa diwaca dadi alamat email, mula ora dipriksa"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} panampa · {domains} domain"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} panampa · 1 domain"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Jeneng panganggo @ Domain"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Arahna pointer menyang domain utawa bukak alamat. Bakal katon {frame} ngubengi kabeh domain sing padha. Yen ora ana bingkai, ora ana alamat liya sing padha domaine."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "bingkai wungu"
+  },
+  "emailRecipientsChoose": {
+    "message": "Pilih alamat ing ndhuwur kanggo ndeleng luwih gedhe lan mbandhingake karo alamat sing kokpercaya."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · panampa kaping {n} saka {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Panampa utama. Kabeh sing nampa layang bisa ndeleng alamat iki."
+  },
+  "emailFieldCcHelp": {
+    "message": "Nampa salinan supaya ngerti isine. Kabeh sing nampa layang bisa ndeleng alamat iki."
+  },
+  "emailFieldBccHelp": {
+    "message": "Nampa salinan kanthi sesidheman. Panampa liyane ora bisa ndeleng alamat iki."
+  },
+  "cautionsOne": {
+    "message": "1 bab perlu digatekake"
+  },
+  "cautionsMany": {
+    "message": "{n} bab perlu digatekake"
+  },
+  "emailFieldTo": {
+    "message": "Kanggo"
+  },
+  "emailFieldCc": {
+    "message": "Cc"
+  },
+  "emailFieldBcc": {
+    "message": "Bcc"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Lagi mriksa situs iki"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "Tumindak nempel ditahan sedhela nalika situs iki dipriksa. Durung ana sing ditempel."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Mau Visilant durung kenal situs iki, mula tumindak nempel ditahan lan durung ana sing ditempel. Saiki kowe wis cukup kerep mampir lan situse wis dikenal. Tempel maneh."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Piranti iki kasep mriksa situs, mula tumindak nempel ditahan lan durung ana sing ditempel. Situs iki wis dikenal. Tempel maneh."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Piranti iki kasep mriksa situs, mula tumindak nempel ditahan lan durung ana sing ditempel. Pepeling ing situs iki wis dipateni. Tempel maneh."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Kaca sing lagi kokbukak"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "Situs iki ora bisa dipriksa"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Durung ana sing ditempel. Visilant durung bisa mriksa situs iki. Muat ulang kaca kanggo nyoba maneh, nanging sing wis kokketik bisa ilang. Yen wis yakin ora kliru situs, penceten “Idini nempel” banjur tempel maneh."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Ngerti"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant mbukak pranala ing latar mburi kaya tamu sing durung mlebu akun. Katrangan kanggo mlebu akun ora dikirim, nanging kabeh situs sing diliwati nganti sing pungkasan weruh kunjungan saka alamat IP-mu. Yen mbukak pranala langsung nindakake apa-apa, upamane ngesahake email utawa mandheg langganan, tumindak kuwi bakal kelakon. Pranala sing mung kena dienggo sepisan bisa ora kena dienggo maneh. Kadhang Visilant ora ngerti tujuane amarga kaca kudu dibukak ing browser tenan dhisik."
+  },
+  "addressSpellingHelp": {
+    "message": "Alamat nganggo aksara saliyane a nganti z Latin biasa duwe rong wujud: sing gampang diwaca lan wujud sandhi nganggo xn-- sing diarani punycode. Alamat iku siji. Aksara liya bisa saemper banget karo aksara Latin, mula situs palsu bisa katon kaya situs sing kokkenal. Ing situs nganggo basa kuwi, alamat sing ana xn-- lumrah."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Priksa pranala email iki"
+  },
+  "antiTamperingParentRule": {
+    "message": "Pateni iki ditrapake kanggo sakabehing situs. Yen diuripake maneh uga kanggo sakabehing situs:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Pepeling ing situs iki wis dipateni"
+  },
+  "ignoredSiteResume": {
+    "message": "Uripake"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Kowe milih ora diwelingi maneh ing situs iki. Uripake maneh supaya ana pepeling nalika ngetik, nyalin, lan nempel."
+  },
+  "warningsActiveNotice": {
+    "message": "Pepeling ing situs iki urip"
+  },
+  "warningsActiveTooltip": {
+    "message": "Pepeling nalika ngetik, nyalin, lan nempel aktif ing kene. Yen dipateni, pepeling telu-telune mandheg nganti kokuripake maneh saka jendhela iki."
+  },
+  "ignoredSiteSilence": {
+    "message": "Pateni"
+  },
+  "silencedSitesTitle": {
+    "message": "Situs sing pepelinge dipateni"
+  },
+  "silencedFamiliarNote": {
+    "message": "Saiki wis dikenal, mula pancen ora bakal ana pepeling:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Busak saka dhaptar"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Busak situs saka dhaptar yen wis dikenal"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Situs sing saiki wis dikenal langsung dibusak. Liyane dibusak nalika koktekani maneh sawise dikenal supaya ana pepeling maneh yen sarate digawe luwih ketat. Situs sing wis dikenal nalika pepelinge kokpateni tetep ana."
+  },
+  "silencedSitesDesc": {
+    "message": "Situs sing pepelinge kokpateni saka jendhela Visilant, siji saben larik. Busak larike supaya pepelinge urip maneh."
+  },
+  "silencedSitesRejected": {
+    "message": "Ora kasimpen amarga iki dudu jeneng situs:"
+  },
+  "addressCharInvisible": {
+    "message": "Karakter sing ora katon $1. Senajan ora kokdeleng, iki klebu perangan alamat."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 dudu aksara a nganti z, angka 0 nganti 9, utawa tandha sambung"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 dudu aksara Latin, angka, utawa tandha biasa"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 katon kaya titik nanging sejatine karakter liya"
+  },
+  "addressTrailingDot": {
+    "message": "Ana titik ing pucuk alamat. Tetep tumuju menyang situs sing padha."
+  },
+  "familiarityFactPassed": {
+    "message": "Kacukupan"
+  },
+  "familiarityFactFailed": {
+    "message": "Durung kacukupan"
+  },
+  "familiarityFactResult": {
+    "message": "Asil"
+  },
+  "framesTurnOff": {
+    "message": "Dhelikake bingkai perangan alamat, saiki urip"
+  },
+  "framesTurnOn": {
+    "message": "Tuduhake bingkai perangan alamat, saiki mati"
+  },
+  "addressDisplayGroup": {
+    "message": "Carane nuduhake alamat"
+  },
+  "linkInterceptCancel": {
+    "message": "Aja dibukak"
+  },
+  "statusChecking": {
+    "message": "Lagi mriksa"
+  },
+  "popupTextSize": {
+    "message": "Ukuran tulisan"
+  },
+  "popupTextSmaller": {
+    "message": "Cilikna tulisan"
+  },
+  "popupTextLarger": {
+    "message": "Gedhekna tulisan"
+  },
+  "addressFramesLabel": {
+    "message": "Bingkai saben perangan alamat"
+  },
+  "addressPartsAsk": {
+    "message": "Tegese saben perangan alamat iki"
+  },
+  "addressPartUserText": {
+    "message": "Sing duwe domain menehi jeneng iki. Ing layanan email umum sapa wae bisa milih jenenge dhewe."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Undhakan sadurunge jeneng situs"
+  },
+  "addressPartLevelsText": {
+    "message": "Sing duwe situs bisa nulis apa wae ing kene lan ngowahi kapan wae. Jeneng sing kokkenal ing kene ora mbuktekake apa-apa."
+  },
+  "addressPartNameTitle": {
+    "message": "Jeneng situse dhewe"
+  },
+  "addressPartNameText": {
+    "message": "Sajrone jeneng iki isih dicekel sing ndhaptar, wong liya ora bisa duwe jeneng sing padha ing sangisore {ending}"
+  },
+  "addressPartEndingTitle": {
+    "message": "Panambang"
+  },
+  "addressPartEndingText": {
+    "message": "Sing ndhaptar jeneng milih saka dhaptar. Iki ora nuduhake sapa sing duwe situs."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Platform kanggo sapa wae sing arep nggawe situs"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} mung salah siji panganggone, dudu platforme dhewe."
+  },
+  "addressFramesLegend": {
+    "message": "Saben alamat dituduhake per perangan. Bingkai nuduhake sapa sing nguwasani saben perangan:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Garis pedhot-pedhot: undhakan sadurunge jeneng situs."
+  },
+  "addressFramesLegendName": {
+    "message": "Garis wutuh kanthi latar warna: jeneng situse dhewe."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Kothak klawu lonjong: panambang."
+  },
+  "addressFramesLegendTones": {
+    "message": "Bingkai abang nandhani perangan sing ana tandha bebaya, jingga kanggo sing perlu digatekake."
+  },
+  "addressFramesDesc": {
+    "message": "Saben perangan alamat diwenehi bingkai. Sing nuduhake sapa sing duwe situs diwenehi bingkai luwih kandel. Yen dipateni, tulisane sing dikandelake."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Rerangken sing dawa kaya iki bisa njalari jeneng situs asline ora katon ing layar."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "Ora ana jeneng situs sing bisa dititeni."
+  },
+  "emailFieldSubject": {
+    "message": "Jejer"
+  },
+  "emailFieldBody": {
+    "message": "Isi layang"
+  },
+  "emailRemotePublicHint": {
+    "message": "Dhaptar sing kokundhuh nyebut iki layanan email umum sing sapa wae bisa ndhaptar. Pamriksa tetep manut kunjunganmu."
+  },
+  "redFlagsOne": {
+    "message": "1 tandha bebaya"
+  },
+  "redFlagsMany": {
+    "message": "{n} tandha bebaya"
+  },
+  "linkInterceptHeading": {
+    "message": "Mandheg lan takon sadurunge mbukak pranala"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Kothak iki nuduhake apa sing dingerteni Visilant sadurunge pranala dibukak. Yen ora cocog karo alesan sing dicenthang, pranala langsung dibukak."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Yen ana paling ora {n} tandha bebaya"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Tandha bebaya yaiku akal-akalan ing pranala: jeneng pangecoh sadurunge @, domain kondhang ing njero domain liya, aksara campuran, alamat IP umum tanpa jeneng, jeneng saemper situs sing kokkenal, utawa tulisan sing nyebut situs liya. Pranala tetep diendhegake senajan tumuju situs sing wis dikenal."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Yen liwat layanan pranala cekak"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Pranala cekak ndhelikake tujuane. Kowe bisa nututi saka kothak iki kanggo ndeleng tujuan satemene."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Pranala ana ing pigura dhewe ing kaca dadi Visilant ora bisa mbukak langsung saka kono. Menehi idin durung mbukak pranala. Klik maneh sajrone semenit."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Uga ing situse layanan kuwi dhewe"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Ana situs sing ngliwatake kabeh pranala menyang layanane dhewe, kaya X nganggo t.co. Yen ora dicenthang, pranala ing kana mung diendhegake yen ana tandha bebaya."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Yen tumuju situs sing durung dikenal"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "Ing kaca sing lagi sepisan kokbukak, meh kabeh pranala bisa kena. Senajan ora dicenthang, isih ana pepeling yen kowe ngetik ing situs sing durung dikenal."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Tandha bebaya ing pranala iki"
+  },
+  "listOr": {
+    "message": "utawa"
+  },
+  "mailLinkHeading": {
+    "message": "Pranala email"
+  },
+  "mailLinkNoAddress": {
+    "message": "Ora ana alamat sing bisa dipriksa. Iki isine:"
+  },
+  "helpButtonLabel": {
+    "message": "Katrangan luwih akeh"
+  },
+  "emailForwardingDomain": {
+    "message": "Layanan nerusake email"
+  },
+  "emailForwardingHint": {
+    "message": "Layang menyang alamat iki diterusake menyang kothak layang liya, mula alamate ora nuduhake sapa sejatine sing nampa."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Layanan nerusake email"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Siji saben larik, klebu subdomaine. Alamat ing kana ditandhani dadi layanan nerusake email lan ora dinilai saka kunjunganmu."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Arep ngirim layang mrene? Sing menehi alamat ndhelikake alamat asline, biasane mung kanggo nyingkiri spam, nanging kowe ora bisa ngerti sapa sing bakal maca layangmu."
+  },
+  "emailAddressDetails": {
+    "message": "Rincian alamat"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Rincian alamat ing tab anyar"
+  }
+}

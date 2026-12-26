@@ -41,12 +41,14 @@
 
 .vz-root {
   direction: ltr;
-  text-align: left;
+  text-align: start;
   font-family: var(--font-sans);
   font-size: calc(14px * var(--vz-scale, 1));
   line-height: calc(20px * var(--vz-scale, 1));
   color: var(--ink);
 }
+
+.vz-root[dir="rtl"] { direction: rtl; }
 
 /* The shadow root has no reset. Without these a <div> border draws nothing and
    a <button> draws the browser's own outset edge. :where() keeps them at zero
@@ -106,6 +108,9 @@
   vertical-align: -3px;
 }
 
+[dir="rtl"] .vz-icon--chevron-right,
+[dir="rtl"] .vz-icon--arrow-right { transform: scaleX(-1); }
+
 .vz-icon--lg { width: calc(var(--icon-lg) * var(--vz-scale, 1)); height: calc(var(--icon-lg) * var(--vz-scale, 1)); }
 
 .tone-safe { color: var(--safe); }
@@ -117,6 +122,7 @@
 /* ---------- Address ---------- */
 
 .vz-addr {
+  direction: ltr;
   font-family: var(--font-mono);
   font-weight: 500;
   letter-spacing: 0.02em;
@@ -651,7 +657,7 @@
 .vz-btn--quiet:hover { background: var(--brand-tint); }
 
 .vz-btn--sm { min-height: calc(var(--control-sm) * var(--vz-scale, 1)); padding: 0 10px; font-size: calc(13px * var(--vz-scale, 1)); }
-.vz-btn--block { width: 100%; }
+.vz-btn--block { width: 100%; white-space: normal; overflow-wrap: anywhere; }
 /* A quiet button that lines up with the text edge above it */
 /* A flush button reads as a line of text, a disclosure most often, and wraps like
    one: kept on one line it set the width of the whole card at a large text size */
@@ -680,7 +686,7 @@
 .vz-iconbtn--sm .vz-icon { width: calc(16px * var(--vz-scale, 1)); height: calc(16px * var(--vz-scale, 1)); }
 /* The smallest, for a button that sits inside a line of text, as the copy
    button after an address in a sentence does */
-.vz-iconbtn--xs { width: calc(20px * var(--vz-scale, 1)); height: calc(20px * var(--vz-scale, 1)); vertical-align: middle; margin-left: calc(2px * var(--vz-scale, 1)); }
+.vz-iconbtn--xs { width: calc(20px * var(--vz-scale, 1)); height: calc(20px * var(--vz-scale, 1)); vertical-align: middle; margin-inline-start: calc(2px * var(--vz-scale, 1)); }
 .vz-iconbtn--xs .vz-icon { width: calc(14px * var(--vz-scale, 1)); height: calc(14px * var(--vz-scale, 1)); }
 
 .vz-help { flex: none; }
@@ -703,7 +709,7 @@
   line-height: 1.45;
   letter-spacing: normal;
   font-weight: 400;
-  text-align: left;
+  text-align: start;
   white-space: normal;
   overflow-wrap: break-word;
   max-height: calc(100vh - 16px);
@@ -711,7 +717,7 @@
 }
 .vz-parts__list { display: grid; grid-template-columns: fit-content(45%) minmax(0, 1fr); gap: calc(6px * var(--vz-scale, 1)) calc(10px * var(--vz-scale, 1)); align-items: baseline; margin: 0; }
 .vz-parts__list dt { justify-self: start; }
-.vz-parts__list dd { margin: 0; color: var(--ink-2); }
+.vz-parts__list dd { overflow-wrap: anywhere; margin: 0; color: var(--ink-2); }
 .vz-parts__list dd b { color: var(--ink); }
 .vz-addr .vz-parts__mark { width: 1.4em; height: 1.4em; margin-left: 0.1em; vertical-align: middle; letter-spacing: 0; }
 .vz-addr .vz-parts__mark .vz-icon { width: 0.95em; height: 0.95em; }
@@ -790,7 +796,7 @@
 .vz-input::placeholder { color: var(--ink-3); }
 
 .vz-input--sm { height: calc(var(--control-sm) * var(--vz-scale, 1)); padding: 0 8px; font-size: calc(13px * var(--vz-scale, 1)); }
-.vz-select { appearance: none; padding-right: calc(32px * var(--vz-scale, 1)); width: 100%; }
+.vz-select { appearance: none; padding-inline-end: calc(32px * var(--vz-scale, 1)); width: 100%; }
 .vz-select--sm { height: calc(var(--control-sm) * var(--vz-scale, 1)); font-size: calc(13px * var(--vz-scale, 1)); }
 .vz-selectbox { position: relative; display: inline-grid; }
 
@@ -798,7 +804,7 @@
 .vz-selectbox::after {
   content: "";
   position: absolute;
-  right: calc(13px * var(--vz-scale, 1));
+  inset-inline-end: calc(13px * var(--vz-scale, 1));
   top: 50%;
   width: calc(7px * var(--vz-scale, 1));
   height: calc(7px * var(--vz-scale, 1));
@@ -808,6 +814,8 @@
   transform: rotate(45deg);
   pointer-events: none;
 }
+textarea, .vz-input--addr { direction: ltr; }
+textarea:placeholder-shown, .vz-input--addr:placeholder-shown { direction: inherit; }
 .vz-input--addr { font-family: var(--font-mono); letter-spacing: 0.02em; }
 
 .vz-field { display: grid; align-content: start; gap: 6px; }
@@ -855,23 +863,23 @@
 .vz-subgroup > :first-child::after {
   content: "";
   position: absolute;
-  left: 8.5px;
+  inset-inline-start: 8.5px;
   top: 21px;
   bottom: 0;
-  border-left: 1px solid var(--line-strong);
+  border-inline-start: 1px solid var(--line-strong);
   pointer-events: none;
 }
-.vz-sub { position: relative; margin-left: 24px; }
+.vz-sub { position: relative; margin-inline-start: 24px; }
 .vz-sub::before {
   content: "";
   position: absolute;
-  left: -15.5px;
+  inset-inline-start: -15.5px;
   top: calc(-1 * var(--vz-sub-gap));
   width: 11.5px;
   height: calc(var(--vz-sub-gap) + 10.5px);
-  border-left: 1px solid var(--line-strong);
+  border-inline-start: 1px solid var(--line-strong);
   border-bottom: 1px solid var(--line-strong);
-  border-bottom-left-radius: 4px;
+  border-end-start-radius: 4px;
   pointer-events: none;
 }
 /* Greyed out while the upper box is off, the line kept whole */
@@ -1066,13 +1074,13 @@ dialog.vz-layer { width: 100%; height: 100%; }
 }
 
 .vz-table th,
-.vz-table td { padding: calc(7px * var(--vz-scale, 1)) calc(10px * var(--vz-scale, 1)); text-align: left; vertical-align: middle; }
+.vz-table td { padding: calc(7px * var(--vz-scale, 1)) calc(10px * var(--vz-scale, 1)); text-align: start; vertical-align: middle; }
 .vz-table thead th { background: var(--surface-sunken); }
 .vz-table tbody th { font-weight: 400; color: var(--ink-2); }
 .vz-table tr + tr > * { border-top: 1px solid var(--line); }
 .vz-table td + td,
 .vz-table th + td,
-.vz-table th + th { border-left: 1px solid var(--line); }
+.vz-table th + th { border-inline-start: 1px solid var(--line); }
 
 /* ---------- Phone and touch ---------- */
 

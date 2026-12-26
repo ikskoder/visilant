@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Gamit ang history mo, tinutukoy ang mga pekeng site na gumagamit ng magkahawig na titik o kopya ng tunay na pahina"
+  },
+  "securityWarning": {
+    "message": "Hindi pamilyar na site"
+  },
+  "inputWarningMessage": {
+    "message": "Nagta-type ka sa site na hindi pamilyar sa iyo. Bago maglagay ng password o detalye ng card, buksan ang Visilant sa toolbar o menu ng mga extension ng browser at tiyaking ito ang site na sadya mo."
+  },
+  "copyAction": {
+    "message": "Kopyahin"
+  },
+  "copyDone": {
+    "message": "Nakopya na"
+  },
+  "copyFailed": {
+    "message": "Hindi makopya rito"
+  },
+  "copyWarningMessage": {
+    "message": "May kinopya sa isang site na hindi pamilyar sa iyo. Baka iba ito sa pinili mo. Tingnan muna bago i-paste sa anumang mahalagang lugar."
+  },
+  "avoidShell": {
+    "message": "Kung inutusan ka ng site na pumindot ng mga key at mag-paste, halimbawa sa Run o sa terminal, huwag sumunod. May tatakbong utos na puwedeng magbigay sa iba ng kontrol sa computer mo."
+  },
+  "verifyContent": {
+    "message": "Para makita kung ano talaga ang nakopya, i-paste muna ito sa isang tala."
+  },
+  "warningSilenceHint": {
+    "message": "Para i-off ang mga babala sa site na ito, buksan ang Visilant sa toolbar o menu ng mga extension ng browser. Kapag pinapa-off sa iyo ng site ang mga babala, panloloko iyon."
+  },
+  "settings": {
+    "message": "Mga setting"
+  },
+  "onThisPage": {
+    "message": "Sa pahinang ito"
+  },
+  "generalSettings": {
+    "message": "Pangkalahatan"
+  },
+  "familiaritySettings": {
+    "message": "Mga batayan ng pagkilala sa site"
+  },
+  "familiarityIntro": {
+    "message": "Tukuyin kung kailan ituturing na pamilyar ang site. Dito nakabatay ang mga babala, kulay ng icon, pagsusuri ng link at pagpigil sa pag-paste."
+  },
+  "familiarityVisits": {
+    "message": "Mga pagbisita"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Bilang ng beses na ginamit mo ang site. Kailangan mong mag-click, mag-tap, mag-type o mag-scroll. Hindi sapat ang mag-load o mag-reload lang. Isang beses ang bilang kung wala pang isang minuto ang pagitan."
+  },
+  "familiarityActiveDays": {
+    "message": "Mga araw ng paggamit"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Bilang ng magkakaibang araw na bumisita ka. Isang araw pa rin ang sampung pagbisita sa isang hapon."
+  },
+  "familiarityAge": {
+    "message": "Araw mula sa una"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Hindi bababa sa {n} pagbisita"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Ginamit nang hindi bababa sa {n} araw"
+  },
+  "familiarityAgeCompact": {
+    "message": "Lumipas na ang hindi bababa sa {n} araw mula nang unang bumisita"
+  },
+  "familiarityAgeDesc": {
+    "message": "Bilang ng araw mula sa unang naitalang pagbisita mo."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "hindi bababa sa"
+  },
+  "familiarityVisitsUnit": {
+    "message": "pagbisita"
+  },
+  "familiarityDaysUnit": {
+    "message": "araw"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Minimum na kailangan:"
+  },
+  "familiarityModeLabel": {
+    "message": "Ilang pamantayan ang dapat matugunan"
+  },
+  "familiarityModeAll": {
+    "message": "Lahat ng naka-on"
+  },
+  "familiarityModeAny": {
+    "message": "Kahit isa lang"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Takdang bilang"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Bilang na dapat matugunan"
+  },
+  "familiarityKeepOne": {
+    "message": "Kailangang may kahit isang pamantayang naka-on."
+  },
+  "familiarityShowThresholds": {
+    "message": "Ipakita ang minimum para sa bawat pamantayan"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Ipakita ang kinakailangang bilang sa tabi ng aktuwal na bilang ng site."
+  },
+  "familiarityFactCheck": {
+    "message": "Pamantayan"
+  },
+  "familiarityFactValue": {
+    "message": "Site na ito"
+  },
+  "familiarityFactNeeded": {
+    "message": "Minimum"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "May mga site na walang naitalang petsa"
+  },
+  "familiarityNeedsImportText": {
+    "message": "site ang walang tala ng mga araw ng paggamit o petsa ng unang pagbisita kaya hindi pumapasa sa mga iyon. I-import ang buong history para mapunan."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Pumunta sa pag-import ng history"
+  },
+  "displaySettings": {
+    "message": "Icon sa toolbar"
+  },
+  "displaySettingsPinNote": {
+    "message": "Para sa dalawang setting na ito, kailangang naka-pin ang icon ng Visilant sa toolbar ng browser."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Sa browser na ito, nasa Mga Extension sa menu ang icon ng Visilant. Sa icon na iyon makikita ang epekto ng dalawang setting."
+  },
+  "dynamicIcon": {
+    "message": "Nagbabagong icon"
+  },
+  "dynamicIconDesc": {
+    "message": "Pula sa hindi pamilyar na site. Kulay-abo kung naka-off ang mga babala mo para sa site na iyon."
+  },
+  "showBadge": {
+    "message": "Bilang sa icon"
+  },
+  "badgeContentLabel": {
+    "message": "Bilang na ipapakita"
+  },
+  "badgeContentDesc": {
+    "message": "Nagbabago ang kulay ayon sa resulta. Kulay-abo sa hindi pamilyar na site na naka-off ang babala. Hindi mapipili ang pamantayang naka-off."
+  },
+  "badgeContentVisits": {
+    "message": "Mga pagbisita"
+  },
+  "badgeContentActiveDays": {
+    "message": "Mga araw ng paggamit"
+  },
+  "badgeContentAge": {
+    "message": "Araw mula sa una"
+  },
+  "badgeContentChecks": {
+    "message": "Mga naipasa"
+  },
+  "showBadgeDesc": {
+    "message": "Magpakita sa icon ng isang bilang tungkol sa kasalukuyang site."
+  },
+  "notificationSettings": {
+    "message": "Mga babala"
+  },
+  "showWarningNotification": {
+    "message": "Ipakita ang mga babala"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Sa mga hindi pamilyar na site lang at sa mga pagkakataong pinili sa ibaba."
+  },
+  "notificationStyle": {
+    "message": "Saan lalabas ang babala"
+  },
+  "browserNotifications": {
+    "message": "Notification ng system"
+  },
+  "browserNotificationsDesc": {
+    "message": "Ipinapakita ng system sa labas ng pahina kaya hindi ito magagalaw ng site. Tatahimik ito sa Do Not Disturb mode."
+  },
+  "inPageNotifications": {
+    "message": "Sa pahina"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Sa mismong pahina lalabas. Hindi ito mapapatahimik ng system pero puwedeng subukang itago ng pekeng site."
+  },
+  "bothNotifications": {
+    "message": "Pareho"
+  },
+  "notificationStylePinNote": {
+    "message": "Alinman ang piliin mo, nasa labas ng pahina ang icon ng Visilant. Hindi ito kayang patahimikin, alisin o takpan ng pekeng icon ng site. Sa computer, i-pin ito sa toolbar."
+  },
+  "databaseManagement": {
+    "message": "Ang data mo"
+  },
+  "importing": {
+    "message": "Nag-i-import…"
+  },
+  "importHistoryIntro": {
+    "message": "Binabasa sa device na ito ang history ng browser para makilala ang mga site na ginagamit mo na. Walang ipinapadala kahit saan."
+  },
+  "importStatusNever": {
+    "message": "Wala pang na-import. Simulan ang pag-import sa ibaba."
+  },
+  "importStatusRunning": {
+    "message": "Kasalukuyang nag-i-import."
+  },
+  "importStatusComplete": {
+    "message": "Kumpleto na ang pag-import, kasama ang mga petsa."
+  },
+  "importStatusPartial": {
+    "message": "Nakuha na ang bilang ng pagbisita pero kulang pa ang mga petsa ng unang pagbisita at araw ng paggamit. Mag-import ulit para mapunan."
+  },
+  "importStatusInterrupted": {
+    "message": "Naputol ang pag-import at hindi pa naipagpapatuloy. Simulan ulit para ituloy kung saan ito huminto."
+  },
+  "importStatusCancelled": {
+    "message": "Inihinto ang pag-import bago matapos. Baka kulang ang bilang ng pagbisita kaya mag-import ulit."
+  },
+  "importStatusFailed": {
+    "message": "Nagka-error sa huling pag-import. Subukang mag-import ulit."
+  },
+  "importStatusUnsupported": {
+    "message": "Hindi pinapayagan ng browser na ito na basahin ng mga extension ang history kaya walang mai-import. Magiging pamilyar ang mga site habang binibisita mo ang mga ito."
+  },
+  "importLastRun": {
+    "message": "Huling pag-import"
+  },
+  "importSitesStored": {
+    "message": "site"
+  },
+  "importHistoryRun": {
+    "message": "I-import ulit ang history"
+  },
+  "importHistoryFirstRun": {
+    "message": "I-import ang history"
+  },
+  "importHistoryRunDesc": {
+    "message": "Puwedeng ulitin dahil itinutugma ang mga bilang para hindi madoble. Matatagalan kung mahaba ang history. Kahit kanselahin, mananatili ang nabasa na."
+  },
+  "statsUnknown": {
+    "message": "walang tala"
+  },
+  "statsNoneYet": {
+    "message": "wala pa"
+  },
+  "statsImportHint": {
+    "message": "I-import ang history ng browser para mapunan ito"
+  },
+  "untrackedHostBadge": {
+    "message": "hindi binibilang"
+  },
+  "untrackedHostTitle": {
+    "message": "Hindi binibilang ang pagbisita rito"
+  },
+  "untrackedHostText": {
+    "message": "Sa iisang network lang gumagana ang pangalang gaya ng localhost o printer.lan. Hindi ito mairehistro sa internet para magpanggap na ibang site. Hindi nagbibilang o nagbababala rito ang Visilant."
+  },
+  "untrackedIpBadge": {
+    "message": "IP address"
+  },
+  "untrackedIpTitle": {
+    "message": "IP address ito, hindi domain name"
+  },
+  "untrackedIpText": {
+    "message": "Address ito sa pribadong network, gaya ng router mo sa bahay. Hindi ito puwedeng ariin ng sinuman sa internet kaya hindi nagbibilang o nagbababala rito ang Visilant."
+  },
+  "resetData": {
+    "message": "I-reset ang data"
+  },
+  "visitsInfo": {
+    "message": "Lahat ng impormasyon tungkol sa pagbisita sa mga site"
+  },
+  "allSettings": {
+    "message": "Lahat ng setting"
+  },
+  "resetSelectedData": {
+    "message": "I-reset ang napiling data"
+  },
+  "confirmReset": {
+    "message": "Kumpirmahin ang pag-reset"
+  },
+  "confirmResetMessage": {
+    "message": "Sigurado ka bang gusto mong i-reset ang sumusunod na data?"
+  },
+  "cannotBeUndone": {
+    "message": "Hindi na ito mababawi"
+  },
+  "cancel": {
+    "message": "Kanselahin"
+  },
+  "reset": {
+    "message": "I-reset"
+  },
+  "languageSettings": {
+    "message": "Mga setting ng wika"
+  },
+  "selectLanguage": {
+    "message": "Pumili ng wika"
+  },
+  "languageEnglish": {
+    "message": "Ingles"
+  },
+  "languageRussian": {
+    "message": "Ruso"
+  },
+  "languageUkrainian": {
+    "message": "Ukrainian"
+  },
+  "showInputWarning": {
+    "message": "Kapag nagta-type o nagpe-paste"
+  },
+  "showInputWarningDesc": {
+    "message": "Huling pagkakataong magbabala bago mapunta sa maling site ang password, numero ng card o code mo."
+  },
+  "showCopyWarning": {
+    "message": "Kapag kumopya ka o kumopya ang site para sa iyo"
+  },
+  "showCopyWarningDesc": {
+    "message": "Maaaring iba ang mapunta sa clipboard kaysa sa pinili mo, tulad ng utos para sa terminal. Kasama rin kapag ang site mismo ang kumopya matapos mong pindutin ang isang button."
+  },
+  "bothWarningTriggers": {
+    "message": "Sa parehong pagkakataon"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Pigilin ang pag-paste sa hindi pamilyar na site"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Pipigilin ang unang pag-paste para masuri mo ang address. Payagan at mag-paste ulit, at hindi ka na tatanungin sa pahinang ito. Gumagana ito kahit naka-off ang mga babala sa itaas."
+  },
+  "pasteInterceptTitle": {
+    "message": "Pinigil ang pag-paste"
+  },
+  "pasteInterceptMessage": {
+    "message": "Wala pang na-paste. Hindi pamilyar ang site na ito. Kung password, numero ng card o code ito, tiyakin munang ito ang site na gusto mong buksan."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "Pindutin ang “Payagang mag-paste” at mag-paste ulit. Hindi ka na tatanungin sa pahinang ito."
+  },
+  "pasteInterceptAllow": {
+    "message": "Payagang mag-paste"
+  },
+  "pasteInterceptCancel": {
+    "message": "Huwag i-paste"
+  },
+  "pasteInterceptReveal": {
+    "message": "Ipakita ang laman"
+  },
+  "pasteInterceptHide": {
+    "message": "Itago ang laman"
+  },
+  "pasteInterceptChars": {
+    "message": "character"
+  },
+  "pasteInterceptKindText": {
+    "message": "Text"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Web address"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Email address"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Mga numero gaya ng numero ng card o code"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Kailan magbababala"
+  },
+  "currentDomain": {
+    "message": "Kasalukuyang address"
+  },
+  "checkedDomain": {
+    "message": "Sinuring address"
+  },
+  "baseDomain": {
+    "message": "Site"
+  },
+  "relatedDomains": {
+    "message": "Mga address sa site na ito"
+  },
+  "foldTotal": {
+    "message": "kabuuan"
+  },
+  "foldMax": {
+    "message": "pinakamataas"
+  },
+  "familySummaryTitle": {
+    "message": "Pinagsamang tala ng lahat ng address sa site na ito"
+  },
+  "shortenerHostNotice": {
+    "message": "Serbisyo sa pagpapaikli ng link. Puwedeng humantong ang mga link nito sa anumang site kaya hindi batayan ang pagbisita mo rito para makilala ang patutunguhan."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Wala nang ibang address na nakatala sa site na ito."
+  },
+  "listNumberLabel": {
+    "message": "Bilang"
+  },
+  "listShowLabel": {
+    "message": "Ipakita"
+  },
+  "listSortLabel": {
+    "message": "Ayusin"
+  },
+  "sortByName": {
+    "message": "Pangalan"
+  },
+  "sortToName": {
+    "message": "Ayusin ayon sa pangalan, ngayon ay ayon sa ipinapakitang bilang"
+  },
+  "sortToNumber": {
+    "message": "Ayusin ayon sa ipinapakitang bilang, ngayon ay ayon sa pangalan"
+  },
+  "firstVisitOn": {
+    "message": "Unang pagbisita noong"
+  },
+  "sortOrderToAsc": {
+    "message": "Ayusin nang pataas, ngayon ay pababa"
+  },
+  "sortOrderToDesc": {
+    "message": "Ayusin nang pababa, ngayon ay pataas"
+  },
+  "caseToUpper": {
+    "message": "Ipakita sa malalaking titik, ngayon ay maliliit"
+  },
+  "caseToLower": {
+    "message": "Ipakita sa maliliit na titik, ngayon ay malalaki"
+  },
+  "punycodeShowAscii": {
+    "message": "Ipakita ang naka-code na anyo (punycode), ngayon ay madaling basahin"
+  },
+  "punycodeShowUnicode": {
+    "message": "Ipakita ang madaling basahing anyo, ngayon ay naka-code (punycode)"
+  },
+  "domainOriginal": {
+    "message": "Madaling basahing anyo"
+  },
+  "domainPunycode": {
+    "message": "Naka-code na anyo (punycode)"
+  },
+  "current": {
+    "message": "Kasalukuyan"
+  },
+  "noVisitData": {
+    "message": "Wala pang naitalang pagbisita sa site na ito."
+  },
+  "visitWebsite": {
+    "message": "Magbukas ng site para makita ang alam ng Visilant tungkol dito"
+  },
+  "logoAlt": {
+    "message": "Logo ng Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Sinubukan ng pahinang ito na itago ang mga babala ng Visilant. Ginagawa ito ng mga pekeng site pero minsan ay hindi ito sinasadya ng mga tunay na site. Bago mag-type, buksan ang Visilant sa toolbar o menu ng mga extension ng browser at suriin ang site."
+  },
+  "linkSafetySettings": {
+    "message": "Pagsusuri ng link"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Ipakita ang patutunguhan ng link bago mo ito buksan."
+  },
+  "linkSafetyEnabled": {
+    "message": "Suriin ang mga link"
+  },
+  "linkTooltipTrigger": {
+    "message": "Ipakita ang pagsusuri ng link"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "Kapag itinapat ang pointer"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Lalabas kapag nakatapat ang pointer sa link. Kung sinusundan agad ang maiikling link, sa sandaling iyon ipapadala ang kahilingan."
+  },
+  "linkHoverDelay": {
+    "message": "Tagal bago lumabas ang pagsusuri"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Gaano katagal dapat nakatapat ang pointer sa link."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "seg"
+  },
+  "linkHoverDelayInstant": {
+    "message": "agad"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Sa pag-right click (menu ng konteksto)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "I-right click ang link para makita ang “Suriin ang link na ito” sa menu."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Hindi puwede sa telepono dahil walang pointer na maitatapat sa link."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Hindi puwede sa Firefox para sa Android dahil hindi nito pinapayagang magdagdag ang mga extension sa menu ng matagal na pagpindot."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Walang pointer o right click sa device na ito kaya lalabas lang ang pagsusuri sa mga link na pinigil. Piliin sa ibaba kung aling mga link ang pipigilin."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Hindi pinapayagan ng browser ang mga extension na magdagdag sa menu ng matagal na pagpindot. Lalabas na lang ang pagsusuri kapag itinapat ang pointer sa link."
+  },
+  "linkShowVisitCount": {
+    "message": "Ipakita ang batayan ng pagkilala sa site kapag sinusuri ang link"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Piliin kung kailan ililista ang mga pagbisita, araw ng paggamit at araw mula sa unang pagbisita."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Palagi"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Hindi kailanman"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Sa hindi pamilyar na site lang"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Sa pamilyar na site lang"
+  },
+  "linkShortUrlSection": {
+    "message": "Pinaikling link"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Huwag sundan"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Sundan kapag pinindot ang button"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Walang kahilingang ipapadala hangga't hindi mo pinipindot ang button sa pagsusuri ng link."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Sundan agad"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Agad na kokontakin ang bawat site na dadaanan ng pinaikling link na titingnan mo, pati ang huli, kahit hindi ka mag-click."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Ipakita ang buong address ng patutunguhan, hindi lang ang site"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Ipakita ang bawat hakbang papunta roon"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Magbigay ng opsyong sundan ang anumang link, kahit hindi kilalang maikling link"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Para sa serbisyong wala sa kasamang listahan. Kung naka-on din ang “Sundan agad”, agad na pupuntahan ang bawat link na titingnan mo."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Mga listahan ng serbisyo sa pagpapaikli ng link"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Isang address bawat linya, bawat isa ay listahan ng mga serbisyo sa plain text. Pindutin ang button para i-download."
+  },
+  "linkScopeMode": {
+    "message": "Gumagana sa"
+  },
+  "linkScopeModeDesc": {
+    "message": "Saan susuriin ang mga link. Inirerekomenda ang lahat ng site dahil puwedeng may di-inaasahang link kahit saan."
+  },
+  "linkScopeEverywhere": {
+    "message": "Lahat ng site"
+  },
+  "linkScopeWhitelist": {
+    "message": "Sa mga site na ito lang"
+  },
+  "linkScopeBlacklist": {
+    "message": "Lahat maliban sa mga site na ito"
+  },
+  "linkScopeDomains": {
+    "message": "Isang domain bawat linya"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Isa bawat linya, kasama ang mga subdomain."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Pamilyar na site"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Hindi pamilyar na site"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Hindi pa nabisita"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Ibang site ang ipinapakita ng link sa aktuwal na patutunguhan nito."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Ipinapakita"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Pupuntahan"
+  },
+  "addressMeantToReadAs": {
+    "message": "Ang basa rito"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Pangligaw lang ang pangalan bago ang @, huwag pansinin"
+  },
+  "domainMarkerIpHost": {
+    "message": "IP address, hindi domain name"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Kahit sino ay puwedeng gumawa ng site sa {platform} at hindi ang platform mismo ang nagpapatakbo ng site na ito."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "Ginawang kamukha ng {domain} pero ang tunay na site ay {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Napakaraming antas ng subdomain"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Magkakaibang alpabeto sa iisang bahagi ng address"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Mga titik na {alphabet} lang na kamukha ng mga titik na Latin"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Mukhang pangalang nakasulat sa mga titik na Latin, pero iba ang address."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Ang {name} ay nasa alpabetong {alphabet} bago ang hulaping {ending} sa titik na Latin"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "Ang {name} ay nasa alpabetong {alphabet} bago ang hulaping {ending} sa alpabetong {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "Ang {name} ay nasa alpabetong {alphabet} bago ang hulaping {ending} sa ibang alpabeto"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Inaasahan ng Visilant na iisa ang alpabeto ng pangalan at ng hulapi nito."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Para sa pangalang nasa alpabetong {alphabet}, inaasahan ng Visilant ang hulaping nasa parehong alpabeto, gaya ng {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Cyrillic"
+  },
+  "scriptGreek": {
+    "message": "Griyego"
+  },
+  "scriptArmenian": {
+    "message": "Armenian"
+  },
+  "scriptGeorgian": {
+    "message": "Georgian"
+  },
+  "scriptHebrew": {
+    "message": "Hebreo"
+  },
+  "scriptArabic": {
+    "message": "Arabe"
+  },
+  "scriptDevanagari": {
+    "message": "Devanagari"
+  },
+  "scriptBengali": {
+    "message": "Bengali"
+  },
+  "scriptThai": {
+    "message": "Thai"
+  },
+  "scriptCjk": {
+    "message": "Tsino, Hapones o Koreano"
+  },
+  "scriptOther": {
+    "message": "di-Latin"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "pamilyar mong site na"
+  },
+  "lookalikeWhoProvider": {
+    "message": "kilalang serbisyo ng email na"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Maaaring pinalitan ang ilang character ng kahawig ng mga ito para gayahin ang {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Maaaring binago ang isa o dalawang titik para gayahin ang {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Maaaring dinagdagan ng teksto para gayahin ang {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Maaaring ginagaya ang {who} {site} pero ang tunay na site ay {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Maaaring pinalitan ang hulapi para gayahin ang {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "Hindi nasuri"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Hindi nasuri ang link"
+  },
+  "linkUncheckedNotice": {
+    "message": "Hindi masuri ng Visilant ang site ngayon kaya hindi nito alam kung nabisita mo na ito. Karaniwang naaayos ito kapag ni-reload ang pahina."
+  },
+  "linkInterceptOpen": {
+    "message": "Buksan ang link"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Buksan sa bagong tab"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Payagan ang link na ito"
+  },
+  "mismatchVisitsHidden": {
+    "message": "itinago ayon sa setting"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Link sa lokal mong network"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Papunta ito sa computer mo o sa isang device sa network mo, gaya ng router, at hindi sa site sa internet. Magagamit ng web page ang ganitong link para baguhin ang mga setting ng device."
+  },
+  "linkInterceptTitle": {
+    "message": "Papunta sa hindi pamilyar na site"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Pinaikling link"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Pagsusuri ng link"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Kung papunta ka sana sa site na ginagamit mo, baka peke ito at ginawa para nakawin ang password o pera mo. Buksan ang site sa karaniwang paraan, mula sa bookmark o sa pag-type ng address."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Detalye ng site"
+  },
+  "linkInterceptContinue": {
+    "message": "Buksan pa rin"
+  },
+  "linkInterceptStatus": {
+    "message": "Katayuan"
+  },
+  "linkTooltipDestination": {
+    "message": "Patutunguhan"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Detalye ng site sa bagong tab"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Suriin ang link na ito"
+  },
+  "linkTooltipShortener": {
+    "message": "Pinaikling link"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Tunay na patutunguhan"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Sinusundan ang link…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Papasok ang link na ito sa sarili mong network, sa router o computer na malapit sa iyo. Doon humihinto ang Visilant kaya hindi alam ang huling patutunguhan."
+  },
+  "linkTooltipResolveError": {
+    "message": "Hindi makita ang patutunguhan ng link"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Sinundan ng Visilant ang link at nanatili ito sa parehong site."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "Hindi makita ang patutunguhan ng maikling link. Baka sira ito o hinarang ng serbisyo ang pagsusuri."
+  },
+  "linkResolveTry": {
+    "message": "Hanapin ang patutunguhan"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Kapag sinundan ang pinaikling link, makikita ng bawat site sa daan pati ng huli ang pagbisita mula sa IP address mo. Baka hindi mo na magamit ang link na pang-isang beses lang. Walang pahinang ipapakita o script na tatakbo."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Subukang muli"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Nakatago ang tunay na patutunguhan ng link na ito."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Mga hakbang papunta roon"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "malamang"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Binuksan ng Visilant ang link bilang bisitang hindi naka-sign in. Puwedeng magpakita ang site ng ibang pahina kapag naka-sign in ka kaya baka iba ang bagsakan mo. May mga pahina ring sa tunay na browser lang tutuloy sa kasunod na site. Hindi ito ginagawa ng Visilant."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Markahan bilang serbisyo sa pagpapaikli ng link"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Mga idinagdag mong serbisyo sa pagpapaikli ng link"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Isa bawat linya, kasama ang mga subdomain. Idaragdag sa kasamang listahan."
+  },
+  "antiTamperingSettings": {
+    "message": "Proteksyon sa pakikialam"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Nagbababala kapag itinago ng pahina ang mga babala ng Visilant. Puwedeng ibukod sa ibaba ang tunay na site na nagdudulot ng maling alarma, pero maitatago na nito ang mga babala nang di napapansin. Isama lang ang mga site na tiwala ka."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Mga ibinukod na domain"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Isa bawat linya, kasama ang mga subdomain. Naka-off ang proteksyon sa pakikialam sa mga site na ito."
+  },
+  "antiTamperingProtected": {
+    "message": "Binabantayan kung itinatago ng site ang mga babala ng Visilant"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Hindi binabantayan kung itinatago ng site ang mga babala ng Visilant"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "I-off"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "I-on"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Binabantayan ng Visilant kung itinatago ng pahina ang mga babala nito. Maaaring gawin ito ng pekeng site."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Binabantayan ng Visilant ang site na ito. Babalaan ka kapag itinago nito ang mga babala. I-off lang kung maling alarma sa site na kilala mo talaga. Gusto ng pekeng site na i-off mo ito."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Hindi binabantayan ang site na ito kaya hindi mapapansin kung itatago nito ang mga babala. I-on ulit kapag wala nang maling alarma rito."
+  },
+  "themeSettings": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Ayon sa system"
+  },
+  "themeLight": {
+    "message": "Maliwanag"
+  },
+  "themeDark": {
+    "message": "Madilim"
+  },
+  "emailTooltipTitle": {
+    "message": "Email address"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Iba ang address na nakasulat sa link sa aktuwal na padadalhan ng email."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Padadalhan"
+  },
+  "emailMismatchHowTo": {
+    "message": "Sa magkahiwalay na column ang mga bahaging magkaiba. Ang magkapareho ay isang beses lang makikita sa pinagsamang column."
+  },
+  "emailUsernameLabel": {
+    "message": "Username"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Wala sa teksto ng link"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Padadalhan (ika-{n} sa {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Hindi batay sa pagbisita dahil walang direktang nagbubukas ng domain na ito"
+  },
+  "emailTooltipParams": {
+    "message": "Mga detalye ng email na nakalagay na"
+  },
+  "emailSuspiciousPattern": {
+    "message": "May kilalang hulapi sa gitna ng domain"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "May isang di-nakikitang character sa username. Kapag inalis, magkamukha pa rin pero iba na ang address."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "May {n} di-nakikitang character sa username. Kapag inalis, magkamukha pa rin pero iba na ang address."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Isang titik sa username ang mukhang Latin pero {alphabet} talaga."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "May {n} titik sa username na mukhang Latin pero {alphabet} talaga."
+  },
+  "emailLocalReadsAs": {
+    "message": "Mukhang {reads} pero ibang address ito."
+  },
+  "emailLocalPassesFor": {
+    "message": "Mukhang username na nasa mga titik na Latin pero ibang pangalan ito."
+  },
+  "emailLocalStyled": {
+    "message": "May malalapad o estilong anyo ng titik o numero sa username. Mukhang {reads} pero ibang address ito."
+  },
+  "emailLocalMixed": {
+    "message": "Magkahalo ang mga titik na Latin at {alphabet} sa username. May mga serbisyo ng email na hindi makapagpadala sa ganitong address."
+  },
+  "emailLocalMarks": {
+    "message": "May mga marka ang mga titik na wala sa karaniwang a hanggang z. Kapag inalis, ang {plain} ay ibang address."
+  },
+  "emailLocalScript": {
+    "message": "Nakasulat ang username sa {alphabet} sa halip na Latin. May mga serbisyo ng email na hindi makapagpadala sa ganitong address."
+  },
+  "emailLocalOther": {
+    "message": "May ibang character sa username bukod sa karaniwang titik na Latin, numero at simbolo. May mga serbisyo ng email na hindi makapagpadala sa ganitong address."
+  },
+  "emailOpenMailApp": {
+    "message": "Buksan ang email app"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Suriin ang piniling teksto gamit ang Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "I-scan ang QR code gamit ang Visilant"
+  },
+  "qrNotFound": {
+    "message": "Walang nakitang QR code sa larawan"
+  },
+  "qrDecodeError": {
+    "message": "Hindi mabasa ang larawang ito"
+  },
+  "qrNotificationContents": {
+    "message": "Hindi masuri ng Visilant ang code rito. I-reload ang pahina at i-scan ulit. Nilalaman ng code:"
+  },
+  "qrPayloadType": {
+    "message": "Uri ng nilalaman"
+  },
+  "qrTypeTel": {
+    "message": "Numero ng telepono"
+  },
+  "qrTypeWifi": {
+    "message": "Wi-Fi network"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Lokasyon"
+  },
+  "qrTypeText": {
+    "message": "Text"
+  },
+  "checkFieldTitle": {
+    "message": "Suriin ang link, email address o QR code"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Mag-paste ng link, domain o email address"
+  },
+  "checkFieldButton": {
+    "message": "Suriin"
+  },
+  "checkFieldPasteHint": {
+    "message": "O i-paste o i-drop ang larawan ng QR code rito"
+  },
+  "checkFieldInvalid": {
+    "message": "Walang masuri. Maglagay ng link, domain o email address"
+  },
+  "checkFieldSelectFile": {
+    "message": "Pumili ng larawan ng QR code"
+  },
+  "emailPublicProvider": {
+    "message": "Pampublikong serbisyo ng email"
+  },
+  "emailPublicProviderHint": {
+    "message": "Kahit sino ay maaaring magparehistro rito. Sa username tumingin, hindi lang sa domain."
+  },
+  "emailDisposableDomain": {
+    "message": "Pansamantalang serbisyo ng email"
+  },
+  "emailDisposableHint": {
+    "message": "Kahit sino ay makakagawa ng address dito sa ilang segundo nang hindi nagpapakilala. Halos hindi ito ginagamit ng tunay na mga kompanya."
+  },
+  "emailCaveatTitle": {
+    "message": "Kahina-hinala ba ang natanggap mong email? Basahin muna ito"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Ang address lang ang nasuri, hindi ang mensahe o ang server na nagpadala. Hindi garantiya ang nasa itaas na ligtas ang mensahe."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Kahit isang character lang sa username ang palitan, puwede nang magpanggap. Kung may dati nang mensahe mula sa taong ito, ihambing ang mga address."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Maaari ring ma-hack ang tunay na nagpadala. Pag-isipang mabuti ang ipinagagawa sa iyo sa mensahe."
+  },
+  "emailCaveatLinks": {
+    "message": "Masusuri rin ng Visilant ang mga link at QR code sa mensahe. Bago buksan ang site na hindi mo pa nagagamit, tingnan sa {virustotal-url} o {urlscan} kung naiulat na itong mapanganib."
+  },
+  "emailCaveatAttachments": {
+    "message": "Huwag buksan ang attachment kung hindi ka sigurado. Magtanong sa taong pinagkakatiwalaan o ipadala ang file sa {virustotal-file}. Kung duda ka, huwag na itong i-download."
+  },
+  "addressCompareTitle": {
+    "message": "Ihambing sa pinagkakatiwalaang address"
+  },
+  "addressCompareHint": {
+    "message": "Mag-paste ng address na alam mong tama, halimbawa mula sa naunang mensahe. Mamarkahan ang lahat ng pagkakaiba."
+  },
+  "addressComparePlaceholder": {
+    "message": "Address mula sa naunang mensahe"
+  },
+  "addressCompareChecked": {
+    "message": "Sinusuri"
+  },
+  "addressCompareKnown": {
+    "message": "Pinagkakatiwalaan"
+  },
+  "addressCompareIdentical": {
+    "message": "Eksaktong magkapareho ang mga address"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Pareho ang address, nagkaiba lang sa laki ng titik. Hindi mahalaga ang laki ng titik sa domain at karaniwan ay ganoon din sa username para sa mga mail server."
+  },
+  "addressCompareDiffers": {
+    "message": "Magkaiba ang address sa {n} character"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Magkaiba ang address sa 1 character"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "Walang nakitang email address sa tekstong iyon"
+  },
+  "emailListsTitle": {
+    "message": "Mga email address"
+  },
+  "emailListsDesc": {
+    "message": "Mga dagdag mo sa kasamang listahan para sa pagsusuri ng email address."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Mga pampublikong serbisyo ng email"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Isa bawat linya, kasama ang mga subdomain. Mamarkahan bilang pampublikong serbisyo ng email at hindi huhusgahan ayon sa pagbisita mo."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Mga pansamantalang serbisyo ng email"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Isa bawat linya, kasama ang mga subdomain. Mamarkahan bilang pansamantalang serbisyo ng email at hindi huhusgahan ayon sa pagbisita mo."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Mga listahan ng pansamantalang serbisyo ng email"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Isang address bawat linya, bawat isa ay listahan ng domain sa plain text."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Mga listahan ng pampublikong serbisyo ng email"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Isang address bawat linya, bawat isa ay listahan ng domain sa plain text. Kung sa mga listahang ito lang lumilitaw ang domain, batay pa rin sa pagbisita mo ang pasya at may tala na kahit sino ay puwedeng magparehistro."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "I-update ngayon"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Mga domain na na-load"
+  },
+  "emailDisposableUpdateError": {
+    "message": "Hindi ma-load ang listahan. Suriin ang address"
+  },
+  "checkPanelTitle": {
+    "message": "Pagsusuri ng address"
+  },
+  "closeDialog": {
+    "message": "Isara"
+  },
+  "emailDomainLabel": {
+    "message": "Domain"
+  },
+  "externalLookupsTitle": {
+    "message": "Suriin sa ibang serbisyo"
+  },
+  "externalLookupsCaveat": {
+    "message": "Bawat link ay magbubukas ng ibang site sa tab sa background. Makikita ng site ang domain na sinusuri at ang IP address mo."
+  },
+  "lookupServicesDesc": {
+    "message": "Isa bawat linya, gaya ng Pangalan = https://example.com/check/{domain}. HTTPS link lang na may {domain} ang tinatanggap. Burahin ang laman para walang ipakitang link."
+  },
+  "lookupServicesNote": {
+    "message": "Mga link lang ito. Walang kahilingang ipapadala hangga't hindi ka nagki-click."
+  },
+  "optionsVerbose": {
+    "message": "Mga paliwanag"
+  },
+  "optionsVerboseDesc": {
+    "message": "Magpakita ng paliwanag na gaya nito sa ilalim ng bawat setting sa pahina."
+  },
+  "sectionReset": {
+    "message": "Ibalik ang orihinal na mga setting ng seksyong ito"
+  },
+  "emailDisposableSources": {
+    "message": "pinagmulan"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "nabigo"
+  },
+  "welcomeTitle": {
+    "message": "Handa na ang Visilant"
+  },
+  "welcomeSubtitle": {
+    "message": "May isang bagay nang naihanda para sa iyo."
+  },
+  "welcomeWhyTitle": {
+    "message": "Bakit binasa ang history mo"
+  },
+  "welcomeWhyBody": {
+    "message": "Nagbababala ang Visilant sa mga hindi pamilyar na site kaya kailangan muna nitong kilalanin ang mga ginagamit mo. Ito ang dahilan kung bakit minsan nitong binasa ang history ng browser."
+  },
+  "welcomeStatusReading": {
+    "message": "Binabasa ang history ng browser…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Sine-save ang mga nakita…"
+  },
+  "welcomeStatusDone": {
+    "message": "Hindi ka babalaan sa mga site na madalas mong gamitin. Babalaan ka sa bago at bihira mong bisitahin."
+  },
+  "welcomeStatusFailed": {
+    "message": "Hindi natapos ang pag-import kaya itinuturing pa rin ng Visilant na bago ang lahat ng site. Maaari mong subukang muli."
+  },
+  "welcomeStatusCancelled": {
+    "message": "Inihinto ang pag-import bago matapos. Puwede mo itong ulitin."
+  },
+  "welcomeDetailsRunning": {
+    "message": "Nabilang na ang mga pagbisita. Kinukumpleto pa ang mga petsa ng unang pagbisita at araw ng paggamit. Baka may babala muna kahit sa mga pamilyar na site."
+  },
+  "welcomeKeepOpen": {
+    "message": "Puwede mong isara ang pahinang ito at magpatuloy sa pag-browse. Kung isasara ang browser, itutuloy ang pag-import sa susunod mula sa hinintuan."
+  },
+  "welcomeTabDone": {
+    "message": "Tapos na ang pag-import"
+  },
+  "welcomeDetailsFailed": {
+    "message": "Nabilang na ang mga pagbisita pero hindi natapos ang pagkuha ng mga petsa ng unang pagbisita at araw ng paggamit. Baka may babala kahit sa mga pamilyar na site hangga't hindi ito kumpleto."
+  },
+  "welcomeSavedTitle": {
+    "message": "Ano ang na-save"
+  },
+  "welcomeSavedHostname": {
+    "message": "ang host name ng site, gaya ng example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "kung ilang beses kang bumisita"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "ang petsa ng unang naitalang pagbisita"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "kung kailan ka huling bumisita"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "kung ilang magkakaibang araw kang bumisita"
+  },
+  "welcomeSavedRetention": {
+    "message": "Binubura ng browser ang lumang history. Kahit matagal mo nang ginagamit ang site, baka mas kaunti ang bilang o mas huli ang unang petsa kaysa inaasahan mo. Mula ngayon, sariling bilang na ang itatala ng Visilant."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Walang binasa at wala ring kailangang basahin."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Bakit tahimik sa simula"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Nagbababala ang Visilant sa mga hindi pamilyar na site, pero hindi nagbibigay ang browser na ito ng history sa mga extension. Sa simula, kahit ang site na ilang taon mo nang gamit, gaya ng bangko mo, ay ituturing na hindi pamilyar hanggang sapat na ang pagbisita mo."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Ano ang itinatala habang nagba-browse ka"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Mula lang sa unang pagbukas mo ng site. Walang itatala mula sa nakaraan."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Ano ang hindi na-save"
+  },
+  "welcomeNotSaved": {
+    "message": "Mga address at pamagat ng pahina, hinanap mo at anumang na-type mo."
+  },
+  "welcomeStorageTitle": {
+    "message": "Saan ito nakatago"
+  },
+  "welcomeStorageBody": {
+    "message": "Sa browser na ito sa device na ito. Walang server o account ang Visilant at mabubura mo ang lahat sa mga setting."
+  },
+  "welcomeOpenSettings": {
+    "message": "Buksan ang mga setting"
+  },
+  "welcomeDone": {
+    "message": "Tapos na"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Silipin ang mga setting"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Hindi nangongolekta ang Visilant ng datos ng paggamit. Ang mga paunang setting ay tantiya lang ng gumawa sa nababagay sa karamihan. Mababago mo kung ano ang magbababala, kailan at paano."
+  },
+  "emailMailSitesLabel": {
+    "message": "Mga site para sa pagbabasa ng email"
+  },
+  "emailMailSitesDesc": {
+    "message": "Kung saan binabasa ang email ng bawat domain, isa bawat linya, gaya ng gmail.com = mail.google.com. Kasama na ang mga kilalang serbisyo."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Mga listahan ng site para sa pagbabasa ng email"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Isang address bawat linya, bawat isa ay listahang nasa anyong inilarawan sa itaas."
+  },
+  "mailSiteLabel": {
+    "message": "Binabasa ang email sa"
+  },
+  "mailSiteNote": {
+    "message": "Sa site na ito binabasa ang email para sa domain kaya mas mahalaga ang pagbisita rito kaysa sa domain mismo."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "May mga site na mas luma pa sa natitirang history"
+  },
+  "familiarityNoDatesText": {
+    "message": "site ang walang tala ng araw ng paggamit o petsa ng unang pagbisita at wala na rin ang mga ito sa history ng browser. Patuloy na hindi papasa ang mga site sa dalawang pamantayang ito."
+  },
+  "familiarityNoImportTitle": {
+    "message": "May mga site nang binisita bago pa ang Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "site ang walang tala ng araw ng paggamit o petsa ng unang pagbisita at hindi nagbibigay ng history ang browser sa mga extension. Patuloy na hindi papasa ang mga site sa dalawang pamantayang ito."
+  },
+  "settingsNotSaved": {
+    "message": "Hindi na-save ang pagbabago. Tumanggi ang browser sa ganitong dahilan: {reason}. Subukang muli."
+  },
+  "settingsNotSavedFull": {
+    "message": "Hindi na-save ang pagbabago dahil puno na ang imbakan ng mga naka-sync na setting. Paikliin ang isa sa mga listahan sa ibaba at subukang muli."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Hindi na-save ang pagbabago dahil limitado ang pinapayagang pagbabago sa maikling panahon. Maghintay ng ilang minuto at subukang muli."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Hindi na-save ang pagbabago at walang ibinigay na dahilan ang browser. Subukang muli."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Hindi na-save ang pagbabago dahil hindi tumugon ang bahagi ng Visilant na nagse-save ng mga setting. I-reload ang pahina. Kung hindi pa rin gumana, i-off at i-on ulit ang Visilant sa pahina ng mga extension."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "pa ang hindi mukhang email address kaya hindi nasuri"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} tatanggap · {domains} domain"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} tatanggap · 1 domain"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Username @ Domain"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Itapat ang pointer sa domain o buksan ang address. Lilitaw ang {frame} sa palibot ng bawat kaparehong domain. Kung walang lilitaw, walang ibang address sa domain na iyon."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "lilang kuwadro"
+  },
+  "emailRecipientsChoose": {
+    "message": "Pumili ng address sa itaas para palakihin at ihambing sa pinagkakatiwalaan mong address."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · ika-{n} sa {total} tatanggap"
+  },
+  "emailFieldToHelp": {
+    "message": "Pangunahing tatanggap. Makikita ng lahat ng tatanggap ang address na ito."
+  },
+  "emailFieldCcHelp": {
+    "message": "Makakatanggap ng kopya para may alam sa usapan. Makikita ng lahat ng tatanggap ang address na ito."
+  },
+  "emailFieldBccHelp": {
+    "message": "Makakatanggap ng lihim na kopya. Hindi makikita ng ibang tatanggap ang address na ito."
+  },
+  "cautionsOne": {
+    "message": "1 dapat tingnan"
+  },
+  "cautionsMany": {
+    "message": "{n} dapat tingnan"
+  },
+  "emailFieldTo": {
+    "message": "Para kay"
+  },
+  "emailFieldCc": {
+    "message": "Cc"
+  },
+  "emailFieldBcc": {
+    "message": "Bcc"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Sinusuri ang site na ito"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "Pansamantalang pinipigil ang pag-paste habang sinusuri ang site. Wala pang na-paste."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Pinigil ang pag-paste dahil hindi pa kilala ng Visilant ang site. Walang na-paste. Dahil sa mga pagbisita mo, pamilyar na ito ngayon. Mag-paste ulit."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Hindi nasuri agad ng device ang site kaya pinigil ang pag-paste at walang na-paste. Pamilyar ang site na ito. Mag-paste ulit."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Hindi nasuri agad ng device ang site kaya pinigil ang pag-paste at walang na-paste. Naka-off ang mga babala sa site na ito. Mag-paste ulit."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Pahinang binubuksan mo"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "Hindi masuri ang site na ito"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Walang na-paste. Hindi masuri ng Visilant ang site sa ngayon. I-reload para subukang muli, pero baka mawala ang na-type mo. Kung tiyak kang nasa tamang site, pindutin ang “Payagang mag-paste” at mag-paste ulit."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Naiintindihan ko"
+  },
+  "linkResolveHelp": {
+    "message": "Binubuksan ng Visilant ang link sa background bilang bisitang hindi naka-sign in. Hindi ipinapadala ang mga detalye ng pag-sign in mo, pero makikita ng bawat site na dinaanan, pati ng huli, ang pagbisita mula sa IP address mo. Kung may nangyayari agad sa pagbukas ng link, tulad ng pagkumpirma ng email o paghinto ng subscription, mangyayari na iyon. Baka hindi mo na magamit ang link na pang-isang beses lang. May mga pahinang kailangang buksan sa tunay na browser bago malaman kung saan tutuloy ang link."
+  },
+  "addressSpellingHelp": {
+    "message": "May dalawang anyo ang domain na may titik bukod sa karaniwang a hanggang z na Latin: ang madaling basahin at ang naka-code na may xn-- na tinatawag na punycode. Iisa ang address. May mga titik sa ibang alpabeto na kamukhang-kamukha ng Latin kaya puwedeng magmukhang pamilyar ang pekeng site. Normal ang xn-- sa site na gumagamit ng wikang iyon."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Suriin ang link na ito ng email"
+  },
+  "antiTamperingParentRule": {
+    "message": "Naka-off ito para sa buong site. Sa buong site din ito muling io-on:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Naka-off ang mga babala para sa site na ito"
+  },
+  "ignoredSiteResume": {
+    "message": "I-on"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Pinili mong hindi na babalaan sa site na ito. I-on ulit para ibalik ang mga babala sa pag-type, pagkopya at pag-paste."
+  },
+  "warningsActiveNotice": {
+    "message": "Naka-on ang mga babala para sa site na ito"
+  },
+  "warningsActiveTooltip": {
+    "message": "Aktibo rito ang babala sa pag-type, pagkopya at pag-paste. Kapag ini-off, titigil ang tatlo para sa site hanggang i-on mo ulit sa window na ito."
+  },
+  "ignoredSiteSilence": {
+    "message": "I-off"
+  },
+  "silencedSitesTitle": {
+    "message": "Mga site na naka-off ang mga babala"
+  },
+  "silencedFamiliarNote": {
+    "message": "Pamilyar na kaya hindi ka na rin naman babalaan dito:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Alisin sa listahan"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Alisin sa listahan ang site kapag pamilyar na"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Aalisin agad ang mga pamilyar na site at ang iba sa susunod na pagbisita kapag pamilyar na, para bumalik ang babala kung hihigpitan ang mga pamantayan. Mananatili ang site na pamilyar na noong ini-off mo ang babala nito."
+  },
+  "silencedSitesDesc": {
+    "message": "Mga site na ini-off mo ang babala mula sa window ng Visilant, isa bawat linya. Burahin ang linya para ibalik ang mga babala."
+  },
+  "silencedSitesRejected": {
+    "message": "Hindi na-save dahil hindi ito mga pangalan ng site:"
+  },
+  "addressCharInvisible": {
+    "message": "Di-nakikitang character na $1. Bahagi ito ng address kahit hindi mo makita."
+  },
+  "addressCharNotPlain": {
+    "message": "Ang $1 ay hindi titik a hanggang z, numero 0 hanggang 9, o gitling"
+  },
+  "addressCharNotAscii": {
+    "message": "Ang $1 ay hindi karaniwang titik na Latin, numero o simbolo"
+  },
+  "addressNotPlainDot": {
+    "message": "Mukhang tuldok ang $1 pero ibang character ito"
+  },
+  "addressTrailingDot": {
+    "message": "May tuldok sa pinakadulo. Pareho pa rin ang site na pupuntahan."
+  },
+  "familiarityFactPassed": {
+    "message": "Pasado"
+  },
+  "familiarityFactFailed": {
+    "message": "Hindi pasado"
+  },
+  "familiarityFactResult": {
+    "message": "Resulta"
+  },
+  "framesTurnOff": {
+    "message": "Alisin ang kuwadro sa mga bahagi ng address, ngayon ay naka-on"
+  },
+  "framesTurnOn": {
+    "message": "Ipakita ang kuwadro sa mga bahagi ng address, ngayon ay naka-off"
+  },
+  "addressDisplayGroup": {
+    "message": "Paraan ng pagpapakita ng mga address"
+  },
+  "linkInterceptCancel": {
+    "message": "Huwag buksan"
+  },
+  "statusChecking": {
+    "message": "Sinusuri"
+  },
+  "popupTextSize": {
+    "message": "Laki ng teksto"
+  },
+  "popupTextSmaller": {
+    "message": "Paliitin ang teksto"
+  },
+  "popupTextLarger": {
+    "message": "Palakihin ang teksto"
+  },
+  "addressFramesLabel": {
+    "message": "Kuwadro sa bawat bahagi ng address"
+  },
+  "addressPartsAsk": {
+    "message": "Kahulugan ng bawat bahagi ng address"
+  },
+  "addressPartUserText": {
+    "message": "Ang may-ari ng domain ang nagbibigay nito. Sa pampublikong serbisyo ng email, kahit sino ay maaaring pumili ng pangalan."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Mga antas bago ang pangalan ng site"
+  },
+  "addressPartLevelsText": {
+    "message": "Kahit ano ay puwedeng isulat dito ng may-ari at puwedeng baguhin anumang oras. Walang pinatutunayan ang pamilyar na pangalan dito."
+  },
+  "addressPartNameTitle": {
+    "message": "Sariling pangalan ng site"
+  },
+  "addressPartNameText": {
+    "message": "May nagparehistro nito at habang hawak niya ang pangalan, walang ibang makakakuha nito sa ilalim ng {ending}"
+  },
+  "addressPartEndingTitle": {
+    "message": "Hulapi"
+  },
+  "addressPartEndingText": {
+    "message": "Pinipili ito sa listahan ng nagpaparehistro. Hindi nito sinasabi kung sino ang may-ari ng site."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Platform kung saan kahit sino ay makakagawa ng site"
+  },
+  "addressPartPlatformText": {
+    "message": "Isa sa mga gumagamit nito ang {name} at hindi ito ang platform mismo."
+  },
+  "addressFramesLegend": {
+    "message": "Hinahati sa mga bahagi ang address. Makikita sa kuwadro kung kanino ang bawat bahagi:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Putol-putol na linya: mga antas bago ang pangalan ng site."
+  },
+  "addressFramesLegendName": {
+    "message": "Buo at may kulay na likuran: sariling pangalan ng site."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Kulay-abong bilugan na kahon: hulapi."
+  },
+  "addressFramesLegendTones": {
+    "message": "Pulang kuwadro ang tanda ng panganib at kulay-kahel ang bahaging dapat tingnan."
+  },
+  "addressFramesDesc": {
+    "message": "May kuwadro ang bawat bahagi ng address. Mas makapal ito sa bahaging nagsasaad kung sino ang may-ari. Kapag naka-off, makapal na titik ang gagamitin doon."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Sa haba ng hanay na ito, baka hindi na makita sa screen ang tunay na pangalan ng site."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "Walang pangalan ng site na makikilala rito."
+  },
+  "emailFieldSubject": {
+    "message": "Paksa"
+  },
+  "emailFieldBody": {
+    "message": "Nilalaman"
+  },
+  "emailRemotePublicHint": {
+    "message": "Ayon sa listahang na-download mo, pampublikong serbisyo ng email ito na bukas sa lahat. Batay pa rin sa pagbisita mo ang pagsusuri."
+  },
+  "redFlagsOne": {
+    "message": "1 senyales ng panganib"
+  },
+  "redFlagsMany": {
+    "message": "{n} senyales ng panganib"
+  },
+  "linkInterceptHeading": {
+    "message": "Huminto at magtanong bago magbukas ng link"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Ipapakita sa isang dialog ang alam ng Visilant bago buksan ang link. Kung walang angkop na dahilan sa mga pinili mo, bubukas agad ang link."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Kung may {n} o higit pang senyales ng panganib"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Kabilang sa mga panlilinlang ang pangalan bago ang @, kilalang domain sa loob ng ibang domain, halong alpabeto, direktang pampublikong IP address, pangalang ginaya sa site na kilala mo, o teksto na iba ang sinasabing site. Pipigilin ang link kahit kilala mo ang patutunguhan."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Kung dadaan sa serbisyo sa pagpapaikli ng link"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Tinatago ng maikling link ang patutunguhan. Puwede itong sundan sa dialog para makita ang tunay na pupuntahan."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Nasa hiwalay na frame ang link sa pahina kaya hindi ito mabuksan ng Visilant mula roon. Pagkatapos payagan, hindi pa ito bubukas. I-click ulit sa loob ng isang minuto."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Kahit sa sariling site ng serbisyo"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "May mga site na idinadaan ang lahat ng link sa sarili nilang serbisyo, gaya ng X sa t.co. Kapag hindi pinili, sa mga site na iyon ay pipigilin lang ang ganitong link kapag may senyales ng panganib."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Kung patungo sa hindi pamilyar na site"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "Sa pahinang bago sa iyo, maaaring kasama rito ang halos lahat ng link. Kahit hindi ito pinili, may babala pa rin kapag nag-type ka sa hindi pamilyar na site."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Mga senyales ng panganib sa link na ito"
+  },
+  "listOr": {
+    "message": "o"
+  },
+  "mailLinkHeading": {
+    "message": "Link ng email"
+  },
+  "mailLinkNoAddress": {
+    "message": "Walang address na masusuri. Ito ang nilalaman:"
+  },
+  "helpButtonLabel": {
+    "message": "Alamin pa"
+  },
+  "emailForwardingDomain": {
+    "message": "Serbisyo sa pagpapasa ng email"
+  },
+  "emailForwardingHint": {
+    "message": "Ipinapasa sa ibang mailbox ang email kaya hindi matutukoy sa address kung sino talaga ang tatanggap."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Mga serbisyo sa pagpapasa ng email"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Isa bawat linya, kasama ang mga subdomain. Mamarkahan bilang serbisyo sa pagpapasa ng email at hindi huhusgahan ayon sa pagbisita mo."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Susulatan mo ba ito? Inililihim ng nagbigay ng address ang tunay niyang address, kadalasan para lang makaiwas sa spam. Hindi mo matitiyak kung sino ang magbabasa ng mensahe mo."
+  },
+  "emailAddressDetails": {
+    "message": "Detalye ng address"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Detalye ng address sa bagong tab"
+  }
+}

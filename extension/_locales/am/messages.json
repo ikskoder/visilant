@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "የጉብኝት ታሪክዎን ተጠቅሞ የሌሎችን ስም ወይም ገጽታ ከሚያስመስሉ የሐሰት ድረ ገጾች ይጠብቅዎታል"
+  },
+  "securityWarning": {
+    "message": "ያልለመዱት ድረ ገጽ"
+  },
+  "inputWarningMessage": {
+    "message": "ያልለመዱት ድረ ገጽ ላይ እየጻፉ ነው። የይለፍ ቃል ወይም የካርድ መረጃ ከመስጠትዎ በፊት Visilantን ከአሳሹ የመሣሪያ አሞሌ ወይም የቅጥያዎች ምናሌ ከፍተው ያሰቡት ድረ ገጽ መሆኑን ያረጋግጡ።"
+  },
+  "copyAction": {
+    "message": "ቅዳ"
+  },
+  "copyDone": {
+    "message": "ተቀድቷል"
+  },
+  "copyFailed": {
+    "message": "እዚህ መቅዳት አልተቻለም"
+  },
+  "copyWarningMessage": {
+    "message": "ያልለመዱት ድረ ገጽ ላይ አሁን አንድ ነገር ተቀድቷል። ከመረጡት ሊለይ ይችላል። ጠቃሚ ቦታ ላይ ከመለጠፍዎ በፊት ይመልከቱት።"
+  },
+  "avoidShell": {
+    "message": "ድረ ገጹ አንዳንድ ቁልፎችን ተጭነው ለምሳሌ በRun መስኮት ወይም በተርሚናል ውስጥ እንዲለጥፉ ቢጠይቅዎ አያድርጉት። ሌላ ሰው ኮምፒውተርዎን እንዲቆጣጠር የሚያስችል ትዕዛዝ ሊያስኬድ ይችላል።"
+  },
+  "verifyContent": {
+    "message": "በትክክል ምን እንደተቀዳ ለማየት መጀመሪያ በማስታወሻ ላይ ይለጥፉት።"
+  },
+  "warningSilenceHint": {
+    "message": "ለዚህ ድረ ገጽ ማስጠንቀቂያዎቹን ለማጥፋት Visilantን ከአሳሹ የመሣሪያ አሞሌ ወይም የቅጥያዎች ምናሌ ይክፈቱ። አንድ ድረ ገጽ እንዲያጠፏቸው ከጠየቀዎ ማጭበርበር ነው።"
+  },
+  "settings": {
+    "message": "ቅንብሮች"
+  },
+  "onThisPage": {
+    "message": "በዚህ ገጽ ላይ"
+  },
+  "generalSettings": {
+    "message": "አጠቃላይ"
+  },
+  "familiaritySettings": {
+    "message": "የለመዱት ድረ ገጽ መስፈርቶች"
+  },
+  "familiarityIntro": {
+    "message": "አንድ ድረ ገጽ መቼ እንደለመዱት እንደሚቆጠር ይወስኑ። ማስጠንቀቂያዎች፣ የአዶው ቀለም፣ የአገናኝ ፍተሻና መለጠፍን ማቆም በዚህ ይወሰናሉ።"
+  },
+  "familiarityVisits": {
+    "message": "ጉብኝቶች"
+  },
+  "familiarityVisitsDesc": {
+    "message": "ድረ ገጹን ስንት ጊዜ እንደተጠቀሙበት። ሲጫኑ፣ ሲነኩ፣ ሲጽፉ ወይም ገጹን ሲያንሸራትቱ ጉብኝት ይቆጠራል። መክፈት ወይም ዳግም መጫን ብቻ አይበቃም። በአንድ ደቂቃ ውስጥ ያሉ ጉብኝቶች እንደ አንድ ይቆጠራሉ።"
+  },
+  "familiarityActiveDays": {
+    "message": "የተጠቀሙባቸው ቀናት"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "የጎበኙባቸው የተለያዩ ቀናት። በአንድ ከሰዓት አሥር ጊዜ ቢጎበኙም አንድ ቀን ይቆጠራል።"
+  },
+  "familiarityAge": {
+    "message": "ከመጀመሪያ ጉብኝት ወዲህ ቀናት"
+  },
+  "familiarityVisitsCompact": {
+    "message": "ቢያንስ {n} ጉብኝቶች"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "ቢያንስ {n} የአጠቃቀም ቀናት"
+  },
+  "familiarityAgeCompact": {
+    "message": "ከመጀመሪያ ጉብኝት ወዲህ ቢያንስ {n} ቀናት"
+  },
+  "familiarityAgeDesc": {
+    "message": "ከመጀመሪያው የተመዘገበ ጉብኝትዎ ጀምሮ ያለፉ ቀናት።"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "ቢያንስ"
+  },
+  "familiarityVisitsUnit": {
+    "message": "ጉብኝቶች"
+  },
+  "familiarityDaysUnit": {
+    "message": "ቀናት"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "የሚያስፈልገው ዝቅተኛ መጠን፦"
+  },
+  "familiarityModeLabel": {
+    "message": "ስንት መስፈርቶች መሟላት አለባቸው?"
+  },
+  "familiarityModeAll": {
+    "message": "ሁሉም የነቁ መስፈርቶች"
+  },
+  "familiarityModeAny": {
+    "message": "ከእነሱ ማንኛውም አንድ"
+  },
+  "familiarityModeAtLeast": {
+    "message": "የተወሰነ ቁጥር"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "መሟላት ያለባቸው መስፈርቶች ብዛት"
+  },
+  "familiarityKeepOne": {
+    "message": "ቢያንስ አንድ መስፈርት እንደነቃ መቅረት አለበት።"
+  },
+  "familiarityShowThresholds": {
+    "message": "ለእያንዳንዱ መስፈርት የሚያስፈልገውን አሳይ"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "የሚያስፈልገውን ቁጥር ከድረ ገጹ ትክክለኛ ቁጥር ጎን ያሳያል።"
+  },
+  "familiarityFactCheck": {
+    "message": "መስፈርት"
+  },
+  "familiarityFactValue": {
+    "message": "ይህ ድረ ገጽ"
+  },
+  "familiarityFactNeeded": {
+    "message": "ዝቅተኛ መጠን"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "የአንዳንድ ድረ ገጾች ቀናት አልተመዘገቡም"
+  },
+  "familiarityNeedsImportText": {
+    "message": "ድረ ገጾች የአጠቃቀም ቀናት ወይም የመጀመሪያ ጉብኝት ቀን ስላልተመዘገበላቸው መስፈርቶቹን አያሟሉም። ለማሟላት ታሪኩን በሙሉ ያስገቡ።"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "ወደ ታሪክ ማስገቢያ ሂድ"
+  },
+  "displaySettings": {
+    "message": "የመሣሪያ አሞሌ አዶ"
+  },
+  "displaySettingsPinNote": {
+    "message": "ለሁለቱም ቅንብሮች የVisilant አዶን በአሳሹ የመሣሪያ አሞሌ ላይ ይሰኩት።"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "ይህ አሳሽ የVisilant አዶን በምናሌው ውስጥ ከ«ቅጥያዎች» ሥር ያስቀምጣል። የሁለቱም ቅንብሮች ውጤት እዚያ ይታያል።"
+  },
+  "dynamicIcon": {
+    "message": "ቀለም የሚቀይር አዶ"
+  },
+  "dynamicIconDesc": {
+    "message": "ያልለመዱት ድረ ገጽ ላይ ቀይ፣ ማስጠንቀቂያውን ካጠፉ ደግሞ ግራጫ።"
+  },
+  "showBadge": {
+    "message": "ቆጣሪ በአዶው ላይ"
+  },
+  "badgeContentLabel": {
+    "message": "ቆጣሪው የሚያሳየው"
+  },
+  "badgeContentDesc": {
+    "message": "የሚታየውን ቁጥር ይምረጡ። ቀለሙ በውጤቱ ይወሰናል። ያልለመዱት ድረ ገጽ ማስጠንቀቂያ ከጠፋ ግራጫ ይሆናል። ያጠፉት መስፈርት አይቀርብም።"
+  },
+  "badgeContentVisits": {
+    "message": "ጉብኝቶች"
+  },
+  "badgeContentActiveDays": {
+    "message": "የተጠቀሙባቸው ቀናት"
+  },
+  "badgeContentAge": {
+    "message": "ከመጀመሪያ ጉብኝት ወዲህ ቀናት"
+  },
+  "badgeContentChecks": {
+    "message": "የተሟሉ መስፈርቶች"
+  },
+  "showBadgeDesc": {
+    "message": "የአሁኑን ድረ ገጽ የሚመለከት ቁጥር በአዶው ላይ ያሳያል።"
+  },
+  "notificationSettings": {
+    "message": "ማስጠንቀቂያዎች"
+  },
+  "showWarningNotification": {
+    "message": "ማስጠንቀቂያዎችን አሳይ"
+  },
+  "showWarningNotificationDesc": {
+    "message": "ያልለመዷቸው ድረ ገጾች ላይና ከታች በመረጧቸው ጊዜያት ብቻ።"
+  },
+  "notificationStyle": {
+    "message": "ማስጠንቀቂያዎች የሚታዩበት ቦታ"
+  },
+  "browserNotifications": {
+    "message": "የስርዓት ማሳወቂያ"
+  },
+  "browserNotificationsDesc": {
+    "message": "ስርዓቱ ከገጹ ውጭ ድረ ገጹ ሊነካው በማይችልበት ቦታ ያሳየዋል። «አትረብሽ» ሁነታ ያግደዋል።"
+  },
+  "inPageNotifications": {
+    "message": "በገጹ ላይ"
+  },
+  "inPageNotificationsDesc": {
+    "message": "በገጹ ላይ ይታያል። ስርዓቱ ሊያግደው አይችልም፣ የሐሰት ድረ ገጽ ግን ሊደብቀው ሊሞክር ይችላል።"
+  },
+  "bothNotifications": {
+    "message": "ሁለቱም"
+  },
+  "notificationStylePinNote": {
+    "message": "በሁለቱም ሁኔታዎች የVisilant አዶ ከገጹ ውጭ ነው። ድረ ገጽ ሊያጠፋው፣ ሊያስወግደው ወይም በሐሰት አዶ ሊሸፍነው አይችልም። በኮምፒውተር ላይ ከመሣሪያ አሞሌው ጋር ይሰኩት።"
+  },
+  "databaseManagement": {
+    "message": "ውሂብዎ"
+  },
+  "importing": {
+    "message": "በማስገባት ላይ…"
+  },
+  "importHistoryIntro": {
+    "message": "የሚጠቀሙባቸውን ድረ ገጾች ለማወቅ የአሳሽዎ ታሪክ በዚሁ መሣሪያ ላይ ይነበባል። ወዴትም የሚላክ ነገር የለም።"
+  },
+  "importStatusNever": {
+    "message": "ገና ምንም አልገባም። ከታች ማስገባት ይጀምሩ።"
+  },
+  "importStatusRunning": {
+    "message": "ታሪክ እየገባ ነው።"
+  },
+  "importStatusComplete": {
+    "message": "ከቀናቱ ጋር ሙሉ በሙሉ ገብቷል።"
+  },
+  "importStatusPartial": {
+    "message": "የጉብኝት ብዛት ገብቷል፣ የመጀመሪያ ጉብኝት ቀናትና የአጠቃቀም ቀናት ግን ቀርተዋል። ለማሟላት ታሪኩን ያስገቡ።"
+  },
+  "importStatusInterrupted": {
+    "message": "ታሪክ ማስገባቱ ተቋርጦ አልቀጠለም። ከቆመበት እንዲቀጥል እንደገና ያስጀምሩ።"
+  },
+  "importStatusCancelled": {
+    "message": "ማስገባቱ ሳያልቅ ቆሟል። የጉብኝት ብዛት ሙሉ ላይሆን ስለሚችል እንደገና ያስገቡ።"
+  },
+  "importStatusFailed": {
+    "message": "ባለፈው ሙከራ ላይ ስህተት ተፈጥሯል። እንደገና ለማስገባት ይሞክሩ።"
+  },
+  "importStatusUnsupported": {
+    "message": "አሳሹ ቅጥያዎች ታሪክ እንዲያነቡ ስለማይፈቅድ የሚገባ ታሪክ የለም። ድረ ገጾችን እየጎበኙ ሲሄዱ እንደለመዷቸው ይቆጠራሉ።"
+  },
+  "importLastRun": {
+    "message": "መጨረሻ የገባበት ጊዜ"
+  },
+  "importSitesStored": {
+    "message": "ድረ ገጾች"
+  },
+  "importHistoryRun": {
+    "message": "ታሪክን ዳግም አስገባ"
+  },
+  "importHistoryFirstRun": {
+    "message": "ታሪክ አስገባ"
+  },
+  "importHistoryRunDesc": {
+    "message": "መድገም ይቻላል። ብዛቱ ይነጻጸራል፣ ደርቦ አይቆጠርም። ረጅም ታሪክ ጊዜ ይወስዳል። የተነበበውን ሳያጡ መሰረዝ ይችላሉ።"
+  },
+  "statsUnknown": {
+    "message": "አልተመዘገበም"
+  },
+  "statsNoneYet": {
+    "message": "የለም"
+  },
+  "statsImportHint": {
+    "message": "ይህን ለመሙላት የአሳሽዎን ታሪክ ያስገቡ"
+  },
+  "untrackedHostBadge": {
+    "message": "አይቆጠርም"
+  },
+  "untrackedHostTitle": {
+    "message": "እዚህ ጉብኝቶች አይቆጠሩም"
+  },
+  "untrackedHostText": {
+    "message": "እንደ localhost ወይም printer.lan ያለ ስም በአንድ አውታረ መረብ ውስጥ ብቻ ይሠራል። ሌላ ድረ ገጽ ለማስመሰል ማንም በበይነመረብ ላይ ሊያስመዘግበው አይችልም። Visilant ጉብኝቱን አይቆጥርም፣ ማስጠንቀቂያም አይሰጥም።"
+  },
+  "untrackedIpBadge": {
+    "message": "የIP አድራሻ"
+  },
+  "untrackedIpTitle": {
+    "message": "ይህ የIP አድራሻ ነው፣ የጎራ ስም አይደለም"
+  },
+  "untrackedIpText": {
+    "message": "እንደ ቤትዎ ራውተር ያለ የግል አውታረ መረብ አድራሻ ነው። በበይነመረብ ላይ ሌላ ሰው ባለቤት ሊሆን ስለማይችል Visilant ጉብኝቱን አይቆጥርም፣ ማስጠንቀቂያም አይሰጥም።"
+  },
+  "resetData": {
+    "message": "ውሂብ ዳግም አስጀምር"
+  },
+  "visitsInfo": {
+    "message": "ሁሉም የድረ ገጽ ጉብኝት መረጃ"
+  },
+  "allSettings": {
+    "message": "ሁሉም ቅንብሮች"
+  },
+  "resetSelectedData": {
+    "message": "የተመረጠውን ውሂብ ዳግም አስጀምር"
+  },
+  "confirmReset": {
+    "message": "ዳግም ማስጀመርን አረጋግጥ"
+  },
+  "confirmResetMessage": {
+    "message": "የሚከተለውን ውሂብ ዳግም ማስጀመር መፈለግዎን እርግጠኛ ነዎት?"
+  },
+  "cannotBeUndone": {
+    "message": "ይህን እርምጃ መቀልበስ አይቻልም"
+  },
+  "cancel": {
+    "message": "ይቅር"
+  },
+  "reset": {
+    "message": "ዳግም አስጀምር"
+  },
+  "languageSettings": {
+    "message": "የቋንቋ ቅንብሮች"
+  },
+  "selectLanguage": {
+    "message": "ቋንቋ ይምረጡ"
+  },
+  "languageEnglish": {
+    "message": "እንግሊዝኛ"
+  },
+  "languageRussian": {
+    "message": "ሩሲያኛ"
+  },
+  "languageUkrainian": {
+    "message": "ዩክሬንኛ"
+  },
+  "showInputWarning": {
+    "message": "ሲጽፉ ወይም ሲለጥፉ"
+  },
+  "showInputWarningDesc": {
+    "message": "የይለፍ ቃል፣ የካርድ ቁጥር ወይም ኮድ ወደ የተሳሳተ ድረ ገጽ እንዳይሄድ ለማስጠንቀቅ የመጨረሻው አጋጣሚ።"
+  },
+  "showCopyWarning": {
+    "message": "ሲቀዱ ወይም ድረ ገጹ አንድ ነገር ሲቀዳልዎ"
+  },
+  "showCopyWarningDesc": {
+    "message": "ወደ ቅንጥብ ሰሌዳ የሚገባው ከመረጡት ሊለይ ይችላል። ለምሳሌ የተርሚናል ትዕዛዝ ሊሆን ይችላል። የድረ ገጹን አዝራር ሲጫኑ ራሱ የሚቀዳውንም ይጨምራል።"
+  },
+  "bothWarningTriggers": {
+    "message": "በሁለቱም ጊዜ"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "ያልለመዷቸው ድረ ገጾች ላይ መለጠፍን ለጊዜው አቁም"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "አድራሻውን እንዲያዩ መጀመሪያ ሲለጥፉ ለጊዜው ይቆማል። ፈቅደው ዳግም ይለጥፉ። በዚህ ገጽ ላይ ደግመው አይጠየቁም። ከላይ ያሉት ማስጠንቀቂያዎች ቢጠፉም ይሠራል።"
+  },
+  "pasteInterceptTitle": {
+    "message": "መለጠፍ ለጊዜው ቆሟል"
+  },
+  "pasteInterceptMessage": {
+    "message": "ምንም አልተለጠፈም። ይህን ድረ ገጽ አልለመዱትም። የይለፍ ቃል፣ የካርድ ቁጥር ወይም ኮድ ከሆነ መጀመሪያ ያሰቡትን ድረ ገጽ መክፈትዎን ያረጋግጡ።"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "«መለጠፍ ፍቀድ» ለቀጣዩ ሙከራ ፈቃድ ይሰጣል። ከተጫኑት በኋላ ዳግም ይለጥፉ። በዚህ ገጽ ላይ ደግመው አይጠየቁም።"
+  },
+  "pasteInterceptAllow": {
+    "message": "መለጠፍ ፍቀድ"
+  },
+  "pasteInterceptCancel": {
+    "message": "አትለጥፍ"
+  },
+  "pasteInterceptReveal": {
+    "message": "ይዘት አሳይ"
+  },
+  "pasteInterceptHide": {
+    "message": "ይዘት ደብቅ"
+  },
+  "pasteInterceptChars": {
+    "message": "ቁምፊዎች"
+  },
+  "pasteInterceptKindText": {
+    "message": "ጽሑፍ"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "የድር አድራሻ"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "የኢሜይል አድራሻ"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "አሃዞች፣ እንደ ካርድ ቁጥር ወይም ኮድ"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "ማስጠንቀቂያ የሚሰጥበት ጊዜ"
+  },
+  "currentDomain": {
+    "message": "ይህ አድራሻ"
+  },
+  "checkedDomain": {
+    "message": "የተፈተሸ አድራሻ"
+  },
+  "baseDomain": {
+    "message": "ድረ ገጽ"
+  },
+  "relatedDomains": {
+    "message": "በዚህ ድረ ገጽ ላይ ያሉ አድራሻዎች"
+  },
+  "foldTotal": {
+    "message": "ድምር"
+  },
+  "foldMax": {
+    "message": "ከፍተኛው"
+  },
+  "familySummaryTitle": {
+    "message": "የዚህ ድረ ገጽ አድራሻዎች በሙሉ"
+  },
+  "shortenerHostNotice": {
+    "message": "የአገናኝ ማሳጠሪያ አገልግሎት ነው። አገናኞቹ ወደ ማንኛውም ድረ ገጽ ሊወስዱ ስለሚችሉ የዚህ ቦታ የጉብኝት ታሪክዎ መድረሻቸውን አያሳይም።"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "ለዚህ ድረ ገጽ ሌላ የተመዘገበ ነገር የለም።"
+  },
+  "listNumberLabel": {
+    "message": "ቁጥር"
+  },
+  "listShowLabel": {
+    "message": "አሳይ"
+  },
+  "listSortLabel": {
+    "message": "ደርድር"
+  },
+  "sortByName": {
+    "message": "ስም"
+  },
+  "sortToName": {
+    "message": "በስም ደርድር፣ አሁን በሚታየው ቁጥር ተደርድሯል"
+  },
+  "sortToNumber": {
+    "message": "በሚታየው ቁጥር ደርድር፣ አሁን በስም ተደርድሯል"
+  },
+  "firstVisitOn": {
+    "message": "የመጀመሪያ ጉብኝት ቀን"
+  },
+  "sortOrderToAsc": {
+    "message": "ወደ ላይ ደርድር፣ አሁን ከትልቅ ወደ ትንሽ ነው"
+  },
+  "sortOrderToDesc": {
+    "message": "ወደ ታች ደርድር፣ አሁን ከትንሽ ወደ ትልቅ ነው"
+  },
+  "caseToUpper": {
+    "message": "በትልቅ ፊደል አሳይ፣ አሁን በትንሽ ነው"
+  },
+  "caseToLower": {
+    "message": "በትንሽ ፊደል አሳይ፣ አሁን በትልቅ ነው"
+  },
+  "punycodeShowAscii": {
+    "message": "የኮድ ቅርጹን (Punycode) አሳይ፣ አሁን የሚነበበው ቅርጽ ነው"
+  },
+  "punycodeShowUnicode": {
+    "message": "የሚነበበውን ቅርጽ አሳይ፣ አሁን የኮድ ቅርጹ (Punycode) ነው"
+  },
+  "domainOriginal": {
+    "message": "የሚነበብ ቅርጽ"
+  },
+  "domainPunycode": {
+    "message": "የኮድ ቅርጽ (Punycode)"
+  },
+  "current": {
+    "message": "የአሁኑ"
+  },
+  "noVisitData": {
+    "message": "ለዚህ ድረ ገጽ ጉብኝት ገና አልተመዘገበም።"
+  },
+  "visitWebsite": {
+    "message": "Visilant ስለ አንድ ድረ ገጽ ምን እንደሚያውቅ ለማየት ድረ ገጹን ይክፈቱ"
+  },
+  "logoAlt": {
+    "message": "የVisilant አርማ"
+  },
+  "tamperingMessage": {
+    "message": "ይህ ገጽ የVisilant ማስጠንቀቂያዎችን ለመደበቅ ሞክሯል። የሐሰት ድረ ገጾች ይህን ያደርጋሉ፣ በእውነተኞችም ላይ በስህተት ሊከሰት ይችላል። ከመጻፍዎ በፊት Visilantን ከአሳሹ የመሣሪያ አሞሌ ወይም የቅጥያዎች ምናሌ ከፍተው ድረ ገጹን ይፈትሹ።"
+  },
+  "linkSafetySettings": {
+    "message": "የአገናኝ ፍተሻ"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "አገናኝ ከመክፈትዎ በፊት ወዴት እንደሚወስድ ያሳያል።"
+  },
+  "linkSafetyEnabled": {
+    "message": "አገናኞችን ፈትሽ"
+  },
+  "linkTooltipTrigger": {
+    "message": "የአገናኝ ፍተሻ አሳይ"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "ጠቋሚውን ሲያሳርፉ"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "ጠቋሚውን በአገናኙ ላይ ሲያሳርፉ ይታያል። አጭር አገናኞችን ወዲያውኑ ለመከተል ከመረጡ በዚያው ጊዜ ጥያቄ ይላካል።"
+  },
+  "linkHoverDelay": {
+    "message": "የአገናኝ ፍተሻ ከመታየቱ በፊት የሚቆይበት ጊዜ"
+  },
+  "linkHoverDelayDesc": {
+    "message": "ጠቋሚውን በአገናኙ ላይ ምን ያህል ማቆየት እንዳለብዎ።"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "ሰከ"
+  },
+  "linkHoverDelayInstant": {
+    "message": "ወዲያውኑ"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "በቀኝ ሲጫኑ (የአውድ ምናሌ)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "አገናኝ ላይ በቀኝ ሲጫኑ «ይህን አገናኝ ፈትሽ» በምናሌው ላይ ይታያል።"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "አገናኙ ላይ የሚያሳርፉት ጠቋሚ ስለሌለ በስልክ አይገኝም።"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Firefox ለAndroid ተጭነው ሲይዙ በሚታየው ምናሌ ላይ ቅጥያዎች አማራጭ እንዲጨምሩ ስለማይፈቅድ አይገኝም።"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "ይህ መሣሪያ ጠቋሚም ሆነ በቀኝ የመጫን አማራጭ የለውም። ፍተሻው አገናኙ ከመከፈት ሲታገድ ብቻ ይታያል። የሚታገዱትን ከታች ይምረጡ።"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "አሳሹ ቅጥያዎች ተጭነው ሲይዙ በሚታየው ምናሌ ላይ አማራጭ እንዲጨምሩ አይፈቅድም። ፍተሻው ጠቋሚውን አገናኙ ላይ ሲያሳርፉ ይታያል።"
+  },
+  "linkShowVisitCount": {
+    "message": "አገናኞችን ሲፈትሹ የጉብኝት መረጃ አሳይ"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "ፍተሻው የውሳኔውን መሠረት መቼ እንደሚያሳይ ይምረጡ። እነዚህም ጉብኝቶች፣ የአጠቃቀም ቀናትና ከመጀመሪያ ጉብኝት ወዲህ ያሉ ቀናት ናቸው።"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "ሁልጊዜ"
+  },
+  "linkShowVisitCountNever": {
+    "message": "በጭራሽ"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "ላልለመዷቸው ድረ ገጾች ብቻ"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "ለለመዷቸው ድረ ገጾች ብቻ"
+  },
+  "linkShortUrlSection": {
+    "message": "አጭር አገናኞች"
+  },
+  "linkShortUrlModeOff": {
+    "message": "በጭራሽ አትከተል"
+  },
+  "linkShortUrlModeButton": {
+    "message": "አዝራሩን ስጫን ተከተል"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "በአገናኝ ፍተሻው ላይ ያለውን አዝራር እስኪጫኑ ድረስ ጥያቄ አይላክም።"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "ወዲያውኑ ተከተል"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "ቢጫኑትም ባይጫኑትም ለሚያዩት እያንዳንዱ አጭር አገናኝ እስከ መጨረሻው ድረ ገጽ ድረስ ወዲያውኑ ጥያቄ ይላካል።"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "የመድረሻውን ሙሉ አድራሻ ከድረ ገጹ ስም ጋር አሳይ"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "በመንገድ ላይ ያለውን እያንዳንዱን ደረጃ አሳይ"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "አጭር መሆኑ ባይታወቅም ማንኛውንም አገናኝ ለመከተል አማራጭ ስጥ"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "በአብሮገነቡ ዝርዝር ላይ ላልተካተተ ማሳጠሪያ ይጠቅማል። «ወዲያውኑ ተከተል» ከመረጡ ለሚያዩት አገናኝ ሁሉ ጥያቄ ይላካል።"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "የአገናኝ ማሳጠሪያ አገልግሎቶች ዝርዝሮች"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "በእያንዳንዱ መስመር አንድ የማሳጠሪያ አገልግሎቶች ዝርዝር አድራሻ ይጻፉ። ዝርዝሩ በቀላል ጽሑፍ ይሁን። አዝራሩን ሲጫኑ ይወርዳል።"
+  },
+  "linkScopeMode": {
+    "message": "የሚሠራበት ቦታ"
+  },
+  "linkScopeModeDesc": {
+    "message": "አገናኞች የሚፈተሹበት ቦታ። ያልተጠበቀ አገናኝ የትም ሊታይ ስለሚችል ሁሉንም ድረ ገጾች እንመክራለን።"
+  },
+  "linkScopeEverywhere": {
+    "message": "ሁሉም ድረ ገጾች"
+  },
+  "linkScopeWhitelist": {
+    "message": "በእነዚህ ድረ ገጾች ላይ ብቻ"
+  },
+  "linkScopeBlacklist": {
+    "message": "ከእነዚህ ድረ ገጾች በስተቀር በሁሉም ላይ"
+  },
+  "linkScopeDomains": {
+    "message": "በአንድ መስመር አንድ ጎራ"
+  },
+  "linkScopeDomainsNote": {
+    "message": "በአንድ መስመር አንድ፣ ንዑስ ጎራዎቹንም ያካትታል።"
+  },
+  "linkTooltipFamiliar": {
+    "message": "የለመዱት ድረ ገጽ"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "ያልለመዱት ድረ ገጽ"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "ጎብኝተውት አያውቁም"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "አገናኙ አንድ ድረ ገጽ ያሳያል ነገር ግን ወደ ሌላ ይወስዳል።"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "የሚታየው"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "የሚወስደው"
+  },
+  "addressMeantToReadAs": {
+    "message": "የሚነበበው እንዲህ ነው"
+  },
+  "domainMarkerUserinfo": {
+    "message": "ከ@ በፊት ያለውን አሳሳች ስም ችላ ይበሉት"
+  },
+  "domainMarkerIpHost": {
+    "message": "በጎራ ስም ፋንታ የIP አድራሻ"
+  },
+  "domainMarkerHostedOn": {
+    "message": "ማንም ሰው በ {platform} ላይ ድረ ገጽ መፍጠር ይችላል። ይህን ድረ ገጽ የሚያስተዳድረው መድረኩ ራሱ አይደለም።"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} እንዲመስል ተደርጓል፣ ትክክለኛው ድረ ገጽ ግን {site} ነው"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "የንዑስ ጎራ ደረጃዎች በጣም በዝተዋል"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "በአንድ የአድራሻ ክፍል ውስጥ የተለያዩ ፊደላት"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "ሁሉም የላቲን ፊደል የሚመስሉ የ{alphabet} ፊደላት ናቸው"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "በላቲን የተጻፈ ስም ይመስላል፣ አድራሻው ግን የተለየ ነው።"
+  },
+  "domainMarkerNonLatin": {
+    "message": "በ{alphabet} ፊደላት የተጻፈው {name} ከላቲን መጨረሻ {ending} በፊት ይገኛል"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "በ{alphabet} ፊደላት የተጻፈው {name} በ{endingAlphabet} ፊደላት ከተጻፈው {ending} በፊት ይገኛል"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "በ{alphabet} ፊደላት የተጻፈው {name} በሌላ ፊደል ከተጻፈው {ending} በፊት ይገኛል"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant ስሙና መጨረሻው በአንድ ዓይነት ፊደል እንዲጻፉ ይጠብቃል።"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant በ{alphabet} ፊደላት ለተጻፈ ስም በተመሳሳይ ፊደል የተጻፈ መጨረሻ ይጠብቃል፣ ለምሳሌ {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "ሲሪሊክ"
+  },
+  "scriptGreek": {
+    "message": "ግሪክ"
+  },
+  "scriptArmenian": {
+    "message": "አርመን"
+  },
+  "scriptGeorgian": {
+    "message": "ጆርጂያ"
+  },
+  "scriptHebrew": {
+    "message": "ዕብራይስጥ"
+  },
+  "scriptArabic": {
+    "message": "ዐረብኛ"
+  },
+  "scriptDevanagari": {
+    "message": "ዴቫናጋሪ"
+  },
+  "scriptBengali": {
+    "message": "ቤንጋሊ"
+  },
+  "scriptThai": {
+    "message": "ታይ"
+  },
+  "scriptCjk": {
+    "message": "ቻይንኛ፣ ጃፓንኛ ወይም ኮሪያኛ"
+  },
+  "scriptOther": {
+    "message": "ላቲን ያልሆኑ"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "የለመዱትን ድረ ገጽ"
+  },
+  "lookalikeWhoProvider": {
+    "message": "ታዋቂውን የኢሜይል አገልግሎት"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "{who} {site} ለማስመሰል አንዳንድ ቁምፊዎች በሚመስሏቸው ተቀይረው ሊሆን ይችላል"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "{who} {site} ለማስመሰል አንድ ወይም ሁለት ፊደላት ተቀይረው ሊሆን ይችላል"
+  },
+  "lookalikeReasonContains": {
+    "message": "{who} {site} ለማስመሰል ተጨማሪ ጽሑፍ ተጨምሮ ሊሆን ይችላል"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "{who} {site} ለማስመሰል ተሠርቶ ሊሆን ይችላል፣ ትክክለኛው ድረ ገጽ ግን {real} ነው"
+  },
+  "lookalikeReasonSameName": {
+    "message": "{who} {site} ለማስመሰል መጨረሻው ተቀይሮ ሊሆን ይችላል"
+  },
+  "verdictUnchecked": {
+    "message": "አልተፈተሸም"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "አገናኙ አልተፈተሸም"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ይህን ድረ ገጽ አሁን መፈተሽ ስላልቻለ ከዚህ በፊት እንደጎበኙት አያውቅም። ገጹን ዳግም መጫን ብዙውን ጊዜ ችግሩን ይፈታል።"
+  },
+  "linkInterceptOpen": {
+    "message": "አገናኝ ክፈት"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "በአዲስ ትር ክፈት"
+  },
+  "linkInterceptAllowLink": {
+    "message": "ይህን አገናኝ ፍቀድ"
+  },
+  "mismatchVisitsHidden": {
+    "message": "በቅንብሮች ተደብቋል"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "ወደ አካባቢዎ አውታረ መረብ የሚያገናኝ"
+  },
+  "linkInterceptLocalHint": {
+    "message": "ይህ አገናኝ ወደ ኮምፒውተርዎ ወይም በኔትወርክዎ ላይ ወዳለ መሣሪያ ለምሳሌ ራውተርዎ ይወስዳል። የበይነመረብ ድረ ገጽ አይደለም። አንድ ገጽ ይህን አገናኝ ተጠቅሞ የመሣሪያውን ቅንብር ሊቀይር ይችላል።"
+  },
+  "linkInterceptTitle": {
+    "message": "ወዳልለመዱት ድረ ገጽ እየሄዱ ነው"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "አጭር አገናኝ"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "የአገናኝ ፍተሻ"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "ወደሚጠቀሙበት ድረ ገጽ ለመሄድ ካሰቡ ይህ የይለፍ ቃልዎን ወይም ገንዘብዎን ለመስረቅ የተሠራ የሐሰት ድረ ገጽ ሊሆን ይችላል። እንደተለመደው ከዕልባት ወይም አድራሻውን ጽፈው ይክፈቱት።"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "የድረ ገጽ ዝርዝር"
+  },
+  "linkInterceptContinue": {
+    "message": "ያም ሆኖ ክፈት"
+  },
+  "linkInterceptStatus": {
+    "message": "ሁኔታ"
+  },
+  "linkTooltipDestination": {
+    "message": "መድረሻ"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "የድረ ገጽ ዝርዝር በአዲስ ትር"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "ይህን አገናኝ ፈትሽ"
+  },
+  "linkTooltipShortener": {
+    "message": "አጭር አገናኝ"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "ትክክለኛ መድረሻ"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "አገናኙን እየተከተለ ነው…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "ይህ አገናኝ በኔትወርክዎ ውስጥ ወዳለ ራውተር ወይም በአቅራቢያዎ ወዳለ ኮምፒውተር ይወስዳል። Visilant እዚያ ስለሚቆም የመጨረሻው መድረሻ አይታወቅም።"
+  },
+  "linkTooltipResolveError": {
+    "message": "አገናኙ ወዴት እንደሚወስድ ማወቅ አልተቻለም"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant አገናኙን ተከትሎ በዚያው ድረ ገጽ ላይ ቀርቷል።"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "የአጭር አገናኙ መድረሻ አልተገኘም። አገናኙ ተበላሽቶ ወይም አገልግሎቱ ፍተሻውን አግዶ ሊሆን ይችላል።"
+  },
+  "linkResolveTry": {
+    "message": "መድረሻውን ለማወቅ ሞክር"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "አጭር አገናኝ ሲከተሉ እስከ መጨረሻው ድረስ ለሚያልፍባቸው ድረ ገጾች ሁሉ ጥያቄ ይላካል። እያንዳንዱ ከበይነመረብ አድራሻዎ ጉብኝት ያያል። የአንድ ጊዜ አገናኝ ሊያቆም ይችላል። ገጽ አይታይም፣ ስክሪፕትም አይሠራም።"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "እንደገና ሞክር"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "ይህ አገናኝ ትክክለኛ መድረሻውን ይደብቃል።"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "የመንገዱ ደረጃዎች"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "በአብዛኛው ግምት"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant አገናኙን የከፈተው ወደ መለያ እንዳልገባ ጎብኚ ነው። ድረ ገጹ ወደ መለያ ለገባ ሰው ሌላ ገጽ ሊያሳይ ስለሚችል የእርስዎ መድረሻ ሊለይ ይችላል። አንዳንድ ገጾች ወደ ሌላ ቦታ የሚያዞሩት በትክክለኛ አሳሽ ከተከፈቱ በኋላ ብቻ ነው። Visilant ይህን አያደርግም።"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "የአገናኝ ማሳጠሪያ እንደሆነ ምልክት አድርግ"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "የራስዎ የአገናኝ ማሳጠሪያዎች"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "በመስመር አንድ ጎራ፣ ከንዑስ ጎራዎቹ ጋር። ወደ አብሮገነቡ ዝርዝር ይጨመራሉ።"
+  },
+  "antiTamperingSettings": {
+    "message": "ከማስጠንቀቂያ መደበቅ ጥበቃ"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "ገጹ የVisilant ማስጠንቀቂያዎችን ሲደብቅ ያሳውቅዎታል። በስህተት ማሳወቂያ የሚያስነሱ ድረ ገጾችን ከታች ማስገባት ይችላሉ። ከዚያ ግን ሳይታወቅ ማስጠንቀቂያ ሊደብቁ ስለሚችሉ የሚያምኗቸውን ብቻ ያስገቡ።"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "ከጥበቃ የተለዩ ጎራዎች"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "በመስመር አንድ ጎራ፣ ከንዑስ ጎራዎቹ ጋር። በእነዚህ ድረ ገጾች ላይ ጥበቃው ጠፍቷል።"
+  },
+  "antiTamperingProtected": {
+    "message": "ድረ ገጹ የVisilant ማስጠንቀቂያዎችን እንዳይደብቅ በክትትል ላይ ነው"
+  },
+  "antiTamperingNotProtected": {
+    "message": "ድረ ገጹ የVisilant ማስጠንቀቂያዎችን መደበቁ አይከታተልም"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "አጥፋ"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "አብራ"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant ገጹ ማስጠንቀቂያዎቹን እንደሚደብቅ ይከታተላል። የሐሰት ድረ ገጽ ይህን ሊያደርግ ይችላል።"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant ይህን ድረ ገጽ እየተከታተለ ነው። ማስጠንቀቂያ ቢደብቅ ያሳውቅዎታል። ክትትሉን የሚያጠፉት በደንብ ለሚያውቁትና በስህተት ማሳወቂያ ለሚያስነሳ ድረ ገጽ ብቻ ይሁን። የሐሰት ድረ ገጽ እንዲያጠፉት ይፈልጋል።"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ይህን ድረ ገጽ ስለማይከታተል ማስጠንቀቂያዎቹ ቢደበቁ አያውቅም። የተሳሳቱ ማሳወቂያዎች ሲቆሙ ዳግም ያብሩት።"
+  },
+  "themeSettings": {
+    "message": "ገጽታ"
+  },
+  "themeSystem": {
+    "message": "የስርዓቱ"
+  },
+  "themeLight": {
+    "message": "ብርሃን"
+  },
+  "themeDark": {
+    "message": "ጨለማ"
+  },
+  "emailTooltipTitle": {
+    "message": "የኢሜይል አድራሻ"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "አገናኙ አንድ አድራሻ ያሳያል፣ ኢሜይሉ ግን ወደ ሌላ ይሄዳል።"
+  },
+  "emailTooltipActualAddress": {
+    "message": "የሚላክለት"
+  },
+  "emailMismatchHowTo": {
+    "message": "የሚለያዩት ክፍሎች በተለያዩ ዓምዶች ይታያሉ። ተመሳሳዩ ክፍል ሁለቱንም ዓምዶች አቋርጦ አንድ ጊዜ ይታያል።"
+  },
+  "emailUsernameLabel": {
+    "message": "የተጠቃሚ ስም"
+  },
+  "emailMismatchNoUsername": {
+    "message": "በአገናኙ ጽሑፍ ውስጥ የለም"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "የሚላክለት (ከ{total} ቁጥር {n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "ይህን ጎራ ማንም ስለማይከፍተው በጉብኝት አይመዘንም"
+  },
+  "emailTooltipParams": {
+    "message": "አስቀድመው የተሞሉ የመልዕክት መስኮች"
+  },
+  "emailSuspiciousPattern": {
+    "message": "ታዋቂ የጎራ መጨረሻ በጎራው መሃል ታይቷል"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "የተጠቃሚው ስም አንድ የማይታይ ቁምፊ አለው። ያለዚያ ቁምፊ ተመሳሳይ የሚመስለው አድራሻ ሌላ ነው።"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "የተጠቃሚው ስም {n} የማይታዩ ቁምፊዎች አሉት። ያለእነሱ ተመሳሳይ የሚመስለው አድራሻ ሌላ ነው።"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "በተጠቃሚው ስም ውስጥ አንድ ፊደል ላቲን ይመስላል፣ ግን የ{alphabet} ፊደል ነው።"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "በተጠቃሚው ስም ውስጥ {n} ፊደላት ላቲን ይመስላሉ፣ ግን የ{alphabet} ፊደላት ናቸው።"
+  },
+  "emailLocalReadsAs": {
+    "message": "{reads} ተብሎ ይነበባል፣ አድራሻው ግን ሌላ ነው።"
+  },
+  "emailLocalPassesFor": {
+    "message": "በላቲን የተጻፈ የተጠቃሚ ስም ይመስላል፣ ግን ሌላ ስም ነው።"
+  },
+  "emailLocalStyled": {
+    "message": "የተጠቃሚው ስም የሰፉ ወይም ያጌጡ ፊደላት ወይም አሃዞች አሉት። {reads} ተብሎ ይነበባል፣ አድራሻው ግን ሌላ ነው።"
+  },
+  "emailLocalMixed": {
+    "message": "የተጠቃሚው ስም የላቲንና የ{alphabet} ፊደላትን ይቀላቅላል። አንዳንድ የኢሜይል አገልግሎቶች ወደዚህ ዓይነት አድራሻ መላክ አይችሉም።"
+  },
+  "emailLocalMarks": {
+    "message": "በተጠቃሚው ስም ያሉ ፊደላት ከተለመዱት a እስከ z በተጨማሪ ምልክቶች አሏቸው። ያለምልክቶቹ {plain} ሌላ አድራሻ ነው።"
+  },
+  "emailLocalScript": {
+    "message": "የተጠቃሚው ስም በላቲን ፋንታ በ{alphabet} ፊደላት ተጽፏል። አንዳንድ የኢሜይል አገልግሎቶች ወደዚህ ዓይነት አድራሻ መላክ አይችሉም።"
+  },
+  "emailLocalOther": {
+    "message": "የተጠቃሚው ስም ከመደበኛ የላቲን ፊደላት፣ አሃዞችና ምልክቶች ውጭ ሌሎች ቁምፊዎች አሉት። አንዳንድ የኢሜይል አገልግሎቶች ወደዚህ ዓይነት አድራሻ መላክ አይችሉም።"
+  },
+  "emailOpenMailApp": {
+    "message": "የኢሜይል መተግበሪያ ክፈት"
+  },
+  "contextMenuCheckSelection": {
+    "message": "የተመረጠውን ጽሑፍ በVisilant ፈትሽ"
+  },
+  "contextMenuDecodeQr": {
+    "message": "የQR ኮድ በVisilant ቃኝ"
+  },
+  "qrNotFound": {
+    "message": "በዚህ ምስል ውስጥ የQR ኮድ አልተገኘም"
+  },
+  "qrDecodeError": {
+    "message": "ይህን ምስል ማንበብ አልተቻለም"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant እዚህ ኮዱን መፈተሽ አልቻለም። ገጹን ዳግም ጭነው እንደገና ይቃኙ። የኮዱ ይዘት፦"
+  },
+  "qrPayloadType": {
+    "message": "የይዘት ዓይነት"
+  },
+  "qrTypeTel": {
+    "message": "የስልክ ቁጥር"
+  },
+  "qrTypeWifi": {
+    "message": "የWi-Fi አውታረ መረብ"
+  },
+  "qrTypeSms": {
+    "message": "አጭር መልዕክት"
+  },
+  "qrTypeGeo": {
+    "message": "አካባቢ"
+  },
+  "qrTypeText": {
+    "message": "ጽሑፍ"
+  },
+  "checkFieldTitle": {
+    "message": "አገናኝ፣ የኢሜይል አድራሻ ወይም የQR ኮድ ፈትሽ"
+  },
+  "checkFieldPlaceholder": {
+    "message": "አገናኝ፣ ጎራ ወይም የኢሜይል አድራሻ ይለጥፉ"
+  },
+  "checkFieldButton": {
+    "message": "ፈትሽ"
+  },
+  "checkFieldPasteHint": {
+    "message": "ወይም የQR ኮድ ምስል እዚህ ይለጥፉ ወይም ጎትተው ይልቀቁ"
+  },
+  "checkFieldInvalid": {
+    "message": "የሚፈተሽ ነገር የለም። አገናኝ፣ ጎራ ወይም የኢሜይል አድራሻ ያስገቡ"
+  },
+  "checkFieldSelectFile": {
+    "message": "የQR ኮድ ምስል ይምረጡ"
+  },
+  "emailPublicProvider": {
+    "message": "ለሁሉም ክፍት የኢሜይል አገልግሎት"
+  },
+  "emailPublicProviderHint": {
+    "message": "እዚህ ማንም አድራሻ ማስመዝገብ ይችላል። በጎራው ብቻ አይመኑ፣ የተጠቃሚውን ስም ይመርምሩ።"
+  },
+  "emailDisposableDomain": {
+    "message": "ጊዜያዊ የኢሜይል አገልግሎት"
+  },
+  "emailDisposableHint": {
+    "message": "ማንም ሰው ስሙን ሳይገልጽ በሰከንዶች ውስጥ እዚህ አድራሻ መፍጠር ይችላል። እውነተኛ ኩባንያዎች እንዲህ ያለ አድራሻ መጠቀማቸው እጅግ አልፎ አልፎ ነው።"
+  },
+  "emailCaveatTitle": {
+    "message": "ኢሜይል ተጠራጥረው ነው የሚፈትሹት? ይህን በቅድሚያ ያንብቡ"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "የተፈተሸው አድራሻው ብቻ ነው። መልዕክቱም ሆነ የላከው አገልጋይ አልተፈተሸም። ከላይ ያለው መረጃ መልዕክቱ ደህና መሆኑን አያረጋግጥም።"
+  },
+  "emailCaveatReadAddress": {
+    "message": "በተጠቃሚው ስም ውስጥ አንድ ቁምፊ መቀየር በቂ ነው። ከዚህ ሰው ቀደም ሲል የደረስዎ መልዕክት ካለ ሁለቱን አድራሻዎች ያነጻጽሩ።"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "የእውነተኛው ላኪ መለያም ሊጠለፍ ይችላል። መልዕክቱ እንዲያደርጉ የሚጠይቅዎን በጥንቃቄ ያስቡ።"
+  },
+  "emailCaveatLinks": {
+    "message": "በመልዕክቱ ያለ አገናኝ ወይም የQR ኮድ በVisilant ሊፈተሽ ይችላል። አዲስ ድረ ገጽ ከመክፈትዎ በፊት አደገኛ መሆኑ ተጠቁሞ እንደሆነ በ{virustotal-url} ወይም በ{urlscan} ይመልከቱ።"
+  },
+  "emailCaveatAttachments": {
+    "message": "የሚጠራጠሩትን ዓባሪ አይክፈቱ። የሚያምኑትን ሰው ይጠይቁ ወይም ፋይሉን ወደ {virustotal-file} ይላኩ። ከተጠራጠሩ ጭራሹኑ አያውርዱት።"
+  },
+  "addressCompareTitle": {
+    "message": "ከሚያምኑት አድራሻ ጋር ያነጻጽሩ"
+  },
+  "addressCompareHint": {
+    "message": "ትክክል መሆኑን የሚያውቁትን አድራሻ ለምሳሌ ከቀድሞ መልዕክት ይለጥፉ። ሁሉም ልዩነቶች ጎልተው ይታያሉ።"
+  },
+  "addressComparePlaceholder": {
+    "message": "ከቀድሞ መልዕክት የተገኘ አድራሻ"
+  },
+  "addressCompareChecked": {
+    "message": "የተፈተሸ"
+  },
+  "addressCompareKnown": {
+    "message": "የታመነ"
+  },
+  "addressCompareIdentical": {
+    "message": "አድራሻዎቹ ሙሉ በሙሉ አንድ ናቸው"
+  },
+  "addressCompareCaseOnly": {
+    "message": "አድራሻዎቹ በፊደል መጠን ብቻ ይለያያሉ። ጎራ ትልቅና ትንሽ ፊደል አይለይም። የኢሜይል አገልጋዮችም ስሙን እንዲሁ ያዩታል።"
+  },
+  "addressCompareDiffers": {
+    "message": "አድራሻዎቹ በ{n} ቁምፊዎች ይለያያሉ"
+  },
+  "addressCompareDiffersOne": {
+    "message": "አድራሻዎቹ በአንድ ቁምፊ ይለያያሉ"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "በጽሑፉ ውስጥ የኢሜይል አድራሻ አልተገኘም"
+  },
+  "emailListsTitle": {
+    "message": "የኢሜይል አድራሻዎች"
+  },
+  "emailListsDesc": {
+    "message": "የኢሜይል አድራሻ ለመፈተሽ በተዘጋጁት ዝርዝሮች ላይ እርስዎ የሚጨምሯቸው።"
+  },
+  "emailCustomPublicLabel": {
+    "message": "ለሁሉም ክፍት የኢሜይል አገልግሎቶች"
+  },
+  "emailCustomPublicDesc": {
+    "message": "በመስመር አንድ፣ ከንዑስ ጎራዎቹ ጋር። አድራሻው ለሁሉም ክፍት እንደሆነ ይታያል፣ በጉብኝትዎም አይመዘንም።"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "ጊዜያዊ የኢሜይል አገልግሎቶች"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "በመስመር አንድ፣ ከንዑስ ጎራዎቹ ጋር። አድራሻው ጊዜያዊ የኢሜይል አገልግሎት እንደሆነ ይታያል፣ በጉብኝትዎም አይመዘንም።"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "የጊዜያዊ ኢሜይል አገልግሎቶች ዝርዝሮች"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "በመስመር አንድ አድራሻ፣ እያንዳንዱ በቀላል ጽሑፍ ወደተዘጋጀ የጎራዎች ዝርዝር ይውሰድ።"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "ለሁሉም ክፍት የኢሜይል አገልግሎቶች ዝርዝሮች"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "በመስመር አንድ የቀላል ጽሑፍ ጎራዎች ዝርዝር አድራሻ። በእነዚህ ዝርዝሮች ብቻ የተጠቀሰ ጎራ በጉብኝትዎ መመዘኑ ይቀጥላል፣ ማንም መመዝገብ እንደሚችልም ይገለጻል።"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "አሁን አዘምን"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "የተጫኑ ጎራዎች"
+  },
+  "emailDisposableUpdateError": {
+    "message": "ዝርዝሩን መጫን አልተቻለም። አድራሻውን ያረጋግጡ"
+  },
+  "checkPanelTitle": {
+    "message": "የአድራሻ ፍተሻ"
+  },
+  "closeDialog": {
+    "message": "ዝጋ"
+  },
+  "emailDomainLabel": {
+    "message": "ጎራ"
+  },
+  "externalLookupsTitle": {
+    "message": "ሌላ ቦታ ፈትሽ"
+  },
+  "externalLookupsCaveat": {
+    "message": "እያንዳንዱ በጀርባ ትር ሌላ ድረ ገጽ ይከፍታል። ያ ድረ ገጽ ጎራውንና የበይነመረብ አድራሻዎን ያያል።"
+  },
+  "lookupServicesDesc": {
+    "message": "በመስመር አንድ እንደ ስም = https://example.com/check/{domain} ይጻፉ። {domain} ያላቸው የhttps አገናኞች ብቻ ይቀበላሉ። አገናኞች እንዳይታዩ መስኩን ባዶ ያድርጉ።"
+  },
+  "lookupServicesNote": {
+    "message": "አገናኞች ብቻ ናቸው። አንዱን እስኪጫኑ ጥያቄ አይላክም።"
+  },
+  "optionsVerbose": {
+    "message": "ማብራሪያዎች"
+  },
+  "optionsVerboseDesc": {
+    "message": "በዚህ ገጽ ላይ ከእያንዳንዱ ቅንብር ሥር እንደዚህ ያለ ማብራሪያ ያሳያል።"
+  },
+  "sectionReset": {
+    "message": "ይህን ክፍል ወደ ነባሪ ቅንብሩ መልስ"
+  },
+  "emailDisposableSources": {
+    "message": "ምንጮች"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "ያልተሳኩ"
+  },
+  "welcomeTitle": {
+    "message": "Visilant ዝግጁ ነው"
+  },
+  "welcomeSubtitle": {
+    "message": "አንድ ነገር አዘጋጅተንልዎታል።"
+  },
+  "welcomeWhyTitle": {
+    "message": "ታሪክዎ ለምን ተነበበ?"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant ስላልለመዷቸው ድረ ገጾች ስለሚያስጠነቅቅ መጀመሪያ የለመዷቸውን ማወቅ አለበት። የአሳሽዎ ታሪክ አንድ ጊዜ የሚነበበው ለዚህ ነው።"
+  },
+  "welcomeStatusReading": {
+    "message": "የአሳሽዎን ታሪክ በማንበብ ላይ…"
+  },
+  "welcomeStatusSaving": {
+    "message": "የተገኘውን በማስቀመጥ ላይ…"
+  },
+  "welcomeStatusDone": {
+    "message": "አዘውትረው ለሚጠቀሙባቸው ድረ ገጾች ማስጠንቀቂያ አይደርስዎትም። አዲስ ወይም አልፎ አልፎ ለሚጎበኟቸው ግን ይደርሳል።"
+  },
+  "welcomeStatusFailed": {
+    "message": "ታሪክ ማስገባቱ አልተጠናቀቀም። ስለዚህ Visilant ሁሉንም ድረ ገጾች እንደ አዲስ ይቆጥራል። እንደገና መሞከር ይችላሉ።"
+  },
+  "welcomeStatusCancelled": {
+    "message": "ማስገባቱ ሳይጠናቀቅ ቆሟል። እንደገና ማስጀመር ይችላሉ።"
+  },
+  "welcomeDetailsRunning": {
+    "message": "ጉብኝቶችዎ ተቆጥረዋል። የመጀመሪያ ጉብኝትና የአጠቃቀም ቀናት እየተሞሉ ነው። እስኪያልቅ የለመዷቸው ድረ ገጾችም ማስጠንቀቂያ ሊያስነሱ ይችላሉ።"
+  },
+  "welcomeKeepOpen": {
+    "message": "ይህን ገጽ ዘግተው ማሰስዎን መቀጠል ይችላሉ። አሳሹን ራሱ ከዘጉት በሚቀጥለው ጊዜ ከቆመበት ይቀጥላል።"
+  },
+  "welcomeTabDone": {
+    "message": "ማስገባቱ ተጠናቋል"
+  },
+  "welcomeDetailsFailed": {
+    "message": "ጉብኝቶችዎ ተቆጥረዋል፣ የመጀመሪያ ጉብኝትና የአጠቃቀም ቀናትን መሙላቱ ግን አላለቀም። እስኪያልቅ የለመዷቸው ድረ ገጾችም ማስጠንቀቂያ ሊያስነሱ ይችላሉ።"
+  },
+  "welcomeSavedTitle": {
+    "message": "የተቀመጠው መረጃ"
+  },
+  "welcomeSavedHostname": {
+    "message": "የድረ ገጹ አስተናጋጅ ስም፣ ለምሳሌ example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "ስንት ጊዜ እንደጎበኙት"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "የመጀመሪያው የተመዘገበ ጉብኝትዎ ቀን"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "መጨረሻ የጎበኙበት ጊዜ"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "በስንት የተለያዩ ቀናት እንደጎበኙት"
+  },
+  "welcomeSavedRetention": {
+    "message": "አሳሾች የቆየ ታሪክን ይሰርዛሉ። ለዓመታት የተጠቀሙበት ድረ ገጽ እንኳን ካሰቡት ያነሰ ጉብኝትና ቅርብ የመጀመሪያ ጉብኝት ቀን ሊያሳይ ይችላል። ከአሁን በኋላ Visilant ራሱ ይቆጥራል።"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "ምንም አልተነበበም፣ ማንበብም አላስፈለገም።"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "መጀመሪያ ላይ መረጃ የሌለው ለምንድን ነው?"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant ስላልለመዷቸው ድረ ገጾች ያስጠነቅቃል። ይህ አሳሽ ለቅጥያዎች ታሪክ አይሰጥም። ለተወሰነ ጊዜ የባንክዎን ጨምሮ ለዓመታት የተጠቀሙባቸው ድረ ገጾችም በቂ ጊዜ እስኪጎበኟቸው ድረስ እንዳልለመዷቸው ይቆጠራሉ።"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "ሲያስሱ የሚመዘገበው"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "ድረ ገጹን ለመጀመሪያ ጊዜ ከከፈቱበት ጊዜ ጀምሮ ብቻ። ከዚያ በፊት የነበረ ነገር አይመዘገብም።"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "ያልተቀመጠው"
+  },
+  "welcomeNotSaved": {
+    "message": "የገጾች አድራሻና ርዕስ፣ የፈለጓቸው ቃላትና የጻፉት ማንኛውም ነገር።"
+  },
+  "welcomeStorageTitle": {
+    "message": "የሚቀመጥበት ቦታ"
+  },
+  "welcomeStorageBody": {
+    "message": "በዚህ መሣሪያ ላይ በዚህ አሳሽ ውስጥ። Visilant አገልጋይም ሆነ መለያ የለውም። ሁሉንም በቅንብሮች ውስጥ መሰረዝ ይችላሉ።"
+  },
+  "welcomeOpenSettings": {
+    "message": "ቅንብሮችን ክፈት"
+  },
+  "welcomeDone": {
+    "message": "ጨርሻለሁ"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "ቅንብሮቹን ይመልከቱ"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant የአጠቃቀም መረጃ አይሰበስብም። ነባሪ ቅንብሮቹ ለአብዛኛው ሰው ይስማማል ብሎ አንድ ሰው የገመተው ነው። የማስጠንቀቂያውን ምክንያት፣ ጊዜና አቀራረብ መቀየር ይችላሉ።"
+  },
+  "emailMailSitesLabel": {
+    "message": "የኢሜይል አገልግሎት ድረ ገጾች"
+  },
+  "emailMailSitesDesc": {
+    "message": "የእያንዳንዱ ጎራ ኢሜይል የሚነበብበት ድረ ገጽ። በመስመር አንድ እንደ gmail.com = mail.google.com ይጻፉ። ታዋቂ አገልግሎቶች ተካትተዋል።"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "የኢሜይል አገልግሎት ድረ ገጾች ዝርዝሮች"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "በመስመር አንድ አድራሻ፣ እያንዳንዱ ወደተመሳሳይ ቅርጽ ያለው ዝርዝር ይውሰድ።"
+  },
+  "mailSiteLabel": {
+    "message": "ኢሜይል የሚነበብበት"
+  },
+  "mailSiteNote": {
+    "message": "የዚህ ጎራ ኢሜይል የሚነበበው እዚህ በተጠቀሰው ድረ ገጽ ላይ ነው። ስለዚህ እዚያ ያደረጓቸው ጉብኝቶች ከጎራው ጉብኝቶች ይበልጥ መረጃ ይሰጣሉ።"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "አንዳንድ ድረ ገጾች አሳሹ ከሚያስታውሰው በላይ የቆዩ ናቸው"
+  },
+  "familiarityNoDatesText": {
+    "message": "ድረ ገጾች የአጠቃቀም ቀናት ወይም የመጀመሪያ ጉብኝት ቀን የላቸውም፣ በአሳሹ ታሪክም አይገኙም። ሁለቱ መስፈርቶች ሳይሟሉ ይቀጥላሉ።"
+  },
+  "familiarityNoImportTitle": {
+    "message": "አንዳንድ ድረ ገጾች ከVisilant በፊት ነበሩ"
+  },
+  "familiarityNoImportText": {
+    "message": "ድረ ገጾች የአጠቃቀም ቀናት ወይም የመጀመሪያ ጉብኝት ቀን የላቸውም። አሳሹ ለቅጥያዎች ታሪክ አይሰጥም። ሁለቱ መስፈርቶች ሳይሟሉ ይቀጥላሉ።"
+  },
+  "settingsNotSaved": {
+    "message": "ለውጡ አልተቀመጠም። አሳሹ ያልተቀበለበት ምክንያት፦ {reason}። እንደገና ይሞክሩ።"
+  },
+  "settingsNotSavedFull": {
+    "message": "ለውጡ አልተቀመጠም። የተመሳሰሉ ቅንብሮች ማከማቻ ሞልቷል። ከታች ካሉት ዝርዝሮች አንዱን አሳጥረው እንደገና ይሞክሩ።"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "ለውጡ አልተቀመጠም። አሳሹ በአጭር ጊዜ የሚቀበላቸው ለውጦች ብዛት ውሱን ነው። ጥቂት ደቂቃዎች ጠብቀው እንደገና ይሞክሩ።"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "ለውጡ አልተቀመጠም፣ አሳሹም ምክንያት አልሰጠም። እንደገና ይሞክሩ።"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "ለውጡ አልተቀመጠም። ቅንብሮችን የሚያስቀምጠው የVisilant ክፍል አልመለሰም። ገጹን ዳግም ይጫኑ። ካልሠራ በአሳሹ የቅጥያዎች ገጽ ላይ Visilantን አጥፍተው ያብሩት።"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "ተጨማሪ ግቤቶች የኢሜይል አድራሻ ስለማይመስሉ አልተፈተሹም"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} ተቀባዮች · {domains} ጎራዎች"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} ተቀባዮች · አንድ ጎራ"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "የተጠቃሚ ስም @ ጎራ"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "ጎራው ላይ ይጠቁሙ ወይም አድራሻ ይክፈቱ። ተመሳሳይ ጎራ ባላቸው አድራሻዎች ሁሉ በጎራው ዙሪያ {frame} ይታያል። ካልታየ ያን ጎራ የያዘ ሌላ አድራሻ የለም።"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "ሐምራዊ ክፈፍ"
+  },
+  "emailRecipientsChoose": {
+    "message": "በትልቁ ለማየትና ከሚያምኑት አድራሻ ጋር ለማነጻጸር ከላይ አንድ አድራሻ ይምረጡ።"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · ከ{total} ተቀባዮች {n}ኛ"
+  },
+  "emailFieldToHelp": {
+    "message": "ዋናው ተቀባይ። መልዕክቱ የደረሰው ሁሉ ይህን አድራሻ ያያል።"
+  },
+  "emailFieldCcHelp": {
+    "message": "ግልባጭ ለመረጃ ይደርሰዋል። መልዕክቱ የደረሰው ሁሉ ይህን አድራሻ ያያል።"
+  },
+  "emailFieldBccHelp": {
+    "message": "ስውር ግልባጭ። መልዕክቱ ይደርሰዋል፣ ሌሎቹ ተቀባዮች ግን ይህን አድራሻ አያዩም።"
+  },
+  "cautionsOne": {
+    "message": "አንድ ትኩረት የሚፈልግ ነገር"
+  },
+  "cautionsMany": {
+    "message": "{n} ትኩረት የሚፈልጉ ነገሮች"
+  },
+  "emailFieldTo": {
+    "message": "ለ"
+  },
+  "emailFieldCc": {
+    "message": "ግልባጭ"
+  },
+  "emailFieldBcc": {
+    "message": "ስውር ግልባጭ"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "ድረ ገጹን በመፈተሽ ላይ"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "ድረ ገጹ እስኪፈተሽ መለጠፉ ለአፍታ ቆሟል። ገና ምንም አልተለጠፈም።"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "ድረ ገጹን እንዳልለመዱት ስለተቆጠረ መለጠፉ ቆሞ ምንም አልተለጠፈም። ከዚያ በኋላ ያደረጓቸው ጉብኝቶች እንደለመዱት ያሳያሉ። ዳግም ይለጥፉ።"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "መሣሪያው በጊዜው መፈተሽ ስላልቻለ መለጠፉ ቆሞ ምንም አልተለጠፈም። የለመዱት ድረ ገጽ ነው። ዳግም ይለጥፉ።"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "መሣሪያው በጊዜው መፈተሽ ስላልቻለ መለጠፉ ቆሞ ምንም አልተለጠፈም። የዚህ ድረ ገጽ ማስጠንቀቂያዎች ጠፍተዋል። ዳግም ይለጥፉ።"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "ያሉበት ገጽ"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "ድረ ገጹን መፈተሽ አልተቻለም"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "ምንም አልተለጠፈም። Visilant አሁን ድረ ገጹን መፈተሽ አልቻለም። ገጹን ዳግም ጭነው ይሞክሩ፣ ግን የጻፉት ሊጠፋ ይችላል። ስለሚገኙበት ድረ ገጽ እርግጠኛ ከሆኑ «መለጠፍ ፍቀድ» ተጭነው ዳግም ይለጥፉ።"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "ገብቶኛል"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant ወደ ምንም መለያ እንዳልገባ ጎብኚ አገናኙን በጀርባ ራሱ ይከፍታል። የመግቢያ መረጃዎ አይላክም፣ ግን እስከ መጨረሻው ያሉት ድረ ገጾች ሁሉ ከበይነመረብ አድራሻዎ ጉብኝት ያያሉ። አገናኙ ሲከፈት ኢሜይል ማረጋገጥ ወይም ደንበኝነት መሰረዝ ያለ ተግባር ካለው ያ ተግባር ይፈጸማል። የአንድ ጊዜ አገናኝ ዳግም ላይሠራልዎት ይችላል። አንዳንዴ ገጹ መጀመሪያ በትክክለኛ አሳሽ መከፈት ስላለበት Visilant መድረሻውን ማወቅ አይችልም።"
+  },
+  "addressSpellingHelp": {
+    "message": "ከመደበኛ የላቲን ፊደላት a እስከ z ውጭ ሌሎች ፊደላት ያሉት አድራሻ ሁለት ቅርጾች አሉት። አንዱ የሚነበብ፣ ሌላው xn-- የያዘ Punycode የሚባል ኮድ ነው። ሁለቱም አንድ አድራሻ ናቸው። የሌላ ቋንቋ ፊደላት ላቲንን በትክክል ሊመስሉ ስለሚችሉ የሐሰት ድረ ገጽ የሚያውቁትን ሊመስል ይችላል። በዚያ ቋንቋ ያለ ድረ ገጽ xn-- ቢኖረው የተለመደ ነው።"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "ይህን የኢሜይል አገናኝ ፈትሽ"
+  },
+  "antiTamperingParentRule": {
+    "message": "ለመላው ድረ ገጽ ጠፍቷል፣ ሲበራም ለመላው ድረ ገጽ ይበራል፦"
+  },
+  "ignoredSiteNotice": {
+    "message": "የዚህ ድረ ገጽ ማስጠንቀቂያዎች ጠፍተዋል"
+  },
+  "ignoredSiteResume": {
+    "message": "አብራ"
+  },
+  "ignoredSiteTooltip": {
+    "message": "በዚህ ድረ ገጽ ዳግም እንዳይጠነቀቁ መርጠዋል። ዳግም ካበሩ የመጻፍ፣ የመቅዳትና የመለጠፍ ማስጠንቀቂያዎች ይመለሳሉ።"
+  },
+  "warningsActiveNotice": {
+    "message": "የዚህ ድረ ገጽ ማስጠንቀቂያዎች በርተዋል"
+  },
+  "warningsActiveTooltip": {
+    "message": "የመጻፍ፣ የመቅዳትና የመለጠፍ ማስጠንቀቂያዎች እዚህ ይሠራሉ። ካጠፏቸው ከዚህ መስኮት ዳግም እስኪያበሯቸው ሁሉም ለዚህ ድረ ገጽ ይቆማሉ።"
+  },
+  "ignoredSiteSilence": {
+    "message": "አጥፋ"
+  },
+  "silencedSitesTitle": {
+    "message": "ማስጠንቀቂያዎችን ያጠፉባቸው ድረ ገጾች"
+  },
+  "silencedFamiliarNote": {
+    "message": "አሁን ስለለመዷቸው ለማንኛውም ማስጠንቀቂያ አያገኙም፦"
+  },
+  "silencedFamiliarClear": {
+    "message": "ከዝርዝሩ አስወግድ"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "ድረ ገጾችን እንደለመድኳቸው ከዝርዝሩ አስወግድ"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "የለመዷቸውን አሁን ያስወግዳል። ሌሎቹን ከለመዷቸው በኋላ በቀጣዩ ጉብኝት ያስወግዳል። መስፈርቶችን ካጠናከሩ ዳግም ያስጠነቅቃል። ማስጠንቀቂያ ሲያጠፉ የለመዱት ድረ ገጽ ይቀራል።"
+  },
+  "silencedSitesDesc": {
+    "message": "በVisilant መስኮት ማስጠንቀቂያዎችን ያጠፉባቸው ድረ ገጾች፣ በመስመር አንድ። ማስጠንቀቂያዎቹን ለመመለስ መስመሩን ይሰርዙ።"
+  },
+  "silencedSitesRejected": {
+    "message": "የድረ ገጽ ስሞች ስላልሆኑ አልተቀመጡም፦"
+  },
+  "addressCharInvisible": {
+    "message": "የማይታይ ቁምፊ $1። ባይታይዎትም የአድራሻው ክፍል ነው።"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 ከa እስከ z ያለ ፊደል፣ ከ0 እስከ 9 ያለ አሃዝ ወይም አጭር ሰረዝ አይደለም"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 መደበኛ የላቲን ፊደል፣ አሃዝ ወይም ምልክት አይደለም"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 ነጥብ ይመስላል፣ ግን ሌላ ቁምፊ ነው"
+  },
+  "addressTrailingDot": {
+    "message": "መጨረሻ ላይ ነጥብ አለ። ወደዚያው ድረ ገጽ ይወስዳል።"
+  },
+  "familiarityFactPassed": {
+    "message": "ተሟልቷል"
+  },
+  "familiarityFactFailed": {
+    "message": "አልተሟላም"
+  },
+  "familiarityFactResult": {
+    "message": "ውጤት"
+  },
+  "framesTurnOff": {
+    "message": "የአድራሻ ክፍሎችን ክፈፎች ደብቅ፣ አሁን ይታያሉ"
+  },
+  "framesTurnOn": {
+    "message": "የአድራሻ ክፍሎችን ክፈፎች አሳይ፣ አሁን ተደብቀዋል"
+  },
+  "addressDisplayGroup": {
+    "message": "አድራሻዎች የሚታዩበት መንገድ"
+  },
+  "linkInterceptCancel": {
+    "message": "አትክፈት"
+  },
+  "statusChecking": {
+    "message": "በመፈተሽ ላይ"
+  },
+  "popupTextSize": {
+    "message": "የጽሑፍ መጠን"
+  },
+  "popupTextSmaller": {
+    "message": "ጽሑፍ አሳንስ"
+  },
+  "popupTextLarger": {
+    "message": "ጽሑፍ አሳድግ"
+  },
+  "addressFramesLabel": {
+    "message": "በአድራሻ ክፍሎች ዙሪያ ክፈፎች"
+  },
+  "addressPartsAsk": {
+    "message": "የእያንዳንዱ የአድራሻ ክፍል ትርጉም"
+  },
+  "addressPartUserText": {
+    "message": "የጎራው ባለቤት እነዚህን ስሞች ይሰጣል። ለሁሉም ክፍት በሆነ የኢሜይል አገልግሎት ላይ ማንም ስም መምረጥ ይችላል።"
+  },
+  "addressPartLevelsTitle": {
+    "message": "ከድረ ገጹ ስም በፊት ያሉ ደረጃዎች"
+  },
+  "addressPartLevelsText": {
+    "message": "የድረ ገጹ ባለቤት እዚህ የፈለገውን ሊጽፍና በማንኛውም ጊዜ ሊቀይረው ይችላል። የሚያውቁት ስም እዚህ መታየቱ ማረጋገጫ አይደለም።"
+  },
+  "addressPartNameTitle": {
+    "message": "የድረ ገጹ የራሱ ስም"
+  },
+  "addressPartNameText": {
+    "message": "አንድ ሰው ለራሱ አስመዝግቦታል። በእሱ እጅ እስካለ ድረስ ሌላ ሰው በ {ending} ሥር ይህን ስም ሊወስድ አይችልም።"
+  },
+  "addressPartEndingTitle": {
+    "message": "መጨረሻው"
+  },
+  "addressPartEndingText": {
+    "message": "ስም የሚያስመዘግበው ሰው ከዝርዝር ይመርጠዋል። የድረ ገጹን ባለቤት አያሳይም።"
+  },
+  "addressPartPlatformTitle": {
+    "message": "ማንም ድረ ገጽ ሊፈጥርበት የሚችል መድረክ"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} የመድረኩ ተጠቃሚ ነው፣ መድረኩ ራሱ አይደለም።"
+  },
+  "addressFramesLegend": {
+    "message": "እያንዳንዱ አድራሻ በክፍሎች ይታያል፣ ክፈፉም እያንዳንዱ ክፍል የማን እንደሆነ ያሳያል፦"
+  },
+  "addressFramesLegendLevels": {
+    "message": "ተቆራራጭ መስመር፦ ከድረ ገጹ ስም በፊት ያሉ ደረጃዎች።"
+  },
+  "addressFramesLegendName": {
+    "message": "ባለቀለም ዳራና ሙሉ መስመር፦ የድረ ገጹ የራሱ ስም።"
+  },
+  "addressFramesLegendEnding": {
+    "message": "ግራጫ ሞላላ ቅርጽ፦ መጨረሻው።"
+  },
+  "addressFramesLegendTones": {
+    "message": "ቀይ ክፈፍ የአደጋ ምልክት የታየበትን ክፍል፣ ብርቱካናማ ክፈፍ ደግሞ ትኩረት የሚፈልገውን ክፍል ያሳያል።"
+  },
+  "addressFramesDesc": {
+    "message": "እያንዳንዱ የአድራሻ ክፍል ክፈፍ አለው። ባለቤቱን የሚያሳየው ክፍል ክፈፍ ወፍራም ነው። ሲያጠፉት ይህ ክፍል በደማቅ ፊደል ይታያል።"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "እንዲህ ያለ ረጅም ሰንሰለት የድረ ገጹን ትክክለኛ ስም ከእይታ ውጭ ሊገፋው ይችላል።"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "ሊለዩት የሚችሉት የድረ ገጽ ስም የለውም።"
+  },
+  "emailFieldSubject": {
+    "message": "ርዕስ"
+  },
+  "emailFieldBody": {
+    "message": "የመልዕክት ጽሑፍ"
+  },
+  "emailRemotePublicHint": {
+    "message": "ያወረዱት ዝርዝር ይህ ማንም መመዝገብ የሚችልበት የኢሜይል አገልግሎት እንደሆነ ይገልጻል። በጉብኝትዎ መመዘኑ ይቀጥላል።"
+  },
+  "redFlagsOne": {
+    "message": "አንድ የአደጋ ምልክት"
+  },
+  "redFlagsMany": {
+    "message": "{n} የአደጋ ምልክቶች"
+  },
+  "linkInterceptHeading": {
+    "message": "አገናኝ ከመክፈት በፊት አቁምና ፈቃድ ጠይቅ"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "አገናኙ ከመከፈቱ በፊት Visilant ስለ አገናኙ የሚያውቀው በመስኮት ይታያል። ከመረጧቸው ምክንያቶች አንዱም ከሌለ ወዲያውኑ ይከፈታል።"
+  },
+  "linkInterceptRedFlags": {
+    "message": "ቢያንስ {n} የአደጋ ምልክቶች ሲኖሩት"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "የአደጋ ምልክት በአገናኙ ውስጥ ያለ ብልሃት ነው። ለምሳሌ ከ@ በፊት አሳሳች ስም፣ በሌላ ጎራ ውስጥ የታወቀ ጎራ፣ የተቀላቀሉ ፊደላት፣ የሕዝብ IP ብቻ፣ የለመዱትን ስም መምሰል ወይም ሌላ ድረ ገጽ የሚጠቅስ ጽሑፍ። መድረሻውን ቢያውቁትም አገናኙን ያቆማል።"
+  },
+  "linkInterceptShortLinks": {
+    "message": "በአገናኝ ማሳጠሪያ አገልግሎት ሲያልፍ"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "አጭር አገናኝ መድረሻውን ይደብቃል። ከፍተሻ መስኮቱ አገናኙን ተከትለው ትክክለኛ መድረሻውን ማየት ይችላሉ።"
+  },
+  "linkInterceptClickAgain": {
+    "message": "ይህ አገናኝ በገጹ ላይ በተለየ ሳጥን ውስጥ ስለሆነ Visilant ከዚያ ሊከፍተው አይችልም። መፍቀድ ብቻ ምንም አይከፍትም። በአንድ ደቂቃ ውስጥ አገናኙን ዳግም ይጫኑ።"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "በአገልግሎቱ የራሱ ድረ ገጽም ላይ"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "እንደ X በt.co እንደሚያደርገው፣ አንዳንድ ድረ ገጾች ሁሉንም አገናኞች በራሳቸው አገልግሎት ያሳልፋሉ። ምርጫውን ካነሱ እዚያ የሚቆሙት የአደጋ ምልክት ሲኖር ብቻ ነው።"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "ወዳልለመዱት ድረ ገጽ ሲወስድ"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "በአዲስ ገጽ ላይ አብዛኛዎቹ አገናኞች እንዲህ ሊሆኑ ይችላሉ። ይህን ቢያጠፉም ያልለመዱት ድረ ገጽ ላይ ሲጽፉ ማስጠንቀቂያ ያገኛሉ።"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "በዚህ አገናኝ ውስጥ የአደጋ ምልክቶች"
+  },
+  "listOr": {
+    "message": "ወይም"
+  },
+  "mailLinkHeading": {
+    "message": "የኢሜይል አገናኝ"
+  },
+  "mailLinkNoAddress": {
+    "message": "የሚፈተሽ አድራሻ የለውም። ይዘቱ ይህ ነው፦"
+  },
+  "helpButtonLabel": {
+    "message": "ተጨማሪ መረጃ"
+  },
+  "emailForwardingDomain": {
+    "message": "የኢሜይል ማስተላለፊያ አገልግሎት"
+  },
+  "emailForwardingHint": {
+    "message": "ወደዚህ አድራሻ የሚላክ ኢሜይል ወደ ሌላ ሳጥን ስለሚተላለፍ ባለቤቱ ማን እንደሆነ ከአድራሻው ማወቅ አይቻልም።"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "የኢሜይል ማስተላለፊያ አገልግሎቶች"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "በመስመር አንድ፣ ከንዑስ ጎራዎቹ ጋር። አድራሻው የኢሜይል ማስተላለፊያ እንደሆነ ይታያል፣ በጉብኝትዎም አይመዘንም።"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "ሊጽፉለት ነው? ይህን አድራሻ የሰጥዎ ሰው ትክክለኛ አድራሻውን ይደብቃል። ብዙ ጊዜ ያልተፈለገ ኢሜይል ለማስወገድ ብቻ ነው፣ መልዕክትዎን ማን እንደሚያነብ ግን ማወቅ አይችሉም።"
+  },
+  "emailAddressDetails": {
+    "message": "የአድራሻ ዝርዝር"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "የአድራሻ ዝርዝር በአዲስ ትር"
+  }
+}

@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "သင် ဝင်ကြည့်ဖူးသည့် မှတ်တမ်းကို အခြေခံပြီး စာလုံးဆင်တူ သို့မဟုတ် မူရင်းစာမျက်နှာကို ပုံတူကူးထားသည့် ဝဘ်ဆိုက်အတုများမှ ကာကွယ်ပေးသည်"
+  },
+  "securityWarning": {
+    "message": "မရင်းနှီးသည့်ဆိုက်"
+  },
+  "inputWarningMessage": {
+    "message": "မရင်းနှီးသည့်ဆိုက်တွင် စာရိုက်နေပါသည်။ စကားဝှက် သို့မဟုတ် ကတ်အချက်အလက် မထည့်မီ ဘရောက်ဇာ၏ ကိရိယာတန်း သို့မဟုတ် တိုးချဲ့ကိရိယာ မီနူးမှ Visilant ကိုဖွင့်ပြီး မိမိဝင်လိုသည့် ဆိုက်ဟုတ်မဟုတ် စစ်ပါ။"
+  },
+  "copyAction": {
+    "message": "ကူးယူ"
+  },
+  "copyDone": {
+    "message": "ကူးယူပြီး"
+  },
+  "copyFailed": {
+    "message": "ဤနေရာတွင် ကူးယူ၍မရပါ"
+  },
+  "copyWarningMessage": {
+    "message": "မရင်းနှီးသည့်ဆိုက်တွင် တစ်ခုခု ကူးယူလိုက်ပါသည်။ သင်ရွေးထားသည့်အရာနှင့် ကွာနိုင်သဖြင့် အရေးကြီးသည့်နေရာတွင် မထည့်မီ စစ်ကြည့်ပါ။"
+  },
+  "avoidShell": {
+    "message": "ဆိုက်က ခလုတ်တချို့နှိပ်ပြီး Run အကွက် သို့မဟုတ် တာမင်နယ်ထဲတွင် ကူးထည့်ခိုင်းလျှင် မလုပ်ပါနှင့်။ ထိုသို့လုပ်လျှင် တခြားသူက သင့်ကွန်ပျူတာကို ထိန်းချုပ်နိုင်မည့် အမိန့်တစ်ခု အလုပ်လုပ်သွားနိုင်ပါသည်။"
+  },
+  "verifyContent": {
+    "message": "အမှန်တကယ် ဘာကူးယူမိသလဲ သိရန် မှတ်စုထဲတွင် အရင်ကူးထည့်ကြည့်ပါ။"
+  },
+  "warningSilenceHint": {
+    "message": "ဤဆိုက်အတွက် သတိပေးချက်များ ပိတ်ရန် ဘရောက်ဇာ၏ ကိရိယာတန်း သို့မဟုတ် တိုးချဲ့ကိရိယာ မီနူးမှ Visilant ကိုဖွင့်ပါ။ ဆိုက်က ပိတ်ခိုင်းလျှင် လိမ်လည်နေခြင်း ဖြစ်သည်။"
+  },
+  "settings": {
+    "message": "ဆက်တင်များ"
+  },
+  "onThisPage": {
+    "message": "ဤစာမျက်နှာတွင်"
+  },
+  "generalSettings": {
+    "message": "အထွေထွေ"
+  },
+  "familiaritySettings": {
+    "message": "ရင်းနှီးမှု သတ်မှတ်ချက်များ"
+  },
+  "familiarityIntro": {
+    "message": "မည်သည့်အခါ ဆိုက်တစ်ခုကို ရင်းနှီးသည်ဟု သတ်မှတ်မည်ကို ရွေးပါ။ သတိပေးချက်၊ အိုင်ကွန်အရောင်၊ လင့်ခ်စစ်ဆေးမှုနှင့် ကူးထည့်ခြင်းကို တားထားမှုတို့တွင် ဤရလဒ်ကို သုံးပါသည်။"
+  },
+  "familiarityVisits": {
+    "message": "ဝင်ကြည့်ကြိမ်ရေ"
+  },
+  "familiarityVisitsDesc": {
+    "message": "ဆိုက်ကို အမှန်တကယ် သုံးသည့်အကြိမ်ရေ ဖြစ်သည်။ နှိပ်၊ ထိ၊ စာရိုက် သို့မဟုတ် စာမျက်နှာရွှေ့မှ ရေတွက်သည်။ ဖွင့်ရုံ၊ ပြန်ဖွင့်ရုံဖြင့် မတွက်ပါ။ တစ်မိနစ်မခြားဘဲ ဝင်လျှင် တစ်ကြိမ်သာ တွက်သည်။"
+  },
+  "familiarityActiveDays": {
+    "message": "သုံးသည့်ရက်"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "ဝင်ကြည့်ခဲ့သည့် ရက်အရေအတွက် ဖြစ်သည်။ တစ်ညနေပိုင်းတွင် ဆယ်ကြိမ်ဝင်လည်း တစ်ရက်သာ တွက်သည်။"
+  },
+  "familiarityAge": {
+    "message": "စဝင်ချိန်မှ ရက်"
+  },
+  "familiarityVisitsCompact": {
+    "message": "အနည်းဆုံး {n} ကြိမ် ဝင်ကြည့်ပြီး"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "အနည်းဆုံး {n} ရက် သုံးပြီး"
+  },
+  "familiarityAgeCompact": {
+    "message": "စဝင်ကြည့်ချိန်မှ အနည်းဆုံး {n} ရက် ကြာပြီး"
+  },
+  "familiarityAgeDesc": {
+    "message": "ပထမဆုံး ဝင်ကြည့်ကြောင်း မှတ်တမ်းတင်ထားသည့်နေ့မှ ယနေ့အထိ ကြာသည့်ရက်။"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "အနည်းဆုံး"
+  },
+  "familiarityVisitsUnit": {
+    "message": "ကြိမ်"
+  },
+  "familiarityDaysUnit": {
+    "message": "ရက်"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "အနည်းဆုံး လိုအပ်ချက်"
+  },
+  "familiarityModeLabel": {
+    "message": "အချက်မည်မျှ ကိုက်ညီရန်လိုသလဲ"
+  },
+  "familiarityModeAll": {
+    "message": "ဖွင့်ထားသမျှ အချက်အားလုံး"
+  },
+  "familiarityModeAny": {
+    "message": "တစ်ချက်ချက် ကိုက်ညီလျှင်ရပြီ"
+  },
+  "familiarityModeAtLeast": {
+    "message": "သတ်မှတ်ထားသည့် အရေအတွက်"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "ကိုက်ညီရန်လိုသည့် အချက်အရေအတွက်"
+  },
+  "familiarityKeepOne": {
+    "message": "အနည်းဆုံး တစ်ချက် ဖွင့်ထားရပါမည်။"
+  },
+  "familiarityShowThresholds": {
+    "message": "တစ်ချက်ချင်းစီ၏ အနည်းဆုံးလိုအပ်ချက် ပြရန်"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "ဆိုက်၏ လက်ရှိကိန်းအနားတွင် ကိုက်ညီရန်လိုသည့် ကိန်းကို ပြသည်။"
+  },
+  "familiarityFactCheck": {
+    "message": "စံချက်"
+  },
+  "familiarityFactValue": {
+    "message": "ဤဆိုက်"
+  },
+  "familiarityFactNeeded": {
+    "message": "အနည်းဆုံး"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "အချို့ဆိုက်များတွင် ရက်စွဲမှတ်တမ်း မရှိပါ"
+  },
+  "familiarityNeedsImportText": {
+    "message": "ဆိုက်တွင် သုံးသည့်ရက် သို့မဟုတ် စဝင်ကြည့်သည့်နေ့ မရှိသဖြင့် ထိုအချက်များနှင့် မကိုက်ညီပါ။ မှတ်တမ်းအပြည့် တင်သွင်းပြီး ဖြည့်နိုင်သည်။"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "မှတ်တမ်းတင်သွင်းရန် သွားမည်"
+  },
+  "displaySettings": {
+    "message": "ကိရိယာတန်းရှိ အိုင်ကွန်"
+  },
+  "displaySettingsPinNote": {
+    "message": "ဤဆက်တင်နှစ်ခုလုံး သုံးရန် Visilant အိုင်ကွန်ကို ဘရောက်ဇာ ကိရိယာတန်းတွင် တွဲထားပါ။"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "ဤဘရောက်ဇာ၏ မီနူးထဲရှိ တိုးချဲ့ကိရိယာများအောက်တွင် Visilant အိုင်ကွန် ရှိသည်။ ဆက်တင်နှစ်ခုလုံး၏ ရလဒ်ကို ထိုနေရာတွင် ပြသည်။"
+  },
+  "dynamicIcon": {
+    "message": "အရောင်ပြောင်းသည့် အိုင်ကွန်"
+  },
+  "dynamicIconDesc": {
+    "message": "မရင်းနှီးသည့်ဆိုက်တွင် အနီရောင်၊ ထိုဆိုက်အတွက် သတိပေးချက် ပိတ်ထားလျှင် မီးခိုးရောင် ပြသည်။"
+  },
+  "showBadge": {
+    "message": "အိုင်ကွန်ပေါ် ကိန်းဂဏန်းပြရန်"
+  },
+  "badgeContentLabel": {
+    "message": "ပြမည့်ကိန်းဂဏန်း"
+  },
+  "badgeContentDesc": {
+    "message": "အရောင်သည် ရလဒ်အလိုက် ပြောင်းပြီး သတိပေးချက် ပိတ်ထားသည့် မရင်းနှီးသောဆိုက်တွင် မီးခိုးရောင် ပြသည်။ ရင်းနှီးမှု သတ်မှတ်ချက်တွင် ပိတ်ထားသည့်အချက်ကို ရွေးမရပါ။"
+  },
+  "badgeContentVisits": {
+    "message": "ဝင်ကြည့်ကြိမ်ရေ"
+  },
+  "badgeContentActiveDays": {
+    "message": "သုံးသည့်ရက်"
+  },
+  "badgeContentAge": {
+    "message": "စဝင်ချိန်မှ ရက်"
+  },
+  "badgeContentChecks": {
+    "message": "ကိုက်ညီသည့်အချက်"
+  },
+  "showBadgeDesc": {
+    "message": "လက်ရှိဆိုက်အတွက် ကိန်းတစ်ခုကို အိုင်ကွန်ပေါ်တွင် ပြသည်။"
+  },
+  "notificationSettings": {
+    "message": "သတိပေးချက်များ"
+  },
+  "showWarningNotification": {
+    "message": "သတိပေးချက် ပြရန်"
+  },
+  "showWarningNotificationDesc": {
+    "message": "မရင်းနှီးသည့်ဆိုက်တွင် အောက်၌ ရွေးထားသည့်အခါမှသာ သတိပေးသည်။"
+  },
+  "notificationStyle": {
+    "message": "သတိပေးချက် ပြမည့်နေရာ"
+  },
+  "browserNotifications": {
+    "message": "စနစ်၏ အသိပေးချက်"
+  },
+  "browserNotificationsDesc": {
+    "message": "ဆိုက်က ဝင်မစွက်နိုင်သည့် စာမျက်နှာအပြင်ဘက်တွင် စနစ်က ပြသည်။ မနှောင့်ယှက်ရ မုဒ်တွင် အသံတိတ်နေမည်။"
+  },
+  "inPageNotifications": {
+    "message": "စာမျက်နှာပေါ်တွင်"
+  },
+  "inPageNotificationsDesc": {
+    "message": "စာမျက်နှာပေါ် တိုက်ရိုက်ပြသည်။ စနစ်က ပိတ်၍မရသော်လည်း ဆိုက်အတုက ဖုံးကွယ်ရန် ကြိုးစားနိုင်သည်။"
+  },
+  "bothNotifications": {
+    "message": "နှစ်နေရာလုံး"
+  },
+  "notificationStylePinNote": {
+    "message": "မည်သည့်နည်းကို ရွေးရွေး Visilant အိုင်ကွန်သည် စာမျက်နှာအပြင်တွင် ရှိသဖြင့် ဆိုက်က အသံပိတ်၊ ဖယ်ရှား၊ အတုဖြင့် ဖုံးအုပ်၍ မရပါ။ ကွန်ပျူတာတွင် ကိရိယာတန်း၌ တွဲထားပါ။"
+  },
+  "databaseManagement": {
+    "message": "သင့်ဒေတာ"
+  },
+  "importing": {
+    "message": "တင်သွင်းနေသည်…"
+  },
+  "importHistoryIntro": {
+    "message": "သင်သုံးနေကျ ဆိုက်များကို သိရန် ဘရောက်ဇာမှတ်တမ်းကို ဤစက်ပေါ်တွင် ဖတ်သည်။ မည်သည့်နေရာသို့မျှ ဒေတာမပို့ပါ။"
+  },
+  "importStatusNever": {
+    "message": "မတင်သွင်းရသေးပါ။ အောက်တွင် စတင်ပါ။"
+  },
+  "importStatusRunning": {
+    "message": "လက်ရှိ တင်သွင်းနေသည်။"
+  },
+  "importStatusComplete": {
+    "message": "ရက်စွဲများအပါအဝင် အားလုံး တင်သွင်းပြီးပါပြီ။"
+  },
+  "importStatusPartial": {
+    "message": "ဝင်ကြည့်ကြိမ်ရေ ရပြီးသော်လည်း စဝင်ကြည့်သည့်နေ့နှင့် သုံးသည့်ရက် မရသေးပါ။ အပြည့်ရရန် ထပ်တင်သွင်းပါ။"
+  },
+  "importStatusInterrupted": {
+    "message": "တင်သွင်းမှု ပြတ်တောက်ပြီး ဆက်မလုပ်ရသေးပါ။ ထပ်တင်သွင်းလျှင် ရပ်ခဲ့သည့်နေရာမှ ဆက်လုပ်မည်။"
+  },
+  "importStatusCancelled": {
+    "message": "မပြီးမီ ရပ်ထားသောကြောင့် ဝင်ကြည့်ကြိမ်ရေ မပြည့်စုံနိုင်ပါ။ ပြန်တင်သွင်းပါ။"
+  },
+  "importStatusFailed": {
+    "message": "နောက်ဆုံးတင်သွင်းမှုတွင် အမှားဖြစ်ခဲ့သည်။ ထပ်စမ်းပါ။"
+  },
+  "importStatusUnsupported": {
+    "message": "ဤဘရောက်ဇာက တိုးချဲ့ကိရိယာများကို မှတ်တမ်းဖတ်ခွင့်မပေးသဖြင့် တင်သွင်းစရာမရှိပါ။ ဝင်ကြည့်ရင်းနှင့် ဆိုက်များကို ရင်းနှီးလာမည်။"
+  },
+  "importLastRun": {
+    "message": "နောက်ဆုံးတင်သွင်းချိန်"
+  },
+  "importSitesStored": {
+    "message": "ဆိုက်"
+  },
+  "importHistoryRun": {
+    "message": "မှတ်တမ်း ပြန်တင်သွင်း"
+  },
+  "importHistoryFirstRun": {
+    "message": "မှတ်တမ်း တင်သွင်း"
+  },
+  "importHistoryRunDesc": {
+    "message": "ကိန်းများကို တိုက်စစ်သဖြင့် ထပ်တင်သွင်းလည်း နှစ်ခါမတွက်ပါ။ မှတ်တမ်းများလျှင် ကြာနိုင်ပြီး အလယ်တွင် ပယ်ဖျက်လည်း ဖတ်ပြီးသမျှ ကျန်မည်။"
+  },
+  "statsUnknown": {
+    "message": "မှတ်တမ်းမရှိ"
+  },
+  "statsNoneYet": {
+    "message": "မရှိသေး"
+  },
+  "statsImportHint": {
+    "message": "ဘရောက်ဇာမှတ်တမ်း တင်သွင်းပြီး ဤနေရာကို ဖြည့်ပါ"
+  },
+  "untrackedHostBadge": {
+    "message": "မရေတွက်ပါ"
+  },
+  "untrackedHostTitle": {
+    "message": "ဤနေရာတွင် ဝင်ကြည့်မှုကို မတွက်ပါ"
+  },
+  "untrackedHostText": {
+    "message": "localhost သို့မဟုတ် printer.lan ကဲ့သို့သော အမည်သည် ကွန်ရက်တစ်ခုအတွင်းသာ သုံးနိုင်သည်။ အင်တာနက်တွင် အမည်မှတ်ပုံတင်ပြီး တခြားဆိုက် ဟန်ဆောင်၍ မရသဖြင့် Visilant က ကြိမ်ရေမတွက်၊ သတိလည်း မပေးပါ။"
+  },
+  "untrackedIpBadge": {
+    "message": "IP လိပ်စာ"
+  },
+  "untrackedIpTitle": {
+    "message": "ဤသည်မှာ IP လိပ်စာဖြစ်ပြီး ဒိုမိန်းအမည် မဟုတ်ပါ"
+  },
+  "untrackedIpText": {
+    "message": "အိမ်သုံးရောက်တာကဲ့သို့ ကိုယ်ပိုင်ကွန်ရက်အတွင်းရှိ လိပ်စာဖြစ်သည်။ အင်တာနက်ပေါ်မှ တခြားသူက မပိုင်ဆိုင်နိုင်သဖြင့် Visilant က ကြိမ်ရေမတွက်၊ သတိလည်း မပေးပါ။"
+  },
+  "resetData": {
+    "message": "ဒေတာ ပြန်သတ်မှတ်"
+  },
+  "visitsInfo": {
+    "message": "ဆိုက်ဝင်ကြည့်မှုဆိုင်ရာ အချက်အလက်အားလုံး"
+  },
+  "allSettings": {
+    "message": "ဆက်တင်အားလုံး"
+  },
+  "resetSelectedData": {
+    "message": "ရွေးထားသည့်ဒေတာ ပြန်သတ်မှတ်"
+  },
+  "confirmReset": {
+    "message": "ပြန်သတ်မှတ်ရန် အတည်ပြု"
+  },
+  "confirmResetMessage": {
+    "message": "အောက်ပါဒေတာကို ပြန်သတ်မှတ်မည်မှာ သေချာပါသလား။"
+  },
+  "cannotBeUndone": {
+    "message": "ဤလုပ်ဆောင်ချက်ကို ပြန်ပြင်၍မရပါ"
+  },
+  "cancel": {
+    "message": "ပယ်ဖျက်"
+  },
+  "reset": {
+    "message": "ပြန်သတ်မှတ်"
+  },
+  "languageSettings": {
+    "message": "ဘာသာစကား ဆက်တင်"
+  },
+  "selectLanguage": {
+    "message": "ဘာသာစကား ရွေးပါ"
+  },
+  "languageEnglish": {
+    "message": "အင်္ဂလိပ်"
+  },
+  "languageRussian": {
+    "message": "ရုရှား"
+  },
+  "languageUkrainian": {
+    "message": "ယူကရိန်း"
+  },
+  "showInputWarning": {
+    "message": "စာရိုက်ချိန် သို့မဟုတ် ကူးထည့်ချိန်"
+  },
+  "showInputWarningDesc": {
+    "message": "စကားဝှက်၊ ကတ်နံပါတ် သို့မဟုတ် ကုဒ် ဆိုက်မှားမရောက်မီ သတိပေးနိုင်မည့် နောက်ဆုံးအချိန် ဖြစ်သည်။"
+  },
+  "showCopyWarning": {
+    "message": "သင်ကိုယ်တိုင်ဖြစ်စေ ဆိုက်က သင့်အစားဖြစ်စေ ကူးယူချိန်"
+  },
+  "showCopyWarningDesc": {
+    "message": "ကလစ်ဘုတ်ထဲ ရောက်သည့်အရာက သင်ရွေးထားသည့်အရာနှင့် ကွာနိုင်သည်။ ဥပမာ တာမင်နယ်တွင် သုံးသည့် အမိန့်တစ်ခု ဖြစ်နိုင်သည်။ ဆိုက်ပေါ်က ခလုတ်နှိပ်သည့်အခါ ဆိုက်က အလိုအလျောက် ကူးယူလျှင်လည်း သတိပေးသည်။"
+  },
+  "bothWarningTriggers": {
+    "message": "နှစ်မျိုးလုံး"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "မရင်းနှီးသည့်ဆိုက်တွင် ကူးထည့်ခြင်းကို တားထားရန်"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "လိပ်စာစစ်နိုင်ရန် ပထမဆုံး ကူးထည့်ခြင်းကို တားထားသည်။ ခွင့်ပြုပြီး ထပ်ကူးထည့်ပါ။ ဤစာမျက်နှာတွင် ထပ်မမေးတော့ပါ။ အပေါ်က သတိပေးချက်များ ပိတ်ထားလည်း အလုပ်လုပ်သည်။"
+  },
+  "pasteInterceptTitle": {
+    "message": "ကူးထည့်ခြင်းကို တားထားသည်"
+  },
+  "pasteInterceptMessage": {
+    "message": "ဘာမှ ကူးမထည့်ရသေးပါ။ ဤဆိုက်နှင့် မရင်းနှီးပါ။ စကားဝှက်၊ ကတ်နံပါတ် သို့မဟုတ် ကုဒ်ဆိုလျှင် မိမိဖွင့်လိုသည့်ဆိုက် ဟုတ်မဟုတ် အရင်စစ်ပါ။"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "“ကူးထည့်ခွင့်ပြု” ကိုနှိပ်ပြီး ထပ်ကူးထည့်ပါ။ ဤစာမျက်နှာတွင် ထပ်မမေးတော့ပါ။"
+  },
+  "pasteInterceptAllow": {
+    "message": "ကူးထည့်ခွင့်ပြု"
+  },
+  "pasteInterceptCancel": {
+    "message": "မထည့်ပါ"
+  },
+  "pasteInterceptReveal": {
+    "message": "အကြောင်းအရာပြ"
+  },
+  "pasteInterceptHide": {
+    "message": "အကြောင်းအရာဖျောက်"
+  },
+  "pasteInterceptChars": {
+    "message": "လုံး"
+  },
+  "pasteInterceptKindText": {
+    "message": "စာသား"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "ဝဘ်လိပ်စာ"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "အီးမေးလ်လိပ်စာ"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "ကတ်နံပါတ် သို့မဟုတ် ကုဒ်ကဲ့သို့ ဂဏန်းများ"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "သတိပေးမည့်အချိန်"
+  },
+  "currentDomain": {
+    "message": "လက်ရှိလိပ်စာ"
+  },
+  "checkedDomain": {
+    "message": "စစ်ဆေးသည့်လိပ်စာ"
+  },
+  "baseDomain": {
+    "message": "ဆိုက်"
+  },
+  "relatedDomains": {
+    "message": "ဤဆိုက်ရှိ လိပ်စာများ"
+  },
+  "foldTotal": {
+    "message": "စုစုပေါင်း"
+  },
+  "foldMax": {
+    "message": "အများဆုံး"
+  },
+  "familySummaryTitle": {
+    "message": "ဤဆိုက်ရှိ လိပ်စာအားလုံး၏ စာရင်းချုပ်"
+  },
+  "shortenerHostNotice": {
+    "message": "လင့်ခ်အတိုပြုလုပ်ပေးသည့် ဝန်ဆောင်မှုဖြစ်သည်။ လင့်ခ်များက မည်သည့်ဆိုက်သို့မဆို ပို့နိုင်သဖြင့် ဤနေရာရှိ ဝင်ကြည့်မှတ်တမ်းက ပန်းတိုင်ဆိုက်အကြောင်း မဖော်ပြနိုင်ပါ။"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "ဤဆိုက်တွင် အခြားလိပ်စာမှတ်တမ်း မရှိပါ။"
+  },
+  "listNumberLabel": {
+    "message": "ကိန်းဂဏန်း"
+  },
+  "listShowLabel": {
+    "message": "ပြရန်"
+  },
+  "listSortLabel": {
+    "message": "စီရန်"
+  },
+  "sortByName": {
+    "message": "အမည်"
+  },
+  "sortToName": {
+    "message": "အမည်အလိုက်စီမည်၊ လက်ရှိ ပြထားသည့်ကိန်းအလိုက် စီထားသည်"
+  },
+  "sortToNumber": {
+    "message": "ပြထားသည့်ကိန်းအလိုက်စီမည်၊ လက်ရှိ အမည်အလိုက် စီထားသည်"
+  },
+  "firstVisitOn": {
+    "message": "ပထမဆုံး ဝင်ကြည့်သည့်နေ့"
+  },
+  "sortOrderToAsc": {
+    "message": "ငယ်စဉ်ကြီးလိုက်စီမည်၊ လက်ရှိ ကြီးစဉ်ငယ်လိုက်"
+  },
+  "sortOrderToDesc": {
+    "message": "ကြီးစဉ်ငယ်လိုက်စီမည်၊ လက်ရှိ ငယ်စဉ်ကြီးလိုက်"
+  },
+  "caseToUpper": {
+    "message": "စာလုံးအကြီးဖြင့်ပြမည်၊ လက်ရှိ စာလုံးအသေး"
+  },
+  "caseToLower": {
+    "message": "စာလုံးအသေးဖြင့်ပြမည်၊ လက်ရှိ စာလုံးအကြီး"
+  },
+  "punycodeShowAscii": {
+    "message": "ကုဒ်ပုံစံ (punycode) ပြမည်၊ လက်ရှိ ဖတ်လွယ်သည့်ပုံစံ"
+  },
+  "punycodeShowUnicode": {
+    "message": "ဖတ်လွယ်သည့်ပုံစံ ပြမည်၊ လက်ရှိ ကုဒ်ပုံစံ (punycode)"
+  },
+  "domainOriginal": {
+    "message": "ဖတ်လွယ်သည့်ပုံစံ"
+  },
+  "domainPunycode": {
+    "message": "ကုဒ်ပုံစံ (punycode)"
+  },
+  "current": {
+    "message": "လက်ရှိ"
+  },
+  "noVisitData": {
+    "message": "ဤဆိုက်တွင် ဝင်ကြည့်မှတ်တမ်း မရှိသေးပါ။"
+  },
+  "visitWebsite": {
+    "message": "Visilant သိထားသည့် အချက်အလက်ကိုကြည့်ရန် ဆိုက်တစ်ခုဖွင့်ပါ"
+  },
+  "logoAlt": {
+    "message": "Visilant လိုဂို"
+  },
+  "tamperingMessage": {
+    "message": "ဤစာမျက်နှာက Visilant ၏ သတိပေးချက်များကို ဖုံးကွယ်ရန် ကြိုးစားခဲ့သည်။ ဆိုက်အတုများက ထိုသို့လုပ်တတ်ပြီး အချို့ဆိုက်အစစ်များတွင်လည်း မတော်တဆ ဖြစ်နိုင်သည်။ စာမရိုက်မီ ဘရောက်ဇာ၏ ကိရိယာတန်း သို့မဟုတ် တိုးချဲ့ကိရိယာ မီနူးမှ Visilant ကိုဖွင့်ပြီး ဆိုက်ကိုစစ်ပါ။"
+  },
+  "linkSafetySettings": {
+    "message": "လင့်ခ်စစ်ဆေးမှု"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "လင့်ခ်မဖွင့်မီ မည်သည့်နေရာသို့ ပို့မည်ကို ပြသည်။"
+  },
+  "linkSafetyEnabled": {
+    "message": "လင့်ခ်များ စစ်ရန်"
+  },
+  "linkTooltipTrigger": {
+    "message": "လင့်ခ်စစ်ဆေးမှု ပြမည့်အချိန်"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "မောက်စ်တင်ချိန်"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "လင့်ခ်ပေါ် မြားညွှန်ကို ခဏထားလျှင် ပြသည်။ လင့်ခ်အတိုကို ချက်ချင်းလိုက်ရန် ရွေးထားလျှင် ထိုအချိန်တွင် ချက်ချင်း တောင်းဆိုချက်ပို့မည်။"
+  },
+  "linkHoverDelay": {
+    "message": "စစ်ဆေးမှု မပြမီ စောင့်ချိန်"
+  },
+  "linkHoverDelayDesc": {
+    "message": "လင့်ခ်ပေါ် မြားညွှန်တင်ထားရမည့် ကြာချိန်။"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "စက္ကန့်"
+  },
+  "linkHoverDelayInstant": {
+    "message": "ချက်ချင်း"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "ညာကလစ်နှိပ်ချိန် (မီနူး)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "လင့်ခ်ပေါ် ညာကလစ်နှိပ်လျှင် မီနူးတွင် “ဤလင့်ခ်ကို စစ်ဆေး” ပေါ်မည်။"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "ဖုန်းတွင် လင့်ခ်ပေါ်တင်ရန် မြားညွှန်မရှိသဖြင့် သုံး၍မရပါ။"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android အတွက် Firefox က ဖိထားလျှင်ပေါ်သည့် မီနူးတွင် တိုးချဲ့ကိရိယာက ရွေးစရာထည့်ခွင့်မပြုသဖြင့် သုံး၍မရပါ။"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "ဤစက်တွင် မြားညွှန်တင်ရန်၊ ညာကလစ်နှိပ်ရန် မဖြစ်နိုင်သဖြင့် တားထားသည့်လင့်ခ်များကိုသာ စစ်ဆေးပြသည်။ တားမည့်လင့်ခ်များကို အောက်တွင်ရွေးပါ။"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "ဤဘရောက်ဇာက ဖိထားလျှင်ပေါ်သည့် မီနူးတွင် ရွေးစရာထည့်ခွင့်မပြုသဖြင့် လင့်ခ်ပေါ် မြားညွှန်တင်သည့်အခါ စစ်ဆေးပြသည်။"
+  },
+  "linkShowVisitCount": {
+    "message": "လင့်ခ်စစ်ချိန်တွင် ရင်းနှီးမှုအချက်အလက် ပြရန်"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "ဝင်ကြည့်ကြိမ်ရေ၊ သုံးသည့်ရက်နှင့် စဝင်ချိန်မှ ကြာသည့်ရက်တို့ကို မည်သည့်အခါ ပြမည်ကို ရွေးပါ။"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "အမြဲပြ"
+  },
+  "linkShowVisitCountNever": {
+    "message": "မပြပါ"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "မရင်းနှီးသည့်ဆိုက်များသာ"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "ရင်းနှီးသည့်ဆိုက်များသာ"
+  },
+  "linkShortUrlSection": {
+    "message": "လင့်ခ်အတိုများ"
+  },
+  "linkShortUrlModeOff": {
+    "message": "လုံးဝမလိုက်ပါ"
+  },
+  "linkShortUrlModeButton": {
+    "message": "ခလုတ်နှိပ်မှ လိုက်မည်"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "လင့်ခ်စစ်သည့်နေရာမှ ခလုတ်ကို မနှိပ်မချင်း တောင်းဆိုချက် မပို့ပါ။"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "ချက်ချင်းလိုက်မည်"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "သင်ကြည့်သည့် လင့်ခ်အတိုတိုင်းကို နှိပ်သည်ဖြစ်စေ မနှိပ်သည်ဖြစ်စေ နောက်ဆုံးဆိုက်အပါအဝင် ဖြတ်သန်းရာဆိုက်တိုင်းသို့ ချက်ချင်းတောင်းဆိုချက် ပို့သည်။"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "ဆိုက်အမည်သာမက ရောက်မည့်လိပ်စာ အပြည့်ပြရန်"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "လမ်းတစ်လျှောက် ဆင့်ပို့မှုတိုင်း ပြရန်"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "သိထားသည့် လင့်ခ်အတိုများအပြင် မည်သည့်လင့်ခ်ကိုမဆို လိုက်ကြည့်ခွင့်ပြုရန်"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "မူလစာရင်းတွင် မပါသည့် လင့်ခ်အတိုဝန်ဆောင်မှုအတွက် ဖြစ်သည်။ “ချက်ချင်းလိုက်မည်” ကိုလည်း ရွေးထားလျှင် သင်ကြည့်သည့် လင့်ခ်တိုင်းကို တောင်းဆိုချက်ပို့မည်။"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "လင့်ခ်အတို ဝန်ဆောင်မှုစာရင်းများ"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "တစ်ကြောင်းလျှင် ရိုးရိုးစာသားဖြင့် ရေးထားသည့် ဝန်ဆောင်မှုစာရင်း လိပ်စာတစ်ခု ထည့်ပါ။ ခလုတ်နှိပ်မှ ဒေါင်းလုဒ်လုပ်မည်။"
+  },
+  "linkScopeMode": {
+    "message": "အလုပ်လုပ်မည့်နေရာ"
+  },
+  "linkScopeModeDesc": {
+    "message": "လင့်ခ်စစ်မည့်ဆိုက်များကို ရွေးပါ။ မမျှော်လင့်သည့်လင့်ခ် ဘယ်နေရာတွင်မဆို တွေ့နိုင်သဖြင့် ဆိုက်အားလုံးကို အကြံပြုသည်။"
+  },
+  "linkScopeEverywhere": {
+    "message": "ဆိုက်အားလုံး"
+  },
+  "linkScopeWhitelist": {
+    "message": "အောက်ပါဆိုက်များသာ"
+  },
+  "linkScopeBlacklist": {
+    "message": "အောက်ပါဆိုက်များမှလွဲ၍ အားလုံး"
+  },
+  "linkScopeDomains": {
+    "message": "တစ်ကြောင်းလျှင် ဒိုမိန်းတစ်ခု"
+  },
+  "linkScopeDomainsNote": {
+    "message": "တစ်ကြောင်းလျှင် တစ်ခု။ ဒိုမိန်းအခွဲများလည်း အကျုံးဝင်သည်။"
+  },
+  "linkTooltipFamiliar": {
+    "message": "ရင်းနှီးသည့်ဆိုက်"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "မရင်းနှီးသည့်ဆိုက်"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "တစ်ခါမှ မဝင်ဖူးပါ"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "လင့်ခ်တွင် ဆိုက်တစ်ခုကို ပြထားသော်လည်း အခြားဆိုက်သို့ ပို့သည်။"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "ပြထားသည့်နေရာ"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "ရောက်မည့်နေရာ"
+  },
+  "addressMeantToReadAs": {
+    "message": "ဖတ်ကြည့်လျှင်"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ ရှေ့ကအမည်သည် လှည့်စားထားခြင်းဖြစ်၍ အရေးမထားပါနှင့်"
+  },
+  "domainMarkerIpHost": {
+    "message": "IP လိပ်စာဖြစ်ပြီး ဒိုမိန်းအမည် မဟုတ်ပါ"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} တွင် မည်သူမဆို ဆိုက်တည်ဆောက်နိုင်သည်။ ဤဆိုက်ကို ပလက်ဖောင်းကိုယ်တိုင် မစီမံပါ။"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} နှင့်တူအောင် ပြုလုပ်ထားသော်လည်း ဆိုက်အမှန်မှာ {site} ဖြစ်သည်"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "ဒိုမိန်းအခွဲ အဆင့်များလွန်းသည်"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "လိပ်စာတစ်ပိုင်းတည်းတွင် အက္ခရာစနစ် အမျိုးမျိုး ရောနေသည်"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "လက်တင်စာလုံးနှင့် ဆင်သော {alphabet} စာလုံးများသာ ပါသည်"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "လက်တင်စာလုံးဖြင့် ရေးထားသည့်အမည်နှင့် တူသော်လည်း လိပ်စာမတူပါ။"
+  },
+  "domainMarkerNonLatin": {
+    "message": "{alphabet} အက္ခရာဖြင့် ရေးထားသော {name} နောက်တွင် လက်တင်အဆုံးသတ် {ending} ပါသည်"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{alphabet} အက္ခရာဖြင့် ရေးထားသော {name} နောက်တွင် {endingAlphabet} အက္ခရာဖြင့် ရေးထားသော {ending} ပါသည်"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "{alphabet} အက္ခရာဖြင့် ရေးထားသော {name} နောက်တွင် အခြားအက္ခရာဖြင့် ရေးထားသော {ending} ပါသည်"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "ပုံမှန်အားဖြင့် အမည်နှင့် အဆုံးသတ်ကို အက္ခရာတစ်မျိုးတည်းဖြင့် ရေးမည်ဟု Visilant က ယူဆသည်။"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "{alphabet} အက္ခရာဖြင့် ရေးထားသည့် အမည်တွင် {examples} ကဲ့သို့ အက္ခရာတူသော အဆုံးသတ် ပါမည်ဟု Visilant က ယူဆသည်"
+  },
+  "scriptCyrillic": {
+    "message": "ဆီရစ်လစ်"
+  },
+  "scriptGreek": {
+    "message": "ဂရိ"
+  },
+  "scriptArmenian": {
+    "message": "အာမေးနီးယား"
+  },
+  "scriptGeorgian": {
+    "message": "ဂျော်ဂျီယာ"
+  },
+  "scriptHebrew": {
+    "message": "ဟီဘရူး"
+  },
+  "scriptArabic": {
+    "message": "အာရဗီ"
+  },
+  "scriptDevanagari": {
+    "message": "ဒေဝနာဂရီ"
+  },
+  "scriptBengali": {
+    "message": "ဘင်္ဂါလီ"
+  },
+  "scriptThai": {
+    "message": "ထိုင်း"
+  },
+  "scriptCjk": {
+    "message": "တရုတ်၊ ဂျပန် သို့မဟုတ် ကိုရီးယား"
+  },
+  "scriptOther": {
+    "message": "လက်တင်မဟုတ်သော"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "သင်ရင်းနှီးသည့်ဆိုက်"
+  },
+  "lookalikeWhoProvider": {
+    "message": "လူသိများသည့် အီးမေးလ်ဝန်ဆောင်မှု"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "{who} {site} နှင့်တူစေရန် အချို့စာလုံးများကို ပုံဆင်သည့်စာလုံးဖြင့် အစားထိုးထားနိုင်သည်"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "{who} {site} နှင့်တူစေရန် စာလုံးတစ်လုံးနှစ်လုံး ပြောင်းထားနိုင်သည်"
+  },
+  "lookalikeReasonContains": {
+    "message": "{who} {site} နှင့်တူစေရန် စာသားထပ်ဖြည့်ထားနိုင်သည်"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "{who} {site} နှင့်တူအောင် ပြုလုပ်ထားနိုင်သော်လည်း ဆိုက်အမှန်မှာ {real} ဖြစ်သည်"
+  },
+  "lookalikeReasonSameName": {
+    "message": "{who} {site} နှင့်တူစေရန် အဆုံးသတ်ကို ပြောင်းထားနိုင်သည်"
+  },
+  "verdictUnchecked": {
+    "message": "မစစ်ဆေးရသေး"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "လင့်ခ်ကို မစစ်ဆေးရသေးပါ"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant က ယခုဤဆိုက်ကို မစစ်နိုင်သဖြင့် သင်ဝင်ဖူးသလား မပြောနိုင်ပါ။ စာမျက်နှာကို ပြန်ဖွင့်လျှင် အများအားဖြင့် ပြေလည်သည်။"
+  },
+  "linkInterceptOpen": {
+    "message": "လင့်ခ်ဖွင့်"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "တဘ်အသစ်တွင် ဖွင့်"
+  },
+  "linkInterceptAllowLink": {
+    "message": "ဤလင့်ခ်ကို ခွင့်ပြု"
+  },
+  "mismatchVisitsHidden": {
+    "message": "ဆက်တင်အရ ဖျောက်ထားသည်"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "သင့်ဒေသတွင်းကွန်ရက်သို့ လင့်ခ်"
+  },
+  "linkInterceptLocalHint": {
+    "message": "ဤလင့်ခ်သည် အင်တာနက်ဆိုက်သို့ မဟုတ်ဘဲ သင့်ကွန်ပျူတာ သို့မဟုတ် ရောက်တာကဲ့သို့ ကွန်ရက်တွင်းစက်သို့ သွားသည်။ ဝဘ်စာမျက်နှာက ဤသို့သော လင့်ခ်ဖြင့် စက်ဆက်တင်များ ပြောင်းနိုင်သည်။"
+  },
+  "linkInterceptTitle": {
+    "message": "မရင်းနှီးသည့်ဆိုက်သို့ ရောက်တော့မည်"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "လင့်ခ်အတို"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "လင့်ခ်စစ်ဆေးမှု"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "သင်သုံးနေကျဆိုက်သို့ သွားလိုပါက ဤဆိုက်သည် စကားဝှက် သို့မဟုတ် ငွေခိုးရန် ပြုလုပ်ထားသည့် အတုဖြစ်နိုင်သည်။ မှတ်သားထားသည့်လင့်ခ်မှဖြစ်စေ လိပ်စာကို ကိုယ်တိုင်ရိုက်၍ဖြစ်စေ ပုံမှန်အတိုင်း ဖွင့်ပါ။"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "ဆိုက်အသေးစိတ်"
+  },
+  "linkInterceptContinue": {
+    "message": "ဆက်ဖွင့်မည်"
+  },
+  "linkInterceptStatus": {
+    "message": "အခြေအနေ"
+  },
+  "linkTooltipDestination": {
+    "message": "ပန်းတိုင်"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "တဘ်အသစ်တွင် ဆိုက်အသေးစိတ်ကြည့်"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "ဤလင့်ခ်ကို စစ်ဆေး"
+  },
+  "linkTooltipShortener": {
+    "message": "လင့်ခ်အတို"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "ပန်းတိုင်အမှန်"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "လင့်ခ်အတိုင်း လိုက်နေသည်…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "ဤလင့်ခ်သည် သင့်ကွန်ရက်ထဲရှိ ရောက်တာ သို့မဟုတ် အနီးရှိကွန်ပျူတာသို့ ပို့သည်။ Visilant က ထိုနေရာတွင် ရပ်သဖြင့် နောက်ဆုံးရောက်မည့်နေရာကို မသိနိုင်ပါ။"
+  },
+  "linkTooltipResolveError": {
+    "message": "လင့်ခ်၏ ပန်းတိုင်ကို ရှာမတွေ့ပါ"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant က လင့်ခ်အတိုင်း လိုက်ကြည့်ရာ မူလဆိုက်တွင်သာ ရှိနေသည်။"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "လင့်ခ်အတို၏ ပန်းတိုင်ကို ရှာမတွေ့ပါ။ လင့်ခ်ပျက်နေနိုင်သလို ဝန်ဆောင်မှုက စစ်ဆေးခြင်းကို ပိတ်ထားနိုင်သည်။"
+  },
+  "linkResolveTry": {
+    "message": "ပန်းတိုင် ရှာကြည့်"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "လင့်ခ်အတိုကို လိုက်ကြည့်လျှင် နောက်ဆုံးဆိုက်အပါအဝင် ဖြတ်သန်းသည့်ဆိုက်တိုင်းကို တောင်းဆိုချက်ပို့သည်။ အားလုံးက သင့် IP လိပ်စာမှ ဝင်ကြည့်မှုကို မြင်ရမည်။ တစ်ခါသုံးလင့်ခ် အသုံးမဝင်တော့နိုင်ပါ။ စာမျက်နှာမပြ၊ စခရစ်လည်း မလုပ်ဆောင်ပါ။"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "ထပ်စမ်း"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "ဤလင့်ခ်၏ ပန်းတိုင်အမှန်ကို ဖုံးထားသည်။"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "ဆင့်ပို့သည့်အဆင့်များ"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "ဖြစ်နိုင်ခြေအများဆုံး"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant က အကောင့်မဝင်ထားသည့် ဧည့်သည်အဖြစ် လင့်ခ်ဖွင့်ခဲ့သည်။ အကောင့်ဝင်ထားသူကို ဆိုက်က တခြားစာမျက်နှာ ပြနိုင်သဖြင့် သင်ရောက်မည့်နေရာ ကွာနိုင်သည်။ တချို့စာမျက်နှာများက ဘရောက်ဇာအစစ်ဖြင့် ဖွင့်မှသာ ဆက်ပို့သည်။ Visilant က ထိုသို့မဖွင့်ပါ။"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "လင့်ခ်အတို ဝန်ဆောင်မှုဟု မှတ်သား"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "သင်ထည့်ထားသည့် လင့်ခ်အတိုဝန်ဆောင်မှုများ"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "တစ်ကြောင်းလျှင် တစ်ခု။ ဒိုမိန်းအခွဲများပါ မူလစာရင်းသို့ ထည့်ပါမည်။"
+  },
+  "antiTamperingSettings": {
+    "message": "ဝင်စွက်မှု ကာကွယ်ရေး"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "စာမျက်နှာက Visilant သတိပေးချက်များကို ဖုံးလျှင် သတိပေးသည်။ မှားယွင်းသတိပေးခံရသည့် ဆိုက်အစစ်များကို အောက်တွင် ချန်လှပ်နိုင်သော်လည်း ထို့နောက် သတိပေးချက်ကို ဖုံးကွယ်လျှင် မသိနိုင်တော့ပါ။ ယုံကြည်ရသည့်ဆိုက်ကိုသာ ထည့်ပါ။"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "ချန်လှပ်မည့် ဒိုမိန်းများ"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "တစ်ကြောင်းလျှင် တစ်ခု။ ဒိုမိန်းအခွဲများအပါအဝင် ထိုဆိုက်များတွင် ဝင်စွက်မှုကာကွယ်ရေး ပိတ်မည်။"
+  },
+  "antiTamperingProtected": {
+    "message": "ဤဆိုက်က Visilant သတိပေးချက် ဖုံးကွယ်မှုရှိမရှိ စောင့်ကြည့်နေသည်"
+  },
+  "antiTamperingNotProtected": {
+    "message": "ဤဆိုက်က Visilant သတိပေးချက် ဖုံးကွယ်မှုရှိမရှိ စောင့်မကြည့်ပါ"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "ပိတ်ရန်"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "ဖွင့်ရန်"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "စာမျက်နှာက သတိပေးချက်များကို ဖုံးထားသလား Visilant က စောင့်ကြည့်သည်။ ဆိုက်အတုများက ထိုသို့ လုပ်တတ်သည်။"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant က ဤဆိုက်ကို စောင့်ကြည့်နေသည်။ သတိပေးချက်ကို ဖုံးလျှင် အသိပေးမည်။ သေချာသိသည့်ဆိုက်တွင် မှားယွင်းသတိပေးမှသာ ပိတ်ပါ။ ဆိုက်အတုက သင့်ကို ပိတ်စေချင်သည်။"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant က ဤဆိုက်ကို မစောင့်ကြည့်သဖြင့် သတိပေးချက်ကို ဖုံးလျှင် မသိနိုင်ပါ။ မှားယွင်းသတိပေးမှု မရှိတော့လျှင် ပြန်ဖွင့်ပါ။"
+  },
+  "themeSettings": {
+    "message": "အသွင်အပြင်"
+  },
+  "themeSystem": {
+    "message": "စနစ်အတိုင်း"
+  },
+  "themeLight": {
+    "message": "အလင်း"
+  },
+  "themeDark": {
+    "message": "အမှောင်"
+  },
+  "emailTooltipTitle": {
+    "message": "အီးမေးလ်လိပ်စာ"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "လင့်ခ်တွင် လိပ်စာတစ်ခု ပြထားသော်လည်း အီးမေးလ်က အခြားလိပ်စာသို့ ရောက်မည်။"
+  },
+  "emailTooltipActualAddress": {
+    "message": "အမှန်တကယ် ပို့မည့်လိပ်စာ"
+  },
+  "emailMismatchHowTo": {
+    "message": "ကွာသည့်အပိုင်းများကို ကော်လံနှစ်ခုတွင် ခွဲပြသည်။ တူသည့်အပိုင်းကို ကော်လံနှစ်ခု ပေါင်းပြီး တစ်ကြိမ်သာပြသည်။"
+  },
+  "emailUsernameLabel": {
+    "message": "အသုံးပြုသူအမည်"
+  },
+  "emailMismatchNoUsername": {
+    "message": "လင့်ခ်စာသားတွင် မပါ"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "ပို့မည့်လိပ်စာ ({total} ခုအနက် အမှတ် {n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "ဤဒိုမိန်းကို တိုက်ရိုက်ဖွင့်လေ့မရှိသဖြင့် ဝင်ကြည့်မှုအရ မသတ်မှတ်ပါ"
+  },
+  "emailTooltipParams": {
+    "message": "ကြိုဖြည့်ထားသည့် အီးမေးလ်အကွက်များ"
+  },
+  "emailSuspiciousPattern": {
+    "message": "လူသိများသည့် အဆုံးသတ် ဒိုမိန်းအလယ်တွင် ပါနေသည်"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "အသုံးပြုသူအမည်တွင် မမြင်ရသော စာလုံးတစ်လုံး ပါသည်။ ဖယ်လိုက်လျှင် ပုံတူသော်လည်း အခြားလိပ်စာ ဖြစ်သွားသည်။"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "အသုံးပြုသူအမည်တွင် မမြင်ရသော စာလုံး {n} လုံး ပါသည်။ ဖယ်လိုက်လျှင် ပုံတူသော်လည်း အခြားလိပ်စာ ဖြစ်သွားသည်။"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "အသုံးပြုသူအမည်ရှိ စာလုံးတစ်လုံးသည် လက်တင်နှင့်တူသော်လည်း {alphabet} အက္ခရာ ဖြစ်သည်။"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "အသုံးပြုသူအမည်ရှိ စာလုံး {n} လုံးသည် လက်တင်နှင့်တူသော်လည်း {alphabet} အက္ခရာများ ဖြစ်သည်။"
+  },
+  "emailLocalReadsAs": {
+    "message": "{reads} နှင့်တူသော်လည်း လိပ်စာမတူပါ။"
+  },
+  "emailLocalPassesFor": {
+    "message": "လက်တင်အက္ခရာဖြင့် ရေးထားသော အသုံးပြုသူအမည်နှင့် တူသော်လည်း အမည်မတူပါ။"
+  },
+  "emailLocalStyled": {
+    "message": "အသုံးပြုသူအမည်တွင် အကျယ်ချဲ့ထားသော သို့မဟုတ် ပုံဖော်ထားသော စာလုံး၊ ဂဏန်းများ ပါသည်။ {reads} နှင့်တူသော်လည်း လိပ်စာမတူပါ။"
+  },
+  "emailLocalMixed": {
+    "message": "အသုံးပြုသူအမည်တွင် လက်တင်နှင့် {alphabet} အက္ခရာများ ရောနေသည်။ အီးမေးလ်ဝန်ဆောင်မှုအချို့က ထိုလိပ်စာမျိုးသို့ မပို့နိုင်ပါ။"
+  },
+  "emailLocalMarks": {
+    "message": "အသုံးပြုသူအမည်တွင် ရိုးရိုး a မှ z အထိ စာလုံးများ၌ မပါသည့် အမှတ်အသားများ ပါသည်။ ဖယ်လိုက်လျှင် {plain} သည် အခြားလိပ်စာ ဖြစ်သွားသည်။"
+  },
+  "emailLocalScript": {
+    "message": "အသုံးပြုသူအမည်သည် လက်တင်မဟုတ်ဘဲ {alphabet} အက္ခရာဖြင့် ရေးထားသည်။ အီးမေးလ်ဝန်ဆောင်မှုအချို့က ထိုလိပ်စာမျိုးသို့ မပို့နိုင်ပါ။"
+  },
+  "emailLocalOther": {
+    "message": "အသုံးပြုသူအမည်တွင် ရိုးရိုးလက်တင်စာလုံး၊ ဂဏန်းနှင့် အမှတ်အသားများအပြင် အခြားစာလုံးများ ပါသည်။ အီးမေးလ်ဝန်ဆောင်မှုအချို့က ထိုလိပ်စာမျိုးသို့ မပို့နိုင်ပါ။"
+  },
+  "emailOpenMailApp": {
+    "message": "အီးမေးလ်အက်ပ်ဖွင့်"
+  },
+  "contextMenuCheckSelection": {
+    "message": "ရွေးထားသည့်စာသားကို Visilant ဖြင့် စစ်ဆေး"
+  },
+  "contextMenuDecodeQr": {
+    "message": "QR ကုဒ်ကို Visilant ဖြင့် ဖတ်"
+  },
+  "qrNotFound": {
+    "message": "ဤပုံတွင် QR ကုဒ် ရှာမတွေ့ပါ"
+  },
+  "qrDecodeError": {
+    "message": "ဤပုံကို ဖတ်၍မရပါ"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant က ဤနေရာတွင် ကုဒ်ကို မစစ်နိုင်ပါ။ စာမျက်နှာ ပြန်ဖွင့်ပြီး ထပ်ဖတ်ပါ။ ကုဒ်ပါအကြောင်းအရာမှာ"
+  },
+  "qrPayloadType": {
+    "message": "အကြောင်းအရာ အမျိုးအစား"
+  },
+  "qrTypeTel": {
+    "message": "ဖုန်းနံပါတ်"
+  },
+  "qrTypeWifi": {
+    "message": "Wi-Fi ကွန်ရက်"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "တည်နေရာ"
+  },
+  "qrTypeText": {
+    "message": "စာသား"
+  },
+  "checkFieldTitle": {
+    "message": "လင့်ခ်၊ အီးမေးလ်လိပ်စာ သို့မဟုတ် QR ကုဒ် စစ်ရန်"
+  },
+  "checkFieldPlaceholder": {
+    "message": "လင့်ခ်၊ ဒိုမိန်း သို့မဟုတ် အီးမေးလ်လိပ်စာ ကူးထည့်ပါ"
+  },
+  "checkFieldButton": {
+    "message": "စစ်ဆေး"
+  },
+  "checkFieldPasteHint": {
+    "message": "သို့မဟုတ် QR ကုဒ်ပုံကို ဤနေရာတွင် ကူးထည့်ပါ သို့မဟုတ် ဆွဲချပါ"
+  },
+  "checkFieldInvalid": {
+    "message": "စစ်စရာမရှိပါ။ လင့်ခ်၊ ဒိုမိန်း သို့မဟုတ် အီးမေးလ်လိပ်စာ ထည့်ပါ"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR ကုဒ်ပုံ ရွေးပါ"
+  },
+  "emailPublicProvider": {
+    "message": "အများသုံး အီးမေးလ်ဝန်ဆောင်မှု"
+  },
+  "emailPublicProviderHint": {
+    "message": "ဤနေရာတွင် မည်သူမဆို လိပ်စာဖွင့်နိုင်သည်။ ဒိုမိန်းကိုသာမကြည့်ဘဲ အသုံးပြုသူအမည်ကို ကြည့်ပြီး ဆုံးဖြတ်ပါ။"
+  },
+  "emailDisposableDomain": {
+    "message": "ယာယီ အီးမေးလ်ဝန်ဆောင်မှု"
+  },
+  "emailDisposableHint": {
+    "message": "မည်သူမဆို နာမည်မဖော်ဘဲ စက္ကန့်ပိုင်းအတွင်း လိပ်စာဖွင့်နိုင်သည်။ ကုမ္ပဏီအစစ်များက သုံးလေ့မရှိပါ။"
+  },
+  "emailCaveatTitle": {
+    "message": "သံသယဖြစ်စရာ အီးမေးလ်ရလို့ စစ်နေပါသလား။ ဤနေရာကို အရင်ဖတ်ပါ"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "လိပ်စာကိုသာ စစ်ထားပြီး စာ သို့မဟုတ် ပို့သည့်ဆာဗာကို မစစ်ထားပါ။ အထက်ပါရလဒ်က စာအန္တရာယ်ကင်းကြောင်း အာမမခံနိုင်ပါ။"
+  },
+  "emailCaveatReadAddress": {
+    "message": "အသုံးပြုသူအမည်တွင် စာလုံးတစ်လုံး ပြောင်းရုံဖြင့် အယောင်ဆောင်နိုင်သည်။ ယခင်က ထိုသူပို့ထားသည့်စာ ရှိလျှင် လိပ်စာနှစ်ခုကို ယှဉ်ကြည့်ပါ။"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "ပို့သူအစစ်၏ အကောင့်လည်း အခိုးခံရနိုင်သဖြင့် စာထဲတွင် ဘာလုပ်ခိုင်းထားသလဲ သေချာစဉ်းစားပါ။"
+  },
+  "emailCaveatLinks": {
+    "message": "စာထဲက လင့်ခ် သို့မဟုတ် QR ကုဒ်ကိုလည်း Visilant ဖြင့် စစ်နိုင်သည်။ မသုံးဖူးသည့်ဆိုက် မဖွင့်မီ အန္တရာယ်ရှိသည်ဟု တိုင်ကြားထားသလား {virustotal-url} သို့မဟုတ် {urlscan} တွင် ကြည့်ပါ။"
+  },
+  "emailCaveatAttachments": {
+    "message": "မသေချာသည့် ပူးတွဲဖိုင်ကို မဖွင့်ပါနှင့်။ ယုံကြည်ရသူကို မေးပါ သို့မဟုတ် ဖိုင်ကို {virustotal-file} သို့ ပို့ပါ။ သံသယရှိလျှင် ဒေါင်းလုဒ်ပင် မလုပ်ပါနှင့်။"
+  },
+  "addressCompareTitle": {
+    "message": "ယုံကြည်ရသည့်လိပ်စာနှင့် ယှဉ်ကြည့်"
+  },
+  "addressCompareHint": {
+    "message": "ယခင်စာမှ လိပ်စာကဲ့သို့ မှန်ကြောင်းသေချာသည့် လိပ်စာကို ကူးထည့်ပါ။ ကွာခြားချက်တိုင်းကို မှတ်သားပြမည်။"
+  },
+  "addressComparePlaceholder": {
+    "message": "ယခင်စာမှ လိပ်စာ"
+  },
+  "addressCompareChecked": {
+    "message": "စစ်သည့်လိပ်စာ"
+  },
+  "addressCompareKnown": {
+    "message": "ယုံကြည်ရသည့်လိပ်စာ"
+  },
+  "addressCompareIdentical": {
+    "message": "လိပ်စာနှစ်ခု လုံးဝတူသည်"
+  },
+  "addressCompareCaseOnly": {
+    "message": "စာလုံးအကြီးအသေးသာ ကွာသည်။ ဒိုမိန်းတွင် အကြီးအသေး မခွဲပါ။ မေးလ်ဆာဗာများကလည်း အမည်ကို ထိုနည်းတူ သတ်မှတ်လေ့ရှိသည်။"
+  },
+  "addressCompareDiffers": {
+    "message": "လိပ်စာနှစ်ခုတွင် စာလုံး {n} လုံး ကွာသည်"
+  },
+  "addressCompareDiffersOne": {
+    "message": "လိပ်စာနှစ်ခုတွင် စာလုံး ၁ လုံး ကွာသည်"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "ထိုစာသားတွင် အီးမေးလ်လိပ်စာ မတွေ့ပါ"
+  },
+  "emailListsTitle": {
+    "message": "အီးမေးလ်လိပ်စာများ"
+  },
+  "emailListsDesc": {
+    "message": "အီးမေးလ်လိပ်စာ စစ်ရာတွင် သုံးသည့် မူလစာရင်းများသို့ သင်ထပ်ထည့်သည့်အချက်များ။"
+  },
+  "emailCustomPublicLabel": {
+    "message": "အများသုံး အီးမေးလ်ဝန်ဆောင်မှုများ"
+  },
+  "emailCustomPublicDesc": {
+    "message": "တစ်ကြောင်းလျှင် တစ်ခု။ ဒိုမိန်းအခွဲများလည်း ပါသည်။ ထိုလိပ်စာများကို အများသုံးအီးမေးလ်ဟု ပြပြီး ဝင်ကြည့်မှုအရ မသတ်မှတ်ပါ။"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "ယာယီ အီးမေးလ်ဝန်ဆောင်မှုများ"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "တစ်ကြောင်းလျှင် တစ်ခု။ ဒိုမိန်းအခွဲများလည်း ပါသည်။ ထိုလိပ်စာများကို ယာယီအီးမေးလ်ဟု ပြပြီး ဝင်ကြည့်မှုအရ မသတ်မှတ်ပါ။"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "ယာယီ အီးမေးလ်ဝန်ဆောင်မှု စာရင်းများ"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "တစ်ကြောင်းလျှင် ရိုးရိုးစာသားဖြင့် ရေးထားသည့် ဒိုမိန်းစာရင်း လိပ်စာတစ်ခု ထည့်ပါ။"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "အများသုံး အီးမေးလ်ဝန်ဆောင်မှု စာရင်းများ"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "တစ်ကြောင်းလျှင် ရိုးရိုးစာသား ဒိုမိန်းစာရင်း လိပ်စာတစ်ခု ထည့်ပါ။ ဤစာရင်းများတွင်သာပါသည့် ဒိုမိန်းကို ဝင်ကြည့်မှုအရ ဆက်သတ်မှတ်ပြီး မည်သူမဆို စာရင်းသွင်းနိုင်ကြောင်း မှတ်ချက်ပြမည်။"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "ယခု အပ်ဒိတ်လုပ်"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "ရရှိသည့် ဒိုမိန်းများ"
+  },
+  "emailDisposableUpdateError": {
+    "message": "စာရင်းမရပါ။ လိပ်စာစစ်ပါ"
+  },
+  "checkPanelTitle": {
+    "message": "လိပ်စာစစ်ဆေးမှု"
+  },
+  "closeDialog": {
+    "message": "ပိတ်"
+  },
+  "emailDomainLabel": {
+    "message": "ဒိုမိန်း"
+  },
+  "externalLookupsTitle": {
+    "message": "အခြားနေရာတွင် စစ်ရန်"
+  },
+  "externalLookupsCaveat": {
+    "message": "တစ်ခုစီက အခြားဆိုက်ကို နောက်ခံတဘ်တွင် ဖွင့်မည်။ ထိုဆိုက်က စစ်မည့်ဒိုမိန်းနှင့် သင့် IP လိပ်စာကို မြင်ရမည်။"
+  },
+  "lookupServicesDesc": {
+    "message": "အမည် = https://example.com/check/{domain} ပုံစံဖြင့် တစ်ကြောင်းတစ်ခု ထည့်ပါ။ {domain} ပါသည့် HTTPS လင့်ခ်သာ လက်ခံသည်။ လင့်ခ်မပြလိုလျှင် အကွက်ကို ရှင်းပါ။"
+  },
+  "lookupServicesNote": {
+    "message": "လင့်ခ်များသာ ဖြစ်သည်။ မနှိပ်မချင်း တောင်းဆိုချက် မပို့ပါ။"
+  },
+  "optionsVerbose": {
+    "message": "ရှင်းလင်းချက်"
+  },
+  "optionsVerboseDesc": {
+    "message": "ဤစာမျက်နှာရှိ ဆက်တင်တိုင်းအောက်တွင် ဤသို့သော ရှင်းလင်းချက် ပြသည်။"
+  },
+  "sectionReset": {
+    "message": "ဤအပိုင်းကို မူလအတိုင်း ပြန်ထား"
+  },
+  "emailDisposableSources": {
+    "message": "ရင်းမြစ်"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "မအောင်မြင်"
+  },
+  "welcomeTitle": {
+    "message": "Visilant အသင့်ဖြစ်ပါပြီ"
+  },
+  "welcomeSubtitle": {
+    "message": "သင့်အတွက် တစ်ခု ကြိုပြင်ဆင်ထားပါသည်။"
+  },
+  "welcomeWhyTitle": {
+    "message": "မှတ်တမ်းကို ဘာကြောင့် ဖတ်သလဲ"
+  },
+  "welcomeWhyBody": {
+    "message": "မရင်းနှီးသည့်ဆိုက်များကို သတိပေးရန် Visilant က သင်သုံးနေကျဆိုက်များကို အရင်သိရန် လိုသည်။ ထို့ကြောင့် ဘရောက်ဇာမှတ်တမ်းကို တစ်ကြိမ် ဖတ်သည်။"
+  },
+  "welcomeStatusReading": {
+    "message": "ဘရောက်ဇာမှတ်တမ်း ဖတ်နေသည်…"
+  },
+  "welcomeStatusSaving": {
+    "message": "တွေ့ရှိသည့်အချက်များ သိမ်းနေသည်…"
+  },
+  "welcomeStatusDone": {
+    "message": "သုံးနေကျဆိုက်များတွင် သတိမပေးပါ။ ဆိုက်အသစ်နှင့် ဝင်ကြည့်ခဲသည့်ဆိုက်များတွင် သတိပေးမည်။"
+  },
+  "welcomeStatusFailed": {
+    "message": "တင်သွင်းမှု မပြီးသဖြင့် Visilant က ဆိုက်အားလုံးကို အသစ်ဟု သတ်မှတ်နေဆဲ ဖြစ်သည်။ ပြန်တင်သွင်းနိုင်သည်။"
+  },
+  "welcomeStatusCancelled": {
+    "message": "မပြီးမီ တင်သွင်းမှု ရပ်ခဲ့သည်။ ပြန်တင်သွင်းနိုင်သည်။"
+  },
+  "welcomeDetailsRunning": {
+    "message": "ဝင်ကြည့်ကြိမ်ရေ တွက်ပြီးပါပြီ။ စဝင်ကြည့်သည့်နေ့နှင့် သုံးသည့်ရက်တို့ကို ဖြည့်နေသဖြင့် မပြီးမချင်း ရင်းနှီးသည့်ဆိုက်တွင်ပါ သတိပေးချက် ပေါ်နိုင်သည်။"
+  },
+  "welcomeKeepOpen": {
+    "message": "ဤစာမျက်နှာကို ပိတ်ပြီး ဆက်သုံးနိုင်သည်။ ဘရောက်ဇာကိုပါ ပိတ်လိုက်လျှင် နောက်တစ်ကြိမ်ဖွင့်ချိန်တွင် ရပ်ခဲ့သည့်နေရာမှ ဆက်တင်သွင်းမည်။"
+  },
+  "welcomeTabDone": {
+    "message": "တင်သွင်းပြီး"
+  },
+  "welcomeDetailsFailed": {
+    "message": "ဝင်ကြည့်ကြိမ်ရေ တွက်ပြီးသော်လည်း စဝင်ကြည့်သည့်နေ့နှင့် သုံးသည့်ရက် ဖြည့်မှု မပြီးခဲ့ပါ။ မပြီးမချင်း ရင်းနှီးသည့်ဆိုက်တွင်ပါ သတိပေးနိုင်သည်။"
+  },
+  "welcomeSavedTitle": {
+    "message": "သိမ်းထားသည့် အချက်အလက်"
+  },
+  "welcomeSavedHostname": {
+    "message": "ဆိုက်၏ ဟို့စ်အမည်၊ ဥပမာ example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "ဝင်ကြည့်ခဲ့သည့် အကြိမ်ရေ"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "ပထမဆုံး မှတ်တမ်းတင်ထားသည့် ဝင်ကြည့်ရက်"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "နောက်ဆုံး ဝင်ကြည့်ချိန်"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "ဝင်ကြည့်ခဲ့သည့် ရက်အရေအတွက်"
+  },
+  "welcomeSavedRetention": {
+    "message": "ဘရောက်ဇာက မှတ်တမ်းအဟောင်းများ ဖျက်သဖြင့် နှစ်ပေါင်းများစွာ သုံးလာသည့်ဆိုက်ပင် ကြိမ်ရေနည်းပြီး စဝင်သည့်နေ့ နောက်ကျနေနိုင်သည်။ ယခုမှစ၍ Visilant က သီးသန့်ရေတွက်မည်။"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "ဖတ်ရန်မလိုသဖြင့် ဘာမှ မဖတ်ခဲ့ပါ။"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "အစတွင် ဘာကြောင့် အသိပေးချက် မရှိသလဲ"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant က မရင်းနှီးသည့်ဆိုက်များအတွက် သတိပေးသော်လည်း ဤဘရောက်ဇာက တိုးချဲ့ကိရိယာများကို မှတ်တမ်းမပေးပါ။ အစပိုင်းတွင် ဘဏ်ဆိုက်ကဲ့သို့ နှစ်ပေါင်းများစွာ သုံးခဲ့သည့်ဆိုက်ပင် လုံလောက်အောင် ဝင်မကြည့်ရသေးမချင်း မရင်းနှီးဟု သတ်မှတ်မည်။"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "ဝဘ်သုံးနေစဉ် မှတ်တမ်းတင်မည့်အရာ"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "ဆိုက်ကို စဖွင့်ချိန်မှသာ မှတ်တမ်းတင်ပြီး ယခင်ဒေတာကို မယူပါ။"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "မသိမ်းသည့် အချက်အလက်"
+  },
+  "welcomeNotSaved": {
+    "message": "စာမျက်နှာလိပ်စာ၊ ခေါင်းစဉ်၊ ရှာဖွေစာသားနှင့် သင်ရိုက်သမျှ စာများ။"
+  },
+  "welcomeStorageTitle": {
+    "message": "သိမ်းထားသည့်နေရာ"
+  },
+  "welcomeStorageBody": {
+    "message": "ဤစက်ပေါ်ရှိ ဤဘရောက်ဇာတွင်သာ သိမ်းသည်။ Visilant တွင် ဆာဗာနှင့် အကောင့်မရှိပါ။ ဆက်တင်ထဲတွင် အားလုံးဖျက်နိုင်သည်။"
+  },
+  "welcomeOpenSettings": {
+    "message": "ဆက်တင်ဖွင့်"
+  },
+  "welcomeDone": {
+    "message": "ပြီးပြီ"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "ဆက်တင်များကို ကြည့်ပါ"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant က အသုံးပြုပုံဒေတာ မစုသဖြင့် မူလဆက်တင်များသည် လူအများနှင့် သင့်တော်မည်ဟု ဖန်တီးသူ ခန့်မှန်းထားသည့်အတိုင်း ဖြစ်သည်။ ဘာအတွက်၊ ဘယ်အချိန်၊ ဘယ်လို သတိပေးမလဲ သင်ပြောင်းနိုင်သည်။"
+  },
+  "emailMailSitesLabel": {
+    "message": "အီးမေးလ်ဖတ်သည့်ဆိုက်များ"
+  },
+  "emailMailSitesDesc": {
+    "message": "ဒိုမိန်းတစ်ခု၏ စာဖတ်သည့်ဆိုက်ကို gmail.com = mail.google.com ပုံစံဖြင့် တစ်ကြောင်းတစ်ခု ထည့်ပါ။ လူသိများသည့် ဝန်ဆောင်မှုများ ပါပြီးဖြစ်သည်။"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "အီးမေးလ်ဖတ်သည့်ဆိုက် စာရင်းများ"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "တစ်ကြောင်းလျှင် လိပ်စာတစ်ခု။ လိပ်စာတစ်ခုစီတွင် အထက်ပါပုံစံအတိုင်း ရေးထားသည့်စာရင်း ရှိရမည်။"
+  },
+  "mailSiteLabel": {
+    "message": "စာဖတ်သည့်ဆိုက်"
+  },
+  "mailSiteNote": {
+    "message": "ဤဒိုမိန်း၏ အီးမေးလ်ကို ဖော်ပြပါဆိုက်တွင် ဖတ်ရသဖြင့် ထိုဆိုက်၏ ဝင်ကြည့်မှတ်တမ်းက ဒိုမိန်းကိုယ်တိုင်၏ မှတ်တမ်းထက် ပိုအသုံးဝင်သည်။"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "အချို့ဆိုက်များ၏ မှတ်တမ်းဟောင်း ဘရောက်ဇာတွင် မကျန်တော့ပါ"
+  },
+  "familiarityNoDatesText": {
+    "message": "ဆိုက်တွင် သုံးသည့်ရက် သို့မဟုတ် စဝင်ကြည့်သည့်နေ့ မရှိဘဲ ဘရောက်ဇာမှတ်တမ်းတွင်လည်း မကျန်တော့ပါ။ ထိုဆိုက်များက ဤအချက်နှစ်ခုနှင့် ဆက်လက်မကိုက်ညီပါ။"
+  },
+  "familiarityNoImportTitle": {
+    "message": "အချို့ဆိုက်များကို Visilant မတပ်မီက ဝင်ဖူးသည်"
+  },
+  "familiarityNoImportText": {
+    "message": "ဆိုက်တွင် သုံးသည့်ရက် သို့မဟုတ် စဝင်ကြည့်သည့်နေ့ မရှိဘဲ ဘရောက်ဇာကလည်း မှတ်တမ်းဖတ်ခွင့် မပေးပါ။ ထိုဆိုက်များက ဤအချက်နှစ်ခုနှင့် ဆက်လက်မကိုက်ညီပါ။"
+  },
+  "settingsNotSaved": {
+    "message": "ပြောင်းလဲမှုကို မသိမ်းနိုင်ပါ။ ဘရောက်ဇာက {reason} ဟူသည့် အကြောင်းပြချက်ဖြင့် ငြင်းပယ်ခဲ့သည်။ ထပ်စမ်းပါ။"
+  },
+  "settingsNotSavedFull": {
+    "message": "ဆက်တင်များ ချိန်ကိုက်သိမ်းရန် နေရာပြည့်သဖြင့် ပြောင်းလဲမှု မသိမ်းနိုင်ပါ။ အောက်ကစာရင်းတစ်ခုကို တိုအောင်လုပ်ပြီး ထပ်စမ်းပါ။"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "အချိန်တိုအတွင်း ပြောင်းနိုင်သည့်အကြိမ်ကို ဘရောက်ဇာက ကန့်သတ်ထားသဖြင့် မသိမ်းနိုင်ပါ။ မိနစ်အနည်းငယ်စောင့်ပြီး ထပ်စမ်းပါ။"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "ပြောင်းလဲမှုကို မသိမ်းနိုင်ဘဲ ဘရောက်ဇာက အကြောင်းရင်း မပြောပါ။ ထပ်စမ်းပါ။"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Visilant ၏ ဆက်တင်သိမ်းသည့်အပိုင်း မတုံ့ပြန်သဖြင့် ပြောင်းလဲမှု မသိမ်းနိုင်ပါ။ ဤစာမျက်နှာကို ပြန်ဖွင့်ပါ။ မရသေးလျှင် ဘရောက်ဇာ၏ တိုးချဲ့ကိရိယာစာမျက်နှာတွင် Visilant ကို ပိတ်ပြီး ပြန်ဖွင့်ပါ။"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "ခုသည် အီးမေးလ်လိပ်စာနှင့် မတူသဖြင့် မစစ်ထားပါ"
+  },
+  "emailRecipientsSummary": {
+    "message": "လက်ခံသူ {recipients} ဦး · ဒိုမိန်း {domains} ခု"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "လက်ခံသူ {recipients} ဦး · ဒိုမိန်း ၁ ခု"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "အသုံးပြုသူအမည် @ ဒိုမိန်း"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "ဒိုမိန်းပေါ် မြားညွှန်တင်ပါ သို့မဟုတ် လိပ်စာတစ်ခု ဖွင့်ပါ။ တူညီသည့်ဒိုမိန်းတိုင်းကို {frame} ဖြင့် ပြမည်။ ဘောင်မပေါ်လျှင် ထိုဒိုမိန်းသုံးသော အခြားလိပ်စာ မရှိပါ။"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "ခရမ်းရောင်ဘောင်"
+  },
+  "emailRecipientsChoose": {
+    "message": "အကြီးချဲ့ကြည့်ပြီး ယုံကြည်ရသည့် လိပ်စာနှင့် ယှဉ်ရန် အထက်မှ လိပ်စာတစ်ခု ရွေးပါ။"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · လက်ခံသူ {total} ဦးအနက် အမှတ် {n}"
+  },
+  "emailFieldToHelp": {
+    "message": "အဓိက လက်ခံသူ။ စာရသူတိုင်း ဤလိပ်စာကို မြင်ရမည်။"
+  },
+  "emailFieldCcHelp": {
+    "message": "သိရှိစေရန် မိတ္တူပို့ခြင်း။ စာရသူတိုင်း ဤလိပ်စာကို မြင်ရမည်။"
+  },
+  "emailFieldBccHelp": {
+    "message": "လျှို့ဝှက်မိတ္တူ ပို့ခြင်း။ စာရသော်လည်း အခြားလက်ခံသူများက ဤလိပ်စာကို မမြင်ရပါ။"
+  },
+  "cautionsOne": {
+    "message": "သတိထားရန် ၁ ချက်"
+  },
+  "cautionsMany": {
+    "message": "သတိထားရန် {n} ချက်"
+  },
+  "emailFieldTo": {
+    "message": "သို့"
+  },
+  "emailFieldCc": {
+    "message": "မိတ္တူ"
+  },
+  "emailFieldBcc": {
+    "message": "လျှို့ဝှက်မိတ္တူ"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "ဤဆိုက်ကို စစ်နေသည်"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "ဆိုက်ကို စစ်နေစဉ် ကူးထည့်ခြင်းကို ခဏတားထားပါသည်။ ဘာမှ မထည့်ရသေးပါ။"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Visilant က ဤဆိုက်နှင့် မရင်းနှီးသေး၍ တားထားရာ ဘာမှ မထည့်ခဲ့ပါ။ နောက်ပိုင်း ဝင်ကြည့်မှုများကြောင့် ယခုရင်းနှီးသည့်ဆိုက် ဖြစ်သွားပါပြီ။ ထပ်ကူးထည့်ပါ။"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "ဤစက်က အချိန်မီ မစစ်နိုင်သဖြင့် တားထားရာ ဘာမှ မထည့်ခဲ့ပါ။ ရင်းနှီးသည့်ဆိုက် ဖြစ်သည်။ ထပ်ကူးထည့်ပါ။"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "ဤစက်က အချိန်မီ မစစ်နိုင်သဖြင့် တားထားရာ ဘာမှ မထည့်ခဲ့ပါ။ ဤဆိုက်အတွက် သတိပေးချက် ပိတ်ထားပါသည်။ ထပ်ကူးထည့်ပါ။"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "သင်ရောက်နေသည့် စာမျက်နှာ"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "ဤဆိုက်ကို စစ်၍မရပါ"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "ဘာမှ မထည့်ခဲ့ပါ။ Visilant က ဤဆိုက်ကို ယခုမစစ်နိုင်ပါ။ စာမျက်နှာပြန်ဖွင့်ပြီး ထပ်စမ်းနိုင်သော်လည်း ရိုက်ထားသည့်စာ ပျောက်နိုင်သည်။ ဆိုက်မှန်ကြောင်း သေချာလျှင် “ကူးထည့်ခွင့်ပြု” ကိုနှိပ်ပြီး ထပ်ကူးထည့်ပါ။"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "သိပါပြီ"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant က အကောင့်တစ်ခုမှ မဝင်ထားသည့် ဧည့်သည်အဖြစ် နောက်ကွယ်တွင် လင့်ခ်ကို ကိုယ်တိုင်ဖွင့်သည်။ သင်၏ အကောင့်ဝင်အချက်အလက်များ မပို့ပါ။ သို့သော် နောက်ဆုံးဆိုက်အပါအဝင် ဖြတ်သန်းရာဆိုက်တိုင်းက သင့် IP လိပ်စာမှ ဝင်ကြည့်မှုကို မြင်ရမည်။ လင့်ခ်ဖွင့်သည်နှင့် အီးမေးလ် အတည်ပြုခြင်း၊ စာရင်းမှနုတ်ထွက်ခြင်းကဲ့သို့ လုပ်ဆောင်ချက်ရှိလျှင် အမှန်တကယ် လုပ်ပြီးဖြစ်သွားမည်။ တစ်ခါသုံးလင့်ခ်ကို သင်သုံး၍မရတော့နိုင်ပါ။ တချို့စာမျက်နှာကို ဘရောက်ဇာအစစ်ဖြင့် အရင်ဖွင့်မှသာ ရသဖြင့် Visilant က ရောက်မည့်နေရာကို မသိနိုင်ပါ။"
+  },
+  "addressSpellingHelp": {
+    "message": "လက်တင်အက္ခရာ a မှ z အပြင် တခြားစာလုံးပါသည့် ဒိုမိန်းတွင် ဖတ်လွယ်သည့်ပုံစံနှင့် xn-- ပါသည့် punycode ဟုခေါ်သော ကုဒ်ပုံစံရှိသည်။ နှစ်မျိုးလုံး လိပ်စာတစ်ခုတည်း ဖြစ်သည်။ အခြားအက္ခရာများက လက်တင်စာလုံးနှင့် အလွန်တူနိုင်သဖြင့် ဆိုက်အတုက ရင်းနှီးသည့်ဆိုက်နှင့် ဆင်အောင်လုပ်နိုင်သည်။ ထိုဘာသာစကား သုံးသည့်ဆိုက်တွင် xn-- ပါခြင်းက ပုံမှန်ဖြစ်သည်။"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "ဤအီးမေးလ်လင့်ခ်ကို စစ်ဆေး"
+  },
+  "antiTamperingParentRule": {
+    "message": "ဆိုက်တစ်ခုလုံးအတွက် ပိတ်ထားသည်။ ပြန်ဖွင့်လျှင်လည်း ဤဆိုက်တစ်ခုလုံးအတွက် ဖြစ်မည်။"
+  },
+  "ignoredSiteNotice": {
+    "message": "ဤဆိုက်အတွက် သတိပေးချက် ပိတ်ထားသည်"
+  },
+  "ignoredSiteResume": {
+    "message": "ဖွင့်ရန်"
+  },
+  "ignoredSiteTooltip": {
+    "message": "ဤဆိုက်အတွက် ထပ်မသတိပေးရန် ရွေးထားသည်။ ပြန်ဖွင့်လျှင် စာရိုက်၊ ကူးယူ၊ ကူးထည့်သည့်အခါ သတိပြန်ပေးမည်။"
+  },
+  "warningsActiveNotice": {
+    "message": "ဤဆိုက်အတွက် သတိပေးချက် ဖွင့်ထားသည်"
+  },
+  "warningsActiveTooltip": {
+    "message": "ဤနေရာတွင် စာရိုက်၊ ကူးယူ၊ ကူးထည့်လျှင် သတိပေးသည်။ ပိတ်လျှင် ဤဝင်းဒိုးမှ ပြန်မဖွင့်မချင်း ဆိုက်အတွက် သတိပေးချက်သုံးမျိုးလုံး ရပ်သွားမည်။"
+  },
+  "ignoredSiteSilence": {
+    "message": "ပိတ်ရန်"
+  },
+  "silencedSitesTitle": {
+    "message": "သတိပေးချက် ပိတ်ထားသည့်ဆိုက်များ"
+  },
+  "silencedFamiliarNote": {
+    "message": "ယခုရင်းနှီးနေပြီဖြစ်၍ သတိပေးတော့မည်မဟုတ်သည့်ဆိုက်များ"
+  },
+  "silencedFamiliarClear": {
+    "message": "စာရင်းမှ ဖယ်ရှား"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "ရင်းနှီးလာသည့်အခါ စာရင်းမှ ဖယ်ရှားရန်"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "ယခု ရင်းနှီးပြီးသားဆိုက်များကို ချက်ချင်းဖယ်ပြီး အခြားဆိုက်များ ရင်းနှီးလာလျှင် နောက်တစ်ကြိမ် ဝင်ချိန်၌ ဖယ်မည်။ ထို့ကြောင့် နောင်စံနှုန်းတင်းကျပ်လျှင် ပြန်သတိပေးနိုင်သည်။ သတိပေးချက်ပိတ်ချိန်က ရင်းနှီးပြီးသားဆိုက်များကို ချန်ထားမည်။"
+  },
+  "silencedSitesDesc": {
+    "message": "Visilant ဝင်းဒိုးမှ သတိပေးချက် ပိတ်ခဲ့သည့်ဆိုက်များ တစ်ကြောင်းတစ်ခု ပြထားသည်။ သတိပြန်ပေးစေရန် သက်ဆိုင်ရာစာကြောင်းကို ဖျက်ပါ။"
+  },
+  "silencedSitesRejected": {
+    "message": "အောက်ပါအရာများသည် ဆိုက်အမည် မဟုတ်သဖြင့် မသိမ်းခဲ့ပါ။"
+  },
+  "addressCharInvisible": {
+    "message": "မမြင်ရသည့် စာလုံး $1 သည် သင်မမြင်ရသော်လည်း လိပ်စာ၏ အစိတ်အပိုင်းဖြစ်သည်။"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 သည် a မှ z၊ 0 မှ 9 သို့မဟုတ် တုံးတို မဟုတ်ပါ"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 သည် ရိုးရိုး လက်တင်စာလုံး၊ ဂဏန်း သို့မဟုတ် အမှတ်အသား မဟုတ်ပါ"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 သည် အစက်နှင့်တူသော်လည်း အခြားစာလုံး ဖြစ်သည်"
+  },
+  "addressTrailingDot": {
+    "message": "အဆုံးတွင် အစက်ပါသည်။ မူလဆိုက်သို့သာ ရောက်မည်။"
+  },
+  "familiarityFactPassed": {
+    "message": "ကိုက်ညီ"
+  },
+  "familiarityFactFailed": {
+    "message": "မကိုက်ညီ"
+  },
+  "familiarityFactResult": {
+    "message": "ရလဒ်"
+  },
+  "framesTurnOff": {
+    "message": "လိပ်စာအစိတ်အပိုင်း ဘောင်များဖျောက်မည်၊ ယခု ပြထားသည်"
+  },
+  "framesTurnOn": {
+    "message": "လိပ်စာအစိတ်အပိုင်း ဘောင်များပြမည်၊ ယခု ဖျောက်ထားသည်"
+  },
+  "addressDisplayGroup": {
+    "message": "လိပ်စာပြပုံ"
+  },
+  "linkInterceptCancel": {
+    "message": "မဖွင့်ပါ"
+  },
+  "statusChecking": {
+    "message": "စစ်နေသည်"
+  },
+  "popupTextSize": {
+    "message": "စာလုံးအရွယ်"
+  },
+  "popupTextSmaller": {
+    "message": "စာလုံးသေးစေ"
+  },
+  "popupTextLarger": {
+    "message": "စာလုံးကြီးစေ"
+  },
+  "addressFramesLabel": {
+    "message": "လိပ်စာတစ်ပိုင်းချင်းစီကို ဘောင်ခတ်ရန်"
+  },
+  "addressPartsAsk": {
+    "message": "လိပ်စာတစ်ပိုင်းစီ၏ အဓိပ္ပာယ်"
+  },
+  "addressPartUserText": {
+    "message": "ဒိုမိန်းပိုင်ရှင်က သတ်မှတ်ပေးသည်။ အများသုံး အီးမေးလ်ဝန်ဆောင်မှုတွင် မည်သူမဆို ကိုယ်တိုင်ရွေးနိုင်သည်။"
+  },
+  "addressPartLevelsTitle": {
+    "message": "ဆိုက်အမည်ရှေ့မှ အဆင့်များ"
+  },
+  "addressPartLevelsText": {
+    "message": "ဆိုက်ပိုင်ရှင်က ဤနေရာတွင် ကြိုက်သလိုရေးပြီး အချိန်မရွေး ပြောင်းနိုင်သည်။ ဤနေရာတွင် ရင်းနှီးသည့်အမည်ပါရုံဖြင့် သက်သေမပြနိုင်ပါ။"
+  },
+  "addressPartNameTitle": {
+    "message": "ဆိုက်၏ အမည်ရင်း"
+  },
+  "addressPartNameText": {
+    "message": "မှတ်ပုံတင်ထားသူက အမည်ကို ဆက်လက်ပိုင်ဆိုင်နေသရွေ့ {ending} အောက်၌ အခြားသူက ထိုအမည်ကို ယူ၍မရပါ။"
+  },
+  "addressPartEndingTitle": {
+    "message": "အဆုံးသတ်"
+  },
+  "addressPartEndingText": {
+    "message": "အမည်မှတ်ပုံတင်သူက စာရင်းထဲမှ ရွေးသည်။ ဆိုက်ပိုင်ရှင် မည်သူဖြစ်ကြောင်း မပြနိုင်ပါ။"
+  },
+  "addressPartPlatformTitle": {
+    "message": "မည်သူမဆို ဆိုက်တည်ဆောက်နိုင်သည့် ပလက်ဖောင်း"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} သည် အသုံးပြုသူတစ်ဦးဖြစ်ပြီး ပလက်ဖောင်းကိုယ်တိုင် မဟုတ်ပါ။"
+  },
+  "addressFramesLegend": {
+    "message": "လိပ်စာကို အပိုင်းခွဲပြသည်။ ဘောင်ကိုကြည့်ပြီး မည်သည့်အပိုင်းကို မည်သူထိန်းချုပ်သလဲ သိနိုင်သည်။"
+  },
+  "addressFramesLegendLevels": {
+    "message": "မျဉ်းပြတ်ဘောင်သည် ဆိုက်အမည်ရှေ့မှ အဆင့်များ ဖြစ်သည်။"
+  },
+  "addressFramesLegendName": {
+    "message": "နောက်ခံအရောင်ပါသည့် မျဉ်းအပြည့်ဘောင်သည် ဆိုက်အမည်ရင်း ဖြစ်သည်။"
+  },
+  "addressFramesLegendEnding": {
+    "message": "မီးခိုးရောင် အနားဝိုင်းဘောင်သည် အဆုံးသတ် ဖြစ်သည်။"
+  },
+  "addressFramesLegendTones": {
+    "message": "အနီဘောင်က အန္တရာယ်လက္ခဏာရှိသည့်အပိုင်း၊ လိမ္မော်ဘောင်က သတိထားရမည့်အပိုင်းကို ပြသည်။"
+  },
+  "addressFramesDesc": {
+    "message": "လိပ်စာတစ်ပိုင်းစီကို ဘောင်ခတ်ပြီး ဆိုက်ပိုင်ရှင် သိနိုင်သည့်အပိုင်းတွင် ဘောင်ထူသုံးသည်။ ပိတ်ထားလျှင် ထိုအပိုင်းကို စာလုံးထူဖြင့် ပြသည်။"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "ဤမျှရှည်လျားလျှင် ဆိုက်အမည်ရင်း မျက်နှာပြင်အပြင် ရောက်သွားနိုင်သည်။"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "ခွဲခြားသိနိုင်မည့် ဆိုက်အမည် မပါပါ။"
+  },
+  "emailFieldSubject": {
+    "message": "အကြောင်းအရာ"
+  },
+  "emailFieldBody": {
+    "message": "စာကိုယ်"
+  },
+  "emailRemotePublicHint": {
+    "message": "သင်ဒေါင်းလုဒ်လုပ်ထားသည့်စာရင်းအရ မည်သူမဆို စာရင်းသွင်းနိုင်သော အများသုံး အီးမေးလ်ဝန်ဆောင်မှုဖြစ်သည်။ ဝင်ကြည့်မှုအရ ဆက်လက်သတ်မှတ်သည်။"
+  },
+  "redFlagsOne": {
+    "message": "အန္တရာယ်လက္ခဏာ ၁ ခု"
+  },
+  "redFlagsMany": {
+    "message": "အန္တရာယ်လက္ခဏာ {n} ခု"
+  },
+  "linkInterceptHeading": {
+    "message": "လင့်ခ်မဖွင့်မီ ရပ်ပြီး မေးရန်"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "မဖွင့်မီ Visilant က လင့်ခ်အကြောင်း သိထားသမျှ အကွက်တစ်ခုတွင် ပြမည်။ ရွေးထားသည့်အချက် တစ်ခုမှမကိုက်လျှင် လင့်ခ် ချက်ချင်းပွင့်မည်။"
+  },
+  "linkInterceptRedFlags": {
+    "message": "အန္တရာယ်လက္ခဏာ {n} ခုနှင့်အထက် ရှိလျှင်"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "အန္တရာယ်လက္ခဏာများမှာ @ ရှေ့ရှိ အမည်တု၊ အခြားဒိုမိန်းထဲ လူသိများသည့်ဒိုမိန်း ထည့်ထားခြင်း၊ အက္ခရာရောခြင်း၊ အများသုံး IP တိုက်ရိုက်သုံးခြင်း၊ ရင်းနှီးသည့်ဆိုက်အမည်ကို တုပခြင်း သို့မဟုတ် အခြားဆိုက်အမည် ပြထားခြင်းတို့ ဖြစ်သည်။ ရင်းနှီးသည့်ဆိုက်သို့ ပို့လည်း တားမည်။"
+  },
+  "linkInterceptShortLinks": {
+    "message": "လင့်ခ်အတို ဝန်ဆောင်မှုမှတစ်ဆင့် သွားလျှင်"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "လင့်ခ်အတိုက ပန်းတိုင်ကို ဖုံးထားသည်။ ပေါ်လာသည့်အကွက်မှ လင့်ခ်ကို လိုက်ကြည့်ပြီး ပန်းတိုင်အမှန်ကို တွေ့နိုင်သည်။"
+  },
+  "linkInterceptClickAgain": {
+    "message": "စာမျက်နှာပေါ်က သီးသန့်ဘောင်ထဲတွင် လင့်ခ်ရှိသဖြင့် Visilant က ထိုမှ တိုက်ရိုက်မဖွင့်နိုင်ပါ။ ခွင့်ပြုလည်း မပွင့်သေးပါ။ တစ်မိနစ်အတွင်း လင့်ခ်ကို ထပ်နှိပ်ပါ။"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "ဝန်ဆောင်မှုပေးသူ၏ ကိုယ်ပိုင်ဆိုက်ပါ အကျုံးဝင်ရန်"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "X က t.co သုံးသကဲ့သို့ အချို့ဆိုက်များက လင့်ခ်တိုင်းကို ကိုယ်ပိုင်ဝန်ဆောင်မှုမှတစ်ဆင့် ပို့သည်။ အမှန်ခြစ်ဖြုတ်လျှင် ထိုဆိုက်ပေါ်တွင် အန္တရာယ်လက္ခဏာပါမှသာ ထိုလင့်ခ်များကို တားမည်။"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "မရင်းနှီးသည့်ဆိုက်သို့ ပို့လျှင်"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "အသစ်ဝင်ကြည့်သည့်စာမျက်နှာတွင် လင့်ခ်အများစု အကျုံးဝင်နိုင်သည်။ မရွေးထားလည်း မရင်းနှီးသည့်ဆိုက်တွင် စာရိုက်လျှင် သတိပေးမည်။"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "ဤလင့်ခ်တွင် အန္တရာယ်လက္ခဏာများရှိသည်"
+  },
+  "listOr": {
+    "message": "သို့မဟုတ်"
+  },
+  "mailLinkHeading": {
+    "message": "အီးမေးလ်လင့်ခ်"
+  },
+  "mailLinkNoAddress": {
+    "message": "စစ်ရန် လိပ်စာမပါပါ။ လင့်ခ်ထဲရှိ အကြောင်းအရာမှာ"
+  },
+  "helpButtonLabel": {
+    "message": "အသေးစိတ်ကြည့်"
+  },
+  "emailForwardingDomain": {
+    "message": "အီးမေးလ် ဆင့်ပို့ဝန်ဆောင်မှု"
+  },
+  "emailForwardingHint": {
+    "message": "ဤလိပ်စာသို့ပို့သည့်စာကို အခြားစာတိုက်ပုံးသို့ ဆင့်ပို့သဖြင့် လိပ်စာကိုကြည့်ပြီး လက်ခံသူအမှန်ကို မသိနိုင်ပါ။"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "အီးမေးလ် ဆင့်ပို့ဝန်ဆောင်မှုများ"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "တစ်ကြောင်းလျှင် တစ်ခု။ ဒိုမိန်းအခွဲများလည်း ပါသည်။ ထိုလိပ်စာများကို အီးမေးလ်ဆင့်ပို့ဝန်ဆောင်မှုဟု ပြပြီး ဝင်ကြည့်မှုအရ မသတ်မှတ်ပါ။"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "ဤလိပ်စာသို့ စာပို့မလား။ လိပ်စာပေးသူက လိပ်စာအမှန်ကို ဖုံးထားသည်။ အများအားဖြင့် အမှိုက်စာရှောင်ရန် ဖြစ်သော်လည်း သင့်စာကို မည်သူဖတ်မည်ကို မသိနိုင်ပါ။"
+  },
+  "emailAddressDetails": {
+    "message": "လိပ်စာအသေးစိတ်"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "တဘ်အသစ်တွင် လိပ်စာအသေးစိတ်ကြည့်"
+  }
+}

@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Hukukinga dhidi ya tovuti bandia zinazoiga majina au mwonekano wa tovuti nyingine kwa kutumia historia yako ya kuvinjari"
+  },
+  "securityWarning": {
+    "message": "Tovuti usiyoizoea"
+  },
+  "inputWarningMessage": {
+    "message": "Unaandika kwenye tovuti usiyoizoea. Kabla ya kuweka nenosiri au taarifa za kadi, fungua Visilant kwenye upau wa zana au menyu ya viendelezi ya kivinjari uhakikishe kuwa uko kwenye tovuti uliyokusudia."
+  },
+  "copyAction": {
+    "message": "Nakili"
+  },
+  "copyDone": {
+    "message": "Imenakiliwa"
+  },
+  "copyFailed": {
+    "message": "Imeshindikana kunakili hapa"
+  },
+  "copyWarningMessage": {
+    "message": "Kuna kitu kimenakiliwa sasa hivi kwenye tovuti usiyoizoea. Huenda kikawa tofauti na ulichochagua. Kikague kabla ya kukibandika mahali muhimu."
+  },
+  "avoidShell": {
+    "message": "Tovuti ikikuambia ubonyeze vitufe kisha ubandike kitu, kwa mfano kwenye kisanduku cha Run au terminali, usifanye hivyo. Unaweza kuendesha amri inayomruhusu mtu kudhibiti kompyuta yako."
+  },
+  "verifyContent": {
+    "message": "Bandika kwanza kwenye dokezo ili uone kilichonakiliwa hasa."
+  },
+  "warningSilenceHint": {
+    "message": "Ili kuzima maonyo ya tovuti hii, fungua Visilant kwenye upau wa zana au menyu ya viendelezi ya kivinjari. Tovuti ikikuomba uyazime, huo ni ulaghai."
+  },
+  "settings": {
+    "message": "Mipangilio"
+  },
+  "onThisPage": {
+    "message": "Kwenye ukurasa huu"
+  },
+  "generalSettings": {
+    "message": "Jumla"
+  },
+  "familiaritySettings": {
+    "message": "Vigezo vya uzoefu wa tovuti"
+  },
+  "familiarityIntro": {
+    "message": "Hapa unaamua tovuti ihesabiwe lini kuwa umeizoea. Maonyo, rangi ya aikoni, ukaguzi wa viungo na kusitisha ubandikaji hutegemea uamuzi huo."
+  },
+  "familiarityVisits": {
+    "message": "Ziara"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Mara ulizotumia tovuti. Ziara huhesabiwa ukibofya, ukigusa, ukiandika au ukisogeza ukurasa. Kufungua au kupakia ukurasa upya pekee hakutoshi. Ziara ndani ya dakika moja huhesabiwa kama moja."
+  },
+  "familiarityActiveDays": {
+    "message": "Siku za matumizi"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Siku tofauti ulizotembelea tovuti. Ziara kumi alasiri moja huhesabiwa kama siku moja."
+  },
+  "familiarityAge": {
+    "message": "Siku tangu ziara ya kwanza"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Angalau ziara {n}"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Angalau siku {n} za matumizi"
+  },
+  "familiarityAgeCompact": {
+    "message": "Angalau siku {n} tangu ziara ya kwanza"
+  },
+  "familiarityAgeDesc": {
+    "message": "Siku tangu ziara yako ya kwanza iliyorekodiwa."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "angalau"
+  },
+  "familiarityVisitsUnit": {
+    "message": "ziara"
+  },
+  "familiarityDaysUnit": {
+    "message": "siku"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Kiwango cha chini:"
+  },
+  "familiarityModeLabel": {
+    "message": "Ni vigezo vingapi lazima vitimizwe?"
+  },
+  "familiarityModeAll": {
+    "message": "Vigezo vyote vilivyowashwa"
+  },
+  "familiarityModeAny": {
+    "message": "Kimoja chochote kati yake"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Idadi utakayochagua"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Idadi ya vigezo vya lazima"
+  },
+  "familiarityKeepOne": {
+    "message": "Lazima ubakize angalau kigezo kimoja kimewashwa."
+  },
+  "familiarityShowThresholds": {
+    "message": "Onyesha kinachohitajika kwa kila kigezo"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Huonyesha kiwango cha kila kigezo kando ya idadi halisi ya tovuti."
+  },
+  "familiarityFactCheck": {
+    "message": "Kigezo"
+  },
+  "familiarityFactValue": {
+    "message": "Tovuti hii"
+  },
+  "familiarityFactNeeded": {
+    "message": "Kiwango cha chini"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Tovuti nyingine hazina tarehe zilizorekodiwa"
+  },
+  "familiarityNeedsImportText": {
+    "message": "tovuti hazina siku za matumizi au tarehe ya ziara ya kwanza, kwa hiyo hazitimizi vigezo hivyo. Ingiza historia yote ili kujaza taarifa hizo."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Nenda kwenye uingizaji wa historia"
+  },
+  "displaySettings": {
+    "message": "Aikoni ya upau wa zana"
+  },
+  "displaySettingsPinNote": {
+    "message": "Ili mipangilio yote miwili ifanye kazi, bandika aikoni ya Visilant kwenye upau wa zana wa kivinjari."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Kivinjari hiki huweka aikoni ya Visilant chini ya Viendelezi kwenye menyu. Hapo ndipo utaona matokeo ya mipangilio yote miwili."
+  },
+  "dynamicIcon": {
+    "message": "Aikoni inayobadili rangi"
+  },
+  "dynamicIconDesc": {
+    "message": "Nyekundu kwenye tovuti usiyoizoea, kijivu ikiwa umezima maonyo ya tovuti hiyo."
+  },
+  "showBadge": {
+    "message": "Kihesabu kwenye aikoni"
+  },
+  "badgeContentLabel": {
+    "message": "Kinachoonyeshwa na kihesabu"
+  },
+  "badgeContentDesc": {
+    "message": "Chagua idadi ya kuonyesha. Rangi hufuata uamuzi, na huwa kijivu kwenye tovuti usiyoizoea ikiwa umezima maonyo yake. Kigezo ulichokizima hakionekani kwenye orodha hii."
+  },
+  "badgeContentVisits": {
+    "message": "Ziara"
+  },
+  "badgeContentActiveDays": {
+    "message": "Siku za matumizi"
+  },
+  "badgeContentAge": {
+    "message": "Siku tangu ziara ya kwanza"
+  },
+  "badgeContentChecks": {
+    "message": "Vigezo vilivyotimizwa"
+  },
+  "showBadgeDesc": {
+    "message": "Huonyesha namba inayohusu tovuti ya sasa kwenye aikoni."
+  },
+  "notificationSettings": {
+    "message": "Maonyo"
+  },
+  "showWarningNotification": {
+    "message": "Onyesha maonyo"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Kwenye tovuti usizozizoea tu, na wakati uliochagua hapa chini."
+  },
+  "notificationStyle": {
+    "message": "Mahali pa kuonyesha maonyo"
+  },
+  "browserNotifications": {
+    "message": "Arifa ya mfumo"
+  },
+  "browserNotificationsDesc": {
+    "message": "Mfumo wa kifaa huionyesha nje ya ukurasa, ambako tovuti haiwezi kuiathiri. Hali ya Usinisumbue huinyamazisha."
+  },
+  "inPageNotifications": {
+    "message": "Kwenye ukurasa"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Huonekana kwenye ukurasa wenyewe. Mfumo wa kifaa hauwezi kuinyamazisha, lakini tovuti bandia inaweza kujaribu kuificha."
+  },
+  "bothNotifications": {
+    "message": "Zote mbili"
+  },
+  "notificationStylePinNote": {
+    "message": "Kwa vyovyote, aikoni ya Visilant iko nje ya ukurasa. Tovuti haiwezi kuinyamazisha, kuiondoa au kuifunika kwa aikoni bandia. Kwenye kompyuta, ibandike kwenye upau wa zana."
+  },
+  "databaseManagement": {
+    "message": "Data yako"
+  },
+  "importing": {
+    "message": "Inaingiza…"
+  },
+  "importHistoryIntro": {
+    "message": "Historia ya kivinjari husomwa kwenye kifaa hiki ili kujua tovuti unazotumia. Hakuna kinachotumwa popote."
+  },
+  "importStatusNever": {
+    "message": "Bado hakuna kilichoingizwa. Anza kuingiza hapa chini."
+  },
+  "importStatusRunning": {
+    "message": "Uingizaji unaendelea sasa."
+  },
+  "importStatusComplete": {
+    "message": "Historia yote imeingizwa pamoja na tarehe."
+  },
+  "importStatusPartial": {
+    "message": "Idadi za ziara zimeingizwa lakini tarehe za ziara ya kwanza na siku za matumizi hazijaingizwa. Ingiza historia ili kuzijaza."
+  },
+  "importStatusInterrupted": {
+    "message": "Uingizaji ulikatizwa na haujaendelea. Uanzishe tena ili uendelee pale ulipokomea."
+  },
+  "importStatusCancelled": {
+    "message": "Uingizaji ulisimamishwa kabla ya kukamilika. Huenda hesabu za ziara hazijakamilika. Ingiza tena."
+  },
+  "importStatusFailed": {
+    "message": "Uingizaji wa mwisho ulikumbwa na hitilafu. Jaribu kuingiza tena."
+  },
+  "importStatusUnsupported": {
+    "message": "Kivinjari hiki hakiruhusu viendelezi kusoma historia, kwa hiyo hakuna cha kuingiza. Tovuti zitahesabiwa kuwa umezizoea unapoendelea kuzitembelea."
+  },
+  "importLastRun": {
+    "message": "Uingizaji wa mwisho"
+  },
+  "importSitesStored": {
+    "message": "tovuti"
+  },
+  "importHistoryRun": {
+    "message": "Ingiza historia tena"
+  },
+  "importHistoryFirstRun": {
+    "message": "Ingiza historia"
+  },
+  "importHistoryRunDesc": {
+    "message": "Unaweza kurudia bila hatari. Idadi hulinganishwa ili ziara zisihesabiwe mara mbili. Historia ndefu huchukua muda. Unaweza kughairi bila kupoteza kilichosomwa."
+  },
+  "statsUnknown": {
+    "message": "haikurekodiwa"
+  },
+  "statsNoneYet": {
+    "message": "hakuna"
+  },
+  "statsImportHint": {
+    "message": "Ingiza historia ya kivinjari ili kujaza hapa"
+  },
+  "untrackedHostBadge": {
+    "message": "haihesabiwi"
+  },
+  "untrackedHostTitle": {
+    "message": "Ziara za hapa hazihesabiwi"
+  },
+  "untrackedHostText": {
+    "message": "Jina kama localhost au printer.lan hufanya kazi ndani ya mtandao mmoja tu. Hakuna anayeweza kulisajili kwenye intaneti ili kuiga tovuti nyingine. Visilant haihesabu ziara hizi wala kukuonya kuzihusu."
+  },
+  "untrackedIpBadge": {
+    "message": "Anwani ya IP"
+  },
+  "untrackedIpTitle": {
+    "message": "Hii ni anwani ya IP, si jina la kikoa"
+  },
+  "untrackedIpText": {
+    "message": "Anwani ya mtandao binafsi, kama ya ruta yako ya nyumbani. Haiwezi kumilikiwa na mtu kwenye intaneti. Visilant haihesabu ziara hizi wala kukuonya kuzihusu."
+  },
+  "resetData": {
+    "message": "Weka data upya"
+  },
+  "visitsInfo": {
+    "message": "Taarifa zote za ziara kwenye tovuti"
+  },
+  "allSettings": {
+    "message": "Mipangilio yote"
+  },
+  "resetSelectedData": {
+    "message": "Weka data uliyochagua upya"
+  },
+  "confirmReset": {
+    "message": "Thibitisha kuweka upya"
+  },
+  "confirmResetMessage": {
+    "message": "Una uhakika unataka kuweka data ifuatayo upya?"
+  },
+  "cannotBeUndone": {
+    "message": "Huwezi kutengua kitendo hiki"
+  },
+  "cancel": {
+    "message": "Ghairi"
+  },
+  "reset": {
+    "message": "Weka upya"
+  },
+  "languageSettings": {
+    "message": "Mipangilio ya lugha"
+  },
+  "selectLanguage": {
+    "message": "Chagua lugha"
+  },
+  "languageEnglish": {
+    "message": "Kiingereza"
+  },
+  "languageRussian": {
+    "message": "Kirusi"
+  },
+  "languageUkrainian": {
+    "message": "Kiukreni"
+  },
+  "showInputWarning": {
+    "message": "Unapoandika au kubandika"
+  },
+  "showInputWarningDesc": {
+    "message": "Nafasi ya mwisho kwa onyo kuzuia nenosiri, namba ya kadi au msimbo usitumwe kwenye tovuti usiyokusudia."
+  },
+  "showCopyWarning": {
+    "message": "Unaponakili au tovuti inapokunakilia kitu"
+  },
+  "showCopyWarningDesc": {
+    "message": "Kinachoingia kwenye ubao wa kunakili kinaweza kutofautiana na ulichochagua, kwa mfano amri ya terminali. Pia inahusu tovuti ikinakili kitu yenyewe unapobonyeza kitufe chake."
+  },
+  "bothWarningTriggers": {
+    "message": "Katika hali zote mbili"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Sitisha ubandikaji kwenye tovuti usizozizoea"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Jaribio la kwanza la kubandika husitishwa ili ukague anwani. Ruhusu kisha ubandike tena. Hutaulizwa tena kwenye ukurasa huu. Hufanya kazi hata ukizima maonyo yaliyo juu."
+  },
+  "pasteInterceptTitle": {
+    "message": "Ubandikaji umesitishwa"
+  },
+  "pasteInterceptMessage": {
+    "message": "Hakuna kilichobandikwa. Hujaizoea tovuti hii. Ikiwa unabandika nenosiri, namba ya kadi au msimbo, hakikisha kwanza umefungua tovuti uliyokusudia."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "«Ruhusu kubandika» itaruhusu jaribio lako linalofuata. Ukibonyeza kitufe hicho, bandika tena. Hutaulizwa tena kwenye ukurasa huu."
+  },
+  "pasteInterceptAllow": {
+    "message": "Ruhusu kubandika"
+  },
+  "pasteInterceptCancel": {
+    "message": "Usibandike"
+  },
+  "pasteInterceptReveal": {
+    "message": "Onyesha maudhui"
+  },
+  "pasteInterceptHide": {
+    "message": "Ficha maudhui"
+  },
+  "pasteInterceptChars": {
+    "message": "vibambo"
+  },
+  "pasteInterceptKindText": {
+    "message": "Maandishi"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Anwani ya wavuti"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Anwani ya barua pepe"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Tarakimu, kama namba ya kadi au msimbo"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Wakati wa kuonya"
+  },
+  "currentDomain": {
+    "message": "Anwani hii"
+  },
+  "checkedDomain": {
+    "message": "Anwani iliyokaguliwa"
+  },
+  "baseDomain": {
+    "message": "Tovuti"
+  },
+  "relatedDomains": {
+    "message": "Anwani kwenye tovuti hii"
+  },
+  "foldTotal": {
+    "message": "jumla"
+  },
+  "foldMax": {
+    "message": "zaidi"
+  },
+  "familySummaryTitle": {
+    "message": "Anwani zote za tovuti hii kwa pamoja"
+  },
+  "shortenerHostNotice": {
+    "message": "Huduma ya kufupisha viungo. Viungo vyake vinaweza kuelekea tovuti yoyote, hivyo historia yako ya ziara hapa haionyeshi vinaelekea wapi."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Hakuna rekodi nyingine ya tovuti hii."
+  },
+  "listNumberLabel": {
+    "message": "Idadi"
+  },
+  "listShowLabel": {
+    "message": "Onyesha"
+  },
+  "listSortLabel": {
+    "message": "Panga"
+  },
+  "sortByName": {
+    "message": "Jina"
+  },
+  "sortToName": {
+    "message": "Panga kwa jina, sasa zimepangwa kwa idadi inayoonekana"
+  },
+  "sortToNumber": {
+    "message": "Panga kwa idadi inayoonekana, sasa zimepangwa kwa jina"
+  },
+  "firstVisitOn": {
+    "message": "Tarehe ya ziara ya kwanza"
+  },
+  "sortOrderToAsc": {
+    "message": "Panga kuanzia ndogo, sasa zinaanza na kubwa"
+  },
+  "sortOrderToDesc": {
+    "message": "Panga kuanzia kubwa, sasa zinaanza na ndogo"
+  },
+  "caseToUpper": {
+    "message": "Onyesha herufi kubwa, sasa ni ndogo"
+  },
+  "caseToLower": {
+    "message": "Onyesha herufi ndogo, sasa ni kubwa"
+  },
+  "punycodeShowAscii": {
+    "message": "Onyesha umbo la msimbo (punycode), sasa ni umbo linalosomeka"
+  },
+  "punycodeShowUnicode": {
+    "message": "Onyesha umbo linalosomeka, sasa ni umbo la msimbo (punycode)"
+  },
+  "domainOriginal": {
+    "message": "Umbo linalosomeka"
+  },
+  "domainPunycode": {
+    "message": "Umbo la msimbo (punycode)"
+  },
+  "current": {
+    "message": "Ya sasa"
+  },
+  "noVisitData": {
+    "message": "Bado hakuna ziara iliyorekodiwa kwenye tovuti hii."
+  },
+  "visitWebsite": {
+    "message": "Fungua tovuti ili kuona Visilant inajua nini kuihusu"
+  },
+  "logoAlt": {
+    "message": "Nembo ya Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Ukurasa huu ulijaribu kuficha maonyo ya Visilant. Tovuti bandia hufanya hivyo, na wakati mwingine hutokea kwa bahati mbaya kwenye tovuti halisi. Kabla ya kuandika hapa, fungua Visilant kwenye upau wa zana au menyu ya viendelezi kisha ukague tovuti."
+  },
+  "linkSafetySettings": {
+    "message": "Ukaguzi wa kiungo"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Huonyesha kiungo kinaelekea wapi kabla ya kukifungua."
+  },
+  "linkSafetyEnabled": {
+    "message": "Kagua viungo"
+  },
+  "linkTooltipTrigger": {
+    "message": "Onyesha ukaguzi wa kiungo"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "Unapoelekeza kishale"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Huonekana unapotuliza kishale juu ya kiungo. Ukichagua kufuata viungo vifupi mara moja, ombi hutumwa wakati huo."
+  },
+  "linkHoverDelay": {
+    "message": "Muda wa kusubiri ukaguzi uonekane"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Muda unaohitajika kutuliza kishale juu ya kiungo."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "sek"
+  },
+  "linkHoverDelayInstant": {
+    "message": "papo hapo"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Unapobofya kulia (menyu ya muktadha)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Ukibofya kiungo kwa kitufe cha kulia utaona «Kagua kiungo hiki» kwenye menyu."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Haipatikani kwenye simu kwa kuwa haina kishale cha kuelekeza kwenye kiungo."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Haipatikani kwenye Firefox ya Android kwa sababu hairuhusu viendelezi kuongeza chaguo kwenye menyu ya kubonyeza kwa muda."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Kifaa hiki hakina kishale wala kitufe cha kubofya kulia. Ukaguzi utaonekana tu kiungo kikizuiwa kufunguka. Chagua viungo vya kuzuia hapa chini."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Kivinjari hiki hakiruhusu viendelezi kuongeza chaguo kwenye menyu ya kubonyeza kwa muda, hivyo ukaguzi huonekana unapotuliza kishale juu ya kiungo."
+  },
+  "linkShowVisitCount": {
+    "message": "Onyesha taarifa za uzoefu unapokagua viungo"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Wakati wa kuonyesha pia msingi wa uamuzi, yaani ziara, siku za matumizi na siku tangu ziara ya kwanza."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Kila mara"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Kamwe"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Tovuti usizozizoea pekee"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Tovuti ulizozizoea pekee"
+  },
+  "linkShortUrlSection": {
+    "message": "Viungo vifupi"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Usifuate kamwe"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Fuata ninapobonyeza kitufe"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Hakuna ombi linalotumwa hadi ubonyeze kitufe cha ukaguzi wa kiungo."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Fuata mara moja"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Kila kiungo kifupi unachokitazama hupokea ombi mara moja, hata tovuti ya mwisho njiani, uwe umekibofya au la."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Onyesha anwani kamili ya mwisho pamoja na jina la tovuti"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Onyesha kila hatua njiani"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Toa chaguo la kufuata kiungo chochote hata kisipotambuliwa kuwa kifupi"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Kwa huduma ya kufupisha viungo isiyopo kwenye orodha iliyojumuishwa. Ukichagua «Fuata mara moja», kila kiungo unachokitazama kitapokea ombi."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Orodha za huduma za kufupisha viungo"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Anwani moja kwa kila mstari. Kila anwani ielekeze kwenye orodha ya huduma za kufupisha viungo katika maandishi ya kawaida. Orodha hupakuliwa ukibonyeza kitufe."
+  },
+  "linkScopeMode": {
+    "message": "Hutumika kwenye"
+  },
+  "linkScopeModeDesc": {
+    "message": "Mahali pa kukagua viungo. Tunapendekeza kila tovuti kwa sababu kiungo usichotarajia kinaweza kutokea popote."
+  },
+  "linkScopeEverywhere": {
+    "message": "Kila tovuti"
+  },
+  "linkScopeWhitelist": {
+    "message": "Tovuti hizi pekee"
+  },
+  "linkScopeBlacklist": {
+    "message": "Popote isipokuwa tovuti hizi"
+  },
+  "linkScopeDomains": {
+    "message": "Kikoa kimoja kwa kila mstari"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Kimoja kwa kila mstari, pamoja na vikoa vyake vidogo."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Tovuti uliyoizoea"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Tovuti usiyoizoea"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Hujawahi kuitembelea"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Kiungo kinaonyesha tovuti moja lakini kinaelekea nyingine."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Kinachoonekana"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Kinaelekea"
+  },
+  "addressMeantToReadAs": {
+    "message": "Inavyokusudiwa kusomeka"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Puuza jina la kupotosha kabla ya @"
+  },
+  "domainMarkerIpHost": {
+    "message": "Anwani ya IP badala ya jina la kikoa"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Mtu yeyote anaweza kutengeneza tovuti kwenye {platform} na tovuti hii haiendeshwi na jukwaa lenyewe."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "Imetengenezwa ionekane kama {domain} lakini tovuti halisi ni {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Viwango vingi mno vya vikoa vidogo"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Mifumo tofauti ya uandishi katika sehemu moja ya anwani"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Herufi za {alphabet} pekee zinazofanana na za Kilatini"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Linaonekana kama jina la Kilatini lakini ni anwani tofauti."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Jina {name} lenye herufi za {alphabet} kabla ya kiishio cha Kilatini {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "Jina {name} lenye herufi za {alphabet} kabla ya kiishio {ending} chenye herufi za {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "Jina {name} lenye herufi za {alphabet} kabla ya kiishio {ending} chenye alfabeti nyingine"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant inatarajia jina na kiishio chake viandikwe kwa alfabeti ileile."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant inatarajia jina lenye herufi za {alphabet} liwe na kiishio chenye herufi za aina hiyohiyo, kama {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Kisirili"
+  },
+  "scriptGreek": {
+    "message": "Kigiriki"
+  },
+  "scriptArmenian": {
+    "message": "Kiarmenia"
+  },
+  "scriptGeorgian": {
+    "message": "Kijojia"
+  },
+  "scriptHebrew": {
+    "message": "Kiebrania"
+  },
+  "scriptArabic": {
+    "message": "Kiarabu"
+  },
+  "scriptDevanagari": {
+    "message": "Devanagari"
+  },
+  "scriptBengali": {
+    "message": "Kibengali"
+  },
+  "scriptThai": {
+    "message": "Kithai"
+  },
+  "scriptCjk": {
+    "message": "Kichina, Kijapani au Kikorea"
+  },
+  "scriptOther": {
+    "message": "alfabeti isiyo ya Kilatini"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "tovuti uliyoizoea ya"
+  },
+  "lookalikeWhoProvider": {
+    "message": "huduma maarufu ya barua pepe ya"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Huenda baadhi ya vibambo vimebadilishwa na vinavyofanana navyo ili iige {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Huenda herufi moja au mbili zimebadilishwa ili iige {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Huenda maandishi yameongezwa ili iige {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Huenda imetengenezwa iige {who} {site} lakini tovuti halisi ni {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Huenda imetumia kiishio tofauti ili iige {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "Haijakaguliwa"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Kiungo hakijakaguliwa"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant imeshindwa kukagua tovuti hii sasa, kwa hiyo haiwezi kujua kama umewahi kuitembelea. Kupakia ukurasa upya mara nyingi hutatua tatizo."
+  },
+  "linkInterceptOpen": {
+    "message": "Fungua kiungo"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Fungua katika kichupo kipya"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Ruhusu kiungo hiki"
+  },
+  "mismatchVisitsHidden": {
+    "message": "imefichwa na mipangilio"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Kiungo cha mtandao wako wa ndani"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Kiungo hiki kinaelekea kwenye kompyuta yako au kifaa kwenye mtandao wako kama ruta, badala ya tovuti ya intaneti. Ukurasa wa wavuti unaweza kukitumia kubadili mipangilio ya kifaa."
+  },
+  "linkInterceptTitle": {
+    "message": "Unaelekea kwenye tovuti usiyoizoea"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Kiungo kifupi"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Ukaguzi wa kiungo"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Ikiwa ulikusudia kwenda kwenye tovuti unayotumia, hii inaweza kuwa bandia ya kuiba nenosiri au pesa zako. Fungua tovuti hiyo kama kawaida kupitia alamisho au kwa kuandika anwani yake."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Maelezo ya tovuti"
+  },
+  "linkInterceptContinue": {
+    "message": "Fungua hata hivyo"
+  },
+  "linkInterceptStatus": {
+    "message": "Hali"
+  },
+  "linkTooltipDestination": {
+    "message": "Kinakoelekea"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Maelezo ya tovuti katika kichupo kipya"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Kagua kiungo hiki"
+  },
+  "linkTooltipShortener": {
+    "message": "Kiungo kifupi"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Kinakoelekea hasa"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Inafuata kiungo…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Kiungo hiki kinaingia kwenye mtandao wako hadi kwenye ruta au kompyuta iliyo karibu nawe. Visilant huacha kukifuata hapo, kwa hiyo anwani ya mwisho haijulikani."
+  },
+  "linkTooltipResolveError": {
+    "message": "Imeshindikana kubaini kiungo hiki kinaelekea wapi"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant imefuata kiungo na kikabaki kwenye tovuti hiyohiyo."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "Imeshindikana kubaini kiungo hiki kifupi kinaelekea wapi. Huenda hakifanyi kazi au huduma imezuia ukaguzi."
+  },
+  "linkResolveTry": {
+    "message": "Jaribu kujua kinakoelekea"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Kufuata kiungo kifupi hutuma ombi kwa kila tovuti njiani, hata ya mwisho. Kila moja huona ziara kutoka anwani yako ya intaneti. Kiungo cha matumizi ya mara moja kinaweza kuacha kufanya kazi. Hakuna ukurasa unaoonyeshwa wala hati inayoendeshwa."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Jaribu tena"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Kiungo hiki kinaficha kinakoelekea hasa."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Hatua za njiani"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "inawezekana sana"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant ilifungua kiungo hiki kama mgeni ambaye hajaingia katika akaunti. Tovuti inaweza kumwonyesha mtu aliyeingia ukurasa mwingine, hivyo unaweza kufika mahali tofauti. Pia kurasa nyingine hukuelekeza kwingine baada tu ya kufunguliwa kwenye kivinjari halisi, jambo ambalo Visilant haifanyi."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Tia alama kuwa huduma ya kufupisha viungo"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Huduma zako za kufupisha viungo"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Moja kwa kila mstari, pamoja na vikoa vidogo. Zitaongezwa kwenye orodha iliyojumuishwa."
+  },
+  "antiTamperingSettings": {
+    "message": "Ulinzi dhidi ya kufichwa kwa maonyo"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Hukuonya ukurasa ukificha maonyo ya Visilant. Baadhi ya tovuti halisi huleta arifa kimakosa. Unaweza kuziorodhesha hapa chini, lakini zitaweza kuficha maonyo bila kugunduliwa. Ongeza unazozijua kwa hakika tu."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Vikoa vilivyoondolewa kwenye ulinzi"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Kimoja kwa kila mstari, pamoja na vikoa vidogo. Ulinzi dhidi ya kufichwa kwa maonyo umezimwa hapa."
+  },
+  "antiTamperingProtected": {
+    "message": "Inafuatilia kama tovuti hii inaficha maonyo ya Visilant"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Haifuatilii kama tovuti hii inaficha maonyo ya Visilant"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Zima"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Washa"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant hufuatilia kama ukurasa unaficha maonyo yake. Tovuti bandia inaweza kufanya hivyo."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant inafuatilia tovuti hii. Utaonywa ikificha maonyo. Zima ufuatiliaji kwenye tovuti unayoijua vizuri tu inayotoa arifa kimakosa. Tovuti bandia ingetaka uuzime."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant haifuatilii tovuti hii, hivyo haitajua ikificha maonyo. Washa tena arifa za makosa zikiisha."
+  },
+  "themeSettings": {
+    "message": "Mandhari"
+  },
+  "themeSystem": {
+    "message": "Ya mfumo"
+  },
+  "themeLight": {
+    "message": "Angavu"
+  },
+  "themeDark": {
+    "message": "Nyeusi"
+  },
+  "emailTooltipTitle": {
+    "message": "Anwani ya barua pepe"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Kiungo kinaonyesha anwani moja lakini barua pepe itaenda kwa nyingine."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Itatumwa kwa"
+  },
+  "emailMismatchHowTo": {
+    "message": "Sehemu zinazotofautiana zinaonekana kila moja kwenye safu yake. Sehemu zinazofanana zinaonyeshwa mara moja katika safu zote mbili."
+  },
+  "emailUsernameLabel": {
+    "message": "Jina la mtumiaji"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Halipo kwenye maandishi ya kiungo"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Itatumwa kwa (wa {n} kati ya {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Haipimwi kwa ziara kwa sababu hakuna anayefungua kikoa hiki"
+  },
+  "emailTooltipParams": {
+    "message": "Sehemu za ujumbe zilizojazwa tayari"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Kiishio kinachojulikana kiko katikati ya kikoa"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "Jina la mtumiaji lina kibambo kimoja kisichoonekana. Anwani inayoonekana hivyo bila kibambo hicho ni tofauti."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Jina la mtumiaji lina vibambo {n} visivyoonekana. Anwani inayoonekana hivyo bila vibambo hivyo ni tofauti."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Herufi moja ya jina la mtumiaji inaonekana ya Kilatini lakini ni ya {alphabet}."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "Herufi {n} za jina la mtumiaji zinaonekana za Kilatini lakini ni za {alphabet}."
+  },
+  "emailLocalReadsAs": {
+    "message": "Inasomeka kama {reads} lakini ni anwani tofauti."
+  },
+  "emailLocalPassesFor": {
+    "message": "Linaonekana kama jina la mtumiaji kwa herufi za Kilatini lakini ni jina tofauti."
+  },
+  "emailLocalStyled": {
+    "message": "Jina la mtumiaji lina herufi au tarakimu pana au zilizopambwa. Inasomeka kama {reads} lakini ni anwani tofauti."
+  },
+  "emailLocalMixed": {
+    "message": "Jina la mtumiaji linachanganya herufi za Kilatini na za {alphabet}. Baadhi ya huduma za barua pepe haziwezi kutuma kwa anwani kama hii."
+  },
+  "emailLocalMarks": {
+    "message": "Jina la mtumiaji lina alama kwenye herufi ambazo hazipo katika a hadi z za kawaida. Bila alama hizo {plain} ni anwani tofauti."
+  },
+  "emailLocalScript": {
+    "message": "Jina la mtumiaji limeandikwa kwa herufi za {alphabet} badala ya Kilatini. Baadhi ya huduma za barua pepe haziwezi kutuma kwa anwani kama hii."
+  },
+  "emailLocalOther": {
+    "message": "Jina la mtumiaji lina vibambo vingine zaidi ya herufi za Kilatini, tarakimu na alama za kawaida. Baadhi ya huduma za barua pepe haziwezi kutuma kwa anwani kama hii."
+  },
+  "emailOpenMailApp": {
+    "message": "Fungua programu ya barua pepe"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Kagua maandishi uliyochagua kwa Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Changanua msimbo wa QR kwa Visilant"
+  },
+  "qrNotFound": {
+    "message": "Hakuna msimbo wa QR uliopatikana kwenye picha hii"
+  },
+  "qrDecodeError": {
+    "message": "Imeshindikana kusoma picha hii"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant haikuweza kukagua msimbo huu hapa. Pakia ukurasa upya kisha uchanganue tena. Msimbo una yafuatayo:"
+  },
+  "qrPayloadType": {
+    "message": "Aina ya maudhui"
+  },
+  "qrTypeTel": {
+    "message": "Namba ya simu"
+  },
+  "qrTypeWifi": {
+    "message": "Mtandao wa Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Mahali"
+  },
+  "qrTypeText": {
+    "message": "Maandishi"
+  },
+  "checkFieldTitle": {
+    "message": "Kagua kiungo, anwani ya barua pepe au msimbo wa QR"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Bandika kiungo, kikoa au anwani ya barua pepe"
+  },
+  "checkFieldButton": {
+    "message": "Kagua"
+  },
+  "checkFieldPasteHint": {
+    "message": "Au bandika au dondosha picha ya msimbo wa QR hapa"
+  },
+  "checkFieldInvalid": {
+    "message": "Hakuna cha kukagua. Weka kiungo, kikoa au anwani ya barua pepe"
+  },
+  "checkFieldSelectFile": {
+    "message": "Chagua picha ya msimbo wa QR"
+  },
+  "emailPublicProvider": {
+    "message": "Huduma ya barua pepe ya umma"
+  },
+  "emailPublicProviderHint": {
+    "message": "Mtu yeyote anaweza kusajili anwani hapa. Tathmini jina la mtumiaji, usitegemee kikoa pekee."
+  },
+  "emailDisposableDomain": {
+    "message": "Huduma ya barua pepe ya muda"
+  },
+  "emailDisposableHint": {
+    "message": "Mtu yeyote anaweza kufungua anwani hapa kwa sekunde chache bila kutaja jina. Kampuni halisi karibu kamwe hazitumii anwani kama hizi."
+  },
+  "emailCaveatTitle": {
+    "message": "Unakagua kwa sababu ya barua pepe ya kutia shaka? Soma kwanza"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Ukaguzi huu uliangalia anwani pekee. Haukuona ujumbe wala seva iliyoutuma. Hakuna chochote hapo juu kinachohakikisha usalama wa ujumbe."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Kubadilisha kibambo kimoja tu katika jina la mtumiaji kunatosha. Ukiwa na ujumbe wa zamani kutoka kwa mtu huyu, linganisha anwani hizo mbili."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Hata akaunti ya mtumaji halisi inaweza kudukuliwa. Fikiria kwa makini kile ujumbe unachokuomba ufanye."
+  },
+  "emailCaveatLinks": {
+    "message": "Unaweza pia kukagua kiungo au msimbo wa QR wa ujumbe kwa Visilant. Kabla ya kufungua tovuti mpya, angalia kwenye {virustotal-url} au {urlscan} ikiwa imeripotiwa kuwa hatari."
+  },
+  "emailCaveatAttachments": {
+    "message": "Usifungue kiambatisho usicho na uhakika nacho. Mwulize mtu unayemwamini au tuma faili kwa {virustotal-file}. Ukiwa na shaka, usikipakue kabisa."
+  },
+  "addressCompareTitle": {
+    "message": "Linganisha na anwani unayoamini"
+  },
+  "addressCompareHint": {
+    "message": "Bandika anwani unayojua ni sahihi, kwa mfano kutoka ujumbe wa zamani. Kila tofauti itaangaziwa."
+  },
+  "addressComparePlaceholder": {
+    "message": "Anwani kutoka ujumbe wa zamani"
+  },
+  "addressCompareChecked": {
+    "message": "Iliyokaguliwa"
+  },
+  "addressCompareKnown": {
+    "message": "Unayoamini"
+  },
+  "addressCompareIdentical": {
+    "message": "Anwani zinafanana kabisa"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Anwani ni ileile isipokuwa ukubwa wa herufi. Vikoa havitofautishi herufi kubwa na ndogo, na seva za barua pepe hufanya vivyo hivyo kwa jina la mtumiaji."
+  },
+  "addressCompareDiffers": {
+    "message": "Anwani zinatofautiana kwa vibambo {n}"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Anwani zinatofautiana kwa kibambo kimoja"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "Hakuna anwani ya barua pepe kwenye maandishi hayo"
+  },
+  "emailListsTitle": {
+    "message": "Anwani za barua pepe"
+  },
+  "emailListsDesc": {
+    "message": "Vikoa unavyoongeza kwenye orodha zilizojumuishwa za ukaguzi wa anwani ya barua pepe."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Huduma za barua pepe za umma"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Moja kwa kila mstari, pamoja na vikoa vidogo. Anwani zake zitaonyeshwa kama huduma ya barua pepe ya umma na hazitapimwa kwa ziara zako."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Huduma za barua pepe za muda"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Moja kwa kila mstari, pamoja na vikoa vidogo. Anwani zake zitaonyeshwa kama huduma ya barua pepe ya muda na hazitapimwa kwa ziara zako."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Orodha za huduma za barua pepe za muda"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Anwani moja kwa kila mstari, kila moja ielekeze kwenye orodha ya vikoa katika maandishi ya kawaida."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Orodha za huduma za barua pepe za umma"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Anwani moja kwa kila mstari, kila moja ielekeze kwenye orodha ya vikoa katika maandishi ya kawaida. Kikoa kinachotajwa kwenye orodha hizi tu bado kitapimwa kwa ziara zako, huku ukikumbushwa kuwa yeyote anaweza kujisajili hapo."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Sasisha sasa"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Vikoa vilivyopakiwa"
+  },
+  "emailDisposableUpdateError": {
+    "message": "Upakiaji wa orodha umeshindikana. Kagua anwani"
+  },
+  "checkPanelTitle": {
+    "message": "Ukaguzi wa anwani"
+  },
+  "closeDialog": {
+    "message": "Funga"
+  },
+  "emailDomainLabel": {
+    "message": "Kikoa"
+  },
+  "externalLookupsTitle": {
+    "message": "Kagua kwingine"
+  },
+  "externalLookupsCaveat": {
+    "message": "Kila kiungo hufungua tovuti nyingine katika kichupo cha chinichini. Tovuti hiyo itaona kikoa na anwani yako ya intaneti."
+  },
+  "lookupServicesDesc": {
+    "message": "Huduma moja kwa kila mstari kama Jina = https://example.com/check/{domain}. Viungo vya https vyenye {domain} pekee vinakubaliwa. Futa yaliyomo ili kuficha viungo vyote."
+  },
+  "lookupServicesNote": {
+    "message": "Hivi ni viungo tu. Hakuna ombi linalotumwa hadi ubofye kimoja."
+  },
+  "optionsVerbose": {
+    "message": "Ufafanuzi"
+  },
+  "optionsVerboseDesc": {
+    "message": "Huonyesha maelezo kama haya chini ya kila mpangilio kwenye ukurasa huu."
+  },
+  "sectionReset": {
+    "message": "Rejesha mipangilio chaguomsingi ya sehemu hii"
+  },
+  "emailDisposableSources": {
+    "message": "vyanzo"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "vimeshindwa"
+  },
+  "welcomeTitle": {
+    "message": "Visilant iko tayari"
+  },
+  "welcomeSubtitle": {
+    "message": "Tumekuandalia jambo moja."
+  },
+  "welcomeWhyTitle": {
+    "message": "Kwa nini historia yako ilisomwa"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant hukuonya kuhusu tovuti usizozizoea, hivyo kwanza inahitaji kujua unazozizoea. Ndiyo sababu inasoma historia ya kivinjari chako mara moja."
+  },
+  "welcomeStatusReading": {
+    "message": "Inasoma historia ya kivinjari…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Inahifadhi ilichopata…"
+  },
+  "welcomeStatusDone": {
+    "message": "Hutaonywa kuhusu tovuti unazotumia mara kwa mara. Utaonywa kuhusu tovuti mpya au unazotembelea mara chache."
+  },
+  "welcomeStatusFailed": {
+    "message": "Uingizaji haujakamilika, hivyo Visilant bado inachukulia kila tovuti kuwa mpya. Unaweza kujaribu tena."
+  },
+  "welcomeStatusCancelled": {
+    "message": "Uingizaji ulisimamishwa kabla ya kukamilika. Unaweza kuuanzisha tena."
+  },
+  "welcomeDetailsRunning": {
+    "message": "Ziara zimehesabiwa. Tarehe za ziara za kwanza na siku za matumizi bado zinajazwa. Hadi zikamilike, unaweza kuonywa hata kuhusu tovuti unazozizoea."
+  },
+  "welcomeKeepOpen": {
+    "message": "Unaweza kufunga ukurasa huu na kuendelea kuvinjari. Ukifunga kivinjari chenyewe, uingizaji utaendelea pale ulipokomea utakapokifungua tena."
+  },
+  "welcomeTabDone": {
+    "message": "Uingizaji umekamilika"
+  },
+  "welcomeDetailsFailed": {
+    "message": "Ziara zimehesabiwa, lakini hatua ya kujaza tarehe za ziara za kwanza na siku za matumizi haikukamilika. Hadi ikamilike unaweza kuonywa hata kuhusu tovuti unazozizoea."
+  },
+  "welcomeSavedTitle": {
+    "message": "Kilichohifadhiwa"
+  },
+  "welcomeSavedHostname": {
+    "message": "jina la seva pangishi ya tovuti, kama example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "mara ngapi umetembelea tovuti"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "tarehe ya ziara yako ya kwanza iliyorekodiwa"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "mara ya mwisho ulipotembelea tovuti"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "idadi ya siku tofauti ulizotembelea tovuti"
+  },
+  "welcomeSavedRetention": {
+    "message": "Vivinjari hufuta historia ya zamani. Hivyo tovuti uliyotumia kwa miaka inaweza kuonyesha ziara chache na tarehe ya ziara ya kwanza ya hivi karibuni kuliko unavyotarajia. Kuanzia sasa Visilant itatunza hesabu yake."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Hakuna kilichosomwa wala hakukuwa na haja ya kusoma."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Kwa nini hakuna taarifa mwanzoni"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant hukuonya kuhusu tovuti usizozizoea, na kivinjari hiki hakipi viendelezi historia ya kujifunza kutokana nayo. Hata tovuti za miaka mingi, ikiwemo ya benki yako, zitahesabiwa kuwa mpya hadi uzitembelee mara za kutosha."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Kinachorekodiwa unapovinjari"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Kuanzia mara ya kwanza unayofungua tovuti. Hakuna cha kabla ya hapo."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Kisichohifadhiwa"
+  },
+  "welcomeNotSaved": {
+    "message": "Anwani na mada za kurasa, maneno ya utafutaji na chochote ulichokiandika."
+  },
+  "welcomeStorageTitle": {
+    "message": "Mahali pa kuhifadhi"
+  },
+  "welcomeStorageBody": {
+    "message": "Katika kivinjari hiki kwenye kifaa hiki. Visilant haina seva wala akaunti. Unaweza kufuta kila kitu kwenye mipangilio."
+  },
+  "welcomeOpenSettings": {
+    "message": "Fungua mipangilio"
+  },
+  "welcomeDone": {
+    "message": "Nimemaliza"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Angalia mipangilio"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant haikusanyi takwimu za matumizi. Mipangilio chaguomsingi ni makadirio ya mtu mmoja ya kinachofaa wengi. Unaweza kubadili sababu, wakati na namna ya kuonywa."
+  },
+  "emailMailSitesLabel": {
+    "message": "Tovuti za huduma za barua pepe"
+  },
+  "emailMailSitesDesc": {
+    "message": "Mahali pa kusoma barua za kila kikoa. Weka kimoja kwa kila mstari kama gmail.com = mail.google.com. Huduma maarufu zimejumuishwa."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Orodha za tovuti za huduma za barua pepe"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Anwani moja kwa kila mstari, kila moja ielekeze kwenye orodha yenye muundo huohuo."
+  },
+  "mailSiteLabel": {
+    "message": "Mahali pa kusoma barua pepe"
+  },
+  "mailSiteNote": {
+    "message": "Barua za kikoa hiki husomwa kwenye tovuti iliyotajwa hapa, hivyo ziara kwenye tovuti hiyo ni muhimu zaidi kuliko za kikoa chenyewe."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Baadhi ya tovuti ni za zamani kuliko historia ya kivinjari"
+  },
+  "familiarityNoDatesText": {
+    "message": "tovuti hazina siku za matumizi au tarehe ya ziara ya kwanza. Historia ya kivinjari haina tena taarifa hizo. Tovuti hizi zitaendelea kutotimiza vigezo hivyo viwili."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Baadhi ya tovuti zilikuwepo kabla ya Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "tovuti hazina siku za matumizi au tarehe ya ziara ya kwanza, na kivinjari hiki hakipi viendelezi historia ya kuzipata. Tovuti hizi zitaendelea kutotimiza vigezo hivyo viwili."
+  },
+  "settingsNotSaved": {
+    "message": "Badiliko halikuhifadhiwa. Kivinjari kilikataa kulihifadhi kwa sababu hii: {reason}. Jaribu tena."
+  },
+  "settingsNotSavedFull": {
+    "message": "Badiliko halikuhifadhiwa. Nafasi ya mipangilio iliyosawazishwa imejaa. Fupisha orodha mojawapo hapa chini kisha ujaribu tena."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Badiliko halikuhifadhiwa. Kivinjari huweka kikomo cha mabadiliko kwa muda mfupi. Subiri dakika chache kisha ujaribu tena."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Badiliko halikuhifadhiwa na kivinjari hakikutoa sababu. Jaribu tena."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Badiliko halikuhifadhiwa. Sehemu ya Visilant inayohifadhi mipangilio haikujibu. Pakia ukurasa upya. Isiposaidia, zima Visilant na uiwashe tena kwenye ukurasa wa viendelezi vya kivinjari."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "nyingine hazionekani kuwa anwani za barua pepe, hivyo hazijakaguliwa"
+  },
+  "emailRecipientsSummary": {
+    "message": "Wapokeaji {recipients} · Vikoa {domains}"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "Wapokeaji {recipients} · Kikoa kimoja"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Jina la mtumiaji @ Kikoa"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Elekeza kishale kwenye kikoa au fungua anwani. Kila anwani ya kikoa hicho itapata {frame} kuzunguka kikoa chake. Ikiwa hakuna, hakuna anwani nyingine yenye kikoa hicho."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "fremu ya zambarau"
+  },
+  "emailRecipientsChoose": {
+    "message": "Chagua anwani hapo juu ili uione kwa ukubwa na kuilinganisha na unayoamini."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · mpokeaji wa {n} kati ya {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Mpokeaji mkuu. Kila anayepokea ujumbe huu huona anwani hii."
+  },
+  "emailFieldCcHelp": {
+    "message": "Nakala ya kumfahamisha. Kila anayepokea ujumbe huu huona anwani hii."
+  },
+  "emailFieldBccHelp": {
+    "message": "Nakala fiche. Anapokea ujumbe lakini wapokeaji wengine hawaoni anwani hii."
+  },
+  "cautionsOne": {
+    "message": "Jambo moja la kuangalia"
+  },
+  "cautionsMany": {
+    "message": "Mambo {n} ya kuangalia"
+  },
+  "emailFieldTo": {
+    "message": "Kwa"
+  },
+  "emailFieldCc": {
+    "message": "Nakala"
+  },
+  "emailFieldBcc": {
+    "message": "Nakala fiche"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Inakagua tovuti hii"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "Ubandikaji umesitishwa kwa muda ili tovuti ikaguliwe. Bado hakuna kilichobandikwa."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Ubandikaji ulisitishwa kwa kuwa Visilant iliona hujaizoea tovuti hii. Hakuna kilichobandikwa. Sasa ziara zako zinaonyesha umeizoea. Bandika tena."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Kifaa hiki hakikumaliza ukaguzi kwa wakati, hivyo ubandikaji ulisitishwa na hakuna kilichobandikwa. Umeizoea tovuti hii. Bandika tena."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Kifaa hiki hakikumaliza ukaguzi kwa wakati, hivyo ubandikaji ulisitishwa na hakuna kilichobandikwa. Maonyo ya tovuti hii yamezimwa. Bandika tena."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Ukurasa uliopo"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "Imeshindikana kukagua tovuti hii"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Hakuna kilichobandikwa. Visilant haikuweza kukagua tovuti sasa. Pakia ukurasa upya ili ujaribu tena, lakini unaweza kupoteza ulichoandika. Ukiwa na hakika uko mahali sahihi, bonyeza «Ruhusu kubandika» kisha ubandike tena."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Nimeelewa"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant hufungua kiungo yenyewe chinichini kama mgeni ambaye hajaingia katika akaunti yoyote. Taarifa zako za kuingia hazitumwi, lakini kila tovuti njiani, hata ya mwisho, huona ziara kutoka anwani yako ya intaneti. Ikiwa kiungo hutekeleza jambo mara tu kinapofunguliwa, kama kuthibitisha barua pepe au kujiondoa kwenye orodha ya barua, jambo hilo litakuwa limetendeka. Kiungo cha matumizi ya mara moja kinaweza kutokufaa tena. Wakati mwingine Visilant haiwezi kujua kiungo kinaelekea wapi kwa sababu ukurasa lazima ufunguliwe kwanza katika kivinjari halisi."
+  },
+  "addressSpellingHelp": {
+    "message": "Anwani yenye herufi tofauti na a hadi z za kawaida za Kilatini ina maumbo mawili. Moja linasomeka, lingine huandikwa kwa msimbo uitwao punycode wenye xn-- ndani yake. Ni anwani ileile. Herufi za alfabeti nyingine zinaweza kufanana kabisa na za Kilatini, hivyo tovuti bandia ikaonekana sawa na unayoijua. Kwenye tovuti ya lugha hiyo, anwani yenye xn-- ni ya kawaida."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Kagua kiungo hiki cha barua pepe"
+  },
+  "antiTamperingParentRule": {
+    "message": "Ulinzi umezimwa kwa tovuti nzima na utawashwa tena kwa tovuti nzima:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Maonyo ya tovuti hii yamezimwa"
+  },
+  "ignoredSiteResume": {
+    "message": "Washa"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Ulichagua kutoonywa tena kuhusu tovuti hii. Ukiwasha tena, maonyo ya kuandika, kunakili na kubandika yatarudi hapa."
+  },
+  "warningsActiveNotice": {
+    "message": "Maonyo ya tovuti hii yamewashwa"
+  },
+  "warningsActiveTooltip": {
+    "message": "Maonyo ya kuandika, kunakili na kubandika yanafanya kazi hapa. Ukiyazima yatasimama yote kwa tovuti hii hadi uyawashe tena kupitia dirisha hili."
+  },
+  "ignoredSiteSilence": {
+    "message": "Zima"
+  },
+  "silencedSitesTitle": {
+    "message": "Tovuti ulizozimia maonyo"
+  },
+  "silencedFamiliarNote": {
+    "message": "Sasa umezizoea, hivyo hata ukiwasha maonyo hutayaona huko:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Ziondoe kwenye orodha"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Ondoa tovuti kwenye orodha hii nikishazizoea"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Huondoa sasa tovuti ulizozizoea, kisha kila tovuti kwenye ziara inayofuata ukishaizoea, ili vigezo vikali baadaye viweze kuonya tena. Tovuti uliyokuwa umeizoea ulipozima maonyo yake hubaki."
+  },
+  "silencedSitesDesc": {
+    "message": "Tovuti ulizozimia maonyo kwenye dirisha la Visilant, moja kwa kila mstari. Futa mstari ili kurudisha maonyo ya tovuti hiyo."
+  },
+  "silencedSitesRejected": {
+    "message": "Haya si majina ya tovuti, kwa hiyo hayakuhifadhiwa:"
+  },
+  "addressCharInvisible": {
+    "message": "Kibambo kisichoonekana $1. Ni sehemu ya anwani ingawa huwezi kukiona."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 si herufi ya a hadi z, tarakimu ya 0 hadi 9 wala kistari kifupi"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 si herufi ya Kilatini, tarakimu wala alama ya kawaida"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 kinafanana na nukta lakini ni kibambo tofauti"
+  },
+  "addressTrailingDot": {
+    "message": "Nukta mwishoni kabisa. Bado inaelekea kwenye tovuti ileile."
+  },
+  "familiarityFactPassed": {
+    "message": "Kimetimizwa"
+  },
+  "familiarityFactFailed": {
+    "message": "Hakijatimizwa"
+  },
+  "familiarityFactResult": {
+    "message": "Matokeo"
+  },
+  "framesTurnOff": {
+    "message": "Zima fremu za sehemu za anwani, sasa zimewashwa"
+  },
+  "framesTurnOn": {
+    "message": "Washa fremu za sehemu za anwani, sasa zimezimwa"
+  },
+  "addressDisplayGroup": {
+    "message": "Namna anwani zinavyoonyeshwa"
+  },
+  "linkInterceptCancel": {
+    "message": "Usifungue"
+  },
+  "statusChecking": {
+    "message": "Inakagua"
+  },
+  "popupTextSize": {
+    "message": "Ukubwa wa maandishi"
+  },
+  "popupTextSmaller": {
+    "message": "Punguza ukubwa wa maandishi"
+  },
+  "popupTextLarger": {
+    "message": "Ongeza ukubwa wa maandishi"
+  },
+  "addressFramesLabel": {
+    "message": "Fremu kuzunguka sehemu za anwani"
+  },
+  "addressPartsAsk": {
+    "message": "Maana ya kila sehemu ya anwani hii"
+  },
+  "addressPartUserText": {
+    "message": "Mmiliki wa kikoa hutoa majina haya. Kwenye huduma ya barua pepe ya umma mtu yeyote anaweza kuchagua moja."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Viwango vinavyotangulia tovuti"
+  },
+  "addressPartLevelsText": {
+    "message": "Mmiliki wa tovuti anaweza kuandika chochote hapa na kukibadili wakati wowote. Jina unalolijua hapa halithibitishi chochote."
+  },
+  "addressPartNameTitle": {
+    "message": "Jina la tovuti yenyewe"
+  },
+  "addressPartNameText": {
+    "message": "Mtu amelisajili kwa matumizi yake. Mwingine hawezi kulipata chini ya {ending} maadamu bado analimiliki."
+  },
+  "addressPartEndingTitle": {
+    "message": "Kiishio"
+  },
+  "addressPartEndingText": {
+    "message": "Anayesajili jina hukichagua kutoka kwenye orodha. Hakikuambii nani anamiliki tovuti."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Jukwaa ambalo yeyote anaweza kuunda tovuti"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} ni mmoja wa watumiaji wake, si jukwaa lenyewe."
+  },
+  "addressFramesLegend": {
+    "message": "Anwani huonyeshwa kwa sehemu. Fremu inaonyesha kila sehemu ni ya nani:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Mstari wa vipande: viwango vinavyotangulia tovuti."
+  },
+  "addressFramesLegendName": {
+    "message": "Mstari kamili wenye rangi ndani: jina la tovuti yenyewe."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Kisanduku cha kijivu chenye pembe za mviringo: kiishio."
+  },
+  "addressFramesLegendTones": {
+    "message": "Fremu nyekundu huonyesha sehemu yenye ishara ya hatari, na ya chungwa huonyesha sehemu inayostahili kuangaliwa."
+  },
+  "addressFramesDesc": {
+    "message": "Kila sehemu ya anwani ina fremu. Fremu ni nene zaidi kwenye sehemu inayoonyesha mmiliki wa tovuti. Ukizima, sehemu hiyo itaandikwa kwa herufi nzito."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Mfululizo mrefu hivi unaweza kusukuma jina halisi la tovuti lisionekane."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "Hakuna jina la tovuti humo ambalo unaweza kulitambua."
+  },
+  "emailFieldSubject": {
+    "message": "Mada"
+  },
+  "emailFieldBody": {
+    "message": "Maandishi ya ujumbe"
+  },
+  "emailRemotePublicHint": {
+    "message": "Orodha uliyopakua inaitaja hii kama huduma ya barua pepe ya umma ambayo yeyote anaweza kujisajili. Bado inapimwa kwa ziara zako."
+  },
+  "redFlagsOne": {
+    "message": "Ishara moja ya hatari"
+  },
+  "redFlagsMany": {
+    "message": "Ishara {n} za hatari"
+  },
+  "linkInterceptHeading": {
+    "message": "Simama na uulize kabla ya kufungua kiungo"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Dirisha huonyesha Visilant inachojua kuhusu kiungo kabla hakijafunguliwa. Kiungo kisicho na sababu yoyote uliyoweka alama hapa hufunguka mara moja."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Kikiwa na ishara {n} au zaidi za hatari"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Ishara ya hatari ni hila katika kiungo chenyewe. Mfano ni jina la kupotosha kabla ya @, kikoa maarufu ndani ya kingine, mchanganyiko wa alfabeti, IP ya umma peke yake, jina linaloiga tovuti unayoijua au maandishi yanayotaja tovuti nyingine. Huzuia kiungo hata kama unaijua tovuti kinakoelekea."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Kikipitia huduma ya kufupisha viungo"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Kiungo kifupi huficha kinakoelekea. Dirisha linaweza kukifuata na kuonyesha kinakoelekea hasa."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Kiungo hiki kiko kwenye kisanduku tofauti ndani ya ukurasa na Visilant haiwezi kukifungua humo. Kukiruhusu hakufungui chochote bado. Bofya kiungo tena ndani ya dakika moja."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Pia kwenye tovuti ya huduma yenyewe"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Tovuti nyingine hupitisha kila kiungo kwenye huduma yao, kama X inavyotumia t.co. Ukiondoa alama hii, viungo hivyo vitazuiwa huko tu vikiwa na ishara ya hatari."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Kikielekea kwenye tovuti usiyoizoea"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "Kwenye ukurasa mpya hii inaweza kuhusisha viungo vingi. Hata ukizima chaguo hili, utaonywa unapoandika kwenye tovuti usiyoizoea."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Ishara za hatari katika kiungo hiki"
+  },
+  "listOr": {
+    "message": "au"
+  },
+  "mailLinkHeading": {
+    "message": "Kiungo cha barua pepe"
+  },
+  "mailLinkNoAddress": {
+    "message": "Hakina anwani ya kukagua. Haya ndiyo yaliyomo:"
+  },
+  "helpButtonLabel": {
+    "message": "Maelezo zaidi"
+  },
+  "emailForwardingDomain": {
+    "message": "Huduma ya kusambaza barua pepe"
+  },
+  "emailForwardingHint": {
+    "message": "Barua zinazotumwa kwa anwani hii hupelekwa kwenye kisanduku kingine, hivyo anwani haionyeshi nani anayeitumia."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Huduma za kusambaza barua pepe"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Moja kwa kila mstari, pamoja na vikoa vidogo. Anwani zake zitaonyeshwa kama huduma ya kusambaza barua pepe na hazitapimwa kwa ziara zako."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Unataka kutuma ujumbe? Aliyekupa anwani hii ameficha anwani yake halisi, mara nyingi ili tu kuepuka barua taka. Huwezi kujua ni nani atakayesoma ujumbe wako."
+  },
+  "emailAddressDetails": {
+    "message": "Maelezo ya anwani"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Maelezo ya anwani katika kichupo kipya"
+  }
+}

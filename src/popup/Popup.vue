@@ -28,7 +28,7 @@ import Logo from '../components/Logo.vue'
 import SecureText from '../components/SecureText.vue'
 import CheckField from './CheckField.vue'
 
-const { t, isLoaded, loadedTranslations } = useI18n()
+const { t, isLoaded, loadedTranslations, languageTag } = useI18n()
 useTheme()
 
 // The sort order, the case of the names, the punycode toggle: small edits, sent
@@ -425,7 +425,7 @@ const currentDomainFontSize = computed(() => {
 function formatTimestamp(timestamp?: number) {
   if (!timestamp)
     return ''
-  return new Date(timestamp).toLocaleDateString(undefined, {
+  return new Date(timestamp).toLocaleDateString(languageTag.value, {
     year: 'numeric',
     month: 'short',
     day: 'numeric',
@@ -854,7 +854,7 @@ onMounted(async () => {
                The readout between the two is not a toggle, it only says where
                the size stands -->
           <div class="flex items-center gap-2">
-            <div class="vz-toggles" role="group" :aria-label="t('popupTextSize')">
+            <div class="vz-toggles" dir="ltr" role="group" :aria-label="t('popupTextSize')">
               <button
                 class="vz-toggle tap-target"
                 :title="t('popupTextSmaller')"
@@ -1322,7 +1322,7 @@ html:not(.standalone-page) .popup-list--capped {
 }
 
 /* The action keeps to the right, on a line of its own if it has to wrap */
-.popup-row > .vz-btn { flex: none; margin-left: auto; }
+.popup-row > .vz-btn { flex: none; margin-inline-start: auto; }
 
 /* A long state wraps inside its badge instead of pushing the row wider */
 .popup-state .vz-badge { white-space: normal; }

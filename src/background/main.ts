@@ -14,6 +14,7 @@ import { analyzeEmailAddress } from '~/logic/email-safety'
 import { applyVisitToFamiliar, collectFamiliarDomains, FAMILIAR_INDEX_KEY } from '~/logic/familiar-index'
 import { aggregateFamiliarityStats, familiaritySignature, isFamiliar, normalizeFamiliarity } from '~/logic/familiarity'
 import { HISTORY_AUTO_IMPORT_KEY, HISTORY_IMPORT_STATE_KEY, isImportAlive, newImportRunId, readHistoryImportState, runHistoryImport, shouldAutoImport } from '~/logic/history-import'
+import { loadMessages, matchLanguage } from '~/logic/languages'
 import { watchListStorage } from '~/logic/list-sync'
 import { collectMailSiteFamilies, loadMailSitesFromRecords } from '~/logic/mail-sites'
 import { hasContextMenus } from '~/logic/platform'
@@ -89,13 +90,6 @@ void visitKeysFolded.then(async (moved) => {
   await refreshOpenTabs()
 }).catch(error => console.error('Visilant: the tabs could not be redrawn', error))
 
-// The locales this build actually ships. Russian and Ukrainian were dropped
-// rather than kept half-checked, so the picking machinery stays and the list is
-// all that has to grow to bring a language back.
-const availableLanguages = [
-  'en',
-]
-
 // Function to generate icon paths for different sizes
 function getIconPaths(baseName: string) {
   return {
@@ -104,21 +98,6 @@ function getIconPaths(baseName: string) {
     48: browser.runtime.getURL(`assets/${baseName}-48.png`),
     128: browser.runtime.getURL(`assets/${baseName}-128.png`),
   }
-}
-
-// Function to get the best matching language
-async function getBestMatchingLanguage(): Promise<string> {
-  // Get browser languages in order of preference
-  const browserLangs = navigator.languages || [navigator.language]
-
-  for (const lang of browserLangs) {
-    // Get the base language code (e.g., 'en' from 'en-US')
-    const baseLang = lang.split('-')[0].toLowerCase()
-
-    if (availableLanguages.includes(baseLang))
-      return baseLang
-  }
-  return 'en' // Default to English if no match found
 }
 
 // Site safety level types
@@ -671,7 +650,7 @@ browser.runtime.onInstalled.addListener(async (details): Promise<void> => {
 
   if (details.reason === 'install') {
     // Get the best matching language
-    const detectedLang = await getBestMatchingLanguage()
+    const detectedLang = matchLanguage(navigator.languages || [navigator.language])
 
     // Through the one writer, the same as every page's edit
     await applySettingsPatch({ selectedLanguage: detectedLang })
@@ -1154,28 +1133,14 @@ async function getSettingsLogic() {
   return JSON.parse(JSON.stringify(appSettings.value))
 }
 
-// Function to load messages for a language
 async function loadTranslation(key: string): Promise<string> {
   try {
-    const lang = appSettings.value.selectedLanguage || 'en'
-
-    const response = await fetch(browser.runtime.getURL(`/_locales/${lang}/messages.json`))
-    if (!response.ok) {
-      throw new Error(`Failed to load translations for ${lang}`)
-    }
-    const translations = await response.json()
-    return translations[key]?.message || key
+    const messages = await loadMessages(appSettings.value.selectedLanguage)
+    return messages[key]?.message || key
   }
   catch {
-    // Fallback to English
-    try {
-      const response = await fetch(browser.runtime.getURL('/_locales/en/messages.json'))
-      const translations = await response.json()
-      return translations[key]?.message || key
-    }
-    catch {
-      return key
-    }
+    const fallback = await loadMessages('en').catch(() => undefined)
+    return fallback?.[key]?.message || key
   }
 }
 

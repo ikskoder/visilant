@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "حماية من المواقع المنتحلة التي تقلّد أسماء المواقع أو مظهرها، استنادًا إلى سجل زياراتك الشخصي"
+  },
+  "securityWarning": {
+    "message": "موقع مش مألوف"
+  },
+  "inputWarningMessage": {
+    "message": "إنت بتكتب في موقع مش مألوف. قبل ما تدخّل كلمة سر أو بيانات كارت، افتح Visilant من شريط أدوات المتصفح أو قايمة الإضافات واتأكد إن ده الموقع اللي تقصده."
+  },
+  "copyAction": {
+    "message": "نسخ"
+  },
+  "copyDone": {
+    "message": "اتنسخ"
+  },
+  "copyFailed": {
+    "message": "النسخ ما نفعش هنا"
+  },
+  "copyWarningMessage": {
+    "message": "في حاجة اتنسخت دلوقتي على موقع مش مألوف، وممكن تكون غير اللي حددته. بص عليها قبل ما تلصقها في أي مكان مهم."
+  },
+  "avoidShell": {
+    "message": "لو الموقع طلب منك تدوس على شوية مفاتيح وبعدين تلصق مثلًا في نافذة «تشغيل» أو التيرمينال، ما تعملش كده. ده ممكن يشغّل أمر يخلّي حد يتحكم في جهازك."
+  },
+  "verifyContent": {
+    "message": "الصق في ملاحظة الأول عشان تشوف إيه اللي اتنسخ فعلًا."
+  },
+  "warningSilenceHint": {
+    "message": "عشان توقف التحذيرات دي للموقع ده، افتح Visilant من شريط أدوات المتصفح أو قايمة الإضافات. لو موقع طلب منك توقفها، دي خدعة."
+  },
+  "settings": {
+    "message": "الإعدادات"
+  },
+  "onThisPage": {
+    "message": "في الصفحة دي"
+  },
+  "generalSettings": {
+    "message": "عام"
+  },
+  "familiaritySettings": {
+    "message": "معايير المواقع المألوفة"
+  },
+  "familiarityIntro": {
+    "message": "إمتى الموقع يتحسب مألوف؟ التحذيرات ولون الأيقونة وفحص الروابط وتعليق اللصق كلهم بيعتمدوا على ده."
+  },
+  "familiarityVisits": {
+    "message": "الزيارات"
+  },
+  "familiarityVisitsDesc": {
+    "message": "عدد المرات اللي استخدمت فيها الموقع. الزيارة بتتحسب لما تدوس أو تلمس أو تكتب أو تمرّر، مش لما تحمّل الصفحة أو تعيد تحميلها. الزيارات خلال دقيقة بتتحسب زيارة واحدة."
+  },
+  "familiarityActiveDays": {
+    "message": "أيام النشاط"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "عدد الأيام المختلفة اللي زرت فيها الموقع. عشر زيارات في نفس الضهر بتتحسب يوم واحد."
+  },
+  "familiarityAge": {
+    "message": "أيام من أول زيارة"
+  },
+  "familiarityVisitsCompact": {
+    "message": "الحد الأدنى للزيارات {n}"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "الحد الأدنى لأيام النشاط {n}"
+  },
+  "familiarityAgeCompact": {
+    "message": "الحد الأدنى للأيام منذ أول زيارة {n}"
+  },
+  "familiarityAgeDesc": {
+    "message": "عدد الأيام منذ أول زيارة مسجّلة لك."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "الحد الأدنى"
+  },
+  "familiarityVisitsUnit": {
+    "message": "زيارات"
+  },
+  "familiarityDaysUnit": {
+    "message": "أيام"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "الحد الأدنى المطلوب:"
+  },
+  "familiarityModeLabel": {
+    "message": "كام شرط لازم يتحقق؟"
+  },
+  "familiarityModeAll": {
+    "message": "كل الشروط اللي شغّالة"
+  },
+  "familiarityModeAny": {
+    "message": "أي شرط منهم"
+  },
+  "familiarityModeAtLeast": {
+    "message": "عدد محدد منهم"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "عدد الشروط اللي لازم تتحقق"
+  },
+  "familiarityKeepOne": {
+    "message": "لازم تسيب شرط واحد على الأقل شغّال."
+  },
+  "familiarityShowThresholds": {
+    "message": "عرض الحد الأدنى لكل شرط"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "بيظهر الحد الأدنى لكل شرط جنب رقم الموقع نفسه."
+  },
+  "familiarityFactCheck": {
+    "message": "الشرط"
+  },
+  "familiarityFactValue": {
+    "message": "الموقع ده"
+  },
+  "familiarityFactNeeded": {
+    "message": "الحد الأدنى"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "في مواقع مالهاش تواريخ مسجّلة"
+  },
+  "familiarityNeedsImportText": {
+    "message": "موقعًا بلا سجل لأيام النشاط أو تاريخ أول زيارة، فلا تستوفي تلك المعايير. استورد السجل كاملًا لاستكمال البيانات."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "الانتقال إلى استيراد السجل"
+  },
+  "displaySettings": {
+    "message": "أيقونة شريط الأدوات"
+  },
+  "displaySettingsPinNote": {
+    "message": "عشان الخيارين دول يشتغلوا، ثبّت أيقونة Visilant على شريط أدوات المتصفح."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "يضع هذا المتصفح أيقونة Visilant في قائمة «الإضافات». يظهر أثر الخيارين على الأيقونة هناك."
+  },
+  "dynamicIcon": {
+    "message": "أيقونة متغيّرة اللون"
+  },
+  "dynamicIconDesc": {
+    "message": "حمرا في الموقع اللي مش مألوف، ورمادي لو وقفت تحذيراته."
+  },
+  "showBadge": {
+    "message": "عدّاد على الأيقونة"
+  },
+  "badgeContentLabel": {
+    "message": "العدّاد بيعرض إيه؟"
+  },
+  "badgeContentDesc": {
+    "message": "اختر الرقم المعروض. يعكس اللون حالة الموقع، ويصبح رماديًا للموقع غير المألوف إذا أوقفت تحذيراته. لا تظهر المعايير المعطّلة ضمن الخيارات."
+  },
+  "badgeContentVisits": {
+    "message": "الزيارات"
+  },
+  "badgeContentActiveDays": {
+    "message": "أيام النشاط"
+  },
+  "badgeContentAge": {
+    "message": "أيام من أول زيارة"
+  },
+  "badgeContentChecks": {
+    "message": "الشروط اللي اتحققت"
+  },
+  "showBadgeDesc": {
+    "message": "رقم يخص الموقع اللي فاتحه، بيظهر على الأيقونة."
+  },
+  "notificationSettings": {
+    "message": "التحذيرات"
+  },
+  "showWarningNotification": {
+    "message": "إظهار التحذيرات"
+  },
+  "showWarningNotificationDesc": {
+    "message": "بس في المواقع اللي مش مألوفة وفي الحالات اللي تختارها تحت."
+  },
+  "notificationStyle": {
+    "message": "التحذيرات بتظهر فين؟"
+  },
+  "browserNotifications": {
+    "message": "إشعار من النظام"
+  },
+  "browserNotificationsDesc": {
+    "message": "يعرضه النظام خارج الصفحة، فلا يستطيع أي موقع التدخل فيه. يكتمه وضع «عدم الإزعاج»."
+  },
+  "inPageNotifications": {
+    "message": "على الصفحة"
+  },
+  "inPageNotificationsDesc": {
+    "message": "يظهر داخل الصفحة. لا يستطيع النظام كتمه، لكن قد يحاول موقع مزيّف إخفاءه."
+  },
+  "bothNotifications": {
+    "message": "الاتنين"
+  },
+  "notificationStylePinNote": {
+    "message": "في الحالتين تبقى أيقونة Visilant خارج الصفحة، فلا يستطيع الموقع كتمها أو إزالتها أو تغطيتها بأيقونة مزيّفة. على الكمبيوتر، ثبّتها في شريط الأدوات."
+  },
+  "databaseManagement": {
+    "message": "بياناتك"
+  },
+  "importing": {
+    "message": "جارٍ الاستيراد…"
+  },
+  "importHistoryIntro": {
+    "message": "سجل التصفح بيتقري على جهازك عشان نعرف المواقع اللي بتستعملها. مفيش حاجة بتتبعت لأي مكان."
+  },
+  "importStatusNever": {
+    "message": "لسه ما استوردناش حاجة. ابدأ الاستيراد من تحت."
+  },
+  "importStatusRunning": {
+    "message": "الاستيراد شغّال دلوقتي."
+  },
+  "importStatusComplete": {
+    "message": "اكتمل الاستيراد بما في ذلك التواريخ."
+  },
+  "importStatusPartial": {
+    "message": "استُوردت أعداد الزيارات دون تواريخ أول زيارة وأيام النشاط. شغّل الاستيراد لاستكمالها."
+  },
+  "importStatusInterrupted": {
+    "message": "انقطع الاستيراد ولم يُستأنف. شغّله مجددًا ليُكمل من حيث توقّف."
+  },
+  "importStatusCancelled": {
+    "message": "أُوقف الاستيراد قبل اكتماله. قد تكون أعداد الزيارات ناقصة، فأعد الاستيراد."
+  },
+  "importStatusFailed": {
+    "message": "انتهى الاستيراد الأخير بخطأ. شغّل الاستيراد للمحاولة مجددًا."
+  },
+  "importStatusUnsupported": {
+    "message": "لا يتيح هذا المتصفح للإضافات قراءة السجل، فلا يوجد ما يُستورد. ستصبح المواقع مألوفة مع تكرار زياراتك."
+  },
+  "importLastRun": {
+    "message": "آخر استيراد"
+  },
+  "importSitesStored": {
+    "message": "موقعًا"
+  },
+  "importHistoryRun": {
+    "message": "إعادة استيراد السجل"
+  },
+  "importHistoryFirstRun": {
+    "message": "استيراد السجل"
+  },
+  "importHistoryRunDesc": {
+    "message": "يمكنك تكرار الاستيراد بأمان، إذ تُطابَق الأعداد دون جمعها. قد يستغرق السجل الكبير بعض الوقت، ويمكنك الإلغاء دون فقدان ما قُرئ."
+  },
+  "statsUnknown": {
+    "message": "مش متسجّل"
+  },
+  "statsNoneYet": {
+    "message": "مفيش"
+  },
+  "statsImportHint": {
+    "message": "استورد سجل التصفح عشان تكمّل البيانات دي"
+  },
+  "untrackedHostBadge": {
+    "message": "مش محسوب"
+  },
+  "untrackedHostTitle": {
+    "message": "الزيارات هنا مش بتتحسب"
+  },
+  "untrackedHostText": {
+    "message": "أسماء مثل localhost أو printer.lan تعمل داخل شبكة واحدة فقط. لا يمكن لأحد تسجيلها على الإنترنت لانتحال موقع آخر، لذا لا يحسب Visilant زياراتها ولا يحذّر منها."
+  },
+  "untrackedIpBadge": {
+    "message": "عنوان IP"
+  },
+  "untrackedIpTitle": {
+    "message": "ده عنوان IP مش اسم نطاق"
+  },
+  "untrackedIpText": {
+    "message": "عنوان داخل شبكة خاصة مثل عنوان جهاز التوجيه المنزلي. لا يمكن لأحد على الإنترنت امتلاكه، لذا لا يحسب Visilant زياراته ولا يحذّر منه."
+  },
+  "resetData": {
+    "message": "إعادة ضبط البيانات"
+  },
+  "visitsInfo": {
+    "message": "جميع معلومات زيارات المواقع"
+  },
+  "allSettings": {
+    "message": "جميع الإعدادات"
+  },
+  "resetSelectedData": {
+    "message": "إعادة ضبط البيانات المحددة"
+  },
+  "confirmReset": {
+    "message": "تأكيد إعادة الضبط"
+  },
+  "confirmResetMessage": {
+    "message": "متأكد إنك عايز ترجع البيانات دي لوضعها الأصلي؟"
+  },
+  "cannotBeUndone": {
+    "message": "مش هتقدر ترجع في الخطوة دي"
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "reset": {
+    "message": "إعادة الضبط"
+  },
+  "languageSettings": {
+    "message": "إعدادات اللغة"
+  },
+  "selectLanguage": {
+    "message": "اختر اللغة"
+  },
+  "languageEnglish": {
+    "message": "الإنجليزية"
+  },
+  "languageRussian": {
+    "message": "الروسية"
+  },
+  "languageUkrainian": {
+    "message": "الأوكرانية"
+  },
+  "showInputWarning": {
+    "message": "عند الكتابة أو اللصق"
+  },
+  "showInputWarningDesc": {
+    "message": "آخر فرصة للتحذير قبل وصول كلمة مرور أو رقم بطاقة أو رمز إلى الموقع الخطأ."
+  },
+  "showCopyWarning": {
+    "message": "لما تنسخ أو موقع ينسخ حاجة بدل منك"
+  },
+  "showCopyWarningDesc": {
+    "message": "اللي بيتنسخ ممكن يختلف عن اللي حددته، زي أمر للتيرمينال. ده بيشمل كمان لما موقع ينسخ حاجة لوحده أول ما تدوس على زرار."
+  },
+  "bothWarningTriggers": {
+    "message": "في الحالتين"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "تعليق اللصق في المواقع غير المألوفة"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "أول لصق في موقع مش مألوف بيقف لحد ما تراجع العنوان. اسمح باللصق والصق تاني، ومش هتتسأل تاني في الصفحة دي. بيشتغل حتى لو التحذيرات اللي فوق مقفولة."
+  },
+  "pasteInterceptTitle": {
+    "message": "اللصق اتوقّف مؤقتًا"
+  },
+  "pasteInterceptMessage": {
+    "message": "ما اتلصقش حاجة. ده موقع مش مألوف. لو بتلصق كلمة سر أو رقم كارت أو رمز، اتأكد الأول إن ده الموقع اللي كنت عايز تفتحه."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "زرار «السماح باللصق» هيسمح باللصقة الجاية. دوس عليه والصق تاني، ومش هتتسأل تاني في الصفحة دي."
+  },
+  "pasteInterceptAllow": {
+    "message": "السماح باللصق"
+  },
+  "pasteInterceptCancel": {
+    "message": "ما تلصقش"
+  },
+  "pasteInterceptReveal": {
+    "message": "عرض المحتوى"
+  },
+  "pasteInterceptHide": {
+    "message": "إخفاء المحتوى"
+  },
+  "pasteInterceptChars": {
+    "message": "حرفًا"
+  },
+  "pasteInterceptKindText": {
+    "message": "نص"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "عنوان ويب"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "عنوان بريد إلكتروني"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "أرقام، مثل رقم بطاقة أو رمز"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "نحذّرك إمتى؟"
+  },
+  "currentDomain": {
+    "message": "العنوان ده"
+  },
+  "checkedDomain": {
+    "message": "العنوان المفحوص"
+  },
+  "baseDomain": {
+    "message": "الموقع"
+  },
+  "relatedDomains": {
+    "message": "عناوين على الموقع ده"
+  },
+  "foldTotal": {
+    "message": "الإجمالي"
+  },
+  "foldMax": {
+    "message": "الأعلى"
+  },
+  "familySummaryTitle": {
+    "message": "كل عناوين الموقع مع بعض"
+  },
+  "shortenerHostNotice": {
+    "message": "خدمة اختصار روابط. روابطها ممكن تودّيك لأي موقع، وسجل زياراتك هنا ما يبيّنش بتودّيك فين."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "مفيش حاجة تانية متسجّلة على الموقع ده."
+  },
+  "listNumberLabel": {
+    "message": "العدد"
+  },
+  "listShowLabel": {
+    "message": "عرض"
+  },
+  "listSortLabel": {
+    "message": "ترتيب"
+  },
+  "sortByName": {
+    "message": "الاسم"
+  },
+  "sortToName": {
+    "message": "ترتيب حسب الاسم، الترتيب الحالي حسب العدد المعروض"
+  },
+  "sortToNumber": {
+    "message": "ترتيب حسب العدد المعروض، الترتيب الحالي حسب الاسم"
+  },
+  "firstVisitOn": {
+    "message": "أول زيارة بتاريخ"
+  },
+  "sortOrderToAsc": {
+    "message": "ترتيب تصاعدي، الترتيب الحالي تنازلي"
+  },
+  "sortOrderToDesc": {
+    "message": "ترتيب تنازلي، الترتيب الحالي تصاعدي"
+  },
+  "caseToUpper": {
+    "message": "عرض بأحرف كبيرة، الأحرف الآن صغيرة"
+  },
+  "caseToLower": {
+    "message": "عرض بأحرف صغيرة، الأحرف الآن كبيرة"
+  },
+  "punycodeShowAscii": {
+    "message": "عرض الصيغة المرمّزة (Punycode)، المعروضة الآن هي المقروءة"
+  },
+  "punycodeShowUnicode": {
+    "message": "عرض الصيغة المقروءة، المعروضة الآن هي المرمّزة (Punycode)"
+  },
+  "domainOriginal": {
+    "message": "الصيغة المقروءة"
+  },
+  "domainPunycode": {
+    "message": "الصيغة المرمّزة (Punycode)"
+  },
+  "current": {
+    "message": "الحالي"
+  },
+  "noVisitData": {
+    "message": "مفيش زيارات متسجّلة للموقع ده لحد دلوقتي."
+  },
+  "visitWebsite": {
+    "message": "افتح موقع عشان تشوف Visilant يعرف عنه إيه"
+  },
+  "logoAlt": {
+    "message": "شعار Visilant"
+  },
+  "tamperingMessage": {
+    "message": "الصفحة دي حاولت تخبّي تحذيرات Visilant. المواقع المزيّفة بتعمل كده، وساعات مواقع حقيقية بتعمله بالغلط. قبل ما تكتب أي حاجة هنا، افتح Visilant من شريط أدوات المتصفح أو قايمة الإضافات وراجع الموقع."
+  },
+  "linkSafetySettings": {
+    "message": "فحص الرابط"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "بيورّيك الرابط بيودّي فين قبل ما تفتحه."
+  },
+  "linkSafetyEnabled": {
+    "message": "فحص الروابط"
+  },
+  "linkTooltipTrigger": {
+    "message": "إظهار فحص الرابط"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "عند تمرير المؤشر"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "بيظهر لما تسيب المؤشر على الرابط. لو تتبّع الروابط المختصرة الفوري شغّال، الطلب بيتبعت ساعتها."
+  },
+  "linkHoverDelay": {
+    "message": "مهلة ظهور فحص الرابط"
+  },
+  "linkHoverDelayDesc": {
+    "message": "مدة بقاء المؤشر فوق الرابط قبل ظهور الفحص."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "ث"
+  },
+  "linkHoverDelayInstant": {
+    "message": "فورًا"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "عند النقر بالزر الأيمن (قائمة السياق)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "انقر بزر الفأرة الأيمن على رابط ليظهر «فحص الرابط ده» في قائمة السياق."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "غير متاح على الهاتف لعدم وجود مؤشر يمكن إبقاؤه فوق الرابط."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "غير متاح في Firefox لنظام Android لأنه يمنع الإضافات من إضافة خيارات إلى قائمة الضغط المطوّل."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "لا يتوفر في هذا الجهاز مؤشر أو نقر بالزر الأيمن، لذا لا يظهر الفحص إلا عند إيقاف فتح رابط. حدّد أدناه الروابط التي يتوقف فتحها."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "لا يتيح هذا المتصفح للإضافات إضافة خيارات إلى قائمة الضغط المطوّل، لذا يظهر الفحص عند توقف المؤشر فوق الرابط."
+  },
+  "linkShowVisitCount": {
+    "message": "عرض معايير الألفة عند فحص الروابط"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "متى يعرض الفحص الأرقام التي استند إليها، وهي الزيارات وأيام النشاط والأيام منذ أول زيارة."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "دائمًا"
+  },
+  "linkShowVisitCountNever": {
+    "message": "أبدًا"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "للمواقع غير المألوفة فقط"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "للمواقع المألوفة فقط"
+  },
+  "linkShortUrlSection": {
+    "message": "الروابط المختصرة"
+  },
+  "linkShortUrlModeOff": {
+    "message": "عدم التتبّع مطلقًا"
+  },
+  "linkShortUrlModeButton": {
+    "message": "التتبّع عند الضغط على الزر"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "مفيش أي طلب بيتبعت قبل ما تدوس على الزرار في نافذة فحص الرابط."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "التتبّع فورًا"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "أي رابط مختصر بتبص عليه بيتبعت له طلب فورًا، حتى آخر موقع في السكة، سواء دوست على الرابط أو لأ."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "عرض عنوان الوجهة كاملًا بما فيه اسم الموقع"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "عرض كل خطوة في المسار"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "إتاحة تتبّع أي رابط حتى لو لم يُعرف أنه مختصر"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "مفيد لخدمات الاختصار الغائبة عن القائمة المدمجة. عند اختيار «التتبّع فورًا» سيُرسل طلب لكل رابط تطّلع عليه."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "قوائم خدمات اختصار الروابط"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "ضع عنوانًا في كل سطر، يشير كل عنوان إلى قائمة نصية لخدمات اختصار الروابط. تُنزّل القوائم عند الضغط على الزر."
+  },
+  "linkScopeMode": {
+    "message": "تفعيل الفحص في"
+  },
+  "linkScopeModeDesc": {
+    "message": "حدّد أين تُفحص الروابط. نوصي بجميع المواقع لأن الروابط غير المتوقعة قد تظهر في أي مكان."
+  },
+  "linkScopeEverywhere": {
+    "message": "جميع المواقع"
+  },
+  "linkScopeWhitelist": {
+    "message": "هذه المواقع فقط"
+  },
+  "linkScopeBlacklist": {
+    "message": "جميع المواقع باستثناء التالية"
+  },
+  "linkScopeDomains": {
+    "message": "نطاق واحد في كل سطر"
+  },
+  "linkScopeDomainsNote": {
+    "message": "نطاق واحد في كل سطر، ويشمل نطاقاته الفرعية."
+  },
+  "linkTooltipFamiliar": {
+    "message": "موقع مألوف"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "موقع مش مألوف"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "ما زرتوش قبل كده"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "الرابط بيعرض موقع وبيودّيك لموقع تاني."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "المعروض"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "بيودّي لـ"
+  },
+  "addressMeantToReadAs": {
+    "message": "يُقرأ هكذا"
+  },
+  "domainMarkerUserinfo": {
+    "message": "تجاهل الاسم المضلّل قبل علامة @"
+  },
+  "domainMarkerIpHost": {
+    "message": "عنوان IP وليس اسم نطاق"
+  },
+  "domainMarkerHostedOn": {
+    "message": "أي حد يقدر يعمل موقع على {platform} والموقع ده مش تابع للمنصة نفسها."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "معمول عشان يشبه {domain} بس الموقع الحقيقي هو {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "مستويات كثيرة جدًا من النطاقات الفرعية"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "أبجديات مختلفة في جزء واحد من العنوان"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "كل الأحرف {alphabet} وتشبه الأحرف اللاتينية"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "باين كأنه اسم لاتيني، بس ده عنوان تاني."
+  },
+  "domainMarkerNonLatin": {
+    "message": "الأحرف {alphabet} في {name} تسبق اللاحقة اللاتينية {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "الأحرف {alphabet} في {name} تسبق اللاحقة {ending} المكتوبة بأحرف {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "الأحرف {alphabet} في {name} تسبق اللاحقة {ending} المكتوبة بأبجدية أخرى"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "يتوقع Visilant أن يُكتب الاسم ولاحقته بالأبجدية نفسها."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "يتوقع Visilant أن يكون للاسم المكتوب بأحرف {alphabet} لاحقة بالأحرف نفسها مثل {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "سيريلية"
+  },
+  "scriptGreek": {
+    "message": "يونانية"
+  },
+  "scriptArmenian": {
+    "message": "أرمنية"
+  },
+  "scriptGeorgian": {
+    "message": "جورجية"
+  },
+  "scriptHebrew": {
+    "message": "عبرية"
+  },
+  "scriptArabic": {
+    "message": "عربية"
+  },
+  "scriptDevanagari": {
+    "message": "ديفاناغرية"
+  },
+  "scriptBengali": {
+    "message": "بنغالية"
+  },
+  "scriptThai": {
+    "message": "تايلاندية"
+  },
+  "scriptCjk": {
+    "message": "صينية أو يابانية أو كورية"
+  },
+  "scriptOther": {
+    "message": "غير لاتينية"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "الموقع المألوف"
+  },
+  "lookalikeWhoProvider": {
+    "message": "خدمة البريد المعروفة"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "ممكن يكون العنوان معمول عشان يشبه {who} {site} باستبدال بعض الأحرف بأخرى تشبهها"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "ممكن يكون العنوان معمول عشان يشبه {who} {site} مع تغيير حرف أو حرفين"
+  },
+  "lookalikeReasonContains": {
+    "message": "ممكن يكون العنوان معمول عشان يشبه {who} {site} مع إضافة نص"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "ممكن يكون العنوان معمول عشان يشبه {who} {site} بس الموقع الحقيقي هو {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "ممكن يكون العنوان معمول عشان يشبه {who} {site} مع اختلاف اللاحقة"
+  },
+  "verdictUnchecked": {
+    "message": "ما اتفحصش"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "الرابط ما اتفحصش"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ما قدرش يفحص الموقع ده دلوقتي، فمش عارف إذا كنت زرته قبل كده. غالبًا إعادة تحميل الصفحة بتحل المشكلة."
+  },
+  "linkInterceptOpen": {
+    "message": "فتح الرابط"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "فتح في علامة تبويب جديدة"
+  },
+  "linkInterceptAllowLink": {
+    "message": "السماح بالرابط ده"
+  },
+  "mismatchVisitsHidden": {
+    "message": "مخفي حسب الإعدادات"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "رابط إلى شبكتك المحلية"
+  },
+  "linkInterceptLocalHint": {
+    "message": "الرابط ده بيودّيك لجهازك أو جهاز على شبكتك زي الراوتر، مش لموقع على الإنترنت. صفحة ويب ممكن تستعمله عشان تغيّر إعداداته."
+  },
+  "linkInterceptTitle": {
+    "message": "رايح لموقع مش مألوف"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "رابط مختصر"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "فحص الرابط"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "لو كنت رايح لموقع بتستخدمه، ممكن ده يكون موقع مزيّف عشان يسرق كلمة سرك أو فلوسك. افتح الموقع بطريقتك المعتادة من المفضلة أو اكتب عنوانه."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "تفاصيل الموقع"
+  },
+  "linkInterceptContinue": {
+    "message": "افتح برضه"
+  },
+  "linkInterceptStatus": {
+    "message": "الحالة"
+  },
+  "linkTooltipDestination": {
+    "message": "الوجهة"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "تفاصيل الموقع في علامة تبويب جديدة"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "فحص الرابط ده"
+  },
+  "linkTooltipShortener": {
+    "message": "رابط مختصر"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "الوجهة الفعلية"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "جارٍ تتبّع الرابط…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "يؤدي الرابط إلى شبكتك المحلية، إلى جهاز توجيه أو كمبيوتر قريب منك. يتوقف Visilant عن التتبّع عند هذه النقطة، لذا تبقى الوجهة النهائية مجهولة."
+  },
+  "linkTooltipResolveError": {
+    "message": "ما قدرناش نعرف الرابط بيودّي فين"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant اتتبّع الرابط وفضل في نفس الموقع."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "تعذّر تحديد وجهة الرابط المختصر. ربما تعطّل الرابط أو منعت الخدمة فحصه."
+  },
+  "linkResolveTry": {
+    "message": "جرّب تعرف بيودّي فين"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "عند تتبّع رابط مختصر، يُرسل طلب لكل موقع في المسار حتى الأخير. يرى كل موقع زيارة من عنوان الإنترنت الخاص بك، وقد يتعطل رابط الاستخدام الواحد. لا تُعرض صفحات ولا تُشغّل نصوص برمجية."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "جرّب تاني"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "الرابط ده مخبّي وجهته الحقيقية."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "خطوات المسار"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "غالبًا"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "فتح Visilant الرابط كزائر لم يسجّل الدخول. قد يعرض الموقع صفحة مختلفة لمن سجّل الدخول، لذا قد تصل إلى وجهة أخرى. وبعض الصفحات لا تعيد توجيهك إلا بعد فتحها في متصفح فعلي، وهو ما لا يفعله Visilant."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "تحديد الموقع كخدمة اختصار روابط"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "خدمات اختصار الروابط التي تضيفها"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "نطاق واحد في كل سطر، يشمل نطاقاته الفرعية. تُضاف إلى القائمة المدمجة."
+  },
+  "antiTamperingSettings": {
+    "message": "الحماية من العبث"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "تنبهك إذا أخفت الصفحة تحذيرات Visilant. قد تتسبب مواقع حقيقية بتنبيهات خاطئة. يمكنك استثناؤها أدناه لكنها ستتمكن من إخفاء التحذيرات دون علمك، فلا تضف إلا ما تثق به."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "النطاقات المستثناة"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "نطاق واحد في كل سطر، يشمل نطاقاته الفرعية. تتعطّل الحماية من العبث في هذه المواقع."
+  },
+  "antiTamperingProtected": {
+    "message": "بنتابع إذا كان الموقع ده بيخبّي تحذيرات Visilant"
+  },
+  "antiTamperingNotProtected": {
+    "message": "مش بنتابع إذا كان الموقع ده بيخبّي تحذيرات Visilant"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "وقّف"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "شغّل"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant بيتابع لو الصفحة بتخبّي تحذيراته. المواقع المزيّفة ممكن تعمل كده."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "يراقب Visilant هذا الموقع وسينبهك إن أخفى تحذيراته. أوقف المراقبة فقط لموقع تعرفه جيدًا ويسبب تنبيهات خاطئة. فالمواقع المزيّفة تريد منك إيقافها."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "لا يراقب Visilant هذا الموقع ولن يلاحظ إذا أخفى التحذيرات. أعد تفعيل المراقبة عند زوال التنبيهات الخاطئة."
+  },
+  "themeSettings": {
+    "message": "المظهر"
+  },
+  "themeSystem": {
+    "message": "حسب النظام"
+  },
+  "themeLight": {
+    "message": "فاتح"
+  },
+  "themeDark": {
+    "message": "داكن"
+  },
+  "emailTooltipTitle": {
+    "message": "عنوان بريد إلكتروني"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "الرابط بيعرض عنوان بس الإيميل هيروح لعنوان تاني."
+  },
+  "emailTooltipActualAddress": {
+    "message": "هيروح لـ"
+  },
+  "emailMismatchHowTo": {
+    "message": "تظهر الاختلافات في عمودين منفصلين، وتظهر الأجزاء المتطابقة مرة واحدة بعرض العمودين."
+  },
+  "emailUsernameLabel": {
+    "message": "اسم المستخدم"
+  },
+  "emailMismatchNoUsername": {
+    "message": "مش في نص الرابط"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "هيروح لـ ({n} من {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "لا تُعتمد الزيارات لأن أحدًا لا يفتح هذا النطاق"
+  },
+  "emailTooltipParams": {
+    "message": "حقول الرسالة المعبّأة مسبقًا"
+  },
+  "emailSuspiciousPattern": {
+    "message": "تظهر لاحقة معروفة في وسط النطاق"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "يحتوي اسم المستخدم على حرف غير مرئي. العنوان الذي يبدو مطابقًا بدونه عنوان مختلف."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "في اسم المستخدم {n} من الأحرف غير المرئية. العنوان الذي يبدو مطابقًا بدونها عنوان مختلف."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "في اسم المستخدم حرف واحد يبدو لاتينيًا لكنه من أبجدية {alphabet}."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "في اسم المستخدم {n} من الأحرف التي تبدو لاتينية لكنها {alphabet}."
+  },
+  "emailLocalReadsAs": {
+    "message": "يُقرأ الاسم مثل {reads} لكنه عنوان مختلف."
+  },
+  "emailLocalPassesFor": {
+    "message": "يبدو كاسم مستخدم بأحرف لاتينية لكنه اسم مختلف."
+  },
+  "emailLocalStyled": {
+    "message": "في اسم المستخدم أحرف أو أرقام عادية بصيغة عريضة أو مزخرفة. يُقرأ الاسم مثل {reads} لكنه عنوان مختلف."
+  },
+  "emailLocalMixed": {
+    "message": "يجمع اسم المستخدم بين أحرف لاتينية وأخرى {alphabet}. لا تستطيع بعض خدمات البريد الإرسال إلى عنوان كهذا."
+  },
+  "emailLocalMarks": {
+    "message": "في اسم المستخدم علامات لا توجد على الأحرف العادية من a إلى z. من دونها يصبح {plain} عنوانًا مختلفًا."
+  },
+  "emailLocalScript": {
+    "message": "اسم المستخدم مكتوب بأحرف {alphabet} بدلًا من اللاتينية. لا تستطيع بعض خدمات البريد الإرسال إلى عنوان كهذا."
+  },
+  "emailLocalOther": {
+    "message": "يتضمن اسم المستخدم رموزًا تتجاوز الأحرف اللاتينية العادية والأرقام والعلامات. لا تستطيع بعض خدمات البريد الإرسال إلى عنوان كهذا."
+  },
+  "emailOpenMailApp": {
+    "message": "فتح تطبيق البريد"
+  },
+  "contextMenuCheckSelection": {
+    "message": "فحص النص المحدد باستخدام Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "مسح رمز QR باستخدام Visilant"
+  },
+  "qrNotFound": {
+    "message": "مفيش رمز QR في الصورة دي"
+  },
+  "qrDecodeError": {
+    "message": "ما قدرناش نقرا الصورة دي"
+  },
+  "qrNotificationContents": {
+    "message": "تعذّر على Visilant فحص الرمز هنا. أعد تحميل الصفحة وامسحه مجددًا. محتوى الرمز:"
+  },
+  "qrPayloadType": {
+    "message": "نوع المحتوى"
+  },
+  "qrTypeTel": {
+    "message": "رقم هاتف"
+  },
+  "qrTypeWifi": {
+    "message": "شبكة Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "رسالة نصية"
+  },
+  "qrTypeGeo": {
+    "message": "موقع جغرافي"
+  },
+  "qrTypeText": {
+    "message": "نص"
+  },
+  "checkFieldTitle": {
+    "message": "افحص رابط أو إيميل أو رمز QR"
+  },
+  "checkFieldPlaceholder": {
+    "message": "الصق رابط أو نطاق أو إيميل"
+  },
+  "checkFieldButton": {
+    "message": "افحص"
+  },
+  "checkFieldPasteHint": {
+    "message": "أو الصق صورة رمز QR هنا أو اسحبها وسيبها"
+  },
+  "checkFieldInvalid": {
+    "message": "لا يوجد ما يُفحص. أدخل رابطًا أو نطاقًا أو عنوان بريد"
+  },
+  "checkFieldSelectFile": {
+    "message": "اختر صورة رمز QR"
+  },
+  "emailPublicProvider": {
+    "message": "خدمة بريد متاحة للجميع"
+  },
+  "emailPublicProviderHint": {
+    "message": "أي حد يقدر يسجّل إيميل هنا. ركّز على اسم المستخدم، النطاق لوحده مش كفاية."
+  },
+  "emailDisposableDomain": {
+    "message": "خدمة بريد مؤقت"
+  },
+  "emailDisposableHint": {
+    "message": "أي حد يقدر يعمل إيميل هنا في ثواني من غير ما يعرّف نفسه. نادر جدًا لما شركة حقيقية تستعمله."
+  },
+  "emailCaveatTitle": {
+    "message": "بتفحص العنوان عشان شكّيت في إيميل؟ اقرا ده الأول"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "الفحص ده شاف العنوان بس، مش الرسالة ولا السيرفر اللي بعتها. مفيش حاجة فوق تضمن إن الرسالة آمنة."
+  },
+  "emailCaveatReadAddress": {
+    "message": "تغيير حرف واحد في اسم المستخدم كفاية. لو عندك رسالة قديمة من نفس الشخص، قارن العنوانين."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "حتى حساب المرسل الحقيقي ممكن يتسرق. فكّر كويس في اللي الرسالة بتطلبه منك."
+  },
+  "emailCaveatLinks": {
+    "message": "يمكنك أيضًا فحص روابط الرسالة ورموز QR عبر Visilant. قبل فتح موقع لم تستخدمه من قبل، افحصه عبر {virustotal-url} أو {urlscan} لمعرفة إن أُبلغ عن خطورته."
+  },
+  "emailCaveatAttachments": {
+    "message": "لا تفتح مرفقًا لست واثقًا منه. اسأل شخصًا تثق به أو أرسل الملف إلى {virustotal-file}. إذا بقي لديك شك، فلا تنزّله أصلًا."
+  },
+  "addressCompareTitle": {
+    "message": "قارن بعنوان إنت واثق فيه"
+  },
+  "addressCompareHint": {
+    "message": "الصق عنوان متأكد إنه صح، من رسالة قديمة مثلًا، وكل فرق هيتعلّم عليه."
+  },
+  "addressComparePlaceholder": {
+    "message": "عنوان من رسالة سابقة"
+  },
+  "addressCompareChecked": {
+    "message": "المفحوص"
+  },
+  "addressCompareKnown": {
+    "message": "الموثوق"
+  },
+  "addressCompareIdentical": {
+    "message": "العنوانين زي بعض بالضبط"
+  },
+  "addressCompareCaseOnly": {
+    "message": "العنوانان متطابقان عدا حالة الأحرف. لا تفرّق النطاقات بين الأحرف الكبيرة والصغيرة، وكذلك تتعامل خوادم البريد مع الاسم."
+  },
+  "addressCompareDiffers": {
+    "message": "يختلف العنوانان في {n} من الأحرف"
+  },
+  "addressCompareDiffersOne": {
+    "message": "العنوانين مختلفين في حرف واحد"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "مفيش إيميل في النص ده"
+  },
+  "emailListsTitle": {
+    "message": "عناوين البريد الإلكتروني"
+  },
+  "emailListsDesc": {
+    "message": "إضافاتك إلى القوائم المدمجة التي تُستخدم لفحص عناوين البريد."
+  },
+  "emailCustomPublicLabel": {
+    "message": "خدمات البريد المتاحة للجميع"
+  },
+  "emailCustomPublicDesc": {
+    "message": "نطاق واحد في كل سطر، يشمل نطاقاته الفرعية. تُصنّف عناوينه ضمن خدمات البريد المتاحة للجميع ولا تُقيّم بناءً على زياراتك."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "خدمات البريد المؤقت"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "نطاق واحد في كل سطر، يشمل نطاقاته الفرعية. تُصنّف عناوينه ضمن خدمات البريد المؤقت ولا تُقيّم بناءً على زياراتك."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "قوائم خدمات البريد المؤقت"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "عنوان واحد في كل سطر يشير إلى قائمة نصية بالنطاقات."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "قوائم خدمات البريد المتاحة للجميع"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "عنوان واحد في كل سطر يشير إلى قائمة نصية بالنطاقات. النطاقات الواردة في هذه القوائم وحدها تظل خاضعة للتقييم حسب زياراتك، مع تنبيه بإمكانية التسجيل للجميع."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "حدّث دلوقتي"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "النطاقات المحمّلة"
+  },
+  "emailDisposableUpdateError": {
+    "message": "تعذّر تحميل القائمة. تحقّق من العنوان"
+  },
+  "checkPanelTitle": {
+    "message": "فحص العنوان"
+  },
+  "closeDialog": {
+    "message": "إغلاق"
+  },
+  "emailDomainLabel": {
+    "message": "النطاق"
+  },
+  "externalLookupsTitle": {
+    "message": "افحص في مكان تاني"
+  },
+  "externalLookupsCaveat": {
+    "message": "كل رابط بيفتح موقع تاني في تاب في الخلفية. الموقع ده هيشوف النطاق وعنوان الإنترنت بتاعك."
+  },
+  "lookupServicesDesc": {
+    "message": "خدمة واحدة في كل سطر بالصيغة الاسم = https://example.com/check/{domain}. تُقبل فقط روابط https التي تتضمن {domain}. أفرغ الحقل لإخفاء كل الروابط."
+  },
+  "lookupServicesNote": {
+    "message": "دي روابط بس، مفيش حاجة بتتبعت إلا لما تدوس على رابط."
+  },
+  "optionsVerbose": {
+    "message": "الشروح"
+  },
+  "optionsVerboseDesc": {
+    "message": "يعرض شرحًا كهذا تحت كل إعداد في هذه الصفحة."
+  },
+  "sectionReset": {
+    "message": "استعادة الإعدادات الافتراضية لهذا القسم"
+  },
+  "emailDisposableSources": {
+    "message": "المصادر"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "تعذّر تحميلها"
+  },
+  "welcomeTitle": {
+    "message": "Visilant جاهز"
+  },
+  "welcomeSubtitle": {
+    "message": "ظبطنا لك حاجة واحدة."
+  },
+  "welcomeWhyTitle": {
+    "message": "ليه قرينا سجل التصفح؟"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant بيحذّرك من المواقع اللي ما تعرفهاش، فلازم يعرف الأول المواقع اللي بتستخدمها. عشان كده بيقرا سجل التصفح مرة واحدة."
+  },
+  "welcomeStatusReading": {
+    "message": "جارٍ قراءة سجل التصفّح…"
+  },
+  "welcomeStatusSaving": {
+    "message": "جارٍ حفظ النتائج…"
+  },
+  "welcomeStatusDone": {
+    "message": "المواقع اللي بتستعملها بانتظام مش هيظهر لها تحذير. هيظهر بس للمواقع الجديدة واللي نادرًا ما بتزورها."
+  },
+  "welcomeStatusFailed": {
+    "message": "لم يكتمل الاستيراد، لذا لا يزال Visilant يعامل كل موقع كأنه جديد. يمكنك إعادة الاستيراد."
+  },
+  "welcomeStatusCancelled": {
+    "message": "توقّف الاستيراد قبل اكتماله. يمكنك تشغيله مجددًا."
+  },
+  "welcomeDetailsRunning": {
+    "message": "حُسبت زيارات المواقع وما زال جمع تواريخ أول زيارة وأيام النشاط جاريًا. حتى يكتمل، قد تظهر تحذيرات لمواقع تعرفها."
+  },
+  "welcomeKeepOpen": {
+    "message": "تقدر تقفل الصفحة دي وتكمّل تصفّح. لو قفلت المتصفح نفسه، الاستيراد هيكمّل من مكان ما وقف المرّة الجاية."
+  },
+  "welcomeTabDone": {
+    "message": "اكتمل الاستيراد"
+  },
+  "welcomeDetailsFailed": {
+    "message": "حُسبت زيارات المواقع لكن لم يكتمل جمع تواريخ أول زيارة وأيام النشاط. حتى يكتمل، قد تظهر تحذيرات لمواقع تعرفها."
+  },
+  "welcomeSavedTitle": {
+    "message": "إيه اللي اتحفظ؟"
+  },
+  "welcomeSavedHostname": {
+    "message": "اسم مضيف الموقع، مثل example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "زرته كام مرّة"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "تاريخ أول زيارة مسجّلة لك"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "آخر مرة زرته إمتى"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "عدد الأيام المختلفة اللي زرته فيها"
+  },
+  "welcomeSavedRetention": {
+    "message": "تحذف المتصفحات السجلات القديمة، لذا قد يظهر لموقع تستخدمه منذ سنوات عدد زيارات أقل وتاريخ أول زيارة أحدث مما تتوقع. من الآن سيحتفظ Visilant بعدّاده الخاص."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "لم تكن هناك حاجة لقراءة أي شيء، ولم يُقرأ شيء."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "لماذا لا تظهر معلومات في البداية؟"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "يحذّرك Visilant من المواقع غير المألوفة. لا يتيح هذا المتصفح للإضافات سجلًا لتعرف منه مواقعك؛ لذا قد تعدّ مواقع تستخدمها منذ سنوات، حتى موقع بنكك، غير مألوفة إلى أن تزورها عددًا كافيًا من المرات."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "ما يُسجَّل أثناء التصفّح"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "بدءًا من أول مرة تفتح فيها الموقع، دون أي بيانات سابقة."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "إيه اللي ما اتحفظش؟"
+  },
+  "welcomeNotSaved": {
+    "message": "عناوين الصفحات وأسماؤها وعبارات البحث وأي شيء كتبته."
+  },
+  "welcomeStorageTitle": {
+    "message": "البيانات بتتحفظ فين؟"
+  },
+  "welcomeStorageBody": {
+    "message": "في المتصفح ده على الجهاز ده. Visilant مالوش سيرفر ولا حساب، وتقدر تمسح كل حاجة من الإعدادات."
+  },
+  "welcomeOpenSettings": {
+    "message": "فتح الإعدادات"
+  },
+  "welcomeDone": {
+    "message": "تم"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "خد لك بصّة على الإعدادات"
+  },
+  "welcomeDefaultsBody": {
+    "message": "لا يجمع Visilant بيانات الاستخدام، لذا فالإعدادات الافتراضية تقدير شخص واحد لما يناسب الأغلبية. يمكنك ضبط أسباب التحذير وموعده وطريقة ظهوره."
+  },
+  "emailMailSitesLabel": {
+    "message": "مواقع قراءة البريد"
+  },
+  "emailMailSitesDesc": {
+    "message": "موقع قراءة بريد كل نطاق، سطر لكل نطاق، مثل gmail.com = mail.google.com. الخدمات المعروفة مدمجة مسبقًا."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "قوائم مواقع قراءة البريد"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "عنوان واحد في كل سطر، يشير إلى قائمة بالصيغة نفسها."
+  },
+  "mailSiteLabel": {
+    "message": "موقع قراءة البريد"
+  },
+  "mailSiteNote": {
+    "message": "تُقرأ رسائل هذا النطاق على الموقع المذكور هنا، لذا تفيد زياراتك إليه أكثر من زياراتك لنطاق البريد نفسه."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "بعض المواقع أقدم مما يحتفظ به المتصفح"
+  },
+  "familiarityNoDatesText": {
+    "message": "موقعًا بلا بيانات لأيام النشاط أو تاريخ أول زيارة، ولم تعد البيانات في سجل المتصفح. ستظل هذه المواقع غير مستوفية لهذين المعيارين."
+  },
+  "familiarityNoImportTitle": {
+    "message": "بعض المواقع مسجّل من قبل تثبيت Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "موقعًا بلا بيانات لأيام النشاط أو تاريخ أول زيارة، ولا يتيح المتصفح للإضافات استردادها من السجل. ستظل هذه المواقع غير مستوفية لهذين المعيارين."
+  },
+  "settingsNotSaved": {
+    "message": "لم يُحفظ التغيير. رفض المتصفح تخزينه للسبب التالي: {reason}. حاول مجددًا."
+  },
+  "settingsNotSavedFull": {
+    "message": "لم يُحفظ التغيير لامتلاء مساحة الإعدادات المتزامنة. اختصر إحدى القوائم أدناه ثم حاول مجددًا."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "التغيير ما اتحفظش. المتصفح بيسمح بعدد محدود من التغييرات في وقت قصير. استنى كام دقيقة وجرّب تاني."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "التغيير ما اتحفظش والمتصفح ما قالش ليه. جرّب تاني."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "لم يُحفظ التغيير لأن مكوّن حفظ الإعدادات في Visilant لم يستجب. أعد تحميل الصفحة. إن لم ينفع ذلك، عطّل Visilant ثم فعّله من صفحة إضافات المتصفح."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "إدخالات أخرى لا تبدو عناوين بريد، لذا لم تُفحص"
+  },
+  "emailRecipientsSummary": {
+    "message": "المستلمون {recipients} · النطاقات {domains}"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "المستلمون {recipients} · نطاق واحد"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "اسم المستخدم @ النطاق"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "أشر إلى نطاق أو افتح عنوانًا ليظهر {frame} حول النطاق نفسه في كل العناوين التي تشترك فيه. إن لم يظهر، فلا عنوان آخر يحمل ذلك النطاق."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "إطار بنفسجي"
+  },
+  "emailRecipientsChoose": {
+    "message": "اختار عنوان من فوق عشان تشوفه كبير وتقارنه بعنوان واثق فيه."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · المستلم {n} من {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "المستلم الرئيسي. يرى كل من يتلقّى الرسالة هذا العنوان."
+  },
+  "emailFieldCcHelp": {
+    "message": "نسخة للاطّلاع. يرى كل من يتلقّى الرسالة هذا العنوان."
+  },
+  "emailFieldBccHelp": {
+    "message": "نسخة مخفية. يتلقّى صاحب العنوان الرسالة دون أن يرى بقية المستلمين عنوانه."
+  },
+  "cautionsOne": {
+    "message": "ملاحظة تستحق الانتباه"
+  },
+  "cautionsMany": {
+    "message": "ملاحظات تستحق الانتباه: {n}"
+  },
+  "emailFieldTo": {
+    "message": "إلى"
+  },
+  "emailFieldCc": {
+    "message": "نسخة"
+  },
+  "emailFieldBcc": {
+    "message": "نسخة مخفية"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "بنفحص الموقع ده"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "وقّفنا اللصق لحظة لحد ما نفحص الموقع. لسه مفيش حاجة اتلصقت."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "اللصق اتوقّف عشان الموقع ده ما كانش مألوف عند Visilant، وما اتلصقش حاجة. زياراتك خلّته مألوف دلوقتي. الصق تاني."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "لم ينتهِ الجهاز من فحص الموقع في الوقت المحدد، فعُلّق اللصق ولم يُلصق شيء. الموقع مألوف. الصق مجددًا."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "لم ينتهِ الجهاز من فحص الموقع في الوقت المحدد، فعُلّق اللصق ولم يُلصق شيء. تحذيرات هذا الموقع معطّلة. الصق مجددًا."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "الصفحة اللي إنت فيها"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "ما قدرناش نفحص الموقع ده"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "ما اتلصقش حاجة. Visilant ما قدرش يفحص الموقع دلوقتي. حمّل الصفحة تاني للمحاولة، بس ممكن يضيع اللي كتبته هنا. لو واثق إنك في الموقع الصح، دوس على «السماح باللصق» والصق تاني."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "تمام"
+  },
+  "linkResolveHelp": {
+    "message": "يفتح Visilant الرابط بنفسه في الخلفية كزائر لم يسجّل الدخول. لا يُرسل أيًّا من بيانات دخولك، لكن كل موقع يمر به الرابط حتى الأخير يرى زيارة من عنوان الإنترنت الخاص بك. إذا كان فتح الرابط وحده ينفّذ إجراءً كتأكيد البريد أو إلغاء الاشتراك، فسيُنفَّذ بالفعل. وقد لا يعود رابط الاستخدام الواحد صالحًا لك. أحيانًا يتعذّر على Visilant معرفة الوجهة لأن الصفحة يجب أن تُفتح أولًا في متصفح فعلي."
+  },
+  "addressSpellingHelp": {
+    "message": "للعنوان الذي يتضمن أحرفًا غير الأحرف اللاتينية العادية من a إلى z صيغتان، إحداهما مقروءة والأخرى مرمّزة تسمى Punycode وتتضمن ‎xn--‎. كلاهما للعنوان نفسه. قد تطابق أحرف من أبجدية أخرى أشكال الأحرف اللاتينية، فيبدو الموقع المزيّف مطابقًا لموقع تعرفه. ووجود ‎xn--‎ طبيعي في موقع مكتوب بتلك اللغة."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "فحص رابط الإيميل ده"
+  },
+  "antiTamperingParentRule": {
+    "message": "المراقبة معطّلة للموقع بأكمله، وستعود للموقع بأكمله:"
+  },
+  "ignoredSiteNotice": {
+    "message": "التحذيرات مش شغّالة للموقع ده"
+  },
+  "ignoredSiteResume": {
+    "message": "شغّل"
+  },
+  "ignoredSiteTooltip": {
+    "message": "اخترت إيقاف التحذيرات لهذا الموقع. بإعادة تفعيلها ستعود تحذيرات الكتابة والنسخ واللصق هنا."
+  },
+  "warningsActiveNotice": {
+    "message": "التحذيرات شغّالة للموقع ده"
+  },
+  "warningsActiveTooltip": {
+    "message": "تحذيرات الكتابة والنسخ واللصق مفعّلة هنا. إيقافها يعطّلها جميعًا لهذا الموقع حتى تعيد تفعيلها من هذه النافذة."
+  },
+  "ignoredSiteSilence": {
+    "message": "وقّف"
+  },
+  "silencedSitesTitle": {
+    "message": "مواقع وقّفت تحذيراتها"
+  },
+  "silencedFamiliarNote": {
+    "message": "أصبحت هذه المواقع مألوفة، لذا لن تظهر تحذيرات لها على أي حال:"
+  },
+  "silencedFamiliarClear": {
+    "message": "شيلهم من القايمة"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "إزالة المواقع من القائمة عند صيرورتها مألوفة"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "يزيل الآن المواقع المألوفة، ثم يزيل كل موقع عند زيارته بعد أن يصبح مألوفًا، لتعود تحذيراته إذا شدّدت المعايير لاحقًا. يبقى الموقع إن كان مألوفًا حين أوقفت تحذيراته."
+  },
+  "silencedSitesDesc": {
+    "message": "المواقع التي أوقفت تحذيراتها من نافذة Visilant، موقع في كل سطر. احذف سطرًا لإعادة تحذيرات الموقع."
+  },
+  "silencedSitesRejected": {
+    "message": "لم تُحفظ الإدخالات التالية لأنها ليست أسماء مواقع:"
+  },
+  "addressCharInvisible": {
+    "message": "حرف غير مرئي $1. هو جزء من العنوان رغم أنك لا تراه."
+  },
+  "addressCharNotPlain": {
+    "message": "الرمز $1 ليس حرفًا من a إلى z ولا رقمًا من 0 إلى 9 ولا شرطة"
+  },
+  "addressCharNotAscii": {
+    "message": "الرمز $1 ليس حرفًا لاتينيًا عاديًا ولا رقمًا ولا علامة عادية"
+  },
+  "addressNotPlainDot": {
+    "message": "الرمز $1 يشبه النقطة لكنه حرف مختلف"
+  },
+  "addressTrailingDot": {
+    "message": "نقطة في آخر العنوان. يؤدي إلى الموقع نفسه."
+  },
+  "familiarityFactPassed": {
+    "message": "مستوفى"
+  },
+  "familiarityFactFailed": {
+    "message": "غير مستوفى"
+  },
+  "familiarityFactResult": {
+    "message": "النتيجة"
+  },
+  "framesTurnOff": {
+    "message": "إخفاء إطارات أجزاء العنوان، وهي ظاهرة الآن"
+  },
+  "framesTurnOn": {
+    "message": "إظهار إطارات أجزاء العنوان، وهي مخفية الآن"
+  },
+  "addressDisplayGroup": {
+    "message": "طريقة عرض العناوين"
+  },
+  "linkInterceptCancel": {
+    "message": "ما تفتحش"
+  },
+  "statusChecking": {
+    "message": "جارٍ الفحص"
+  },
+  "popupTextSize": {
+    "message": "حجم النص"
+  },
+  "popupTextSmaller": {
+    "message": "تصغير النص"
+  },
+  "popupTextLarger": {
+    "message": "تكبير النص"
+  },
+  "addressFramesLabel": {
+    "message": "إطارات حول أجزاء العنوان"
+  },
+  "addressPartsAsk": {
+    "message": "كل جزء من العنوان ده معناه إيه؟"
+  },
+  "addressPartUserText": {
+    "message": "يوزّع مالك النطاق أسماء المستخدمين. وفي خدمات البريد المتاحة للجميع يمكن لأي شخص اختيار اسم."
+  },
+  "addressPartLevelsTitle": {
+    "message": "المستويات التي تسبق اسم الموقع"
+  },
+  "addressPartLevelsText": {
+    "message": "صاحب الموقع يقدر يكتب هنا أي حاجة ويغيّرها في أي وقت. وجود اسم مألوف هنا ما يثبتش حاجة."
+  },
+  "addressPartNameTitle": {
+    "message": "اسم الموقع نفسه"
+  },
+  "addressPartNameText": {
+    "message": "سجّله شخص لنفسه، ولا يمكن لغيره الحصول عليه تحت اللاحقة {ending} ما دام يحتفظ به."
+  },
+  "addressPartEndingTitle": {
+    "message": "اللاحقة"
+  },
+  "addressPartEndingText": {
+    "message": "يختارها من يسجّل الاسم من قائمة. لا تكشف هوية مالك الموقع."
+  },
+  "addressPartPlatformTitle": {
+    "message": "منصة أي حد يقدر يعمل عليها موقع"
+  },
+  "addressPartPlatformText": {
+    "message": "يشير {name} إلى أحد مستخدمي المنصة، وليس إلى المنصة نفسها."
+  },
+  "addressFramesLegend": {
+    "message": "يُعرض كل عنوان في أجزاء، ويبيّن الإطار لمن يعود كل جزء:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "متقطّع: المستويات التي تسبق اسم الموقع."
+  },
+  "addressFramesLegendName": {
+    "message": "متصل بخلفية ملوّنة: اسم الموقع نفسه."
+  },
+  "addressFramesLegendEnding": {
+    "message": "شكل بيضاوي رمادي: اللاحقة."
+  },
+  "addressFramesLegendTones": {
+    "message": "يحيط الإطار الأحمر بالجزء الذي أثار علامة خطر، والبرتقالي بجزء يستحق الانتباه."
+  },
+  "addressFramesDesc": {
+    "message": "يُحاط كل جزء من العنوان بإطار يزداد سمكًا حول الجزء الذي يحدّد مالك الموقع. عند تعطيل الخيار يُكتب هذا الجزء بخط عريض."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "قد تدفع سلسلة طويلة كهذه اسم الموقع الفعلي خارج مجال الرؤية."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "لا يتضمّن اسم موقع يمكنك التعرّف عليه."
+  },
+  "emailFieldSubject": {
+    "message": "الموضوع"
+  },
+  "emailFieldBody": {
+    "message": "نص الرسالة"
+  },
+  "emailRemotePublicHint": {
+    "message": "تصنّف قائمة نزّلتها هذا النطاق كخدمة بريد متاحة للجميع يمكن لأي شخص التسجيل فيها. ما زال التقييم يعتمد على زياراتك."
+  },
+  "redFlagsOne": {
+    "message": "علامة خطر واحدة"
+  },
+  "redFlagsMany": {
+    "message": "علامات الخطر: {n}"
+  },
+  "linkInterceptHeading": {
+    "message": "طلب التأكيد قبل فتح الرابط"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "تعرض نافذة ما يعرفه Visilant عن الرابط قبل فتحه. يُفتح الرابط فورًا إذا لم ينطبق عليه أي سبب مما حددته هنا."
+  },
+  "linkInterceptRedFlags": {
+    "message": "إذا بلغ عدد علامات الخطر {n} أو أكثر"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "علامة الخطر حيلة في الرابط نفسه، كاسم مضلّل قبل @، أو نطاق معروف داخل آخر، أو خلط أبجديات، أو عنوان IP عام بمفرده، أو اسم يقلّد موقعًا تعرفه، أو نص يشير إلى موقع آخر. يتوقف فتح الرابط حتى لو كانت وجهته مألوفة."
+  },
+  "linkInterceptShortLinks": {
+    "message": "إذا مرّ عبر خدمة لاختصار الروابط"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "يخفي الرابط المختصر وجهته. يمكنك تتبّعه من النافذة لرؤية الوجهة الفعلية."
+  },
+  "linkInterceptClickAgain": {
+    "message": "الرابط ده جوّه إطار منفصل في الصفحة، وVisilant ما يقدرش يفتحه من هناك. السماح لوحده مش هيفتح حاجة. دوس على الرابط تاني خلال دقيقة."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "حتى في موقع الخدمة نفسها"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "تمرّر بعض المواقع كل الروابط عبر خدمتها الخاصة، مثل X مع t.co. عند إلغاء هذا الخيار لا يتوقف فتح تلك الروابط هناك إلا عند وجود علامة خطر."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "لما يودّيك لموقع مش مألوف"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "قد ينطبق ذلك على معظم روابط صفحة تزورها لأول مرة. حتى عند تعطيل هذا الخيار يظهر تحذير عندما تكتب في موقع غير مألوف."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "علامات خطر في الرابط ده"
+  },
+  "listOr": {
+    "message": "أو"
+  },
+  "mailLinkHeading": {
+    "message": "رابط بريد إلكتروني"
+  },
+  "mailLinkNoAddress": {
+    "message": "مفيش عنوان نفحصه. ده اللي موجود في الرابط:"
+  },
+  "helpButtonLabel": {
+    "message": "مزيد من المعلومات"
+  },
+  "emailForwardingDomain": {
+    "message": "خدمة إعادة توجيه البريد"
+  },
+  "emailForwardingHint": {
+    "message": "الإيميلات اللي بتتبعت للعنوان ده بتتحوّل لبريد تاني، عشان كده مش هتعرف مين صاحبه من العنوان."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "خدمات إعادة توجيه البريد"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "نطاق واحد في كل سطر، يشمل نطاقاته الفرعية. تُصنّف عناوينه ضمن خدمات إعادة توجيه البريد ولا تُقيّم بناءً على زياراتك."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "هتبعت له؟ اللي ادّاك العنوان ده مخبّي عنوانه الحقيقي، غالبًا بس عشان يبعد عن الرسايل المزعجة. بس إنت مش هتعرف مين هيقرا رسالتك."
+  },
+  "emailAddressDetails": {
+    "message": "تفاصيل العنوان"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "تفاصيل العنوان في علامة تبويب جديدة"
+  }
+}

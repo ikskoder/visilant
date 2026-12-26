@@ -178,7 +178,9 @@ const anyFacts = computed(() => sides.value.some(side => side.cells === 'facts' 
 /* On a phone three columns have about 110px each. A badge or a value kept on
    one line made the table wider than the dialog, and "Leads to", the column
    that matters, went off the edge. Here they wrap instead. */
-.comparison-table :deep(.vz-badge) {
+.comparison-table :deep(.vz-badge),
+.comparison-table .vz-btn {
+  overflow-wrap: anywhere;
   white-space: normal;
 }
 

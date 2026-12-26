@@ -111,6 +111,6 @@ const hasStatus = computed(() => Boolean(props.badge) || (!props.pending && flag
 
 /* Belongs to the note before it, so it stands closer than the row's own gap */
 .address-block__row :deep(.vz-help) {
-  margin-left: calc(var(--space-1) - var(--space-2));
+  margin-inline-start: calc(var(--space-1) - var(--space-2));
 }
 </style>

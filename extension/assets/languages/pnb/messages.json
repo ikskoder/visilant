@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "تہاڈی براؤزنگ ہسٹری دی مدد نال رلدے ملدے ناں یا ہوبہو نقل والی نقلی سائٹاں توں بچاؤ"
+  },
+  "securityWarning": {
+    "message": "اوپری سائٹ"
+  },
+  "inputWarningMessage": {
+    "message": "تسی اک اوپری سائٹ اُتے لکھ رہے او۔ پاس ورڈ یا کارڈ دا ویروا دین توں پہلاں براؤزر دی ٹول بار یا ایکسٹینشناں دے مینیو توں Visilant کھول کے ویکھ لو پئی ایہہ اوہی سائٹ اے جتھے تسی جانا سی۔"
+  },
+  "copyAction": {
+    "message": "کاپی کرو"
+  },
+  "copyDone": {
+    "message": "کاپی ہو گیا"
+  },
+  "copyFailed": {
+    "message": "ایتھے کاپی نئیں ہو سکیا"
+  },
+  "copyWarningMessage": {
+    "message": "ہُنے اک اوپری سائٹ اُتے کجھ کاپی ہویا اے۔ ہو سکدا اے ایہہ اوہ نہ ہووے جو تسی چُنیا سی۔ کسے ضروری تھاں پیسٹ کرن توں پہلاں ویکھ لو۔"
+  },
+  "avoidShell": {
+    "message": "جے سائٹ آکھے پئی کجھ بٹن دبا کے Run دی ونڈو یا ٹرمینل وچ پیسٹ کرو تے ایہہ کم نہ کریو۔ ایہدے نال ایہو جیہی کمانڈ چل سکدی اے جیہڑی تہاڈے کمپیوٹر دا کنٹرول کسے ہور نوں دے دیوے۔"
+  },
+  "verifyContent": {
+    "message": "پہلاں کسے نوٹ وچ پیسٹ کر کے ویکھو پئی اصل وچ کی کاپی ہویا اے۔"
+  },
+  "warningSilenceHint": {
+    "message": "ایس سائٹ دیاں خبرداریاں بند کرن لئی براؤزر دی ٹول بار یا ایکسٹینشناں دے مینیو توں Visilant کھولو۔ جے کوئی سائٹ توانوں ایہہ بند کرن نوں آکھے تے ایہہ دھوکا اے۔"
+  },
+  "settings": {
+    "message": "سیٹنگاں"
+  },
+  "onThisPage": {
+    "message": "ایس صفحے اُتے"
+  },
+  "generalSettings": {
+    "message": "عام"
+  },
+  "familiaritySettings": {
+    "message": "جانی پچھانی سائٹ دے اصول"
+  },
+  "familiarityIntro": {
+    "message": "ایتھے طے کرو پئی سائٹ کدوں جانی پچھانی منی جاوے۔ خبرداریاں، آئیکن دا رنگ، لنک دی پڑتال تے پیسٹ روکن دا فیصلہ ایس اُتے اے۔"
+  },
+  "familiarityVisits": {
+    "message": "پھیرے"
+  },
+  "familiarityVisitsDesc": {
+    "message": "تسی کنی واری سائٹ ورتی۔ کلک، ٹچ، ٹائپ یا سکرول کرن نال پھیرا گنیا جاندا اے، نرا صفحہ لوڈ یا فیر لوڈ کرن نال نئیں۔ اک منٹ وچ پائے پھیرے اک گنے جاندے نیں۔"
+  },
+  "familiarityActiveDays": {
+    "message": "ورتوں دے دن"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "اوہ وکھ وکھ دن جدوں تسی سائٹ ورتی۔ اکو دوپہر دے دس پھیرے اک دن گنے جان گے۔"
+  },
+  "familiarityAge": {
+    "message": "پہلے پھیرے توں دن"
+  },
+  "familiarityVisitsCompact": {
+    "message": "گھٹ توں گھٹ {n} پھیرے"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "گھٹ توں گھٹ {n} دن ورتوں"
+  },
+  "familiarityAgeCompact": {
+    "message": "پہلے پھیرے نوں گھٹ توں گھٹ {n} دن"
+  },
+  "familiarityAgeDesc": {
+    "message": "پہلے درج ہوئے پھیرے توں ہُن تک دے دن۔"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "گھٹ توں گھٹ"
+  },
+  "familiarityVisitsUnit": {
+    "message": "پھیرے"
+  },
+  "familiarityDaysUnit": {
+    "message": "دن"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "گھٹ توں گھٹ لوڑ:"
+  },
+  "familiarityModeLabel": {
+    "message": "کنیاں شرطاں پوریاں ہونیاں چاہیدیاں نیں؟"
+  },
+  "familiarityModeAll": {
+    "message": "ساریاں چالو شرطاں"
+  },
+  "familiarityModeAny": {
+    "message": "ایہناں وچوں کوئی اک"
+  },
+  "familiarityModeAtLeast": {
+    "message": "ایہناں وچوں مِتھی گنتی"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "لازمی شرطاں دی گنتی"
+  },
+  "familiarityKeepOne": {
+    "message": "گھٹ توں گھٹ اک شرط چالو رکھنی ضروری اے۔"
+  },
+  "familiarityShowThresholds": {
+    "message": "ہر شرط لئی لوڑیں دی گنتی وکھاؤ"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "ہر شرط دی لوڑیں دی گنتی سائٹ دی اصل گنتی نال وکھاؤندا اے۔"
+  },
+  "familiarityFactCheck": {
+    "message": "شرط"
+  },
+  "familiarityFactValue": {
+    "message": "ایہہ سائٹ"
+  },
+  "familiarityFactNeeded": {
+    "message": "گھٹ توں گھٹ لوڑ"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "کجھ سائٹاں دیاں تاریخاں درج نئیں"
+  },
+  "familiarityNeedsImportText": {
+    "message": "سائٹاں لئی ورتوں دے دن یا پہلے پھیرے دی تاریخ درج نئیں، ایس لئی ایہہ شرطاں پوریاں نئیں ہوندیاں۔ پوری ہسٹری امپورٹ کر کے گھاٹا پورا کرو۔"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "ہسٹری امپورٹ کرن والے حصے وچ جاؤ"
+  },
+  "displaySettings": {
+    "message": "ٹول بار دا آئیکن"
+  },
+  "displaySettingsPinNote": {
+    "message": "دوویں کمّاں لئی Visilant دا آئیکن براؤزر دی ٹول بار اُتے پن کرو۔"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "ایس براؤزر وچ Visilant دا آئیکن مینیو دے ایکسٹینشناں والے حصے وچ اے۔ دوواں سیٹنگاں دا اثر اوتھے ای دِسّے گا۔"
+  },
+  "dynamicIcon": {
+    "message": "رنگ بدلدا آئیکن"
+  },
+  "dynamicIconDesc": {
+    "message": "اوپری سائٹ اُتے لال، جے تسی اوہدیاں خبرداریاں بند کیتیاں نیں تے سلیٹی۔"
+  },
+  "showBadge": {
+    "message": "آئیکن اُتے گنتی"
+  },
+  "badgeContentLabel": {
+    "message": "گنتی وچ کی وکھائیے؟"
+  },
+  "badgeContentDesc": {
+    "message": "وکھاؤن والی گنتی چُنو۔ رنگ نتیجے نال بدلدا اے۔ اوپری سائٹ دیاں خبرداریاں بند ہون تے سلیٹی اے۔ بند شرطاں لسٹ وچ نئیں آندیاں۔"
+  },
+  "badgeContentVisits": {
+    "message": "پھیرے"
+  },
+  "badgeContentActiveDays": {
+    "message": "ورتوں دے دن"
+  },
+  "badgeContentAge": {
+    "message": "پہلے پھیرے توں دن"
+  },
+  "badgeContentChecks": {
+    "message": "پوریاں ہوئیاں شرطاں"
+  },
+  "showBadgeDesc": {
+    "message": "موجودہ سائٹ دی اک گنتی آئیکن اُتے وکھاؤندا اے۔"
+  },
+  "notificationSettings": {
+    "message": "خبرداریاں"
+  },
+  "showWarningNotification": {
+    "message": "خبرداریاں وکھاؤ"
+  },
+  "showWarningNotificationDesc": {
+    "message": "صرف اوپریاں سائٹاں اُتے، ہیٹھاں چُنے ویلیاں اُتے۔"
+  },
+  "notificationStyle": {
+    "message": "خبرداریاں کتھے دِسّن؟"
+  },
+  "browserNotifications": {
+    "message": "سسٹم دا نوٹیفکیشن"
+  },
+  "browserNotificationsDesc": {
+    "message": "سسٹم صفحے توں باہر وکھاؤندا اے جتھے سائٹ دخل نئیں دے سکدی۔ «ڈسٹرب نہ کرو» موڈ وچ چُپ رہندا اے۔"
+  },
+  "inPageNotifications": {
+    "message": "صفحے اُتے"
+  },
+  "inPageNotificationsDesc": {
+    "message": "صفحے دے اندر دِسّدی اے۔ سسٹم ایہنوں چُپ نئیں کرا سکدا، پر نقلی سائٹ ایہنوں لکاؤن دی کوشش کر سکدی اے۔"
+  },
+  "bothNotifications": {
+    "message": "دوویں"
+  },
+  "notificationStylePinNote": {
+    "message": "دوواں صورتاں وچ Visilant دا آئیکن صفحے توں باہر اے۔ سائٹ اوہنوں بند یا غائب نئیں کر سکدی، نہ ای اُتے نقلی آئیکن لا سکدی اے۔ کمپیوٹر اُتے ایہنوں ٹول بار اُتے پن رکھو۔"
+  },
+  "databaseManagement": {
+    "message": "تہاڈا ڈیٹا"
+  },
+  "importing": {
+    "message": "امپورٹ ہو رہیا اے…"
+  },
+  "importHistoryIntro": {
+    "message": "تہاڈیاں ورتیاں سائٹاں جانن لئی براؤزر دی ہسٹری ایس آلے اُتے پڑھی جاندی اے۔ باہر کجھ نئیں بھیجیا جاندا۔"
+  },
+  "importStatusNever": {
+    "message": "ہالے کجھ امپورٹ نئیں ہویا۔ ہیٹھوں امپورٹ شروع کرو۔"
+  },
+  "importStatusRunning": {
+    "message": "ہُن ہسٹری امپورٹ ہو رہی اے۔"
+  },
+  "importStatusComplete": {
+    "message": "تاریخاں سمیت ساری ہسٹری امپورٹ ہو گئی اے۔"
+  },
+  "importStatusPartial": {
+    "message": "پھیرے گن لَئے نیں، پر پہلے پھیرے دی تاریخ تے ورتوں دے دن رہندے نیں۔ ایہناں لئی ہسٹری امپورٹ کرو۔"
+  },
+  "importStatusInterrupted": {
+    "message": "امپورٹ وچّے رُک گئی تے فیر شروع نئیں ہوئی۔ فیر چلاؤ، جتھے رُکی سی اوتھوں ای چلے گی۔"
+  },
+  "importStatusCancelled": {
+    "message": "امپورٹ پوری ہون توں پہلاں روک دِتّی گئی۔ پھیریاں دی گنتی گھٹ ہو سکدی اے، فیر امپورٹ کرو۔"
+  },
+  "importStatusFailed": {
+    "message": "پچھلی امپورٹ وچ خرابی آئی سی۔ فیر کوشش کرو۔"
+  },
+  "importStatusUnsupported": {
+    "message": "ایہہ براؤزر ایکسٹینشناں نوں ہسٹری نئیں پڑھن دیندا، ایس لئی امپورٹ لئی کجھ نئیں۔ تہاڈے پھیریاں نال سائٹاں جانیاں پچھانیاں ہو جان گیاں۔"
+  },
+  "importLastRun": {
+    "message": "آخری امپورٹ"
+  },
+  "importSitesStored": {
+    "message": "سائٹاں"
+  },
+  "importHistoryRun": {
+    "message": "ہسٹری فیر امپورٹ کرو"
+  },
+  "importHistoryFirstRun": {
+    "message": "ہسٹری امپورٹ کرو"
+  },
+  "importHistoryRunDesc": {
+    "message": "فیر کرن وچ کوئی حرج نئیں۔ گنتیاں ملا کے ویکھیاں جاندیاں نیں، جوڑیاں نئیں جاندیاں۔ لمّی ہسٹری نوں ویلا لگدا اے۔ منسوخ کرن نال پڑھی ہوئی جانکاری نئیں گواچدی۔"
+  },
+  "statsUnknown": {
+    "message": "درج نئیں"
+  },
+  "statsNoneYet": {
+    "message": "کوئی نئیں"
+  },
+  "statsImportHint": {
+    "message": "ایہہ جانکاری بھرن لئی براؤزر دی ہسٹری امپورٹ کرو"
+  },
+  "untrackedHostBadge": {
+    "message": "گنیا نئیں جاندا"
+  },
+  "untrackedHostTitle": {
+    "message": "ایتھے پھیرے نئیں گنے جاندے"
+  },
+  "untrackedHostText": {
+    "message": "localhost یا printer.lan ورگا ناں اکّو نیٹ ورک وچ چلدا اے۔ انٹرنیٹ اُتے کوئی ایہنوں رجسٹر نئیں کر سکدا، ایس لئی ایہہ کسے ہور سائٹ دی نقل نئیں ہو سکدا۔ Visilant ایتھے نہ پھیرے گن دا اے نہ خبردار کردا اے۔"
+  },
+  "untrackedIpBadge": {
+    "message": "IP پتا"
+  },
+  "untrackedIpTitle": {
+    "message": "ایہہ IP پتا اے، ڈومین دا ناں نئیں"
+  },
+  "untrackedIpText": {
+    "message": "ایہہ نجی نیٹ ورک دا پتا اے، جیویں گھر دے راؤٹر دا۔ انٹرنیٹ اُتے کوئی ایہدا مالک نئیں بن سکدا، ایس لئی Visilant نہ ایہدے پھیرے گن دا اے نہ خبردار کردا اے۔"
+  },
+  "resetData": {
+    "message": "ڈیٹا ری سیٹ کرو"
+  },
+  "visitsInfo": {
+    "message": "سائٹاں دے پھیریاں دی ساری جانکاری"
+  },
+  "allSettings": {
+    "message": "ساریاں سیٹنگاں"
+  },
+  "resetSelectedData": {
+    "message": "چُنیا ڈیٹا ری سیٹ کرو"
+  },
+  "confirmReset": {
+    "message": "ری سیٹ دی تصدیق"
+  },
+  "confirmResetMessage": {
+    "message": "کی تسی سچمچ ایہہ ڈیٹا ری سیٹ کرنا چاہندے او؟"
+  },
+  "cannotBeUndone": {
+    "message": "ایہہ کم واپس نئیں موڑیا جا سکدا"
+  },
+  "cancel": {
+    "message": "منسوخ کرو"
+  },
+  "reset": {
+    "message": "ری سیٹ کرو"
+  },
+  "languageSettings": {
+    "message": "بولی دیاں سیٹنگاں"
+  },
+  "selectLanguage": {
+    "message": "بولی چُنو"
+  },
+  "languageEnglish": {
+    "message": "انگریزی"
+  },
+  "languageRussian": {
+    "message": "روسی"
+  },
+  "languageUkrainian": {
+    "message": "یوکرینی"
+  },
+  "showInputWarning": {
+    "message": "ٹائپ یا پیسٹ کرن ویلے"
+  },
+  "showInputWarningDesc": {
+    "message": "پاس ورڈ، کارڈ نمبر یا کوڈ غلط سائٹ اُتے جان توں روکن لئی خبردار کرن دا آخری موقع۔"
+  },
+  "showCopyWarning": {
+    "message": "کاپی کرن ویلے یا جدوں سائٹ تہاڈے لئی کجھ کاپی کرے"
+  },
+  "showCopyWarningDesc": {
+    "message": "کلپ بورڈ وچ تہاڈی چُنی شے دی تھاں کجھ ہور آ سکدا اے، جیویں ٹرمینل دی کمانڈ۔ بٹن دباؤن اُتے سائٹ آپے کجھ کاپی کرے تاں وی خبرداری ملدی اے۔"
+  },
+  "bothWarningTriggers": {
+    "message": "دوواں صورتاں وچ"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "اوپریاں سائٹاں اُتے پیسٹ تھوڑی دیر لئی روکو"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "پہلی واری پیسٹ روک لیا جاندا اے تاں جو تسی پتا ویکھ لو۔ اجازت دے کے فیر پیسٹ کرو، ایس صفحے اُتے فیر نئیں پچھیا جاوے گا۔ اُتلیاں خبرداریاں بند ہون تاں وی ایہہ کم کردا اے۔"
+  },
+  "pasteInterceptTitle": {
+    "message": "پیسٹ روک لیا گیا"
+  },
+  "pasteInterceptMessage": {
+    "message": "کجھ پیسٹ نئیں ہویا۔ ایہہ اوپری سائٹ اے۔ جے ایہہ پاس ورڈ، کارڈ نمبر یا کوڈ اے تے پہلاں ویکھ لو پئی اوہی سائٹ کھولی اے جیہڑی تسی کھولنی سی۔"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "«پیسٹ دی اجازت دیو» دباؤن نال اگلی واری پیسٹ ہو سکے گا۔ بٹن دبا کے فیر پیسٹ کرو۔ ایس صفحے اُتے فیر نئیں پچھیا جاوے گا۔"
+  },
+  "pasteInterceptAllow": {
+    "message": "پیسٹ دی اجازت دیو"
+  },
+  "pasteInterceptCancel": {
+    "message": "پیسٹ نہ کرو"
+  },
+  "pasteInterceptReveal": {
+    "message": "مواد وکھاؤ"
+  },
+  "pasteInterceptHide": {
+    "message": "مواد لکاؤ"
+  },
+  "pasteInterceptChars": {
+    "message": "اکھر"
+  },
+  "pasteInterceptKindText": {
+    "message": "لکھت"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "ویب پتا"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "ای میل پتا"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "ہندسے، جیویں کارڈ نمبر یا کوڈ"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "کدوں خبردار کریے؟"
+  },
+  "currentDomain": {
+    "message": "ایہہ پتا"
+  },
+  "checkedDomain": {
+    "message": "پرکھیا پتا"
+  },
+  "baseDomain": {
+    "message": "سائٹ"
+  },
+  "relatedDomains": {
+    "message": "ایس سائٹ دے پتے"
+  },
+  "foldTotal": {
+    "message": "کُل"
+  },
+  "foldMax": {
+    "message": "سبھ توں ودھ"
+  },
+  "familySummaryTitle": {
+    "message": "ایس سائٹ دے سارے پتے رلا کے"
+  },
+  "shortenerHostNotice": {
+    "message": "ایہہ لنک نِکّے کرن والی سروس اے۔ ایہدے لنک کسے وی سائٹ اُتے لے جا سکدے نیں۔ ایتھے تہاڈے پھیریاں توں پتا نئیں لگدا پئی لنک کتھے جان گے۔"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "ایس سائٹ اُتے ہور کجھ درج نئیں۔"
+  },
+  "listNumberLabel": {
+    "message": "گنتی"
+  },
+  "listShowLabel": {
+    "message": "وکھاؤ"
+  },
+  "listSortLabel": {
+    "message": "ترتیب"
+  },
+  "sortByName": {
+    "message": "ناں"
+  },
+  "sortToName": {
+    "message": "ناں نال ترتیب دیو، ہُن دِسدی گنتی دے حساب نال اے"
+  },
+  "sortToNumber": {
+    "message": "دِسدی گنتی نال ترتیب دیو، ہُن ناں دے حساب نال اے"
+  },
+  "firstVisitOn": {
+    "message": "پہلے پھیرے دی تاریخ"
+  },
+  "sortOrderToAsc": {
+    "message": "گھٹ توں ودھ کرو، ہُن ودھ توں گھٹ اے"
+  },
+  "sortOrderToDesc": {
+    "message": "ودھ توں گھٹ کرو، ہُن گھٹ توں ودھ اے"
+  },
+  "caseToUpper": {
+    "message": "وڈے اکھر وکھاؤ، ہُن نِکّے نیں"
+  },
+  "caseToLower": {
+    "message": "نِکّے اکھر وکھاؤ، ہُن وڈے نیں"
+  },
+  "punycodeShowAscii": {
+    "message": "کوڈ والی شکل (Punycode) وکھاؤ، ہُن پڑھن والی شکل اے"
+  },
+  "punycodeShowUnicode": {
+    "message": "پڑھن والی شکل وکھاؤ، ہُن کوڈ والی شکل (Punycode) اے"
+  },
+  "domainOriginal": {
+    "message": "پڑھن والی شکل"
+  },
+  "domainPunycode": {
+    "message": "کوڈ والی شکل (Punycode)"
+  },
+  "current": {
+    "message": "ہُن والا"
+  },
+  "noVisitData": {
+    "message": "ایس سائٹ دا ہالے کوئی پھیرا درج نئیں ہویا۔"
+  },
+  "visitWebsite": {
+    "message": "سائٹ کھول کے ویکھو پئی Visilant ایہدے بارے کی جاندا اے"
+  },
+  "logoAlt": {
+    "message": "Visilant دا لوگو"
+  },
+  "tamperingMessage": {
+    "message": "ایس صفحے نے Visilant دیاں خبرداریاں لکاؤن دی کوشش کیتی۔ نقلی سائٹاں ایہہ کم کردیاں نیں، کدی اصلی سائٹاں اُتے وی بھُل نال ہو جاندا اے۔ کجھ لکھن توں پہلاں براؤزر دی ٹول بار یا ایکسٹینشناں دے مینیو توں Visilant کھول کے سائٹ پرکھ لو۔"
+  },
+  "linkSafetySettings": {
+    "message": "لنک دی پڑتال"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "لنک کھولن توں پہلاں وکھاؤندا اے پئی ایہہ کتھے جاندا اے۔"
+  },
+  "linkSafetyEnabled": {
+    "message": "لنک پرکھو"
+  },
+  "linkTooltipTrigger": {
+    "message": "لنک دی پڑتال وکھاؤ"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "کرسر رکھن اُتے"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "لنک اُتے کرسر روکدیاں دِسّدا اے۔ جے نِکّے لنک فوراً کھوجن دا چُنیا اے تے اُسے ویلے درخواست بھیجی جاندی اے۔"
+  },
+  "linkHoverDelay": {
+    "message": "لنک دی پڑتال وکھاؤن وچ دیر"
+  },
+  "linkHoverDelayDesc": {
+    "message": "کرسر کِنّی دیر لنک اُتے رکھنا پئے گا۔"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "سیکنڈ"
+  },
+  "linkHoverDelayInstant": {
+    "message": "فوراً"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "رائٹ کلک اُتے (مینیو)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "لنک اُتے رائٹ کلک کرن نال مینیو وچ «ایہہ لنک پرکھو» آؤندا اے۔"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "فون اُتے نئیں ملدا کیوں جے لنک اُتے رکھن لئی کرسر نئیں۔"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android دے Firefox وچ نئیں ملدا۔ ایکسٹینشناں دیر تک دباؤن والے مینیو وچ چیزاں نئیں پا سکدیاں۔"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "ایس آلے اُتے کرسر تے رائٹ کلک نئیں، ایس لئی پڑتال اوہدوں ای دِسّدی اے جدوں لنک کھلّن توں روکیا جاوے۔ ہیٹھاں چُنو کیہڑے لنک روکنے نیں۔"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "ایہہ براؤزر ایکسٹینشناں نوں دیر تک دباؤن والے مینیو وچ چیزاں نئیں پاؤن دیندا، ایس لئی پڑتال لنک اُتے کرسر رکھن نال دِسّدی اے۔"
+  },
+  "linkShowVisitCount": {
+    "message": "لنک پرکھن ویلے جان پچھان دا ویروا وکھاؤ"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "نتیجے دی وجہ کدوں وکھائی جاوے، یعنی پھیرے، ورتوں دے دن تے پہلے پھیرے توں لنگھے دن۔"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "ہمیشہ"
+  },
+  "linkShowVisitCountNever": {
+    "message": "کدے نئیں"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "صرف اوپریاں سائٹاں لئی"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "صرف جانیاں پچھانیاں سائٹاں لئی"
+  },
+  "linkShortUrlSection": {
+    "message": "نِکّے لنک"
+  },
+  "linkShortUrlModeOff": {
+    "message": "کدے منزل نہ کھوجو"
+  },
+  "linkShortUrlModeButton": {
+    "message": "بٹن دباؤن اُتے منزل کھوجو"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "جِنا چر تسی لنک دی پڑتال وچ بٹن نئیں دباؤندے کوئی درخواست نئیں جاندی۔"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "فوراً منزل کھوجو"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "تسی جیہڑا نِکّا لنک ویکھو، اوہدے راہ وچ آخری سائٹ سمیت ہر سائٹ نوں فوراً درخواست جاندی اے، بھاویں تسی کلک نہ وی کرو۔"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "منزل دی سائٹ نال پورا پتا وی وکھاؤ"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "راہ دا ہر پڑاؤ وکھاؤ"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "ہر لنک دی منزل کھوجن دی سہولت دیو بھاویں اوہ نِکّا نہ گنیا جاوے"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "اوس نِکّے لنک دی سروس لئی جیہڑی پہلاں توں لسٹ وچ نئیں۔ «فوراً منزل کھوجو» نال تہاڈے ویکھے ہر لنک نوں درخواست جاوے گی۔"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "لنک نِکّے کرن والیاں سروسز دیاں لسٹاں"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "ہر سطر اُتے سادھی لکھت وچ ایہناں سروسز دی لسٹ دا اک پتا دیو۔ بٹن دباؤن نال لسٹاں ڈاؤن لوڈ ہون گیاں۔"
+  },
+  "linkScopeMode": {
+    "message": "کتھے چالو ہووے"
+  },
+  "linkScopeModeDesc": {
+    "message": "لنک کتھے پرکھے جان۔ ہر سائٹ بہتر اے کیوں جے اچانک کوئی وی لنک کِتے وی آ سکدا اے۔"
+  },
+  "linkScopeEverywhere": {
+    "message": "ہر سائٹ"
+  },
+  "linkScopeWhitelist": {
+    "message": "صرف ایہناں سائٹاں اُتے"
+  },
+  "linkScopeBlacklist": {
+    "message": "ایہناں سائٹاں توں علاوہ ہر تھاں"
+  },
+  "linkScopeDomains": {
+    "message": "ہر سطر اُتے اک ڈومین"
+  },
+  "linkScopeDomainsNote": {
+    "message": "ہر سطر اُتے اک ڈومین، اوہدے ذیلی ڈومین وی شامل نیں۔"
+  },
+  "linkTooltipFamiliar": {
+    "message": "جانی پچھانی سائٹ"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "اوپری سائٹ"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "کدے نئیں کھولی"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "لنک ہور سائٹ وکھاؤندا اے تے لے کسے ہور اُتے جاندا اے۔"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "وکھائی سائٹ"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "منزل"
+  },
+  "addressMeantToReadAs": {
+    "message": "ایویں پڑھیا جاندا اے"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ توں پہلاں بھلیکھا پاؤن والا ناں چھڈ دیو"
+  },
+  "domainMarkerIpHost": {
+    "message": "ڈومین دے ناں دی تھاں IP پتا"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} اُتے کوئی وی سائٹ بنا سکدا اے۔ ایہہ سائٹ پلیٹ فارم آپ نئیں چلاؤندا۔"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "ایہہ {domain} ورگا بنایا گیا اے پر اصل سائٹ {site} اے"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "ذیلی ڈومین دیاں بوہتیاں تہواں"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "پتے دے اکّو حصے وچ وکھ وکھ لکھائیاں"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "صرف {alphabet} اکھر جیہڑے لاطینی اکھراں ورگے دِسّدے نیں"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "ناں لاطینی لگدا اے پر پتا ہور اے۔"
+  },
+  "domainMarkerNonLatin": {
+    "message": "لاطینی آخرلے حصے {ending} توں پہلاں {alphabet} اکھراں وچ {name}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{alphabet} اکھراں وچ {name} تے اوہدے پچھوں {endingAlphabet} اکھراں وچ {ending}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "{alphabet} اکھراں وچ {name} تے اوہدے پچھوں ہور لکھائی وچ {ending}"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant دے حساب نال ناں تے اوہدا آخرلا حصہ اکّو لکھائی وچ ہونے چاہیدے نیں۔"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant نوں {alphabet} اکھراں والے ناں نال اوسے لکھائی دے آخرلے حصے دی آس ہوندی اے، جیویں {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "سیریلک"
+  },
+  "scriptGreek": {
+    "message": "یونانی"
+  },
+  "scriptArmenian": {
+    "message": "آرمینیائی"
+  },
+  "scriptGeorgian": {
+    "message": "جارجیائی"
+  },
+  "scriptHebrew": {
+    "message": "عبرانی"
+  },
+  "scriptArabic": {
+    "message": "عربی"
+  },
+  "scriptDevanagari": {
+    "message": "دیوناگری"
+  },
+  "scriptBengali": {
+    "message": "بنگالی"
+  },
+  "scriptThai": {
+    "message": "تھائی"
+  },
+  "scriptCjk": {
+    "message": "چینی، جاپانی یا کوریائی"
+  },
+  "scriptOther": {
+    "message": "غیر لاطینی"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "جانی پچھانی سائٹ"
+  },
+  "lookalikeWhoProvider": {
+    "message": "مشہور ای میل سروس"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "شاید کجھ اکھر رلدے ملدے اکھراں نال بدلے نیں تاں جو پتا {who} {site} ورگا لگّے"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "شاید اک دو اکھر بدلے نیں تاں جو پتا {who} {site} ورگا لگّے"
+  },
+  "lookalikeReasonContains": {
+    "message": "شاید ہور لکھت پا کے ایہنوں {who} {site} ورگا بنایا گیا اے"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "شاید ایہنوں {who} {site} ورگا بنایا گیا اے پر اصل سائٹ {real} اے"
+  },
+  "lookalikeReasonSameName": {
+    "message": "شاید آخرلا حصہ بدل کے ایہنوں {who} {site} ورگا بنایا گیا اے"
+  },
+  "verdictUnchecked": {
+    "message": "پڑتال نئیں ہوئی"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "لنک دی پڑتال نئیں ہوئی"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ہُن ایس سائٹ نوں پرکھ نئیں سکیا، ایس لئی پتا نئیں تسی پہلاں ایتھے آئے او یا نئیں۔ عموماً صفحہ فیر لوڈ کرن نال مسئلہ حل ہو جاندا اے۔"
+  },
+  "linkInterceptOpen": {
+    "message": "لنک کھولو"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "نویں ٹیب وچ کھولو"
+  },
+  "linkInterceptAllowLink": {
+    "message": "ایس لنک دی اجازت دیو"
+  },
+  "mismatchVisitsHidden": {
+    "message": "سیٹنگاں کرکے لکیا ہویا"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "تہاڈے مقامی نیٹ ورک دا لنک"
+  },
+  "linkInterceptLocalHint": {
+    "message": "ایہہ لنک تہاڈے کمپیوٹر یا نیٹ ورک دے کسے آلے جیویں راؤٹر اُتے جاندا اے، انٹرنیٹ دی سائٹ اُتے نئیں۔ ویب صفحہ ایہدے نال آلے دیاں سیٹنگاں بدل سکدا اے۔"
+  },
+  "linkInterceptTitle": {
+    "message": "اگے اوپری سائٹ اے"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "نِکّا لنک"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "لنک دی پڑتال"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "جے تسی اپنی روز دی سائٹ اُتے جانا سی تے ایہہ پاس ورڈ یا پیسے چُراون والی نقل ہو سکدی اے۔ اصل سائٹ ہمیشہ وانگ بک مارک توں یا پتا لکھ کے کھولو۔"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "سائٹ دا ویروا"
+  },
+  "linkInterceptContinue": {
+    "message": "فیر وی کھولو"
+  },
+  "linkInterceptStatus": {
+    "message": "حالت"
+  },
+  "linkTooltipDestination": {
+    "message": "منزل"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "نویں ٹیب وچ سائٹ دا ویروا"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "ایہہ لنک پرکھو"
+  },
+  "linkTooltipShortener": {
+    "message": "نِکّا لنک"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "اصل منزل"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "لنک دی منزل کھوج رہے آں…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "لنک تہاڈے نیٹ ورک وچ راؤٹر یا نیڑے دے کمپیوٹر تک پہنچدا اے۔ Visilant اوتھے رُک جاندا اے، ایس لئی آخری منزل دا پتا نئیں۔"
+  },
+  "linkTooltipResolveError": {
+    "message": "لنک دی منزل نئیں لبھی"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant نے لنک دا راہ ویکھیا۔ ایہہ اوسے سائٹ اُتے رہیا۔"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "نِکّے لنک دی منزل نئیں لبھی۔ ہو سکدا اے لنک خراب ہووے یا سروس نے پڑتال روک دِتّی ہووے۔"
+  },
+  "linkResolveTry": {
+    "message": "منزل لبھن دی کوشش کرو"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "نِکّے لنک دی منزل کھوجدیاں راہ دی ہر سائٹ نوں، آخری نوں وی، درخواست جاندی اے۔ ہر سائٹ نوں تہاڈے انٹرنیٹ پتے توں پھیرا دِسّدا اے۔ اک واری دا لنک مُک سکدا اے۔ نہ صفحہ وکھایا جاندا اے نہ سکرپٹ چلدا اے۔"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "فیر کوشش کرو"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "لنک دی اصلی منزل لکی ہوئی اے۔"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "راہ دے پڑاؤ"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "بہتا امکان"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant نے لنک اوہو جیہے مہمان وانگ کھولیا جیہڑا سائن اِن نئیں۔ سائن اِن ہوئے بندے نوں سائٹ ہور صفحہ وکھا سکدی اے، ایس لئی تسی کِتے ہور پہنچ سکدے او۔ کجھ صفحے اصلی براؤزر وچ کھُل کے ای اگّے گھلّدے نیں۔ Visilant انج نئیں کردا۔"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "لنک نِکّے کرن والی سروس گنو"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "تہاڈیاں لنک نِکّے کرن والیاں سروسز"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "ہر سطر اُتے اک، ذیلی ڈومین سمیت۔ پہلاں والی لسٹ وچ رل جان گیاں۔"
+  },
+  "antiTamperingSettings": {
+    "message": "چھیڑ چھاڑ توں بچاؤ"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "جے صفحہ Visilant دیاں خبرداریاں لکاوے تے دَسّیا جاوے گا۔ کجھ اصلی سائٹاں اُتے غلط اطلاع آ سکدی اے۔ اوہناں نوں ہیٹھاں پا سکدے او، پر اوہ فیر چُپ چپیتے خبرداریاں لکا سکدیاں نیں۔ صرف بھروسے والیاں سائٹاں پاؤ۔"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "چھڈّے ہوئے ڈومین"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "ہر سطر اُتے اک، ذیلی ڈومین سمیت۔ ایہناں سائٹاں اُتے چھیڑ چھاڑ توں بچاؤ بند اے۔"
+  },
+  "antiTamperingProtected": {
+    "message": "ویکھ رہے آں پئی ایہہ سائٹ Visilant دیاں خبرداریاں لکاؤندی اے یا نئیں"
+  },
+  "antiTamperingNotProtected": {
+    "message": "سائٹ ولوں Visilant دیاں خبرداریاں لکاؤن دی نگرانی بند اے"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "بند کرو"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "چالو کرو"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant ویکھدا اے پئی صفحہ اوہدیاں خبرداریاں تے نئیں لکا رہیا۔ نقلی سائٹ ایہہ کر سکدی اے۔"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant ایس سائٹ اُتے اکھ رکھ رہیا اے۔ خبرداریاں لکاؤن اُتے توانوں دَسّیا جاوے گا۔ صرف چنگی طرح جانی سائٹ لئی نگرانی بند کرو جتھے غلط اطلاع آوے۔ نقلی سائٹ وی ایہو چاہے گی پئی تسی نگرانی بند کرو۔"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ایس سائٹ اُتے اکھ نئیں رکھ رہیا، ایس لئی خبرداریاں لکاؤن دا پتا نئیں لگّے گا۔ غلط اطلاع آؤنی بند ہووے تے نگرانی فیر چالو کرو۔"
+  },
+  "themeSettings": {
+    "message": "تھیم"
+  },
+  "themeSystem": {
+    "message": "سسٹم دے مطابق"
+  },
+  "themeLight": {
+    "message": "چاننا"
+  },
+  "themeDark": {
+    "message": "ہنیرا"
+  },
+  "emailTooltipTitle": {
+    "message": "ای میل پتا"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "لنک اک پتا وکھاؤندا اے پر ای میل کسے ہور پتے اُتے جاوے گی۔"
+  },
+  "emailTooltipActualAddress": {
+    "message": "لَین والا"
+  },
+  "emailMismatchHowTo": {
+    "message": "وکھرے حصے وکھ وکھ کالماں وچ نیں۔ سانجھے حصے دوواں کالماں اُتے اک واری وکھائے جاندے نیں۔"
+  },
+  "emailUsernameLabel": {
+    "message": "ورتن والے دا ناں"
+  },
+  "emailMismatchNoUsername": {
+    "message": "لنک دی لکھت وچ نئیں"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "لَین والا ({total} وچوں {n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "پھیریاں توں فیصلہ نئیں ہوندا، ایہہ ڈومین کوئی نئیں کھولدا"
+  },
+  "emailTooltipParams": {
+    "message": "سنیہے دے پہلاں توں بھرے خانے"
+  },
+  "emailSuspiciousPattern": {
+    "message": "مشہور آخرلا حصہ ڈومین دے گبھّے اے"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "ورتن والے دے ناں وچ اک لکیا اکھر اے۔ اوہدے بغیر اوہو جیہا دِسّن والا پتا وکھرا اے۔"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "ورتن والے دے ناں وچ {n} لکے اکھر نیں۔ اوہناں توں بغیر اوہو جیہا دِسّن والا پتا وکھرا اے۔"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "ورتن والے دے ناں دا اک اکھر لاطینی لگدا اے پر {alphabet} اے۔"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "ورتن والے دے ناں دے {n} اکھر لاطینی لگدے نیں پر {alphabet} نیں۔"
+  },
+  "emailLocalReadsAs": {
+    "message": "ایہہ {reads} پڑھیا جاندا اے پر پتا وکھرا اے۔"
+  },
+  "emailLocalPassesFor": {
+    "message": "ایہہ لاطینی اکھراں والے ناں ورگا دِسّدا اے پر ناں وکھرا اے۔"
+  },
+  "emailLocalStyled": {
+    "message": "ناں وچ سادھے اکھراں یا ہندسیاں دیاں چَوڑیاں یا سجاوٹ والیاں شکلاں نیں۔ ایہہ {reads} پڑھیا جاندا اے پر پتا وکھرا اے۔"
+  },
+  "emailLocalMixed": {
+    "message": "ناں وچ لاطینی تے {alphabet} اکھر رلے نیں۔ کجھ ای میل سروسز ایہو جیہے پتے اُتے سنیہا نئیں گھلّ سکدیاں۔"
+  },
+  "emailLocalMarks": {
+    "message": "ناں دے اکھراں اُتے اوہ نشان نیں جیہڑے سادھے a توں z اُتے نئیں ہوندے۔ ایہناں توں بغیر {plain} اک وکھرا پتا اے۔"
+  },
+  "emailLocalScript": {
+    "message": "ناں لاطینی دی تھاں {alphabet} اکھراں وچ اے۔ کجھ ای میل سروسز ایہو جیہے پتے اُتے سنیہا نئیں گھلّ سکدیاں۔"
+  },
+  "emailLocalOther": {
+    "message": "ناں وچ سادھے لاطینی اکھراں، ہندسیاں تے نشانیاں توں علاوہ وی نشان نیں۔ کجھ ای میل سروسز ایہو جیہے پتے اُتے سنیہا نئیں گھلّ سکدیاں۔"
+  },
+  "emailOpenMailApp": {
+    "message": "ای میل ایپ کھولو"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Visilant نال چُنی لکھت پرکھو"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Visilant نال QR کوڈ سکین کرو"
+  },
+  "qrNotFound": {
+    "message": "تصویر وچ QR کوڈ نئیں لبھیا"
+  },
+  "qrDecodeError": {
+    "message": "ایہہ تصویر پڑھی نئیں گئی"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant ایتھے کوڈ پرکھ نئیں سکیا۔ صفحہ فیر لوڈ کر کے دوبارہ سکین کرو۔ کوڈ وچ ایہہ اے:"
+  },
+  "qrPayloadType": {
+    "message": "مواد دی قسم"
+  },
+  "qrTypeTel": {
+    "message": "فون نمبر"
+  },
+  "qrTypeWifi": {
+    "message": "Wi-Fi نیٹ ورک"
+  },
+  "qrTypeSms": {
+    "message": "ایس ایم ایس"
+  },
+  "qrTypeGeo": {
+    "message": "تھاں"
+  },
+  "qrTypeText": {
+    "message": "لکھت"
+  },
+  "checkFieldTitle": {
+    "message": "لنک، ای میل پتا یا QR کوڈ پرکھو"
+  },
+  "checkFieldPlaceholder": {
+    "message": "لنک، ڈومین یا ای میل پتا پیسٹ کرو"
+  },
+  "checkFieldButton": {
+    "message": "پرکھو"
+  },
+  "checkFieldPasteHint": {
+    "message": "یا QR کوڈ دی تصویر ایتھے پیسٹ کرو یا گھسیٹ کے چھڈّو"
+  },
+  "checkFieldInvalid": {
+    "message": "پرکھن لئی لنک، ڈومین یا ای میل پتا پاؤ"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR کوڈ دی تصویر چُنو"
+  },
+  "emailPublicProvider": {
+    "message": "سبھ لئی ای میل سروس"
+  },
+  "emailPublicProviderHint": {
+    "message": "ایتھے کوئی وی پتا بنا سکدا اے۔ ڈومین اُتے بھروسا کرن دی تھاں ورتن والے دا ناں ویکھو۔"
+  },
+  "emailDisposableDomain": {
+    "message": "عارضی ای میل سروس"
+  },
+  "emailDisposableHint": {
+    "message": "ایتھے کوئی وی پل وچ ناں دَسّے بغیر پتا بنا سکدا اے۔ اصلی کمپنیاں ایہو جیہا پتا ٹاویں ای ورتدیاں نیں۔"
+  },
+  "emailCaveatTitle": {
+    "message": "کسی ای میل اُتے شک اے؟ پہلاں ایہہ پڑھو"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "صرف پتا پرکھیا اے۔ سنیہا یا گھلّن والا سرور نئیں۔ اُتلی کسے گلّ توں سنیہا محفوظ ہون دا ثبوت نئیں ملدا۔"
+  },
+  "emailCaveatReadAddress": {
+    "message": "ناں وچ اک اکھر بدلنا ای کافی اے۔ جے ایس بندے دا پرانا سنیہا اے تے دوویں پتے ملا کے ویکھو۔"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "اصلی گھلّن والے دا کھاتہ وی ہیک ہو سکدا اے۔ سوچو پئی سنیہا توانوں کی کرن نوں آکھدا اے۔"
+  },
+  "emailCaveatLinks": {
+    "message": "سنیہے دا لنک یا QR کوڈ وی Visilant نال پرکھ سکدے او۔ نویں سائٹ کھولن توں پہلاں {virustotal-url} یا {urlscan} اُتے ویکھو پئی کسے نے خطرناک تے نئیں دَسّی۔"
+  },
+  "emailCaveatAttachments": {
+    "message": "شک والی نال لگی فائل نہ کھولو۔ بھروسے والے بندے توں پُچھو یا فائل {virustotal-file} نوں گھلّو۔ شک ہووے تے ڈاؤن لوڈ ای نہ کرو۔"
+  },
+  "addressCompareTitle": {
+    "message": "بھروسے والے پتے نال ملا کے ویکھو"
+  },
+  "addressCompareHint": {
+    "message": "اوہ پتا پیسٹ کرو جیہڑا توانوں ٹھیک پتا اے، جیویں پرانے سنیہے توں۔ ہر فرق اُگھڑ آوے گا۔"
+  },
+  "addressComparePlaceholder": {
+    "message": "پرانے سنیہے دا پتا"
+  },
+  "addressCompareChecked": {
+    "message": "پرکھیا"
+  },
+  "addressCompareKnown": {
+    "message": "بھروسے والا"
+  },
+  "addressCompareIdentical": {
+    "message": "دوویں پتے ہوبہو اکّو نیں"
+  },
+  "addressCompareCaseOnly": {
+    "message": "دوواں پتیاں وچ فرق صرف وڈے نِکّے اکھراں دا اے۔ ڈومین اُتے ایہدا فرق نئیں پیندا تے میل سرور وی ناں انج ای پڑھدے نیں۔"
+  },
+  "addressCompareDiffers": {
+    "message": "دوواں پتیاں وچ {n} اکھراں دا فرق اے"
+  },
+  "addressCompareDiffersOne": {
+    "message": "دوواں پتیاں وچ اک اکھر دا فرق اے"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "ایس لکھت وچ ای میل پتا نئیں لبھیا"
+  },
+  "emailListsTitle": {
+    "message": "ای میل پتے"
+  },
+  "emailListsDesc": {
+    "message": "ای میل پتا پرکھن والیاں لسٹاں وچ تہاڈے پائے ہوئے ناں۔"
+  },
+  "emailCustomPublicLabel": {
+    "message": "سبھ لئی ای میل سروسز"
+  },
+  "emailCustomPublicDesc": {
+    "message": "ہر سطر اُتے اک ڈومین، ذیلی ڈومین سمیت۔ ایہہ پتے سبھ لئی ای میل سروس وجوں دِسّن گے، تہاڈے پھیریاں نال نئیں پرکھے جان گے۔"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "عارضی ای میل سروسز"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "ہر سطر اُتے اک ڈومین، ذیلی ڈومین سمیت۔ ایہہ پتے عارضی ای میل سروس وجوں دِسّن گے، تہاڈے پھیریاں نال نئیں پرکھے جان گے۔"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "عارضی ای میل سروسز دیاں لسٹاں"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "ہر سطر اُتے ڈومیناں دی سادھی لکھت والی لسٹ دا اک پتا دیو۔"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "سبھ لئی ای میل سروسز دیاں لسٹاں"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "ہر سطر اُتے ڈومیناں دی سادھی لکھت والی لسٹ دا اک پتا۔ صرف ایہناں لسٹاں والے ڈومین ہالے وی پھیریاں نال پرکھے جان گے، نال دَسّیا جاوے گا پئی اوتھے کوئی وی کھاتہ بنا سکدا اے۔"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "ہُنے اپ ڈیٹ کرو"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "لوڈ ہوئے ڈومین"
+  },
+  "emailDisposableUpdateError": {
+    "message": "لسٹ لوڈ نئیں ہوئی، پتا ویکھو"
+  },
+  "checkPanelTitle": {
+    "message": "پتے دی پڑتال"
+  },
+  "closeDialog": {
+    "message": "بند کرو"
+  },
+  "emailDomainLabel": {
+    "message": "ڈومین"
+  },
+  "externalLookupsTitle": {
+    "message": "ہور تھاں پرکھو"
+  },
+  "externalLookupsCaveat": {
+    "message": "ہر لنک پچھلے ٹیب وچ ہور سائٹ کھولدا اے۔ اوہنوں ڈومین تے تہاڈا انٹرنیٹ پتا دِسّے گا۔"
+  },
+  "lookupServicesDesc": {
+    "message": "ہر سطر اُتے اک اندراج انج لکھو: ناں = https://example.com/check/{domain}۔ صرف {domain} والے https لنک چلّن گے۔ سارے لنک لکاؤن لئی خانہ خالی کرو۔"
+  },
+  "lookupServicesNote": {
+    "message": "ایہہ صرف لنک نیں۔ کلک کرن توں پہلاں کوئی درخواست نئیں بھیجی جاندی۔"
+  },
+  "optionsVerbose": {
+    "message": "سمجھاؤنی"
+  },
+  "optionsVerboseDesc": {
+    "message": "ایس صفحے دی ہر سیٹنگ ہیٹھ ایہو جیہی گلّ لکھ کے وکھاؤندا اے۔"
+  },
+  "sectionReset": {
+    "message": "ایس حصے دیاں مُڈھلیاں سیٹنگاں واپس لیاؤ"
+  },
+  "emailDisposableSources": {
+    "message": "ذریعے"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "ناکام"
+  },
+  "welcomeTitle": {
+    "message": "Visilant تیار اے"
+  },
+  "welcomeSubtitle": {
+    "message": "اک کم تہاڈے لئی کر دِتّا اے۔"
+  },
+  "welcomeWhyTitle": {
+    "message": "تہاڈی ہسٹری کیوں پڑھی گئی؟"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant توانوں اوپریاں سائٹاں توں خبردار کردا اے، ایس لئی پہلاں ایہنوں پتا ہووے پئی تسی کیہڑیاں سائٹاں ورتدے او۔ ایس لئی براؤزر دی ہسٹری اک واری پڑھی جاندی اے۔"
+  },
+  "welcomeStatusReading": {
+    "message": "براؤزر دی ہسٹری پڑھ رہے آں…"
+  },
+  "welcomeStatusSaving": {
+    "message": "لبھی جانکاری سانبھ رہے آں…"
+  },
+  "welcomeStatusDone": {
+    "message": "روز ورتن والیاں سائٹاں اُتے خبرداری نئیں ملے گی۔ نویاں یا گھٹ ورتن والیاں اُتے ملے گی۔"
+  },
+  "welcomeStatusFailed": {
+    "message": "امپورٹ پوری نئیں ہوئی۔ Visilant ہالے وی ہر سائٹ نویں سمجھدا اے۔ تسی فیر کوشش کر سکدے او۔"
+  },
+  "welcomeStatusCancelled": {
+    "message": "امپورٹ پوری ہون توں پہلاں روک دِتّی گئی۔ تسی فیر چلا سکدے او۔"
+  },
+  "welcomeDetailsRunning": {
+    "message": "پھیرے گنے گئے نیں۔ پہلے پھیرے دیاں تاریخاں تے ورتوں دے دن درج ہو رہے نیں۔ اوہدوں تک جانیاں پچھانیاں سائٹاں اُتے وی خبرداری مل سکدی اے۔"
+  },
+  "welcomeKeepOpen": {
+    "message": "ایہہ صفحہ بند کر کے براؤزنگ جاری رکھ سکدے او۔ براؤزر بند کرو گے تے اگلی واری امپورٹ اوتھوں ای چلے گی جتھے رُکی سی۔"
+  },
+  "welcomeTabDone": {
+    "message": "امپورٹ پوری ہوئی"
+  },
+  "welcomeDetailsFailed": {
+    "message": "پھیرے گنے گئے، پر پہلے پھیرے دیاں تاریخاں تے ورتوں دے دن درج کرن دا کم ادھورا اے۔ اوہدوں تک جانیاں پچھانیاں سائٹاں اُتے وی خبرداری مل سکدی اے۔"
+  },
+  "welcomeSavedTitle": {
+    "message": "کی سانبھیا گیا؟"
+  },
+  "welcomeSavedHostname": {
+    "message": "سائٹ دے ہوسٹ دا ناں، جیویں example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "تسی کِنّی واری اوتھے گئے"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "تہاڈے پہلے درج ہوئے پھیرے دی تاریخ"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "تسی آخری واری اوتھے کدوں گئے"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "تسی کِنّے وکھ وکھ دن اوتھے گئے"
+  },
+  "welcomeSavedRetention": {
+    "message": "براؤزر پرانی ہسٹری مٹا دیندے نیں، ایس لئی ورھیاں توں ورتی سائٹ دے پھیرے گھٹ تے پہلے پھیرے دی تاریخ پچھلی دِسّ سکدی اے۔ ہُن توں Visilant آپ گنتی رکھے گا۔"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "کجھ نئیں پڑھیا گیا، لوڑ وی نئیں سی۔"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "مُڈھ وچ جانکاری کیوں نئیں ہوندی؟"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant اوپریاں سائٹاں توں خبردار کردا اے تے ایہہ براؤزر ایکسٹینشناں نوں ہسٹری نئیں دیندا۔ کجھ چِر تہاڈا بینک تے ورھیاں توں ورتیاں سائٹاں وی اوپریاں لگّن گیاں جد تک تسی اوہناں اُتے کافی پھیرے نہ لا لو۔"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "براؤزنگ ویلے کی درج ہوندا اے؟"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "سائٹ پہلی واری کھولن توں لے کے، اوہدے توں پہلاں دا کجھ نئیں۔"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "کی نئیں سانبھیا گیا؟"
+  },
+  "welcomeNotSaved": {
+    "message": "صفحیاں دے پتے، سرلیکھ، لبھن والے لفظ تے جو وی تسی ٹائپ کیتا۔"
+  },
+  "welcomeStorageTitle": {
+    "message": "کتھے سانبھیا اے؟"
+  },
+  "welcomeStorageBody": {
+    "message": "ایس آلے دے ایس براؤزر وچ۔ Visilant دا کوئی سرور یا کھاتہ نئیں۔ سیٹنگاں وچ جا کے سبھ مٹا سکدے او۔"
+  },
+  "welcomeOpenSettings": {
+    "message": "سیٹنگاں کھولو"
+  },
+  "welcomeDone": {
+    "message": "ہو گیا"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "سیٹنگاں اُتے جھاتی مارو"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant ورتوں دے اعداد کٹھے نئیں کردا۔ مُڈھلیاں سیٹنگاں اک بندے دا اندازہ نیں پئی بہتیاں نوں کی چنگا لگّے گا۔ خبرداری کدوں، کیوں تے کیویں ملے، سبھ بدل سکدے او۔"
+  },
+  "emailMailSitesLabel": {
+    "message": "ای میل سروس دیاں سائٹاں"
+  },
+  "emailMailSitesDesc": {
+    "message": "ہر ڈومین دی ای میل کتھے پڑھی جاندی اے۔ ہر سطر وچ اک جوڑا، جیویں gmail.com = mail.google.com۔ مشہور سروسز پہلاں ای شامل نیں۔"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "ای میل سروس دیاں سائٹاں دیاں لسٹاں"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "ہر سطر اُتے اک پتا، ایس طرح دی لسٹ دا۔"
+  },
+  "mailSiteLabel": {
+    "message": "ای میل ایتھے پڑھی جاندی اے"
+  },
+  "mailSiteNote": {
+    "message": "ایس ڈومین دی ای میل ایتھے دَسّی سائٹ اُتے پڑھی جاندی اے، ایس لئی اوہدے پھیرے ڈومین دے پھیریاں نالوں ودھ کم آؤندے نیں۔"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "کجھ سائٹاں براؤزر دی سانبھی ہسٹری توں وی پرانیاں نیں"
+  },
+  "familiarityNoDatesText": {
+    "message": "سائٹاں لئی ورتوں دے دن یا پہلے پھیرے دی تاریخ درج نئیں تے براؤزر دی ہسٹری وچ وی نئیں رہی۔ ایہہ دوویں شرطاں ایہناں سائٹاں لئی ادھوریاں رہن گیاں۔"
+  },
+  "familiarityNoImportTitle": {
+    "message": "کجھ سائٹاں Visilant توں پہلاں دیاں نیں"
+  },
+  "familiarityNoImportText": {
+    "message": "سائٹاں لئی ورتوں دے دن یا پہلے پھیرے دی تاریخ درج نئیں۔ براؤزر ایکسٹینشناں نوں ہسٹری نئیں دیندا۔ ایہہ دوویں شرطاں ایہناں سائٹاں لئی ادھوریاں رہن گیاں۔"
+  },
+  "settingsNotSaved": {
+    "message": "تبدیلی نئیں سانبھی گئی۔ براؤزر نے ایہہ وجہ دَسّی: {reason}۔ فیر کوشش کرو۔"
+  },
+  "settingsNotSavedFull": {
+    "message": "تبدیلی نئیں سانبھی گئی۔ سنک والیاں سیٹنگاں دی تھاں بھر گئی اے۔ ہیٹھلی کوئی لسٹ نِکّی کر کے فیر کوشش کرو۔"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "تبدیلی نئیں سانبھی گئی۔ براؤزر تھوڑے ویلے وچ تھوڑیاں تبدیلیاں ای منّدا اے۔ کجھ منٹاں پچھوں فیر کوشش کرو۔"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "تبدیلی نئیں سانبھی گئی تے براؤزر نے وجہ نئیں دَسّی۔ فیر کوشش کرو۔"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "تبدیلی نئیں سانبھی گئی۔ Visilant دے سیٹنگاں سانبھن والے حصے نے جواب نئیں دِتّا۔ صفحہ فیر لوڈ کرو۔ مسئلہ رہے تے براؤزر دے ایکسٹینشناں والے صفحے اُتے Visilant بند کر کے فیر چالو کرو۔"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "ہور اندراج ای میل پتا نئیں لگّے، ایس لئی پرکھے نئیں گئے"
+  },
+  "emailRecipientsSummary": {
+    "message": "لَین والے {recipients} · ڈومین {domains}"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "لَین والے {recipients} · اک ڈومین"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "ورتن والے دا ناں @ ڈومین"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "ڈومین اُتے کرسر رکھو یا پتا کھولو۔ اوس ڈومین والے سارے پتیاں وچ ڈومین دوالے {frame} بنے گا۔ جے نہ بنے تے ہور کسے پتے دا ایہہ ڈومین نئیں۔"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "جامنی فریم"
+  },
+  "emailRecipientsChoose": {
+    "message": "اُتوں پتا چُن کے وڈا ویکھو تے بھروسے والے پتے نال ملاؤ۔"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · لَین والا {total} وچوں {n}"
+  },
+  "emailFieldToHelp": {
+    "message": "اصل لَین والا۔ جیہنوں وی سنیہا ملدا اے اوہنوں ایہہ پتا دِسّدا اے۔"
+  },
+  "emailFieldCcHelp": {
+    "message": "جانکاری لئی نقل۔ جیہنوں وی سنیہا ملدا اے اوہنوں ایہہ پتا دِسّدا اے۔"
+  },
+  "emailFieldBccHelp": {
+    "message": "لکی نقل۔ سنیہا ایتھے وی جاندا اے پر باقی لَین والیاں نوں ایہہ پتا نئیں دِسّدا۔"
+  },
+  "cautionsOne": {
+    "message": "اک ویکھن والی گلّ"
+  },
+  "cautionsMany": {
+    "message": "{n} ویکھن والیاں گلّاں"
+  },
+  "emailFieldTo": {
+    "message": "نوں"
+  },
+  "emailFieldCc": {
+    "message": "نقل"
+  },
+  "emailFieldBcc": {
+    "message": "لکی نقل"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "سائٹ پرکھ رہے آں"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "سائٹ پرکھن ویلے پیسٹ تھوڑی دیر لئی روکیا اے۔ ہالے کجھ پیسٹ نئیں ہویا۔"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "سائٹ Visilant لئی اوپری سی، ایس لئی پیسٹ روکیا تے کجھ پیسٹ نئیں ہویا۔ تہاڈے پھیریاں نال ہُن جانی پچھانی ہو گئی اے۔ فیر پیسٹ کرو۔"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "ایس آلے اُتے ویلے سر پڑتال نئیں ہوئی، ایس لئی پیسٹ روکیا تے کجھ پیسٹ نئیں ہویا۔ ایہہ جانی پچھانی سائٹ اے۔ فیر پیسٹ کرو۔"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "ایس آلے اُتے ویلے سر پڑتال نئیں ہوئی، ایس لئی پیسٹ روکیا تے کجھ پیسٹ نئیں ہویا۔ ایس سائٹ دیاں خبرداریاں بند نیں۔ فیر پیسٹ کرو۔"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "جس صفحے اُتے تسی او"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "سائٹ دی پڑتال نئیں ہوئی"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "کجھ پیسٹ نئیں ہویا۔ Visilant ہُن سائٹ پرکھ نئیں سکیا۔ صفحہ فیر لوڈ کر کے ویکھو، پر تہاڈی لکھت گواچ سکدی اے۔ جے سائٹ دا یقین اے تے «پیسٹ دی اجازت دیو» دبا کے فیر پیسٹ کرو۔"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "سمجھ آ گئی"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant پچھوکڑ وچ لنک آپ کھولدا اے، اوہو جیہے مہمان وانگ جیہڑا کِتے وی سائن اِن نئیں۔ تہاڈی لاگ اِن جانکاری نئیں بھیجی جاندی، پر آخری سائٹ سمیت راہ دی ہر سائٹ نوں تہاڈے انٹرنیٹ پتے توں پھیرا دِسّدا اے۔ جے لنک کھُل دے ای کوئی کم کردا اے، جیویں ای میل دی تصدیق یا رکنیت مُکاؤنی، تے اوہ کم ہو جاوے گا۔ اک واری دا لنک شاید فیر تہاڈے لئی نہ چلّے۔ کدی منزل لبھن لئی صفحہ اصلی براؤزر وچ کھولنا پیندا اے، ایس لئی Visilant نوں منزل دا پتا نئیں لگدا۔"
+  },
+  "addressSpellingHelp": {
+    "message": "جے پتے وچ سادھے لاطینی a توں z توں علاوہ اکھر ہون تے اوہدیاں دو شکلاں ہوندیاں نیں۔ اک پڑھن والی تے اک کوڈ والی جیہدے وچ ‎xn--‎ ہوندا اے تے جیہنوں Punycode آکھدے نیں۔ پتا اکّو اے۔ ہور لکھائی دے اکھر ہوبہو لاطینی ورگے لگ سکدے نیں تے نقلی سائٹ جانی پچھانی سائٹ ورگی دِسّ سکدی اے۔ اوس بولی دی سائٹ وچ ‎xn--‎ عام گلّ اے۔"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "ایہہ ای میل لنک پرکھو"
+  },
+  "antiTamperingParentRule": {
+    "message": "ایہہ ساری سائٹ لئی بند اے تے فیر ساری سائٹ لئی چالو ہووے گا:"
+  },
+  "ignoredSiteNotice": {
+    "message": "ایس سائٹ دیاں خبرداریاں بند نیں"
+  },
+  "ignoredSiteResume": {
+    "message": "چالو کرو"
+  },
+  "ignoredSiteTooltip": {
+    "message": "تسی ایس سائٹ اُتے خبرداریاں بند کیتیاں نیں۔ چالو کرن نال ٹائپ، کاپی تے پیسٹ دیاں خبرداریاں مُڑ آؤن گیاں۔"
+  },
+  "warningsActiveNotice": {
+    "message": "ایس سائٹ دیاں خبرداریاں چالو نیں"
+  },
+  "warningsActiveTooltip": {
+    "message": "ایتھے ٹائپ، کاپی تے پیسٹ دیاں خبرداریاں چالو نیں۔ بند کیتیاں سبھ اوہدوں تک بند رہن گیاں جدوں تک ایس ونڈو توں فیر چالو نہ کرو۔"
+  },
+  "ignoredSiteSilence": {
+    "message": "بند کرو"
+  },
+  "silencedSitesTitle": {
+    "message": "اوہ سائٹاں جیہناں دیاں خبرداریاں بند نیں"
+  },
+  "silencedFamiliarNote": {
+    "message": "ہُن جانیاں پچھانیاں نیں، ایس لئی اُنج وی خبرداری نئیں آوے گی:"
+  },
+  "silencedFamiliarClear": {
+    "message": "لسٹ توں ہٹاؤ"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "جانی پچھانی ہون اُتے سائٹ لسٹ توں ہٹاؤ"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "جانیاں پچھانیاں سائٹاں ہُن ہٹن گیاں، باقی جانی پچھانی ہون پچھوں اگلے پھیرے اُتے، تاں جو بعد وچ سخت شرطاں نال فیر خبرداری ملے۔ جیہڑی سائٹ خبرداریاں بند کرن ویلے جانی سی اوہ رہے گی۔"
+  },
+  "silencedSitesDesc": {
+    "message": "جیہناں سائٹاں دیاں خبرداریاں تسی Visilant دی ونڈو وچ بند کیتیاں، ہر سطر اُتے اک۔ خبرداریاں واپس لیاؤن لئی اوہ سطر مٹا دیو۔"
+  },
+  "silencedSitesRejected": {
+    "message": "ایہہ سائٹاں دے ناں نئیں، ایس لئی سانبھے نئیں گئے:"
+  },
+  "addressCharInvisible": {
+    "message": "لکیا اکھر $1۔ ایہہ پتے دا حصہ اے پر دِسّدا نئیں۔"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 نہ a توں z دا اکھر اے، نہ 0 توں 9 دا ہندسہ، نہ ہائفن"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 سادھا لاطینی اکھر، ہندسہ یا نشانی نئیں"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 نقطے ورگا لگدا اے پر وکھرا اکھر اے"
+  },
+  "addressTrailingDot": {
+    "message": "عین آخر اُتے اک نقطہ اے۔ پتا اوسے سائٹ اُتے جاندا اے۔"
+  },
+  "familiarityFactPassed": {
+    "message": "پوری ہوئی"
+  },
+  "familiarityFactFailed": {
+    "message": "پوری نئیں ہوئی"
+  },
+  "familiarityFactResult": {
+    "message": "نتیجہ"
+  },
+  "framesTurnOff": {
+    "message": "پتے دے حصیاں دے فریم بند کرو، ہُن چالو نیں"
+  },
+  "framesTurnOn": {
+    "message": "پتے دے حصیاں دے فریم چالو کرو، ہُن بند نیں"
+  },
+  "addressDisplayGroup": {
+    "message": "پتے وکھاؤن دا طریقہ"
+  },
+  "linkInterceptCancel": {
+    "message": "نہ کھولو"
+  },
+  "statusChecking": {
+    "message": "پڑتال جاری اے"
+  },
+  "popupTextSize": {
+    "message": "لکھت دا سائز"
+  },
+  "popupTextSmaller": {
+    "message": "لکھت نِکّی کرو"
+  },
+  "popupTextLarger": {
+    "message": "لکھت وڈّی کرو"
+  },
+  "addressFramesLabel": {
+    "message": "پتے دے حصیاں دوالے فریم"
+  },
+  "addressPartsAsk": {
+    "message": "ایس پتے دے ہر حصے دا مطلب"
+  },
+  "addressPartUserText": {
+    "message": "ڈومین دا مالک ایہہ ناں دیندا اے۔ سبھ لئی ای میل سروس وچ کوئی وی ناں چُن سکدا اے۔"
+  },
+  "addressPartLevelsTitle": {
+    "message": "سائٹ دے ناں توں پہلاں دے حصے"
+  },
+  "addressPartLevelsText": {
+    "message": "مالک ایتھے جو مرضی لکھ سکدا اے تے جدوں چاہے بدل سکدا اے۔ ایتھے جانیا ناں کجھ ثابت نئیں کردا۔"
+  },
+  "addressPartNameTitle": {
+    "message": "سائٹ دا اپنا ناں"
+  },
+  "addressPartNameText": {
+    "message": "کسی نے ایہہ اپنے لئی رجسٹر کیتا اے۔ جد تک ایہہ اوہدے کول اے کوئی ہور ایہنوں {ending} ہیٹھ نئیں لے سکدا۔"
+  },
+  "addressPartEndingTitle": {
+    "message": "آخرلا حصہ"
+  },
+  "addressPartEndingText": {
+    "message": "ناں رجسٹر کرن والا ایہنوں لسٹ وچوں چُندا اے۔ ایہتوں مالک دا پتا نئیں لگدا۔"
+  },
+  "addressPartPlatformTitle": {
+    "message": "پلیٹ فارم جتھے کوئی وی سائٹ بنا سکدا اے"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} ایہنوں ورتن والا اے، آپ پلیٹ فارم نئیں۔"
+  },
+  "addressFramesLegend": {
+    "message": "ہر پتا حصیاں وچ وکھایا جاندا اے۔ فریم دَسّدا اے ہر حصہ کیہدا اے:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "ٹُٹی لکیر: سائٹ دے ناں توں پہلاں دے حصے۔"
+  },
+  "addressFramesLegendName": {
+    "message": "رنگدار پچھوکڑ اُتے پوری لکیر: سائٹ دا اپنا ناں۔"
+  },
+  "addressFramesLegendEnding": {
+    "message": "سلیٹی گول خانہ: آخرلا حصہ۔"
+  },
+  "addressFramesLegendTones": {
+    "message": "لال فریم خطرے دی نشانی والا حصہ تے سنگتری فریم غور کرن والا حصہ وکھاؤندا اے۔"
+  },
+  "addressFramesDesc": {
+    "message": "پتے دے ہر حصے دوالے فریم اے۔ مالک دَسّن والے حصے دا فریم موٹا اے۔ بند کرن نال اوہ حصہ موٹے اکھراں وچ ہووے گا۔"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "ایڈّی لمّی قطار نال سائٹ دا اصلی ناں اکھوں اوہلے ہو سکدا اے۔"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "ایہدے وچ پچھانن لئی سائٹ دا ناں نئیں۔"
+  },
+  "emailFieldSubject": {
+    "message": "موضوع"
+  },
+  "emailFieldBody": {
+    "message": "سنیہے دی لکھت"
+  },
+  "emailRemotePublicHint": {
+    "message": "تہاڈی ڈاؤن لوڈ کیتی لسٹ مطابق ایہہ سبھ لئی ای میل سروس اے جتھے کوئی وی ناں لکھا سکدا اے۔ فیصلہ ہالے وی تہاڈے پھیریاں اُتے اے۔"
+  },
+  "redFlagsOne": {
+    "message": "خطرے دی اک نشانی"
+  },
+  "redFlagsMany": {
+    "message": "خطرے دیاں {n} نشانیاں"
+  },
+  "linkInterceptHeading": {
+    "message": "لنک کھولن توں پہلاں رُک کے پُچھو"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "کھُلّن توں پہلاں ونڈو وچ لنک بارے Visilant دی جانکاری دِسّدی اے۔ چُنی وجہ کوئی وی لاگو نہ ہووے تے لنک جھٹ کھُلدا اے۔"
+  },
+  "linkInterceptRedFlags": {
+    "message": "جدوں خطرے دیاں نشانیاں {n} یا ودھ ہون"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "خطرے دی نشانی لنک دی چال اے، جیویں @ توں پہلاں بھلیکھے والا ناں، ڈومین وچ مشہور ڈومین، رلیاں لکھائیاں، نرا پبلک IP، جانی سائٹ دی نقل یا لکھت وچ ہور سائٹ دا ناں۔ منزل جانی پچھانی ہووے تاں وی لنک رُک جاندا اے۔"
+  },
+  "linkInterceptShortLinks": {
+    "message": "جدوں لنک نِکّے کرن والی سروس توں لنگھے"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "نِکّا لنک منزل لکاؤندا اے۔ پڑتال دی ونڈو راہ لبھ کے اصلی منزل وکھا سکدی اے۔"
+  },
+  "linkInterceptClickAgain": {
+    "message": "لنک صفحے دے اک وکھرے خانے وچ اے۔ Visilant اوتھوں ایہنوں کھول نئیں سکدا۔ اجازت نال ہالے کجھ نئیں کھُلّے گا۔ اک منٹ اندر لنک اُتے فیر کلک کرو۔"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "سروس دی اپنی سائٹ اُتے وی"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "کجھ سائٹاں ہر لنک اپنی سروس توں لنگھاؤندیاں نیں، جیویں X اُتے t.co۔ ایہہ چُون ہٹاؤ تے اوتھے ایہہ لنک صرف خطرے دی نشانی اُتے رُکّن گے۔"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "جدوں اوپری سائٹ اُتے لے جاوے"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "نویں صفحے دے بہتے لنک ایہو جیہے ہو سکدے نیں۔ ایہہ بند ہووے تاں وی اوپری سائٹ اُتے لکھن ویلے خبرداری ملے گی۔"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "لنک وچ خطرے دیاں نشانیاں"
+  },
+  "listOr": {
+    "message": "یا"
+  },
+  "mailLinkHeading": {
+    "message": "ای میل لنک"
+  },
+  "mailLinkNoAddress": {
+    "message": "پرکھن لئی پتا نئیں۔ لنک وچ ایہہ اے:"
+  },
+  "helpButtonLabel": {
+    "message": "ہور جانکاری"
+  },
+  "emailForwardingDomain": {
+    "message": "ای میل اگّے گھلّن دی سروس"
+  },
+  "emailForwardingHint": {
+    "message": "ایس پتے اُتے گھلّی ای میل ہور میل باکس وچ جاندی اے۔ پتے توں اصلی بندے دا پتا نئیں لگدا۔"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "ای میل اگّے گھلّن دیاں سروسز"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "ہر سطر اُتے اک ڈومین، ذیلی ڈومین سمیت۔ ایہہ پتے ای میل اگّے گھلّن دی سروس وجوں دِسّن گے تے پھیریاں نال نئیں پرکھے جان گے۔"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "سنیہا گھلّنا اے؟ پتا دین والے نے اصلی پتا لکایا اے، اکثر نری فضول میل توں بچن لئی۔ پر توانوں پتا نئیں لگّ سکدا سنیہا کون پڑھے گا۔"
+  },
+  "emailAddressDetails": {
+    "message": "پتے دا ویروا"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "نویں ٹیب وچ پتے دا ویروا"
+  }
+}

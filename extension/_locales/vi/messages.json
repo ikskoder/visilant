@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Dựa vào lịch sử duyệt web để bảo vệ bạn trước các trang giả mạo dùng ký tự giống nhau hoặc sao chép trang thật"
+  },
+  "securityWarning": {
+    "message": "Trang web lạ"
+  },
+  "inputWarningMessage": {
+    "message": "Bạn đang nhập nội dung trên một trang web lạ. Trước khi nhập mật khẩu hay thông tin thẻ, hãy mở Visilant từ thanh công cụ hoặc trình đơn tiện ích của trình duyệt để kiểm tra xem đây có đúng là trang bạn muốn vào không."
+  },
+  "copyAction": {
+    "message": "Sao chép"
+  },
+  "copyDone": {
+    "message": "Đã sao chép"
+  },
+  "copyFailed": {
+    "message": "Không sao chép được ở đây"
+  },
+  "copyWarningMessage": {
+    "message": "Vừa có nội dung được sao chép trên một trang web lạ. Nội dung đó có thể khác với phần bạn chọn. Hãy xem lại trước khi dán vào nơi quan trọng."
+  },
+  "avoidShell": {
+    "message": "Nếu trang yêu cầu bạn nhấn vài phím rồi dán, chẳng hạn vào hộp thoại Run hoặc cửa sổ dòng lệnh, đừng làm theo. Thao tác đó có thể chạy lệnh cho phép người khác kiểm soát máy tính của bạn."
+  },
+  "verifyContent": {
+    "message": "Để xem bạn thật sự đã sao chép gì, hãy dán vào một ghi chú trước."
+  },
+  "warningSilenceHint": {
+    "message": "Để tắt cảnh báo cho trang này, hãy mở Visilant từ thanh công cụ hoặc trình đơn tiện ích của trình duyệt. Nếu trang web yêu cầu bạn tắt cảnh báo thì đó là lừa đảo."
+  },
+  "settings": {
+    "message": "Cài đặt"
+  },
+  "onThisPage": {
+    "message": "Trên trang này"
+  },
+  "generalSettings": {
+    "message": "Chung"
+  },
+  "familiaritySettings": {
+    "message": "Tiêu chí nhận diện trang quen"
+  },
+  "familiarityIntro": {
+    "message": "Khi nào một trang được coi là quen thuộc. Cảnh báo, màu biểu tượng, kiểm tra liên kết và tạm chặn thao tác dán đều dựa trên kết quả này."
+  },
+  "familiarityVisits": {
+    "message": "Lượt truy cập"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Số lần bạn thực sự dùng trang. Chỉ tính khi bạn nhấp, chạm, nhập hoặc cuộn, không tính nếu chỉ mở hay tải lại. Các lượt cách nhau dưới một phút được gộp thành một."
+  },
+  "familiarityActiveDays": {
+    "message": "Số ngày sử dụng"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Số ngày riêng biệt bạn đã vào trang. Vào mười lần trong một buổi chiều vẫn chỉ tính một ngày."
+  },
+  "familiarityAge": {
+    "message": "Ngày từ lần đầu"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Truy cập ít nhất {n} lần"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Sử dụng ít nhất {n} ngày"
+  },
+  "familiarityAgeCompact": {
+    "message": "Đã qua ít nhất {n} ngày từ lần đầu"
+  },
+  "familiarityAgeDesc": {
+    "message": "Số ngày kể từ lần truy cập đầu tiên được ghi nhận."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "ít nhất"
+  },
+  "familiarityVisitsUnit": {
+    "message": "lần"
+  },
+  "familiarityDaysUnit": {
+    "message": "ngày"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Tối thiểu:"
+  },
+  "familiarityModeLabel": {
+    "message": "Cần đạt bao nhiêu tiêu chí"
+  },
+  "familiarityModeAll": {
+    "message": "Tất cả tiêu chí đang bật"
+  },
+  "familiarityModeAny": {
+    "message": "Bất kỳ một tiêu chí nào"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Một số lượng nhất định"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Số tiêu chí cần đạt"
+  },
+  "familiarityKeepOne": {
+    "message": "Phải bật ít nhất một tiêu chí."
+  },
+  "familiarityShowThresholds": {
+    "message": "Hiện mức tối thiểu cho từng tiêu chí"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Hiện số cần đạt bên cạnh số thực tế của trang."
+  },
+  "familiarityFactCheck": {
+    "message": "Tiêu chí"
+  },
+  "familiarityFactValue": {
+    "message": "Trang này"
+  },
+  "familiarityFactNeeded": {
+    "message": "Tối thiểu"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Một số trang thiếu ngày truy cập"
+  },
+  "familiarityNeedsImportText": {
+    "message": "trang thiếu số ngày sử dụng hoặc ngày truy cập đầu tiên nên không đạt các tiêu chí này. Nhập toàn bộ lịch sử để bổ sung."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Đến mục nhập lịch sử"
+  },
+  "displaySettings": {
+    "message": "Biểu tượng trên thanh công cụ"
+  },
+  "displaySettingsPinNote": {
+    "message": "Cả hai tùy chọn đều cần ghim biểu tượng Visilant lên thanh công cụ của trình duyệt."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Trình duyệt này đặt biểu tượng Visilant trong mục Tiện ích của trình đơn. Cả hai tùy chọn đều hiển thị trên biểu tượng đó."
+  },
+  "dynamicIcon": {
+    "message": "Đổi màu biểu tượng"
+  },
+  "dynamicIconDesc": {
+    "message": "Đỏ trên trang lạ, xám trên trang lạ mà bạn đã tắt cảnh báo."
+  },
+  "showBadge": {
+    "message": "Hiện số trên biểu tượng"
+  },
+  "badgeContentLabel": {
+    "message": "Số cần hiển thị"
+  },
+  "badgeContentDesc": {
+    "message": "Màu thay đổi theo kết quả đánh giá và chuyển sang xám trên trang lạ đã tắt cảnh báo. Bạn không thể chọn tiêu chí đã tắt trong phần nhận diện trang quen."
+  },
+  "badgeContentVisits": {
+    "message": "Lượt truy cập"
+  },
+  "badgeContentActiveDays": {
+    "message": "Số ngày sử dụng"
+  },
+  "badgeContentAge": {
+    "message": "Ngày từ lần đầu"
+  },
+  "badgeContentChecks": {
+    "message": "Tiêu chí đã đạt"
+  },
+  "showBadgeDesc": {
+    "message": "Hiện một số liệu về trang hiện tại trên biểu tượng."
+  },
+  "notificationSettings": {
+    "message": "Cảnh báo"
+  },
+  "showWarningNotification": {
+    "message": "Hiện cảnh báo"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Chỉ cảnh báo trên trang lạ và vào những lúc đã chọn bên dưới."
+  },
+  "notificationStyle": {
+    "message": "Nơi hiện cảnh báo"
+  },
+  "browserNotifications": {
+    "message": "Thông báo hệ thống"
+  },
+  "browserNotificationsDesc": {
+    "message": "Hệ thống hiển thị bên ngoài trang nên trang web không thể can thiệp. Chế độ Không làm phiền sẽ tắt tiếng thông báo."
+  },
+  "inPageNotifications": {
+    "message": "Trên trang"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Hiện ngay trên trang. Hệ thống không thể tắt nhưng trang giả có thể tìm cách che đi."
+  },
+  "bothNotifications": {
+    "message": "Cả hai nơi"
+  },
+  "notificationStylePinNote": {
+    "message": "Dù chọn cách nào, biểu tượng Visilant luôn ở ngoài trang nên trang web không thể tắt, xóa hay che bằng biểu tượng giả. Trên máy tính, hãy ghim biểu tượng lên thanh công cụ."
+  },
+  "databaseManagement": {
+    "message": "Dữ liệu của bạn"
+  },
+  "importing": {
+    "message": "Đang nhập…"
+  },
+  "importHistoryIntro": {
+    "message": "Lịch sử trình duyệt được đọc ngay trên thiết bị này để nhận biết những trang bạn đã dùng. Không có dữ liệu nào được gửi đi."
+  },
+  "importStatusNever": {
+    "message": "Chưa nhập dữ liệu. Hãy bắt đầu bên dưới."
+  },
+  "importStatusRunning": {
+    "message": "Đang nhập lịch sử."
+  },
+  "importStatusComplete": {
+    "message": "Đã nhập đầy đủ, kể cả ngày truy cập."
+  },
+  "importStatusPartial": {
+    "message": "Đã có số lượt truy cập nhưng còn thiếu ngày truy cập đầu tiên và số ngày sử dụng. Hãy nhập lại để bổ sung."
+  },
+  "importStatusInterrupted": {
+    "message": "Quá trình nhập bị gián đoạn và chưa được tiếp tục. Hãy nhập lại để tiếp tục từ chỗ đã dừng."
+  },
+  "importStatusCancelled": {
+    "message": "Đã dừng trước khi nhập xong. Số lượt truy cập có thể chưa đầy đủ, hãy nhập lại."
+  },
+  "importStatusFailed": {
+    "message": "Lần nhập gần nhất gặp lỗi. Hãy thử nhập lại."
+  },
+  "importStatusUnsupported": {
+    "message": "Trình duyệt này không cho tiện ích đọc lịch sử nên không có gì để nhập. Khi bạn truy cập đủ nhiều, trang sẽ trở nên quen thuộc."
+  },
+  "importLastRun": {
+    "message": "Lần nhập gần nhất"
+  },
+  "importSitesStored": {
+    "message": "trang web"
+  },
+  "importHistoryRun": {
+    "message": "Nhập lại lịch sử"
+  },
+  "importHistoryFirstRun": {
+    "message": "Nhập lịch sử"
+  },
+  "importHistoryRunDesc": {
+    "message": "Có thể nhập nhiều lần vì số lượt được đối chiếu chứ không cộng dồn. Lịch sử dài sẽ mất thời gian. Bạn có thể hủy mà vẫn giữ dữ liệu đã đọc."
+  },
+  "statsUnknown": {
+    "message": "chưa ghi nhận"
+  },
+  "statsNoneYet": {
+    "message": "chưa có"
+  },
+  "statsImportHint": {
+    "message": "Nhập lịch sử trình duyệt để bổ sung"
+  },
+  "untrackedHostBadge": {
+    "message": "không tính"
+  },
+  "untrackedHostTitle": {
+    "message": "Không tính lượt truy cập ở đây"
+  },
+  "untrackedHostText": {
+    "message": "Các tên như localhost hay printer.lan chỉ dùng được trong một mạng. Không ai có thể đăng ký chúng trên Internet để mạo danh trang khác. Visilant không tính lượt truy cập hay cảnh báo với các tên này."
+  },
+  "untrackedIpBadge": {
+    "message": "Địa chỉ IP"
+  },
+  "untrackedIpTitle": {
+    "message": "Đây là địa chỉ IP, không phải tên miền"
+  },
+  "untrackedIpText": {
+    "message": "Đây là địa chỉ trong mạng riêng, ví dụ như bộ định tuyến tại nhà. Người trên Internet không thể sở hữu địa chỉ này nên Visilant không tính lượt truy cập hay cảnh báo."
+  },
+  "resetData": {
+    "message": "Đặt lại dữ liệu"
+  },
+  "visitsInfo": {
+    "message": "Mọi thông tin về lượt truy cập"
+  },
+  "allSettings": {
+    "message": "Toàn bộ cài đặt"
+  },
+  "resetSelectedData": {
+    "message": "Đặt lại dữ liệu đã chọn"
+  },
+  "confirmReset": {
+    "message": "Xác nhận đặt lại"
+  },
+  "confirmResetMessage": {
+    "message": "Bạn có chắc muốn đặt lại dữ liệu sau không?"
+  },
+  "cannotBeUndone": {
+    "message": "Không thể hoàn tác thao tác này"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "reset": {
+    "message": "Đặt lại"
+  },
+  "languageSettings": {
+    "message": "Cài đặt ngôn ngữ"
+  },
+  "selectLanguage": {
+    "message": "Chọn ngôn ngữ"
+  },
+  "languageEnglish": {
+    "message": "Tiếng Anh"
+  },
+  "languageRussian": {
+    "message": "Tiếng Nga"
+  },
+  "languageUkrainian": {
+    "message": "Tiếng Ukraina"
+  },
+  "showInputWarning": {
+    "message": "Khi nhập hoặc dán"
+  },
+  "showInputWarningDesc": {
+    "message": "Đây là cơ hội cuối để cảnh báo trước khi mật khẩu, số thẻ hoặc mã xác nhận bị gửi nhầm trang."
+  },
+  "showCopyWarning": {
+    "message": "Khi bạn sao chép hoặc trang web sao chép thay bạn"
+  },
+  "showCopyWarningDesc": {
+    "message": "Nội dung trong bộ nhớ tạm có thể khác với phần bạn chọn, chẳng hạn bị thay bằng lệnh chạy trong cửa sổ dòng lệnh. Cũng cảnh báo khi trang tự sao chép lúc bạn nhấn nút."
+  },
+  "bothWarningTriggers": {
+    "message": "Trong cả hai trường hợp"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Tạm chặn dán trên trang lạ"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Lần dán đầu tiên bị chặn để bạn xem lại địa chỉ. Sau khi cho phép, hãy dán lại. Trang này sẽ không hỏi nữa. Tính năng vẫn hoạt động khi tắt các cảnh báo trên."
+  },
+  "pasteInterceptTitle": {
+    "message": "Đã tạm chặn thao tác dán"
+  },
+  "pasteInterceptMessage": {
+    "message": "Chưa có gì được dán. Đây là trang web lạ. Nếu bạn định dán mật khẩu, số thẻ hoặc mã xác nhận, hãy kiểm tra xem có đúng là trang bạn muốn mở không."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "Nhấn “Cho phép dán” rồi dán lại. Từ đó bạn sẽ không bị hỏi lại trên trang này."
+  },
+  "pasteInterceptAllow": {
+    "message": "Cho phép dán"
+  },
+  "pasteInterceptCancel": {
+    "message": "Không dán"
+  },
+  "pasteInterceptReveal": {
+    "message": "Hiện nội dung"
+  },
+  "pasteInterceptHide": {
+    "message": "Ẩn nội dung"
+  },
+  "pasteInterceptChars": {
+    "message": "ký tự"
+  },
+  "pasteInterceptKindText": {
+    "message": "Văn bản"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Địa chỉ web"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Địa chỉ email"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Dãy số, như số thẻ hoặc mã xác nhận"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Thời điểm cảnh báo"
+  },
+  "currentDomain": {
+    "message": "Địa chỉ hiện tại"
+  },
+  "checkedDomain": {
+    "message": "Địa chỉ đã kiểm tra"
+  },
+  "baseDomain": {
+    "message": "Trang web"
+  },
+  "relatedDomains": {
+    "message": "Các địa chỉ thuộc trang này"
+  },
+  "foldTotal": {
+    "message": "tổng"
+  },
+  "foldMax": {
+    "message": "cao nhất"
+  },
+  "familySummaryTitle": {
+    "message": "Tổng hợp mọi địa chỉ thuộc trang này"
+  },
+  "shortenerHostNotice": {
+    "message": "Đây là dịch vụ rút gọn liên kết. Liên kết có thể dẫn đến bất kỳ trang nào nên lịch sử tại đây không cho biết bạn có quen trang đích hay không."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Không có địa chỉ nào khác được ghi nhận trên trang này."
+  },
+  "listNumberLabel": {
+    "message": "Số liệu"
+  },
+  "listShowLabel": {
+    "message": "Hiện"
+  },
+  "listSortLabel": {
+    "message": "Sắp xếp"
+  },
+  "sortByName": {
+    "message": "Tên"
+  },
+  "sortToName": {
+    "message": "Sắp theo tên, hiện đang theo số hiển thị"
+  },
+  "sortToNumber": {
+    "message": "Sắp theo số hiển thị, hiện đang theo tên"
+  },
+  "firstVisitOn": {
+    "message": "Truy cập lần đầu ngày"
+  },
+  "sortOrderToAsc": {
+    "message": "Sắp tăng dần, hiện đang giảm dần"
+  },
+  "sortOrderToDesc": {
+    "message": "Sắp giảm dần, hiện đang tăng dần"
+  },
+  "caseToUpper": {
+    "message": "Hiện chữ hoa, hiện đang là chữ thường"
+  },
+  "caseToLower": {
+    "message": "Hiện chữ thường, hiện đang là chữ hoa"
+  },
+  "punycodeShowAscii": {
+    "message": "Hiện dạng mã hóa (Punycode), hiện đang ở dạng dễ đọc"
+  },
+  "punycodeShowUnicode": {
+    "message": "Hiện dạng dễ đọc, hiện đang ở dạng mã hóa (Punycode)"
+  },
+  "domainOriginal": {
+    "message": "Dạng dễ đọc"
+  },
+  "domainPunycode": {
+    "message": "Dạng mã hóa (Punycode)"
+  },
+  "current": {
+    "message": "Hiện tại"
+  },
+  "noVisitData": {
+    "message": "Chưa ghi nhận lượt truy cập nào trên trang này."
+  },
+  "visitWebsite": {
+    "message": "Mở một trang web để xem Visilant biết gì về trang đó"
+  },
+  "logoAlt": {
+    "message": "Biểu trưng Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Trang này đã tìm cách ẩn cảnh báo của Visilant. Trang giả thường làm vậy, nhưng trang thật đôi khi cũng vô tình gây ra việc này. Trước khi nhập gì, hãy mở Visilant từ thanh công cụ hoặc trình đơn tiện ích của trình duyệt để kiểm tra trang."
+  },
+  "linkSafetySettings": {
+    "message": "Kiểm tra liên kết"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Cho biết liên kết dẫn đến đâu trước khi bạn mở."
+  },
+  "linkSafetyEnabled": {
+    "message": "Kiểm tra các liên kết"
+  },
+  "linkTooltipTrigger": {
+    "message": "Hiện kết quả kiểm tra liên kết"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "Khi rê chuột lên liên kết"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Hiện khi bạn giữ con trỏ trên liên kết. Nếu chọn lần theo liên kết rút gọn ngay, yêu cầu sẽ được gửi lúc đó."
+  },
+  "linkHoverDelay": {
+    "message": "Độ trễ trước khi hiện kết quả"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Thời gian cần giữ con trỏ trên liên kết."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "giây"
+  },
+  "linkHoverDelayInstant": {
+    "message": "ngay lập tức"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Khi nhấp chuột phải (trình đơn ngữ cảnh)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Nhấp chuột phải vào liên kết để thấy mục “Kiểm tra liên kết này” trong trình đơn."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Điện thoại không có con trỏ để rê lên liên kết nên không dùng được tùy chọn này."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Firefox trên Android không cho tiện ích thêm mục vào trình đơn nhấn giữ nên không dùng được tùy chọn này."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Thiết bị này không có con trỏ hay nút chuột phải nên chỉ hiện kết quả cho liên kết bị chặn. Bạn có thể chọn loại liên kết cần chặn bên dưới."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Trình duyệt này không cho tiện ích thêm mục vào trình đơn nhấn giữ nên kết quả sẽ hiện khi bạn giữ con trỏ trên liên kết."
+  },
+  "linkShowVisitCount": {
+    "message": "Hiện dữ liệu về độ quen thuộc khi kiểm tra liên kết"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Chọn khi nào cần liệt kê căn cứ đánh giá gồm lượt truy cập, số ngày sử dụng và số ngày từ lần đầu."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Luôn hiện"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Không bao giờ"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Chỉ trên trang lạ"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Chỉ trên trang quen"
+  },
+  "linkShortUrlSection": {
+    "message": "Liên kết rút gọn"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Không lần theo"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Lần theo khi nhấn nút"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Chỉ gửi yêu cầu khi bạn nhấn nút trên bảng kiểm tra liên kết."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Lần theo ngay"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Mỗi liên kết rút gọn bạn xem đều được truy vấn ngay, kể cả trang cuối cùng, dù bạn có nhấp vào hay không."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Hiện địa chỉ đích đầy đủ thay vì chỉ tên trang"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Hiện từng bước chuyển hướng"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Cho phép lần theo mọi liên kết, kể cả khi chưa nhận diện là liên kết rút gọn"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Hữu ích khi danh sách có sẵn thiếu một dịch vụ rút gọn. Nếu bật cả “Lần theo ngay”, mọi liên kết bạn xem đều sẽ nhận được yêu cầu."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Danh sách dịch vụ rút gọn liên kết"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Mỗi dòng một địa chỉ trỏ đến danh sách dịch vụ rút gọn dạng văn bản thuần. Nhấn nút để tải về."
+  },
+  "linkScopeMode": {
+    "message": "Phạm vi áp dụng"
+  },
+  "linkScopeModeDesc": {
+    "message": "Nơi kiểm tra liên kết. Liên kết bất ngờ có thể xuất hiện ở bất cứ đâu nên bạn nên chọn mọi trang."
+  },
+  "linkScopeEverywhere": {
+    "message": "Mọi trang web"
+  },
+  "linkScopeWhitelist": {
+    "message": "Chỉ những trang sau"
+  },
+  "linkScopeBlacklist": {
+    "message": "Mọi trang trừ những trang sau"
+  },
+  "linkScopeDomains": {
+    "message": "Mỗi dòng một tên miền"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Mỗi dòng một tên miền, bao gồm cả tên miền phụ."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Trang web quen"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Trang web lạ"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Chưa từng truy cập"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Liên kết hiển thị một trang nhưng lại dẫn đến trang khác."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Hiển thị"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Dẫn đến"
+  },
+  "addressMeantToReadAs": {
+    "message": "Dạng dễ đọc"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Tên trước @ chỉ để đánh lạc hướng, hãy bỏ qua"
+  },
+  "domainMarkerIpHost": {
+    "message": "Địa chỉ IP, không phải tên miền"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Ai cũng có thể tạo trang trên {platform} nhưng trang này không do chính nền tảng quản lý."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "Trông như {domain} nhưng trang thực sự là {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Quá nhiều cấp tên miền phụ"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Một phần địa chỉ trộn nhiều hệ chữ viết"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Toàn chữ {alphabet} trông giống chữ Latinh"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Tên trông như viết bằng chữ Latinh nhưng đây là một địa chỉ khác."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Tên {name} viết bằng chữ {alphabet} đứng trước đuôi {ending} viết bằng chữ Latinh"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "Tên {name} viết bằng chữ {alphabet} đứng trước đuôi {ending} viết bằng chữ {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "Tên {name} viết bằng chữ {alphabet} đứng trước đuôi {ending} viết bằng hệ chữ khác"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant thường coi phần tên và phần đuôi là hai phần viết cùng một hệ chữ."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant thường thấy tên viết bằng chữ {alphabet} đi với đuôi cùng hệ chữ, chẳng hạn {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Kirin"
+  },
+  "scriptGreek": {
+    "message": "Hy Lạp"
+  },
+  "scriptArmenian": {
+    "message": "Armenia"
+  },
+  "scriptGeorgian": {
+    "message": "Georgia"
+  },
+  "scriptHebrew": {
+    "message": "Do Thái"
+  },
+  "scriptArabic": {
+    "message": "Ả Rập"
+  },
+  "scriptDevanagari": {
+    "message": "Devanagari"
+  },
+  "scriptBengali": {
+    "message": "Bengal"
+  },
+  "scriptThai": {
+    "message": "Thái"
+  },
+  "scriptCjk": {
+    "message": "Trung Quốc, Nhật Bản hoặc Hàn Quốc"
+  },
+  "scriptOther": {
+    "message": "ngoài hệ Latinh"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "trang quen"
+  },
+  "lookalikeWhoProvider": {
+    "message": "dịch vụ email nổi tiếng"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Có thể một số ký tự đã được thay bằng ký tự tương tự để giả làm {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Có thể một hoặc hai chữ cái đã được đổi để giả làm {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Có thể có người thêm chữ để giả làm {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Có thể địa chỉ này giả làm {who} {site} nhưng trang thật là {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Có thể phần đuôi đã được đổi để giả làm {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "Chưa kiểm tra"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Chưa kiểm tra được liên kết"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant chưa kiểm tra được trang này nên không biết bạn từng truy cập hay chưa. Tải lại trang thường sẽ khắc phục được."
+  },
+  "linkInterceptOpen": {
+    "message": "Mở liên kết"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Mở trong thẻ mới"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Cho phép liên kết này"
+  },
+  "mismatchVisitsHidden": {
+    "message": "đã ẩn theo cài đặt"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Liên kết đến mạng nội bộ"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Liên kết này dẫn đến máy tính của bạn hoặc thiết bị trong mạng, như bộ định tuyến, chứ không phải trang trên Internet. Trang web có thể dùng liên kết như vậy để đổi cài đặt thiết bị."
+  },
+  "linkInterceptTitle": {
+    "message": "Sắp vào trang web lạ"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Liên kết rút gọn"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Kiểm tra liên kết"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Nếu bạn định vào một trang vẫn thường dùng, đây có thể là trang giả nhằm lấy cắp mật khẩu hoặc tiền. Hãy vào trang đó theo cách quen thuộc, bằng dấu trang hoặc tự nhập địa chỉ."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Chi tiết trang"
+  },
+  "linkInterceptContinue": {
+    "message": "Vẫn mở"
+  },
+  "linkInterceptStatus": {
+    "message": "Trạng thái"
+  },
+  "linkTooltipDestination": {
+    "message": "Đích đến"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Xem chi tiết trang trong thẻ mới"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Kiểm tra liên kết này"
+  },
+  "linkTooltipShortener": {
+    "message": "Liên kết rút gọn"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Đích thực sự"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Đang lần theo liên kết…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Liên kết này dẫn vào mạng nội bộ của bạn, đến bộ định tuyến hoặc máy tính gần bạn. Visilant dừng tại đây nên không biết đích cuối cùng."
+  },
+  "linkTooltipResolveError": {
+    "message": "Không tìm được đích của liên kết"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant đã lần theo liên kết và vẫn ở cùng một trang web."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "Không tìm được đích của liên kết rút gọn. Liên kết có thể đã hỏng hoặc dịch vụ đã chặn kiểm tra."
+  },
+  "linkResolveTry": {
+    "message": "Thử tìm đích đến"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Lần theo liên kết rút gọn sẽ gửi yêu cầu đến mọi trang trên đường đi, kể cả trang cuối. Mỗi trang sẽ thấy một lượt truy cập từ địa chỉ IP của bạn. Liên kết dùng một lần có thể mất hiệu lực. Không hiển thị trang hay chạy mã trên trang."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Thử lại"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Đích thực sự của liên kết này bị ẩn."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Các bước chuyển hướng"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "nhiều khả năng"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant mở liên kết như khách chưa đăng nhập. Trang có thể hiển thị nội dung khác cho người đã đăng nhập nên đích của bạn có thể khác. Một số trang chỉ chuyển hướng khi được mở bằng trình duyệt thật. Visilant không mở theo cách đó."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Đánh dấu là dịch vụ rút gọn liên kết"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Dịch vụ rút gọn do bạn thêm"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Mỗi dòng một tên miền, bao gồm cả tên miền phụ. Các mục này bổ sung vào danh sách có sẵn."
+  },
+  "antiTamperingSettings": {
+    "message": "Chống can thiệp"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Cảnh báo khi trang ẩn cảnh báo của Visilant. Bạn có thể loại trừ các trang thật gây báo nhầm bên dưới, nhưng sau đó chúng có thể âm thầm ẩn cảnh báo. Chỉ thêm trang bạn thật sự tin tưởng."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Tên miền được loại trừ"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Mỗi dòng một tên miền, bao gồm cả tên miền phụ. Tính năng chống can thiệp sẽ tắt trên các trang này."
+  },
+  "antiTamperingProtected": {
+    "message": "Đang theo dõi xem trang này có ẩn cảnh báo của Visilant không"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Không theo dõi việc trang này ẩn cảnh báo của Visilant"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Tắt"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Bật"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant theo dõi xem trang có ẩn cảnh báo của mình hay không. Trang giả có thể làm vậy."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant đang theo dõi trang này và sẽ báo nếu trang ẩn cảnh báo. Chỉ tắt khi có báo nhầm trên trang bạn biết rõ, vì trang giả rất muốn bạn tắt tính năng này."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant không theo dõi trang này nên không phát hiện được nếu trang ẩn cảnh báo. Hãy bật lại khi không còn báo nhầm."
+  },
+  "themeSettings": {
+    "message": "Giao diện"
+  },
+  "themeSystem": {
+    "message": "Theo hệ thống"
+  },
+  "themeLight": {
+    "message": "Sáng"
+  },
+  "themeDark": {
+    "message": "Tối"
+  },
+  "emailTooltipTitle": {
+    "message": "Địa chỉ email"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Liên kết hiển thị một địa chỉ nhưng email sẽ gửi tới địa chỉ khác."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Gửi tới"
+  },
+  "emailMismatchHowTo": {
+    "message": "Phần khác nhau được chia thành hai cột. Phần giống nhau chỉ hiện một lần, gộp cả hai cột."
+  },
+  "emailUsernameLabel": {
+    "message": "Tên người dùng"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Không có trong chữ trên liên kết"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Gửi tới (số {n} trong {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Không xét lượt truy cập vì không ai mở trực tiếp tên miền này"
+  },
+  "emailTooltipParams": {
+    "message": "Các trường email đã điền sẵn"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Một đuôi tên miền phổ biến xuất hiện giữa tên miền"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "Tên người dùng có một ký tự vô hình. Bỏ ký tự đó đi thì địa chỉ trông vẫn vậy nhưng đã là địa chỉ khác."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Tên người dùng có {n} ký tự vô hình. Bỏ chúng đi thì địa chỉ trông vẫn vậy nhưng đã là địa chỉ khác."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Một chữ cái trong tên người dùng trông giống chữ Latinh nhưng là chữ {alphabet}."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "Có {n} chữ cái trong tên người dùng trông giống chữ Latinh nhưng là chữ {alphabet}."
+  },
+  "emailLocalReadsAs": {
+    "message": "Trông như {reads} nhưng đây là một địa chỉ khác."
+  },
+  "emailLocalPassesFor": {
+    "message": "Trông như tên người dùng viết bằng chữ Latinh nhưng là tên khác."
+  },
+  "emailLocalStyled": {
+    "message": "Tên người dùng chứa chữ hoặc số dạng rộng hay cách điệu. Trông như {reads} nhưng đây là một địa chỉ khác."
+  },
+  "emailLocalMixed": {
+    "message": "Tên người dùng trộn chữ Latinh với chữ {alphabet}. Một số dịch vụ email không gửi được đến địa chỉ như vậy."
+  },
+  "emailLocalMarks": {
+    "message": "Tên người dùng có dấu không có trong các chữ a đến z cơ bản. Bỏ dấu đi thì {plain} là một địa chỉ khác."
+  },
+  "emailLocalScript": {
+    "message": "Tên người dùng viết bằng chữ {alphabet} thay vì chữ Latinh. Một số dịch vụ email không gửi được đến địa chỉ như vậy."
+  },
+  "emailLocalOther": {
+    "message": "Tên người dùng có ký tự ngoài chữ Latinh, chữ số và dấu thông thường. Một số dịch vụ email không gửi được đến địa chỉ như vậy."
+  },
+  "emailOpenMailApp": {
+    "message": "Mở ứng dụng email"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Kiểm tra văn bản đã chọn bằng Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Quét mã QR bằng Visilant"
+  },
+  "qrNotFound": {
+    "message": "Không tìm thấy mã QR trong ảnh"
+  },
+  "qrDecodeError": {
+    "message": "Không đọc được ảnh"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant không kiểm tra được mã ở đây. Hãy tải lại trang rồi quét lại. Nội dung mã:"
+  },
+  "qrPayloadType": {
+    "message": "Loại nội dung"
+  },
+  "qrTypeTel": {
+    "message": "Số điện thoại"
+  },
+  "qrTypeWifi": {
+    "message": "Mạng Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "Tin nhắn SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Vị trí"
+  },
+  "qrTypeText": {
+    "message": "Văn bản"
+  },
+  "checkFieldTitle": {
+    "message": "Kiểm tra liên kết, địa chỉ email hoặc mã QR"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Dán liên kết, tên miền hoặc địa chỉ email"
+  },
+  "checkFieldButton": {
+    "message": "Kiểm tra"
+  },
+  "checkFieldPasteHint": {
+    "message": "Hoặc dán hay thả ảnh mã QR vào đây"
+  },
+  "checkFieldInvalid": {
+    "message": "Không có gì để kiểm tra. Hãy nhập liên kết, tên miền hoặc địa chỉ email"
+  },
+  "checkFieldSelectFile": {
+    "message": "Chọn ảnh mã QR"
+  },
+  "emailPublicProvider": {
+    "message": "Dịch vụ email công cộng"
+  },
+  "emailPublicProviderHint": {
+    "message": "Ai cũng có thể đăng ký địa chỉ ở đây nên hãy xét tên người dùng thay vì chỉ nhìn tên miền."
+  },
+  "emailDisposableDomain": {
+    "message": "Dịch vụ email tạm thời"
+  },
+  "emailDisposableHint": {
+    "message": "Ai cũng có thể tạo địa chỉ ẩn danh ở đây trong vài giây. Doanh nghiệp thật hầu như không dùng địa chỉ như vậy."
+  },
+  "emailCaveatTitle": {
+    "message": "Bạn kiểm tra vì nhận được email đáng ngờ? Hãy đọc phần này trước"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Chỉ địa chỉ được kiểm tra, chưa kiểm tra nội dung hay máy chủ gửi thư. Kết quả trên không đảm bảo email an toàn."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Chỉ cần đổi một ký tự trong tên người dùng là có thể mạo danh. Nếu từng nhận thư từ người này, hãy so sánh hai địa chỉ."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Ngay cả tài khoản của người gửi thật cũng có thể bị chiếm. Hãy cân nhắc điều email yêu cầu bạn làm."
+  },
+  "emailCaveatLinks": {
+    "message": "Visilant cũng kiểm tra được liên kết hoặc mã QR trong thư. Trước khi mở một trang chưa từng dùng, hãy xem trên {virustotal-url} hoặc {urlscan} liệu có ai báo trang đó nguy hiểm chưa."
+  },
+  "emailCaveatAttachments": {
+    "message": "Đừng mở tệp đính kèm khi chưa chắc chắn. Hãy hỏi người bạn tin tưởng hoặc gửi tệp đến {virustotal-file}. Nếu còn nghi ngờ, tốt nhất đừng tải về."
+  },
+  "addressCompareTitle": {
+    "message": "So sánh với địa chỉ bạn tin cậy"
+  },
+  "addressCompareHint": {
+    "message": "Dán địa chỉ bạn biết là đúng, chẳng hạn từ một thư trước đó. Mọi điểm khác nhau sẽ được đánh dấu."
+  },
+  "addressComparePlaceholder": {
+    "message": "Địa chỉ trong thư trước"
+  },
+  "addressCompareChecked": {
+    "message": "Đang kiểm tra"
+  },
+  "addressCompareKnown": {
+    "message": "Tin cậy"
+  },
+  "addressCompareIdentical": {
+    "message": "Hai địa chỉ giống hệt nhau"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Hai địa chỉ chỉ khác chữ hoa và chữ thường. Tên miền không phân biệt hoa thường và máy chủ thư thường cũng xử lý tên người dùng như vậy."
+  },
+  "addressCompareDiffers": {
+    "message": "Hai địa chỉ khác nhau ở {n} ký tự"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Hai địa chỉ khác nhau ở 1 ký tự"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "Không thấy địa chỉ email trong văn bản này"
+  },
+  "emailListsTitle": {
+    "message": "Địa chỉ email"
+  },
+  "emailListsDesc": {
+    "message": "Bổ sung các mục vào danh sách có sẵn dùng để kiểm tra địa chỉ email."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Dịch vụ email công cộng"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Mỗi dòng một tên miền, bao gồm cả tên miền phụ. Địa chỉ tại đây được ghi là dịch vụ email công cộng và không xét lượt truy cập."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Dịch vụ email tạm thời"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Mỗi dòng một tên miền, bao gồm cả tên miền phụ. Địa chỉ tại đây được ghi là dịch vụ email tạm thời và không xét lượt truy cập."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Danh sách dịch vụ email tạm thời"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Mỗi dòng một địa chỉ trỏ đến danh sách tên miền dạng văn bản thuần."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Danh sách dịch vụ email công cộng"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Mỗi dòng một địa chỉ trỏ đến danh sách tên miền dạng văn bản thuần. Tên miền chỉ có trong các danh sách này vẫn được xét theo lượt truy cập, kèm lưu ý ai cũng có thể đăng ký."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Cập nhật ngay"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Tên miền đã tải"
+  },
+  "emailDisposableUpdateError": {
+    "message": "Không tải được danh sách. Hãy kiểm tra địa chỉ"
+  },
+  "checkPanelTitle": {
+    "message": "Kiểm tra địa chỉ"
+  },
+  "closeDialog": {
+    "message": "Đóng"
+  },
+  "emailDomainLabel": {
+    "message": "Tên miền"
+  },
+  "externalLookupsTitle": {
+    "message": "Kiểm tra ở nơi khác"
+  },
+  "externalLookupsCaveat": {
+    "message": "Mỗi liên kết mở một trang khác trong thẻ nền. Trang đó sẽ thấy tên miền cần kiểm tra và địa chỉ IP của bạn."
+  },
+  "lookupServicesDesc": {
+    "message": "Mỗi dòng một mục, dạng Tên = https://example.com/check/{domain}. Chỉ chấp nhận liên kết HTTPS có {domain}. Để trống nếu không muốn hiện liên kết nào."
+  },
+  "lookupServicesNote": {
+    "message": "Chỉ liệt kê liên kết. Không gửi yêu cầu nào cho đến khi bạn nhấp."
+  },
+  "optionsVerbose": {
+    "message": "Giải thích"
+  },
+  "optionsVerboseDesc": {
+    "message": "Hiện một dòng giải thích như thế này dưới mỗi cài đặt trên trang."
+  },
+  "sectionReset": {
+    "message": "Khôi phục mặc định cho mục này"
+  },
+  "emailDisposableSources": {
+    "message": "nguồn"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "thất bại"
+  },
+  "welcomeTitle": {
+    "message": "Visilant đã sẵn sàng"
+  },
+  "welcomeSubtitle": {
+    "message": "Đã thiết lập sẵn một mục cho bạn."
+  },
+  "welcomeWhyTitle": {
+    "message": "Vì sao Visilant đọc lịch sử"
+  },
+  "welcomeWhyBody": {
+    "message": "Để cảnh báo về trang lạ, trước hết Visilant cần biết bạn thường dùng những trang nào. Vì vậy, Visilant đọc lịch sử trình duyệt một lần."
+  },
+  "welcomeStatusReading": {
+    "message": "Đang đọc lịch sử trình duyệt…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Đang lưu dữ liệu đã đọc…"
+  },
+  "welcomeStatusDone": {
+    "message": "Bạn sẽ không nhận cảnh báo trên các trang thường dùng. Các trang mới hoặc ít ghé thăm vẫn sẽ có cảnh báo."
+  },
+  "welcomeStatusFailed": {
+    "message": "Quá trình nhập chưa xong nên Visilant vẫn coi mọi trang là mới. Bạn có thể nhập lại."
+  },
+  "welcomeStatusCancelled": {
+    "message": "Quá trình nhập dừng trước khi hoàn tất. Bạn có thể nhập lại."
+  },
+  "welcomeDetailsRunning": {
+    "message": "Đã đếm lượt truy cập. Ngày truy cập đầu tiên và số ngày sử dụng vẫn đang được bổ sung nên có thể bạn sẽ thấy cảnh báo cả trên trang quen."
+  },
+  "welcomeKeepOpen": {
+    "message": "Bạn có thể đóng trang này và tiếp tục duyệt web. Nếu bạn đóng cả trình duyệt, lần sau quá trình nhập sẽ tiếp tục từ chỗ đã dừng."
+  },
+  "welcomeTabDone": {
+    "message": "Đã nhập xong"
+  },
+  "welcomeDetailsFailed": {
+    "message": "Đã đếm lượt truy cập nhưng chưa bổ sung xong ngày truy cập đầu tiên và số ngày sử dụng. Trước khi xong, trang quen cũng có thể hiện cảnh báo."
+  },
+  "welcomeSavedTitle": {
+    "message": "Thông tin đã lưu"
+  },
+  "welcomeSavedHostname": {
+    "message": "tên máy chủ của trang, chẳng hạn example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "số lần bạn đã truy cập"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "ngày truy cập đầu tiên được ghi nhận"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "thời điểm truy cập gần nhất"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "số ngày riêng biệt bạn đã truy cập"
+  },
+  "welcomeSavedRetention": {
+    "message": "Trình duyệt xóa dần lịch sử cũ nên trang bạn dùng nhiều năm có thể hiện ít lượt hơn và ngày đầu muộn hơn dự kiến. Từ giờ Visilant sẽ tự đếm."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Không cần đọc nên chưa đọc bất kỳ dữ liệu nào."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Vì sao ban đầu chưa có thông báo"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant cảnh báo về trang lạ, nhưng trình duyệt này không cho tiện ích đọc lịch sử. Ban đầu, cả trang bạn dùng nhiều năm như trang ngân hàng cũng bị coi là lạ cho đến khi bạn truy cập đủ nhiều."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Thông tin ghi lại khi bạn duyệt web"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Chỉ ghi từ lần đầu bạn mở một trang, không ghi lại các lượt trước đó."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Thông tin không lưu"
+  },
+  "welcomeNotSaved": {
+    "message": "Địa chỉ và tiêu đề trang, nội dung tìm kiếm và mọi thứ bạn nhập."
+  },
+  "welcomeStorageTitle": {
+    "message": "Nơi lưu dữ liệu"
+  },
+  "welcomeStorageBody": {
+    "message": "Trong trình duyệt này, trên thiết bị này. Visilant không có máy chủ hay tài khoản. Bạn có thể xóa mọi thứ trong cài đặt."
+  },
+  "welcomeOpenSettings": {
+    "message": "Mở cài đặt"
+  },
+  "welcomeDone": {
+    "message": "Xong"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Bạn nên xem qua phần cài đặt"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant không thu thập dữ liệu sử dụng nên mặc định chỉ là ước đoán của người phát triển về điều phù hợp với đa số. Bạn có thể chỉnh lý do, thời điểm và cách cảnh báo."
+  },
+  "emailMailSitesLabel": {
+    "message": "Trang đọc email"
+  },
+  "emailMailSitesDesc": {
+    "message": "Mỗi dòng ghi nơi đọc thư của một tên miền theo dạng gmail.com = mail.google.com. Các dịch vụ phổ biến đã có sẵn."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Danh sách trang đọc email"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Mỗi dòng một địa chỉ trỏ đến danh sách có định dạng như trên."
+  },
+  "mailSiteLabel": {
+    "message": "Đọc thư tại"
+  },
+  "mailSiteNote": {
+    "message": "Thư cho tên miền này được đọc trên trang ghi ở đây, vì thế lượt truy cập trang đó có ý nghĩa hơn lượt vào chính tên miền."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Một số trang đã được dùng từ trước khi lịch sử còn lưu"
+  },
+  "familiarityNoDatesText": {
+    "message": "trang thiếu số ngày sử dụng hoặc ngày đầu và trình duyệt không còn lưu dữ liệu này. Các trang đó sẽ tiếp tục không đạt hai tiêu chí trên."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Một số trang đã được dùng từ trước khi có Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "trang thiếu số ngày sử dụng hoặc ngày đầu và trình duyệt không cho tiện ích đọc lịch sử để bổ sung. Các trang đó sẽ tiếp tục không đạt hai tiêu chí trên."
+  },
+  "settingsNotSaved": {
+    "message": "Không lưu được thay đổi. Trình duyệt từ chối lưu vì lý do sau: {reason}. Hãy thử lại."
+  },
+  "settingsNotSavedFull": {
+    "message": "Không lưu được thay đổi vì bộ nhớ cài đặt đồng bộ đã đầy. Hãy rút ngắn một danh sách bên dưới rồi thử lại."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Không lưu được thay đổi vì trình duyệt giới hạn số lần thay đổi trong thời gian ngắn. Đợi vài phút rồi thử lại."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Không lưu được thay đổi và trình duyệt không nêu lý do. Hãy thử lại."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Không lưu được thay đổi vì phần lưu cài đặt của Visilant không phản hồi. Hãy tải lại trang. Nếu vẫn không được, hãy tắt rồi bật lại Visilant trong trang tiện ích của trình duyệt."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "mục khác không giống địa chỉ email nên chưa được kiểm tra"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} người nhận · {domains} tên miền"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} người nhận · 1 tên miền"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Tên người dùng @ Tên miền"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Rê trỏ chuột lên một tên miền hoặc mở một địa chỉ để hiện {frame} quanh mọi tên miền trùng nhau. Nếu không thấy khung thì không có địa chỉ nào khác cùng tên miền."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "khung tím"
+  },
+  "emailRecipientsChoose": {
+    "message": "Chọn một địa chỉ phía trên để xem lớn hơn và so sánh với địa chỉ bạn tin tưởng."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · người nhận thứ {n} trong {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Người nhận chính. Tất cả những ai nhận được thư đều thấy địa chỉ này."
+  },
+  "emailFieldCcHelp": {
+    "message": "Nhận bản sao để nắm thông tin. Tất cả những ai nhận được thư đều thấy địa chỉ này."
+  },
+  "emailFieldBccHelp": {
+    "message": "Nhận bản sao ẩn. Không ai khác nhận được thư thấy địa chỉ này."
+  },
+  "cautionsOne": {
+    "message": "1 điểm cần lưu ý"
+  },
+  "cautionsMany": {
+    "message": "{n} điểm cần lưu ý"
+  },
+  "emailFieldTo": {
+    "message": "Đến"
+  },
+  "emailFieldCc": {
+    "message": "Cc"
+  },
+  "emailFieldBcc": {
+    "message": "Bcc"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Đang kiểm tra trang"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "Thao tác dán đang tạm dừng để kiểm tra trang. Chưa có gì được dán."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Lúc đầu Visilant coi đây là trang lạ nên đã chặn dán. Chưa có gì được dán. Các lượt truy cập sau đó đã khiến trang trở nên quen thuộc. Hãy dán lại."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Thiết bị kiểm tra không kịp nên đã chặn thao tác dán. Chưa có gì được dán. Đây là trang quen. Hãy dán lại."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Thiết bị kiểm tra không kịp nên đã chặn thao tác dán. Chưa có gì được dán. Bạn đã tắt cảnh báo cho trang này. Hãy dán lại."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Trang bạn đang mở"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "Không kiểm tra được trang"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Chưa có gì được dán. Visilant chưa kiểm tra được trang này. Bạn có thể tải lại trang để thử lại nhưng nội dung đã nhập có thể mất. Nếu chắc chắn mình đang ở đúng trang, hãy nhấn “Cho phép dán” rồi dán lại."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Đã hiểu"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant tự mở liên kết trong nền như khách chưa đăng nhập. Thông tin đăng nhập của bạn không được gửi đi, nhưng mọi trang trên đường đi, kể cả trang cuối, sẽ thấy một lượt truy cập từ địa chỉ IP của bạn. Nếu chỉ cần mở liên kết là xác nhận email hay hủy đăng ký, thao tác đó sẽ được thực hiện. Liên kết dùng một lần có thể mất hiệu lực. Đôi khi Visilant không tìm được đích vì trang phải được mở bằng trình duyệt thật trước."
+  },
+  "addressSpellingHelp": {
+    "message": "Tên miền có chữ ngoài các chữ Latinh cơ bản từ a đến z có hai dạng: dạng dễ đọc và dạng mã hóa Punycode chứa xn--. Cả hai là cùng một địa chỉ. Một số hệ chữ có ký tự giống hệt chữ Latinh, khiến trang giả trông như trang bạn biết. Với trang dùng ngôn ngữ đó, địa chỉ chứa xn-- là bình thường."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Kiểm tra liên kết email này"
+  },
+  "antiTamperingParentRule": {
+    "message": "Đã tắt cho toàn trang. Khi bật lại, cũng sẽ áp dụng cho toàn trang:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Đã tắt cảnh báo cho trang này"
+  },
+  "ignoredSiteResume": {
+    "message": "Bật"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Bạn chọn không nhận cảnh báo cho trang này nữa. Bật lại để nhận cảnh báo khi nhập, sao chép và dán."
+  },
+  "warningsActiveNotice": {
+    "message": "Đã bật cảnh báo cho trang này"
+  },
+  "warningsActiveTooltip": {
+    "message": "Cảnh báo khi nhập, sao chép và dán đang bật tại đây. Nếu tắt, cả ba sẽ ngừng trên trang này cho đến khi bạn bật lại từ cửa sổ này."
+  },
+  "ignoredSiteSilence": {
+    "message": "Tắt"
+  },
+  "silencedSitesTitle": {
+    "message": "Trang đã tắt cảnh báo"
+  },
+  "silencedFamiliarNote": {
+    "message": "Các trang đã quen nên dù sao cũng không hiện cảnh báo:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Xóa khỏi danh sách"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Xóa trang khỏi danh sách khi đã quen"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Xóa ngay các trang đã quen, sau đó xóa từng trang ở lần truy cập tiếp theo khi đã quen. Nhờ vậy, nếu siết tiêu chí sau này, cảnh báo có thể trở lại. Trang đã quen lúc bạn tắt cảnh báo vẫn được giữ."
+  },
+  "silencedSitesDesc": {
+    "message": "Mỗi dòng là một trang bạn đã tắt cảnh báo trong cửa sổ Visilant. Xóa dòng để bật lại cảnh báo."
+  },
+  "silencedSitesRejected": {
+    "message": "Chưa lưu vì đây không phải tên trang:"
+  },
+  "addressCharInvisible": {
+    "message": "Ký tự vô hình $1. Ký tự này thuộc địa chỉ dù bạn không nhìn thấy."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 không phải chữ a đến z, số 0 đến 9 hay dấu gạch nối"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 không phải chữ Latinh, chữ số hoặc dấu thông thường"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 trông như dấu chấm nhưng là ký tự khác"
+  },
+  "addressTrailingDot": {
+    "message": "Có dấu chấm ở cuối cùng. Địa chỉ vẫn dẫn đến cùng một trang."
+  },
+  "familiarityFactPassed": {
+    "message": "Đạt"
+  },
+  "familiarityFactFailed": {
+    "message": "Không đạt"
+  },
+  "familiarityFactResult": {
+    "message": "Kết quả"
+  },
+  "framesTurnOff": {
+    "message": "Ẩn khung quanh từng phần địa chỉ, hiện đang bật"
+  },
+  "framesTurnOn": {
+    "message": "Hiện khung quanh từng phần địa chỉ, hiện đang tắt"
+  },
+  "addressDisplayGroup": {
+    "message": "Cách hiển thị địa chỉ"
+  },
+  "linkInterceptCancel": {
+    "message": "Không mở"
+  },
+  "statusChecking": {
+    "message": "Đang kiểm tra"
+  },
+  "popupTextSize": {
+    "message": "Cỡ chữ"
+  },
+  "popupTextSmaller": {
+    "message": "Giảm cỡ chữ"
+  },
+  "popupTextLarger": {
+    "message": "Tăng cỡ chữ"
+  },
+  "addressFramesLabel": {
+    "message": "Khung quanh từng phần địa chỉ"
+  },
+  "addressPartsAsk": {
+    "message": "Ý nghĩa từng phần của địa chỉ"
+  },
+  "addressPartUserText": {
+    "message": "Chủ tên miền cấp tên này. Với dịch vụ email công cộng, ai cũng có thể tự chọn."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Các cấp đứng trước tên trang"
+  },
+  "addressPartLevelsText": {
+    "message": "Chủ trang có thể viết bất cứ gì ở đây và thay đổi bất kỳ lúc nào. Tên quen xuất hiện ở đây không chứng minh được gì."
+  },
+  "addressPartNameTitle": {
+    "message": "Tên riêng của trang"
+  },
+  "addressPartNameText": {
+    "message": "Khi người đăng ký còn giữ tên này, không ai khác có thể dùng cùng tên dưới đuôi {ending}"
+  },
+  "addressPartEndingTitle": {
+    "message": "Phần đuôi"
+  },
+  "addressPartEndingText": {
+    "message": "Người đăng ký tên chọn đuôi từ danh sách. Phần này không cho biết ai là chủ trang."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Nền tảng ai cũng có thể tạo trang"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} là một người dùng trên nền tảng, không phải chính nền tảng."
+  },
+  "addressFramesLegend": {
+    "message": "Địa chỉ được chia thành từng phần. Khung cho biết mỗi phần thuộc về ai:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Nét đứt: các cấp đứng trước tên trang."
+  },
+  "addressFramesLegendName": {
+    "message": "Nét liền có nền màu: tên riêng của trang."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Khung xám bo tròn: phần đuôi."
+  },
+  "addressFramesLegendTones": {
+    "message": "Khung đỏ đánh dấu phần có dấu hiệu nguy hiểm, khung cam đánh dấu phần cần lưu ý."
+  },
+  "addressFramesDesc": {
+    "message": "Đóng khung từng phần địa chỉ, dùng khung đậm hơn cho phần cho biết chủ trang. Nếu tắt, phần này được in đậm."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Chuỗi dài như vậy có thể đẩy tên trang thật ra ngoài tầm nhìn."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "Không có tên trang để nhận diện."
+  },
+  "emailFieldSubject": {
+    "message": "Chủ đề"
+  },
+  "emailFieldBody": {
+    "message": "Nội dung"
+  },
+  "emailRemotePublicHint": {
+    "message": "Danh sách bạn tải về cho biết đây là dịch vụ email công cộng, ai cũng đăng ký được. Visilant vẫn đánh giá theo lượt truy cập."
+  },
+  "redFlagsOne": {
+    "message": "1 dấu hiệu nguy hiểm"
+  },
+  "redFlagsMany": {
+    "message": "{n} dấu hiệu nguy hiểm"
+  },
+  "linkInterceptHeading": {
+    "message": "Dừng và hỏi trước khi mở liên kết"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Hộp thoại sẽ hiện những gì Visilant biết về liên kết trước khi mở. Nếu không có lý do nào đã chọn ở đây, liên kết sẽ mở ngay."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Khi có từ {n} dấu hiệu nguy hiểm trở lên"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Dấu hiệu nguy hiểm là thủ thuật trong liên kết như tên mồi trước @, tên miền nổi tiếng lồng trong tên miền khác, trộn nhiều hệ chữ, dùng thẳng IP công cộng, tên bắt chước trang quen hoặc chữ chỉ trang khác. Liên kết vẫn bị chặn dù dẫn tới trang quen."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Khi đi qua dịch vụ rút gọn liên kết"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Liên kết rút gọn giấu đích đến. Bạn có thể lần theo trong hộp thoại để xem đích thực sự."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Liên kết nằm trong khung riêng trên trang nên Visilant không tự mở được. Cho phép chưa có nghĩa là đã mở. Hãy nhấp lại trong vòng một phút."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Áp dụng cả trên trang của dịch vụ"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Một số trang chuyển mọi liên kết qua dịch vụ riêng, như X dùng t.co. Nếu bỏ chọn, tại đó chỉ chặn các liên kết này khi có dấu hiệu nguy hiểm."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Khi dẫn đến trang web lạ"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "Trên trang bạn mới dùng, phần lớn liên kết có thể bị chặn. Dù bỏ chọn, bạn vẫn nhận cảnh báo khi nhập nội dung trên trang lạ."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Dấu hiệu nguy hiểm trong liên kết"
+  },
+  "listOr": {
+    "message": "hoặc"
+  },
+  "mailLinkHeading": {
+    "message": "Liên kết email"
+  },
+  "mailLinkNoAddress": {
+    "message": "Không có địa chỉ để kiểm tra. Nội dung liên kết:"
+  },
+  "helpButtonLabel": {
+    "message": "Tìm hiểu thêm"
+  },
+  "emailForwardingDomain": {
+    "message": "Dịch vụ chuyển tiếp email"
+  },
+  "emailForwardingHint": {
+    "message": "Thư gửi đến địa chỉ này được chuyển sang hộp thư khác nên không thể dựa vào địa chỉ để biết ai thực sự nhận thư."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Dịch vụ chuyển tiếp email"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Mỗi dòng một tên miền, bao gồm cả tên miền phụ. Địa chỉ tại đây được ghi là dịch vụ chuyển tiếp email và không xét lượt truy cập."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Bạn định gửi thư đến đây? Người cung cấp địa chỉ giữ kín địa chỉ thật, thường chỉ để tránh thư rác, nhưng bạn không biết ai sẽ đọc thư của mình."
+  },
+  "emailAddressDetails": {
+    "message": "Chi tiết địa chỉ"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Xem chi tiết địa chỉ trong thẻ mới"
+  }
+}

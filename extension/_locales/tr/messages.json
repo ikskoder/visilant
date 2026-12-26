@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Ziyaret geçmişinizi kullanarak sizi benzer harflerle adres taklidi yapan veya başka siteleri kopyalayan sahte sitelerden korur"
+  },
+  "securityWarning": {
+    "message": "Tanımadığınız site"
+  },
+  "inputWarningMessage": {
+    "message": "Tanımadığınız bir siteye yazı yazıyorsunuz. Parolanızı veya kart bilgilerinizi girmeden önce tarayıcının araç çubuğundan ya da uzantılar menüsünden Visilant’ı açıp doğru sitede olduğunuzu kontrol edin."
+  },
+  "copyAction": {
+    "message": "Kopyala"
+  },
+  "copyDone": {
+    "message": "Kopyalandı"
+  },
+  "copyFailed": {
+    "message": "Burada kopyalanamadı"
+  },
+  "copyWarningMessage": {
+    "message": "Tanımadığınız bir sitede az önce bir şey kopyalandı. Panodaki içerik seçtiğinizden farklı olabilir. Önemli bir yere yapıştırmadan önce kontrol edin."
+  },
+  "avoidShell": {
+    "message": "Site bazı tuşlara basıp ardından örneğin Çalıştır kutusuna veya terminale bir şey yapıştırmanızı isterse yapmayın. Bu işlem, başkasının bilgisayarınızı ele geçirmesini sağlayabilecek bir komut çalıştırır."
+  },
+  "verifyContent": {
+    "message": "Gerçekte ne kopyalandığını görmek için önce bir nota yapıştırın."
+  },
+  "warningSilenceHint": {
+    "message": "Bu sitenin uyarılarını kapatmak için araç çubuğundan veya uzantılar menüsünden Visilant’ı açın. Bir site sizden uyarıları kapatmanızı istiyorsa bu bir dolandırıcılıktır."
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "onThisPage": {
+    "message": "Bu sayfada"
+  },
+  "generalSettings": {
+    "message": "Genel"
+  },
+  "familiaritySettings": {
+    "message": "Siteyi tanıma kuralları"
+  },
+  "familiarityIntro": {
+    "message": "Bir sitenin ne zaman tanıdık sayılacağını belirler. Uyarılar, simge rengi, bağlantı kontrolleri ve yapıştırmanın bekletilmesi bu karara bağlıdır."
+  },
+  "familiarityVisits": {
+    "message": "Ziyaretler"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Siteyi kaç kez kullandığınız. Tıklama, dokunma, yazma veya kaydırma ziyaret sayılır. Sayfayı açmak ya da yenilemek tek başına yetmez. Bir dakika içindeki ziyaretler tek ziyaret sayılır."
+  },
+  "familiarityActiveDays": {
+    "message": "Etkin günler"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Siteyi kullandığınız farklı günler. Aynı öğleden sonra yapılan on ziyaret 1 gün sayılır."
+  },
+  "familiarityAge": {
+    "message": "İlk ziyaretten beri"
+  },
+  "familiarityVisitsCompact": {
+    "message": "En az {n} ziyaret"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "En az {n} etkin gün"
+  },
+  "familiarityAgeCompact": {
+    "message": "İlk ziyaretten beri en az {n} gün"
+  },
+  "familiarityAgeDesc": {
+    "message": "Kaydedilen ilk ziyaretinizden bu yana geçen gün sayısı."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "en az"
+  },
+  "familiarityVisitsUnit": {
+    "message": "ziyaret"
+  },
+  "familiarityDaysUnit": {
+    "message": "gün"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Gereken en az:"
+  },
+  "familiarityModeLabel": {
+    "message": "Kaç koşul sağlanmalı"
+  },
+  "familiarityModeAll": {
+    "message": "Etkin koşulların tümü"
+  },
+  "familiarityModeAny": {
+    "message": "Herhangi biri"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Belirli sayıda koşul"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Sağlanması gereken koşul sayısı"
+  },
+  "familiarityKeepOne": {
+    "message": "En az bir koşul açık kalmalı."
+  },
+  "familiarityShowThresholds": {
+    "message": "Her koşul için gereken değeri göster"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Sitenin kendi değerinin yanında o koşul için gereken en düşük değeri gösterir."
+  },
+  "familiarityFactCheck": {
+    "message": "Koşul"
+  },
+  "familiarityFactValue": {
+    "message": "Bu site"
+  },
+  "familiarityFactNeeded": {
+    "message": "En az"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Bazı sitelerde tarih bilgisi eksik"
+  },
+  "familiarityNeedsImportText": {
+    "message": "bu sitelerde etkin günler veya ilk ziyaret tarihi kaydedilmediği için ilgili koşullar sağlanmıyor. Geçmişin tamamını içe aktarırsanız eksikler giderilir."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Geçmişi içe aktarmaya git"
+  },
+  "displaySettings": {
+    "message": "Araç çubuğu simgesi"
+  },
+  "displaySettingsPinNote": {
+    "message": "Her iki ayar için de Visilant simgesini tarayıcının araç çubuğuna sabitleyin."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Bu tarayıcıda Visilant simgesi menüdeki Uzantılar bölümünde bulunur. Her iki ayar da buradaki simgeye uygulanır."
+  },
+  "dynamicIcon": {
+    "message": "Rengi değişen simge"
+  },
+  "dynamicIconDesc": {
+    "message": "Tanımadığınız sitelerde kırmızı, uyarılarını kapattığınız tanımadığınız sitelerde gri görünür."
+  },
+  "showBadge": {
+    "message": "Simgede sayaç"
+  },
+  "badgeContentLabel": {
+    "message": "Sayaçta gösterilecek değer"
+  },
+  "badgeContentDesc": {
+    "message": "Simgenin üzerindeki sayıyı seçin. Renk, sitenin tanıdık olup olmadığına göre değişir. Tanımadığınız bir sitenin uyarıları kapalıysa gri olur. Kapalı koşullar burada listelenmez."
+  },
+  "badgeContentVisits": {
+    "message": "Ziyaretler"
+  },
+  "badgeContentActiveDays": {
+    "message": "Etkin günler"
+  },
+  "badgeContentAge": {
+    "message": "İlk ziyaretten beri"
+  },
+  "badgeContentChecks": {
+    "message": "Sağlanan koşullar"
+  },
+  "showBadgeDesc": {
+    "message": "Açık olan siteye ait bir sayıyı simgenin üzerinde gösterir."
+  },
+  "notificationSettings": {
+    "message": "Uyarılar"
+  },
+  "showWarningNotification": {
+    "message": "Uyarıları göster"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Yalnızca tanımadığınız sitelerde ve aşağıda seçtiğiniz durumlarda."
+  },
+  "notificationStyle": {
+    "message": "Uyarıların gösterileceği yer"
+  },
+  "browserNotifications": {
+    "message": "Sistem bildirimi"
+  },
+  "browserNotificationsDesc": {
+    "message": "Sisteminiz sayfanın dışında gösterir. Siteler bu bildirime müdahale edemez. Rahatsız Etmeyin modu bildirimi sessize alır."
+  },
+  "inPageNotifications": {
+    "message": "Sayfada"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Sayfanın içinde gösterilir. Sisteminiz bunu sessize alamaz, ancak sahte bir site gizlemeye çalışabilir."
+  },
+  "bothNotifications": {
+    "message": "Her ikisi de"
+  },
+  "notificationStylePinNote": {
+    "message": "Her durumda Visilant simgesi sayfanın dışındadır. Hiçbir site onu susturamaz, kaldıramaz veya üzerine sahte bir simge çizemez. Bilgisayarda araç çubuğuna sabitlenmiş halde tutun."
+  },
+  "databaseManagement": {
+    "message": "Verileriniz"
+  },
+  "importing": {
+    "message": "İçe aktarılıyor…"
+  },
+  "importHistoryIntro": {
+    "message": "Zaten kullandığınız siteleri belirlemek için tarayıcı geçmişiniz bu cihazda okunur. Hiçbir yere veri gönderilmez."
+  },
+  "importStatusNever": {
+    "message": "Henüz hiçbir şey içe aktarılmadı. Aşağıdan başlatın."
+  },
+  "importStatusRunning": {
+    "message": "İçe aktarma sürüyor."
+  },
+  "importStatusComplete": {
+    "message": "Tarihler dahil tüm veriler içe aktarıldı."
+  },
+  "importStatusPartial": {
+    "message": "Ziyaret sayıları alındı. İlk ziyaret tarihlerini ve etkin günleri de eklemek için içe aktarmayı başlatın."
+  },
+  "importStatusInterrupted": {
+    "message": "İçe aktarma yarıda kaldı ve henüz sürdürülmedi. Yeniden başlatırsanız kaldığı yerden devam eder."
+  },
+  "importStatusCancelled": {
+    "message": "İçe aktarma tamamlanmadan durduruldu. Ziyaret sayıları eksik olabilir. Yeniden başlatın."
+  },
+  "importStatusFailed": {
+    "message": "Son içe aktarma hatayla sonuçlandı. Tekrar denemek için yeniden başlatın."
+  },
+  "importStatusUnsupported": {
+    "message": "Bu tarayıcı uzantılara geçmiş erişimi vermediğinden içe aktarılacak veri yok. Siteleri ziyaret ettikçe Visilant onları tanımaya başlar."
+  },
+  "importLastRun": {
+    "message": "Son içe aktarma"
+  },
+  "importSitesStored": {
+    "message": "site"
+  },
+  "importHistoryRun": {
+    "message": "Geçmişi yeniden içe aktar"
+  },
+  "importHistoryFirstRun": {
+    "message": "Geçmişi içe aktar"
+  },
+  "importHistoryRunDesc": {
+    "message": "Güvenle tekrarlayabilirsiniz. Sayılar karşılaştırılır, üst üste eklenmez. Uzun bir geçmiş biraz zaman alır. Okunan verileri kaybetmeden iptal edebilirsiniz."
+  },
+  "statsUnknown": {
+    "message": "kaydedilmedi"
+  },
+  "statsNoneYet": {
+    "message": "yok"
+  },
+  "statsImportHint": {
+    "message": "Bu bilgiyi tamamlamak için tarayıcı geçmişini içe aktarın"
+  },
+  "untrackedHostBadge": {
+    "message": "sayılmıyor"
+  },
+  "untrackedHostTitle": {
+    "message": "Buradaki ziyaretler sayılmaz"
+  },
+  "untrackedHostText": {
+    "message": "localhost veya printer.lan gibi adlar yalnızca tek bir ağda çalışır. İnternette kimse bu adları kaydettirip başka bir siteyi taklit edemez. Visilant buradaki ziyaretleri saymaz ve uyarı göstermez."
+  },
+  "untrackedIpBadge": {
+    "message": "IP adresi"
+  },
+  "untrackedIpTitle": {
+    "message": "Bu bir alan adı değil, IP adresi"
+  },
+  "untrackedIpText": {
+    "message": "Ev yönlendiriciniz gibi özel ağınızdaki bir cihaza ait adres. İnternetteki biri bu adrese sahip olamaz. Visilant buradaki ziyaretleri saymaz ve uyarı göstermez."
+  },
+  "resetData": {
+    "message": "Verileri sıfırla"
+  },
+  "visitsInfo": {
+    "message": "Site ziyaretleriyle ilgili tüm bilgiler"
+  },
+  "allSettings": {
+    "message": "Tüm ayarlar"
+  },
+  "resetSelectedData": {
+    "message": "Seçili verileri sıfırla"
+  },
+  "confirmReset": {
+    "message": "Sıfırlamayı onayla"
+  },
+  "confirmResetMessage": {
+    "message": "Aşağıdaki verileri sıfırlamak istediğinizden emin misiniz?"
+  },
+  "cannotBeUndone": {
+    "message": "Bu işlem geri alınamaz"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "reset": {
+    "message": "Sıfırla"
+  },
+  "languageSettings": {
+    "message": "Dil ayarları"
+  },
+  "selectLanguage": {
+    "message": "Dil seçin"
+  },
+  "languageEnglish": {
+    "message": "İngilizce"
+  },
+  "languageRussian": {
+    "message": "Rusça"
+  },
+  "languageUkrainian": {
+    "message": "Ukraynaca"
+  },
+  "showInputWarning": {
+    "message": "Yazarken veya yapıştırırken"
+  },
+  "showInputWarningDesc": {
+    "message": "Parolanızın, kart numaranızın veya kodunuzun yanlış siteye gitmesini bir uyarıyla önlemek için son fırsat."
+  },
+  "showCopyWarning": {
+    "message": "Siz veya site bir şey kopyaladığında"
+  },
+  "showCopyWarningDesc": {
+    "message": "Panoya seçtiğinizden farklı bir içerik, örneğin terminal komutu gelebilir. Sitenin bir düğmesine bastığınızda sizin için bir şey kopyalaması da buna dahildir."
+  },
+  "bothWarningTriggers": {
+    "message": "Her iki durumda da"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Tanımadığım sitelerde yapıştırmayı beklet"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Adresi kontrol edebilmeniz için ilk yapıştırma bekletilir. İzin verip yeniden yapıştırın. Bu sayfada tekrar sorulmaz. Yukarıdaki uyarılar kapalı olsa da çalışır."
+  },
+  "pasteInterceptTitle": {
+    "message": "Yapıştırma bekletildi"
+  },
+  "pasteInterceptMessage": {
+    "message": "Hiçbir şey yapıştırılmadı. Bu siteyi tanımıyorsunuz. Parola, kart numarası veya kod yapıştırıyorsanız önce doğru sitede olduğunuzu kontrol edin."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "“Yapıştırmaya izin ver” düğmesi bir sonraki yapıştırmayı geçirir. Düğmeye bastıktan sonra yeniden yapıştırın. Bu sayfada tekrar sorulmaz."
+  },
+  "pasteInterceptAllow": {
+    "message": "Yapıştırmaya izin ver"
+  },
+  "pasteInterceptCancel": {
+    "message": "Yapıştırma"
+  },
+  "pasteInterceptReveal": {
+    "message": "İçeriği göster"
+  },
+  "pasteInterceptHide": {
+    "message": "İçeriği gizle"
+  },
+  "pasteInterceptChars": {
+    "message": "karakter"
+  },
+  "pasteInterceptKindText": {
+    "message": "Metin"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Web adresi"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "E-posta adresi"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Rakamlar, örneğin kart numarası veya kod"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Ne zaman uyarı gösterilsin"
+  },
+  "currentDomain": {
+    "message": "Bu adres"
+  },
+  "checkedDomain": {
+    "message": "Kontrol edilen adres"
+  },
+  "baseDomain": {
+    "message": "Site"
+  },
+  "relatedDomains": {
+    "message": "Bu sitedeki adresler"
+  },
+  "foldTotal": {
+    "message": "toplam"
+  },
+  "foldMax": {
+    "message": "en yüksek"
+  },
+  "familySummaryTitle": {
+    "message": "Bu sitedeki tüm adreslerin özeti"
+  },
+  "shortenerHostNotice": {
+    "message": "Kısa bağlantı hizmeti. Bağlantıları her siteye gidebilir. Buradaki ziyaret geçmişiniz, hedef hakkında bilgi vermez."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Bu siteyle ilgili başka kayıt yok."
+  },
+  "listNumberLabel": {
+    "message": "Sayı"
+  },
+  "listShowLabel": {
+    "message": "Göster"
+  },
+  "listSortLabel": {
+    "message": "Sırala"
+  },
+  "sortByName": {
+    "message": "Ad"
+  },
+  "sortToName": {
+    "message": "Ada göre sırala – şu anda gösterilen sayıya göre"
+  },
+  "sortToNumber": {
+    "message": "Gösterilen sayıya göre sırala – şu anda ada göre"
+  },
+  "firstVisitOn": {
+    "message": "İlk ziyaret"
+  },
+  "sortOrderToAsc": {
+    "message": "Artan sırala – şu anda azalan"
+  },
+  "sortOrderToDesc": {
+    "message": "Azalan sırala – şu anda artan"
+  },
+  "caseToUpper": {
+    "message": "Büyük harfle göster – şu anda küçük harf"
+  },
+  "caseToLower": {
+    "message": "Küçük harfle göster – şu anda büyük harf"
+  },
+  "punycodeShowAscii": {
+    "message": "Kodlanmış biçimi göster (punycode) – şu anda okunabilir biçimde"
+  },
+  "punycodeShowUnicode": {
+    "message": "Okunabilir biçimi göster – şu anda kodlanmış biçimde (punycode)"
+  },
+  "domainOriginal": {
+    "message": "Okunabilir biçim"
+  },
+  "domainPunycode": {
+    "message": "Kodlanmış biçim (punycode)"
+  },
+  "current": {
+    "message": "Şu anki"
+  },
+  "noVisitData": {
+    "message": "Bu siteye henüz kayıtlı ziyaret yok."
+  },
+  "visitWebsite": {
+    "message": "Visilant’ın bildiklerini görmek için bir site açın"
+  },
+  "logoAlt": {
+    "message": "Visilant logosu"
+  },
+  "tamperingMessage": {
+    "message": "Bu sayfa Visilant’ın uyarılarını gizlemeye çalıştı. Sahte siteler bunu yapar, bazen gerçek sitelerde de yanlışlıkla olur. Buraya bir şey yazmadan önce araç çubuğundan veya uzantılar menüsünden Visilant’ı açıp siteyi kontrol edin."
+  },
+  "linkSafetySettings": {
+    "message": "Bağlantı kontrolü"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Bir bağlantıyı açmadan önce nereye gittiğini gösterir."
+  },
+  "linkSafetyEnabled": {
+    "message": "Bağlantıları kontrol et"
+  },
+  "linkTooltipTrigger": {
+    "message": "Bağlantı kontrolünü göster"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "İşaretçiyi üzerine getirince"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "İşaretçi bağlantının üzerinde durduğunda görünür. Kısa bağlantılar hemen takip ediliyorsa istek o anda gönderilir."
+  },
+  "linkHoverDelay": {
+    "message": "Kontrol görünmeden önce beklenecek süre"
+  },
+  "linkHoverDelayDesc": {
+    "message": "İşaretçinin bağlantının üzerinde ne kadar kalması gerektiği."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "sn"
+  },
+  "linkHoverDelayInstant": {
+    "message": "hemen"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Sağ tıklayınca (bağlam menüsü)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Bir bağlantıya sağ tıkladığınızda menüde “Bu bağlantıyı kontrol et” seçeneği görünür."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Telefonda kullanılamaz. Bağlantının üzerinde tutabileceğiniz bir işaretçi yok."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android için Firefox, uzantıların uzun basma menüsüne öğe eklemesine izin vermediği için kullanılamaz."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Bu cihazda işaretçi ve sağ tıklama yok. Kontrol yalnızca açılması durdurulan bağlantılarda görünür. Hangilerinin durdurulacağını aşağıdan seçin."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Bu tarayıcı, uzantıların uzun basma menüsüne öğe eklemesine izin vermiyor. Bu yüzden kontrol, işaretçi bağlantının üzerinde durduğunda görünür."
+  },
+  "linkShowVisitCount": {
+    "message": "Bağlantıları kontrol ederken siteyi tanıma verilerini göster"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Ziyaretlerin, etkin günlerin ve ilk ziyaretten beri geçen günlerin kontrol sonucuyla birlikte ne zaman gösterileceğini seçin."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Her zaman"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Hiçbir zaman"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Yalnızca tanımadığım sitelerde"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Yalnızca tanıdığım sitelerde"
+  },
+  "linkShortUrlSection": {
+    "message": "Kısa bağlantılar"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Hiç takip etme"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Düğmeye basınca takip et"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Bağlantı kontrolündeki düğmeye basana kadar hiçbir istek gönderilmez."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Hemen takip et"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Baktığınız her kısa bağlantı için tıklamasanız bile hemen istek gönderilir. Son site de buna dahildir."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Yalnızca siteyi değil, hedef adresin tamamını göster"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Yoldaki her adımı göster"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Bilinen kısa bağlantıların yanı sıra her bağlantıyı takip etme seçeneği sun"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Yerleşik listede bulunmayan kısaltma hizmetleri için kullanılır. “Hemen takip et” seçiliyse baktığınız her bağlantı için istek gönderilir."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Bağlantı kısaltma hizmeti listeleri"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Her satıra bir adres girin. Her adres, hizmetleri içeren bir düz metin listesine gitmelidir. Düğmeye bastığınızda indirilir."
+  },
+  "linkScopeMode": {
+    "message": "Etkin olduğu yerler"
+  },
+  "linkScopeModeDesc": {
+    "message": "Bağlantıların nerede kontrol edileceğini seçin. Beklenmedik bir bağlantı her yerde çıkabileceğinden tüm siteleri öneririz."
+  },
+  "linkScopeEverywhere": {
+    "message": "Tüm sitelerde"
+  },
+  "linkScopeWhitelist": {
+    "message": "Yalnızca bu sitelerde"
+  },
+  "linkScopeBlacklist": {
+    "message": "Bu siteler dışında her yerde"
+  },
+  "linkScopeDomains": {
+    "message": "Her satıra bir alan adı"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Her satıra bir tane girin. Alt alan adları da dahildir."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Tanıdığınız site"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Tanımadığınız site"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Hiç ziyaret edilmedi"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Bağlantı bir siteyi gösteriyor ama başka bir siteye gidiyor."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Görünen"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Gittiği yer"
+  },
+  "addressMeantToReadAs": {
+    "message": "Şöyle okunması amaçlanmış"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ öncesindeki yanıltıcı adı dikkate almayın"
+  },
+  "domainMarkerIpHost": {
+    "message": "Alan adı yerine IP adresi"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} üzerinde herkes site açabilir. Bu siteyi platformun kendisi yönetmiyor."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} gibi görünmesi sağlanmış ama gerçek site {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Çok fazla alt alan adı düzeyi var"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Adresin aynı bölümünde farklı alfabeler kullanılmış"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Tüm harfler Latin harflerine benziyor. Kullanılan yazı: {alphabet}"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Latin harfleriyle yazılmış bir ad gibi okunuyor ama farklı bir adres."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Latin harfli {ending} uzantısından önceki {name} adında kullanılan yazı: {alphabet}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{name} adında {alphabet} yazısı, {ending} uzantısında ise {endingAlphabet} yazısı kullanılmış"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "{name} adında {alphabet} yazısı, {ending} uzantısında ise başka bir alfabe kullanılmış"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant, ad ve uzantının aynı alfabeyle yazılmasını bekler."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant, {alphabet} yazısıyla yazılmış bir adın uzantısının da aynı yazıyı kullanmasını bekler. Örneğin {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Kiril"
+  },
+  "scriptGreek": {
+    "message": "Yunan"
+  },
+  "scriptArmenian": {
+    "message": "Ermeni"
+  },
+  "scriptGeorgian": {
+    "message": "Gürcü"
+  },
+  "scriptHebrew": {
+    "message": "İbrani"
+  },
+  "scriptArabic": {
+    "message": "Arap"
+  },
+  "scriptDevanagari": {
+    "message": "Devanagari"
+  },
+  "scriptBengali": {
+    "message": "Bengal"
+  },
+  "scriptThai": {
+    "message": "Tay"
+  },
+  "scriptCjk": {
+    "message": "Çin, Japon veya Kore"
+  },
+  "scriptOther": {
+    "message": "Latin dışı"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "tanıdığınız site"
+  },
+  "lookalikeWhoProvider": {
+    "message": "tanınmış e-posta hizmeti"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Bazı karakterler benzerleriyle değiştirilerek {who} {site} taklit edilmiş olabilir"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Bir iki harf değiştirilerek {who} {site} taklit edilmiş olabilir"
+  },
+  "lookalikeReasonContains": {
+    "message": "Ek metin kullanılarak {who} {site} taklit edilmiş olabilir"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Bu adres {who} {site} gibi görünebilir ama gerçek site {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Uzantı değiştirilerek {who} {site} taklit edilmiş olabilir"
+  },
+  "verdictUnchecked": {
+    "message": "Kontrol edilmedi"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Bağlantı kontrol edilmedi"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant şu anda bu siteyi kontrol edemediği için daha önce ziyaret edip etmediğinizi söyleyemiyor. Sayfayı yenilemek genelde sorunu çözer."
+  },
+  "linkInterceptOpen": {
+    "message": "Bağlantıyı aç"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Yeni sekmede aç"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Bu bağlantıya izin ver"
+  },
+  "mismatchVisitsHidden": {
+    "message": "ayarlardan gizlendi"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Yerel ağınıza giden bağlantı"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Bu bağlantı internetteki bir site yerine bilgisayarınıza veya ağınızdaki bir cihaza, örneğin yönlendiricinize gider. Bir web sayfası böyle bir bağlantıyla cihazın ayarlarını değiştirebilir."
+  },
+  "linkInterceptTitle": {
+    "message": "Bağlantı tanımadığınız bir siteye gidiyor"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Kısa bağlantı"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Bağlantı kontrolü"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Sık kullandığınız bir siteye gitmek istiyorsanız bu, parolanızı veya paranızı çalmak için hazırlanmış bir kopya olabilir. Siteyi her zamanki gibi yer iminden veya adresini yazarak açın."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Site bilgileri"
+  },
+  "linkInterceptContinue": {
+    "message": "Yine de aç"
+  },
+  "linkInterceptStatus": {
+    "message": "Durum"
+  },
+  "linkTooltipDestination": {
+    "message": "Hedef"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Site bilgilerini yeni sekmede aç"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Bu bağlantıyı kontrol et"
+  },
+  "linkTooltipShortener": {
+    "message": "Kısa bağlantı"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Gerçek hedef"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Bağlantı takip ediliyor…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Bağlantı kendi ağınızdaki bir yönlendiriciye veya yakınınızdaki bir bilgisayara gidiyor. Visilant burada durduğu için son hedef bilinmiyor."
+  },
+  "linkTooltipResolveError": {
+    "message": "Bağlantının nereye gittiği bulunamadı"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant bağlantıyı takip etti. Bağlantı aynı sitede kaldı."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "Kısa bağlantının hedefi bulunamadı. Bağlantı bozuk olabilir veya hizmet kontrolü engellemiş olabilir."
+  },
+  "linkResolveTry": {
+    "message": "Hedefi bulmayı dene"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Kısa bağlantı takip edilirken son site dahil yoldaki her siteye istek gönderilir. Her site IP adresinizden bir ziyaret görür. Tek kullanımlık bağlantılar geçersiz olabilir. Sayfa görüntülenmez, betik çalıştırılmaz."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Tekrar dene"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Bağlantının gerçekte nereye gittiği gizli."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Yönlendirme adımları"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "büyük olasılıkla"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant bu bağlantıyı oturum açmadan kontrol etti. Site, oturum açmış kişilere farklı bir sayfa gösterebilir. Bu yüzden başka bir yere gidebilirsiniz. Bazı sayfalar da yalnızca gerçek bir tarayıcıda açıldıktan sonra yönlendirir. Visilant sayfayı bu şekilde açmaz."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Bağlantı kısaltma hizmeti olarak işaretle"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Eklediğiniz bağlantı kısaltma hizmetleri"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Her satıra bir tane girin. Alt alan adları da dahildir. Yerleşik listeye eklenir."
+  },
+  "antiTamperingSettings": {
+    "message": "Uyarıların gizlenmesine karşı koruma"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Bir sayfa Visilant uyarılarını gizlediğinde sizi uyarır. Yanlış alarma yol açan gerçek siteleri aşağıya ekleyebilirsiniz. Listedeki siteler uyarıları fark edilmeden gizleyebilir. Yalnızca güvendiğiniz siteleri ekleyin."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Hariç tutulan alan adları"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Her satıra bir tane girin. Alt alan adları da dahildir. Bu sitelerde uyarıların gizlenmesine karşı koruma kapalıdır."
+  },
+  "antiTamperingProtected": {
+    "message": "Sitenin Visilant uyarılarını gizleyip gizlemediği izleniyor"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Sitenin Visilant uyarılarını gizleyip gizlemediği izlenmiyor"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Kapat"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Aç"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant, sayfanın uyarıları gizleyip gizlemediğini izler. Sahte bir site uyarıları gizleyebilir."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant bu siteyi izliyor. Site uyarıları gizlerse haberiniz olacak. Yalnızca yanlış alarm veren ve iyi tanıdığınız sitelerde kapatın. Sahte bir site bunu kapatmanızı ister."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant bu siteyi izlemiyor. Site uyarıları gizlerse bunu fark edemez. Yanlış alarmlar sona erdiğinde yeniden açın."
+  },
+  "themeSettings": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Sistem"
+  },
+  "themeLight": {
+    "message": "Açık"
+  },
+  "themeDark": {
+    "message": "Koyu"
+  },
+  "emailTooltipTitle": {
+    "message": "E-posta adresi"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Bağlantı bir adresi gösteriyor ama e-posta başka bir adrese gidiyor."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Gönderileceği adres"
+  },
+  "emailMismatchHowTo": {
+    "message": "Farklı kısımlar ayrı sütunlarda gösterilir. Aynı kısımlar iki sütunu kaplayacak şekilde bir kez gösterilir."
+  },
+  "emailUsernameLabel": {
+    "message": "Kullanıcı adı"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Bağlantı metninde yok"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Gönderileceği adres ({n}/{total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Kimse bu alan adını açmadığından ziyaretlere göre değerlendirilmez"
+  },
+  "emailTooltipParams": {
+    "message": "Önceden doldurulmuş ileti alanları"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Alan adının ortasında bilinen bir uzantı var"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "Kullanıcı adında görünmeyen bir karakter var. Bu karakter olmadan aynı görünen adres farklı bir adrestir."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Kullanıcı adında görünmeyen {n} karakter var. Bu karakterler olmadan aynı görünen adres farklı bir adrestir."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Kullanıcı adındaki 1 harf Latin harfine benziyor ama {alphabet} yazısına ait."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "Kullanıcı adındaki {n} harf Latin harflerine benziyor ama {alphabet} yazısına ait."
+  },
+  "emailLocalReadsAs": {
+    "message": "{reads} gibi okunuyor ama farklı bir adres."
+  },
+  "emailLocalPassesFor": {
+    "message": "Latin harfleriyle yazılmış bir kullanıcı adına benziyor ama farklı bir ad."
+  },
+  "emailLocalStyled": {
+    "message": "Kullanıcı adında sıradan harf veya rakamların geniş ya da süslü biçimleri var. {reads} gibi okunuyor ama farklı bir adres."
+  },
+  "emailLocalMixed": {
+    "message": "Kullanıcı adında Latin harfleriyle {alphabet} yazısı bir arada kullanılmış. Bazı e-posta hizmetleri böyle bir adrese ileti gönderemez."
+  },
+  "emailLocalMarks": {
+    "message": "Kullanıcı adında a ile z arasındaki düz harflerde bulunmayan işaretler var. İşaretler kaldırılınca ortaya çıkan {plain} farklı bir adres."
+  },
+  "emailLocalScript": {
+    "message": "Kullanıcı adında Latin harfleri yerine {alphabet} yazısı kullanılmış. Bazı e-posta hizmetleri böyle bir adrese ileti gönderemez."
+  },
+  "emailLocalOther": {
+    "message": "Kullanıcı adında temel Latin harfleri, rakamlar ve simgeler dışında karakterler var. Bazı e-posta hizmetleri böyle bir adrese ileti gönderemez."
+  },
+  "emailOpenMailApp": {
+    "message": "E-posta uygulamasını aç"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Seçili metni Visilant ile kontrol et"
+  },
+  "contextMenuDecodeQr": {
+    "message": "QR kodunu Visilant ile tara"
+  },
+  "qrNotFound": {
+    "message": "Bu görselde QR kodu bulunamadı"
+  },
+  "qrDecodeError": {
+    "message": "Görsel okunamadı"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant bu kodu burada kontrol edemedi. Sayfayı yenileyip tekrar tarayın. Kodun içeriği:"
+  },
+  "qrPayloadType": {
+    "message": "İçerik türü"
+  },
+  "qrTypeTel": {
+    "message": "Telefon numarası"
+  },
+  "qrTypeWifi": {
+    "message": "Wi-Fi ağı"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Konum"
+  },
+  "qrTypeText": {
+    "message": "Metin"
+  },
+  "checkFieldTitle": {
+    "message": "Bağlantı, e-posta adresi veya QR kodu kontrol edin"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Bağlantı, alan adı veya e-posta adresi yapıştırın"
+  },
+  "checkFieldButton": {
+    "message": "Kontrol et"
+  },
+  "checkFieldPasteHint": {
+    "message": "Ya da QR kodu görselini buraya yapıştırın veya sürükleyip bırakın"
+  },
+  "checkFieldInvalid": {
+    "message": "Kontrol edilecek bir şey yok. Bağlantı, alan adı veya e-posta adresi girin"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR kodu görseli seçin"
+  },
+  "emailPublicProvider": {
+    "message": "Herkese açık e-posta hizmeti"
+  },
+  "emailPublicProviderHint": {
+    "message": "Buradan herkes adres alabilir. Bu nedenle alan adı yerine kullanıcı adına bakın."
+  },
+  "emailDisposableDomain": {
+    "message": "Geçici e-posta hizmeti"
+  },
+  "emailDisposableHint": {
+    "message": "Burada herkes adını vermeden saniyeler içinde adres oluşturabilir. Gerçek şirketler böyle bir adresi neredeyse hiç kullanmaz."
+  },
+  "emailCaveatTitle": {
+    "message": "Şüpheli bir e-posta mı aldınız? Önce bunu okuyun"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Yalnızca adres kontrol edildi. İleti ve gönderen sunucu incelenmedi. Yukarıdaki sonuçlar iletinin güvenli olduğunu garanti etmez."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Kullanıcı adında tek bir karakterin değişmesi yeterli. Bu kişiden daha önce ileti aldıysanız iki adresi karşılaştırın."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Gerçek bir gönderenin hesabı da ele geçirilebilir. İletinin sizden ne yapmanızı istediğine dikkat edin."
+  },
+  "emailCaveatLinks": {
+    "message": "İletideki bağlantı veya QR kodunu da Visilant ile kontrol edebilirsiniz. Yeni bir siteyi açmadan önce {virustotal-url} veya {urlscan} üzerinden tehlikeli olarak bildirilip bildirilmediğine bakın."
+  },
+  "emailCaveatAttachments": {
+    "message": "Emin olmadığınız bir eki açmayın. Güvendiğiniz birine danışın veya dosyayı {virustotal-file} hizmetine gönderin. Şüpheniz varsa dosyayı hiç indirmeyin."
+  },
+  "addressCompareTitle": {
+    "message": "Güvendiğiniz bir adresle karşılaştırın"
+  },
+  "addressCompareHint": {
+    "message": "Doğru olduğunu bildiğiniz bir adresi, örneğin önceki bir iletideki adresi yapıştırın. Tüm farklar işaretlenir."
+  },
+  "addressComparePlaceholder": {
+    "message": "Önceki iletideki adres"
+  },
+  "addressCompareChecked": {
+    "message": "Kontrol edilen"
+  },
+  "addressCompareKnown": {
+    "message": "Güvenilen"
+  },
+  "addressCompareIdentical": {
+    "message": "Adresler aynı"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Adresler yalnızca büyük ve küçük harf kullanımı bakımından farklı. Alan adında bu ayrım yoktur. Posta sunucuları kullanıcı adını da aynı şekilde ele alır."
+  },
+  "addressCompareDiffers": {
+    "message": "Adresler farklı. {n} karakter eşleşmiyor"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Adresler farklı. 1 karakter eşleşmiyor"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "Metinde e-posta adresi bulunamadı"
+  },
+  "emailListsTitle": {
+    "message": "E-posta adresleri"
+  },
+  "emailListsDesc": {
+    "message": "E-posta adresi kontrolünde kullanılan yerleşik listelere yaptığınız eklemeler."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Herkese açık e-posta hizmetleri"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Her satıra bir tane girin. Alt alan adları da dahildir. Bu adresler herkese açık e-posta hizmeti olarak gösterilir ve ziyaretlerinize göre değerlendirilmez."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Geçici e-posta hizmetleri"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Her satıra bir tane girin. Alt alan adları da dahildir. Bu adresler geçici e-posta hizmeti olarak gösterilir ve ziyaretlerinize göre değerlendirilmez."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Geçici e-posta hizmeti listeleri"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Her satıra bir adres girin. Her adres düz metin biçiminde bir alan adı listesine gitmelidir."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Herkese açık e-posta hizmeti listeleri"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Her satıra bir düz metin alan adı listesinin adresini girin. Yalnızca bu listelerde geçen alan adları yine ziyaretlerinize göre değerlendirilir ve herkesin kayıt olabileceği belirtilir."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Şimdi güncelle"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Alan adları yüklendi"
+  },
+  "emailDisposableUpdateError": {
+    "message": "Liste yüklenemedi. Adresi kontrol edin"
+  },
+  "checkPanelTitle": {
+    "message": "Adres kontrolü"
+  },
+  "closeDialog": {
+    "message": "Kapat"
+  },
+  "emailDomainLabel": {
+    "message": "Alan adı"
+  },
+  "externalLookupsTitle": {
+    "message": "Başka yerde kontrol et"
+  },
+  "externalLookupsCaveat": {
+    "message": "Her bağlantı başka bir siteyi arka planda bir sekmede açar. O site, alan adını ve IP adresinizi görür."
+  },
+  "lookupServicesDesc": {
+    "message": "Her satıra Ad = https://example.com/check/{domain} biçiminde bir hizmet girin. Yalnızca {domain} içeren HTTPS bağlantıları kabul edilir. Bağlantıları gizlemek için alanı temizleyin."
+  },
+  "lookupServicesNote": {
+    "message": "Bunlar yalnızca bağlantıdır. Tıklayana kadar istek gönderilmez."
+  },
+  "optionsVerbose": {
+    "message": "Açıklamalar"
+  },
+  "optionsVerboseDesc": {
+    "message": "Bu sayfadaki her ayarın altında bunun gibi bir açıklama gösterir."
+  },
+  "sectionReset": {
+    "message": "Bu bölümün varsayılan ayarlarını geri yükle"
+  },
+  "emailDisposableSources": {
+    "message": "kaynak"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "başarısız"
+  },
+  "welcomeTitle": {
+    "message": "Visilant hazır"
+  },
+  "welcomeSubtitle": {
+    "message": "Sizin için bir ayar yapıldı."
+  },
+  "welcomeWhyTitle": {
+    "message": "Geçmişiniz neden okundu?"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant tanımadığınız sitelerde sizi uyarır. Bu yüzden önce hangi siteleri tanıdığınızı öğrenmesi gerekir. Tarayıcı geçmişiniz bu amaçla bir kez okunur."
+  },
+  "welcomeStatusReading": {
+    "message": "Tarayıcı geçmişiniz okunuyor…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Bulunan veriler kaydediliyor…"
+  },
+  "welcomeStatusDone": {
+    "message": "Düzenli kullandığınız sitelerde uyarı görmezsiniz. Yeni veya nadiren ziyaret ettiğiniz sitelerde uyarı alırsınız."
+  },
+  "welcomeStatusFailed": {
+    "message": "İçe aktarma tamamlanmadı. Visilant hâlâ her siteyi yeni kabul ediyor. İçe aktarmayı yeniden başlatabilirsiniz."
+  },
+  "welcomeStatusCancelled": {
+    "message": "İçe aktarma tamamlanmadan durduruldu. Yeniden başlatabilirsiniz."
+  },
+  "welcomeDetailsRunning": {
+    "message": "Siteleriniz sayıldı. İlk ziyaret tarihleri ve etkin günler hâlâ ekleniyor. Bu sırada tanıdığınız sitelerde de uyarı görebilirsiniz."
+  },
+  "welcomeKeepOpen": {
+    "message": "Bu sayfayı kapatıp gezinmeye devam edebilirsiniz. Tarayıcının kendisini kapatırsanız içe aktarma bir sonraki açılışta kaldığı yerden sürer."
+  },
+  "welcomeTabDone": {
+    "message": "İçe aktarma tamamlandı"
+  },
+  "welcomeDetailsFailed": {
+    "message": "Siteleriniz sayıldı ancak ilk ziyaret tarihleri ve etkin günler eklenirken işlem yarıda kaldı. Tamamlanana kadar tanıdığınız sitelerde de uyarı görebilirsiniz."
+  },
+  "welcomeSavedTitle": {
+    "message": "Neler kaydedildi?"
+  },
+  "welcomeSavedHostname": {
+    "message": "sitenin ana makine adı, örneğin example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "siteyi kaç kez ziyaret ettiğiniz"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "kaydedilen ilk ziyaretinizin tarihi"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "siteyi en son ne zaman ziyaret ettiğiniz"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "siteyi kaç farklı günde ziyaret ettiğiniz"
+  },
+  "welcomeSavedRetention": {
+    "message": "Tarayıcılar eski geçmişi siler. Bu yüzden yıllardır kullandığınız bir sitede beklediğinizden daha az ziyaret ve daha geç bir ilk ziyaret tarihi görebilirsiniz. Visilant bundan sonra kendi sayacını tutar."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Herhangi bir veri okumak gerekmedi ve okunmadı."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Başlangıçta neden veri yok?"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant tanımadığınız sitelerde sizi uyarır. Bu tarayıcı geçmişinizi uzantılara açmadığından Visilant hangi siteleri kullandığınızı henüz bilmiyor. Bankanız dahil yıllardır kullandığınız siteler bile yeterince ziyaret edene kadar tanımadığınız site sayılır."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Siz gezinirken neler kaydedilir?"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Yalnızca siteyi ilk kez açtığınız andan itibaren kayıt tutulur. Öncesine ait hiçbir veri alınmaz."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Neler kaydedilmedi?"
+  },
+  "welcomeNotSaved": {
+    "message": "Sayfa adresleri, sayfa başlıkları, arama sorguları ve yazdığınız hiçbir şey kaydedilmedi."
+  },
+  "welcomeStorageTitle": {
+    "message": "Veriler nerede saklanıyor?"
+  },
+  "welcomeStorageBody": {
+    "message": "Bu cihazdaki bu tarayıcıda. Visilant’ın sunucusu veya kullanıcı hesabı yoktur. Ayarlardan her şeyi silebilirsiniz."
+  },
+  "welcomeOpenSettings": {
+    "message": "Ayarları aç"
+  },
+  "welcomeDone": {
+    "message": "Tamam"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Ayarlara göz atın"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant kullanım verisi toplamaz. Varsayılanlar, çoğu kişiye neyin uygun olacağına dair tek kişinin tahminidir. Neye karşı, ne zaman ve nasıl uyarılacağınızı seçebilirsiniz."
+  },
+  "emailMailSitesLabel": {
+    "message": "E-postaların okunduğu siteler"
+  },
+  "emailMailSitesDesc": {
+    "message": "Her alan adının postasının nerede okunduğunu ayrı bir satıra yazın. Örnek: gmail.com = mail.google.com. Tanınmış hizmetler zaten ekli."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "E-postaların okunduğu sitelerin listeleri"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Her satıra bir adres girin. Her adres aynı biçimdeki kayıtları içeren bir listeye gitmelidir."
+  },
+  "mailSiteLabel": {
+    "message": "Postanın okunduğu site"
+  },
+  "mailSiteNote": {
+    "message": "Bu alan adının postası burada belirtilen sitede okunur. Bu yüzden o siteye yaptığınız ziyaretler alan adının kendi ziyaretlerinden daha anlamlıdır."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Bazı siteleri tarayıcının hatırladığından daha uzun süredir kullanıyorsunuz"
+  },
+  "familiarityNoDatesText": {
+    "message": "bu sitelerde etkin günler veya ilk ziyaret tarihi eksik ve tarayıcı geçmişinde de artık yok. Bu iki koşul bu sitelerde sağlanmamaya devam edecek."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Bazı siteleri Visilant’tan önce de kullanıyordunuz"
+  },
+  "familiarityNoImportText": {
+    "message": "bu sitelerde etkin günler veya ilk ziyaret tarihi eksik ve tarayıcı, geçmişi uzantılarla paylaşmıyor. Bu iki koşul bu sitelerde sağlanmamaya devam edecek."
+  },
+  "settingsNotSaved": {
+    "message": "Değişiklik kaydedilmedi. Tarayıcı şu nedenle kaydı reddetti: {reason}. Tekrar deneyin."
+  },
+  "settingsNotSavedFull": {
+    "message": "Değişiklik kaydedilmedi. Eşitlenen ayarlar için ayrılan alan dolu. Aşağıdaki listelerden birini kısaltıp tekrar deneyin."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Değişiklik kaydedilmedi. Tarayıcı kısa sürede yapılabilecek değişiklik sayısını sınırlıyor. Birkaç dakika bekleyip tekrar deneyin."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Değişiklik kaydedilmedi. Tarayıcı nedenini belirtmedi. Tekrar deneyin."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Değişiklik kaydedilmedi. Visilant’ın ayarları kaydeden bölümü yanıt vermedi. Sayfayı yenileyin. Düzelmezse tarayıcının uzantılar sayfasından Visilant’ı kapatıp yeniden açın."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "ek kayıt e-posta adresi olarak okunamadığından kontrol edilmedi"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} alıcı · {domains} alan adı"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} alıcı · 1 alan adı"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Kullanıcı adı @ Alan adı"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Bir alan adının üzerine gelin veya bir adresi açın. Aynı alan adını kullanan her adreste bu bölümün çevresinde {frame} görünür. Çerçeve yoksa o alan adını kullanan başka adres yoktur."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "mor çerçeve"
+  },
+  "emailRecipientsChoose": {
+    "message": "Adresi büyütüp güvendiğiniz bir adresle karşılaştırmak için yukarıdan bir adres seçin."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · {total} alıcıdan {n}. kişi"
+  },
+  "emailFieldToHelp": {
+    "message": "Asıl alıcı. İletiyi alan herkes bu adresi görür."
+  },
+  "emailFieldCcHelp": {
+    "message": "Bilgi için kopya alır. İletiyi alan herkes bu adresi görür."
+  },
+  "emailFieldBccHelp": {
+    "message": "Gizli kopya alır. Diğer alıcılar bu adresi görmez."
+  },
+  "cautionsOne": {
+    "message": "Dikkat edilmesi gereken 1 nokta"
+  },
+  "cautionsMany": {
+    "message": "Dikkat edilmesi gereken {n} nokta"
+  },
+  "emailFieldTo": {
+    "message": "Kime"
+  },
+  "emailFieldCc": {
+    "message": "Bilgi"
+  },
+  "emailFieldBcc": {
+    "message": "Gizli"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Site kontrol ediliyor"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "Site kontrol edilirken yapıştırma kısa süreliğine bekletiliyor. Henüz hiçbir şey yapıştırılmadı."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Visilant siteyi tanımadığı için işlem bekletildi ve hiçbir şey yapıştırılmadı. Bu arada ziyaretleriniz sayesinde site tanıdık hale geldi. Yeniden yapıştırın."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Cihazınız siteyi zamanında kontrol edemediği için işlem bekletildi. Hiçbir şey yapıştırılmadı. Bu siteyi tanıyorsunuz. Yeniden yapıştırın."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Cihazınız siteyi zamanında kontrol edemediği için işlem bekletildi. Hiçbir şey yapıştırılmadı. Bu sitede uyarılar kapalı. Yeniden yapıştırın."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Bulunduğunuz sayfa"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "Site kontrol edilemedi"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Hiçbir şey yapıştırılmadı. Visilant şu anda siteyi kontrol edemedi. Tekrar denemek için sayfayı yenileyin. Buraya yazdıklarınız kaybolabilir. Doğru sitede olduğunuzdan eminseniz “Yapıştırmaya izin ver” düğmesine basıp yeniden yapıştırın."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Anladım"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant bağlantıyı arka planda, hiçbir yerde oturum açmamış bir ziyaretçi olarak kendisi açar. Oturum bilgileriniz gönderilmez. Ancak son site dahil yoldaki tüm siteler IP adresinizden bir ziyaret görür. Bağlantı açılır açılmaz e-postayı doğrulama veya abonelikten çıkma gibi bir işlem yapıyorsa bu işlem gerçekleşmiş olur. Tek kullanımlık bağlantılar artık çalışmayabilir. Bazı sayfaların önce gerçek bir tarayıcıda açılması gerekir. Bu durumda Visilant bağlantının hedefini belirleyemeyebilir."
+  },
+  "addressSpellingHelp": {
+    "message": "Temel Latin harfleri a ile z dışında harfler içeren bir adresin iki biçimi vardır. Biri okunabilir, diğeri xn-- içeren ve punycode denen kodlanmış biçimdir. İkisi aynı adrestir. Başka alfabelerdeki harfler Latin harfleriyle aynı görünebilir. Böylece sahte bir site bildiğiniz bir siteye tıpatıp benzeyebilir. O dildeki bir sitede xn-- içeren adresler normaldir."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Bu e-posta bağlantısını kontrol et"
+  },
+  "antiTamperingParentRule": {
+    "message": "Tüm site için kapalı. Yeniden açtığınızda şu sitenin tamamı için açılır:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Bu sitede uyarılar kapalı"
+  },
+  "ignoredSiteResume": {
+    "message": "Aç"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Bu site için uyarıları kapattınız. Yeniden açarsanız yazma, kopyalama ve yapıştırma uyarıları geri gelir."
+  },
+  "warningsActiveNotice": {
+    "message": "Bu sitede uyarılar açık"
+  },
+  "warningsActiveTooltip": {
+    "message": "Burada yazma, kopyalama ve yapıştırma uyarıları etkin. Kapatırsanız bu pencereden yeniden açana kadar bu sitedeki tüm uyarılar durur."
+  },
+  "ignoredSiteSilence": {
+    "message": "Kapat"
+  },
+  "silencedSitesTitle": {
+    "message": "Uyarıları kapatılan siteler"
+  },
+  "silencedFamiliarNote": {
+    "message": "Artık tanıdık oldukları için bu sitelerde zaten uyarı almazsınız:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Bunları listeden kaldır"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Siteler tanıdık hale geldiğinde listeden kaldır"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Şu anda tanıdığınız siteleri hemen, diğerlerini tanıdık hale geldikten sonraki ziyaretinizde kaldırır. Kuralları sıkılaştırırsanız yeniden uyarı alırsınız. Uyarıları kapattığınızda zaten tanıdığınız siteler listede kalır."
+  },
+  "silencedSitesDesc": {
+    "message": "Visilant penceresinden uyarılarını kapattığınız siteler. Her satırda bir site var. Uyarıları geri getirmek için o satırı silin."
+  },
+  "silencedSitesRejected": {
+    "message": "Şunlar site adı olmadığı için kaydedilmedi:"
+  },
+  "addressCharInvisible": {
+    "message": "Görünmeyen karakter $1. Göremeseniz de adresin bir parçası."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 bir a-z harfi, 0-9 rakamı veya kısa çizgi değil"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 temel bir Latin harfi, rakam veya simge değil"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 noktaya benziyor ama farklı bir karakter"
+  },
+  "addressTrailingDot": {
+    "message": "En sonda bir nokta var. Adres aynı siteye gidiyor."
+  },
+  "familiarityFactPassed": {
+    "message": "Sağlandı"
+  },
+  "familiarityFactFailed": {
+    "message": "Sağlanmadı"
+  },
+  "familiarityFactResult": {
+    "message": "Sonuç"
+  },
+  "framesTurnOff": {
+    "message": "Adres bölümlerinin çerçevelerini kapat – şu anda açık"
+  },
+  "framesTurnOn": {
+    "message": "Adres bölümlerinin çerçevelerini aç – şu anda kapalı"
+  },
+  "addressDisplayGroup": {
+    "message": "Adreslerin görünümü"
+  },
+  "linkInterceptCancel": {
+    "message": "Açma"
+  },
+  "statusChecking": {
+    "message": "Kontrol ediliyor"
+  },
+  "popupTextSize": {
+    "message": "Metin boyutu"
+  },
+  "popupTextSmaller": {
+    "message": "Metni küçült"
+  },
+  "popupTextLarger": {
+    "message": "Metni büyüt"
+  },
+  "addressFramesLabel": {
+    "message": "Adres bölümlerinin çevresinde çerçeve"
+  },
+  "addressPartsAsk": {
+    "message": "Bu adresin bölümleri ne anlama geliyor?"
+  },
+  "addressPartUserText": {
+    "message": "Bunları alan adının sahibi verir. Herkese açık bir e-posta hizmetinde herkes kendine bir ad seçebilir."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Site adının önündeki düzeyler"
+  },
+  "addressPartLevelsText": {
+    "message": "Site sahibi buraya istediğini yazıp istediği anda değiştirebilir. Burada tanıdık bir ad görmeniz hiçbir şeyi kanıtlamaz."
+  },
+  "addressPartNameTitle": {
+    "message": "Sitenin kendi adı"
+  },
+  "addressPartNameText": {
+    "message": "Birisi bu adı kendi adına kaydettirmiş. Kayıt sürdüğü sürece başka kimse aynı adı {ending} uzantısıyla alamaz."
+  },
+  "addressPartEndingTitle": {
+    "message": "Uzantı"
+  },
+  "addressPartEndingText": {
+    "message": "Adı kaydettiren kişi uzantıyı bir listeden seçer. Uzantı site sahibinin kim olduğunu göstermez."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Herkesin site açabildiği platform"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} platformun kendisi değil, kullanıcılarından biri."
+  },
+  "addressFramesLegend": {
+    "message": "Her adres bölümlere ayrılır. Çerçeve her bölümün kime ait olduğunu gösterir:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Kesik çizgi site adının önündeki düzeyleri gösterir."
+  },
+  "addressFramesLegendName": {
+    "message": "Renkli zemindeki düz çizgi sitenin kendi adını gösterir."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Gri, yuvarlatılmış kutu uzantıyı gösterir."
+  },
+  "addressFramesLegendTones": {
+    "message": "Kırmızı çerçeve tehlike işaretinin ilgili olduğu bölümü, turuncu çerçeve ise dikkat edilmesi gereken bölümü gösterir."
+  },
+  "addressFramesDesc": {
+    "message": "Her bölüm çerçevelenir. Site sahibini gösteren bölümün çerçevesi daha kalındır. Çerçeveler kapalıysa bu bölüm kalın yazılır."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Böyle uzun bir dizi gerçek site adını ekranın dışına itebilir."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "İçinde tanıyabileceğiniz bir site adı yok."
+  },
+  "emailFieldSubject": {
+    "message": "Konu"
+  },
+  "emailFieldBody": {
+    "message": "İleti metni"
+  },
+  "emailRemotePublicHint": {
+    "message": "İndirdiğiniz bir listeye göre bu, herkesin kaydolabileceği bir e-posta hizmeti. Yine de ziyaretlerinize göre değerlendirilir."
+  },
+  "redFlagsOne": {
+    "message": "1 tehlike işareti"
+  },
+  "redFlagsMany": {
+    "message": "{n} tehlike işareti"
+  },
+  "linkInterceptHeading": {
+    "message": "Bağlantıyı açmadan önce durup sor"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Bağlantı açılmadan önce bir pencerede Visilant’ın bağlantı hakkında bildikleri görünür. Seçili nedenlerden hiçbiri yoksa bağlantı hemen açılır."
+  },
+  "linkInterceptRedFlags": {
+    "message": "En az {n} tehlike işareti varsa"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Tehlike işareti bağlantıdaki bir aldatmacadır. Örneğin @ öncesinde yanıltıcı ad, başka bir alan adının içinde tanınmış alan adı, karışık alfabeler, yalnızca genel IP adresi, tanıdığınız bir siteyi taklit eden ad veya başka bir siteyi gösteren metin. Hedefi tanısanız bile bağlantı durdurulur."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Bir bağlantı kısaltma hizmetinden geçiyorsa"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Kısa bağlantı hedefi gizler. Açılan pencerede bağlantıyı takip edip gerçek hedefi görebilirsiniz."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Bağlantı sayfada ayrı bir çerçeve içinde. Visilant buradan açamıyor. İzin vermek tek başına bağlantıyı açmaz. Bir dakika içinde bağlantıya tekrar tıklayın."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Hizmetin kendi sitesinde de"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Bazı siteler tüm bağlantıları kendi hizmetlerinden geçirir. Örneğin X, t.co kullanır. Bu seçenek kapalıysa o sitede böyle bir bağlantı yalnızca tehlike işareti varsa durdurulur."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Tanımadığım bir siteye gidiyorsa"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "İlk kez girdiğiniz bir sayfadaki bağlantıların çoğu buna uyabilir. Bu seçenek kapalı olsa bile tanımadığınız bir siteye yazı yazarken uyarı alırsınız."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Bağlantıdaki tehlike işaretleri"
+  },
+  "listOr": {
+    "message": "veya"
+  },
+  "mailLinkHeading": {
+    "message": "E-posta bağlantısı"
+  },
+  "mailLinkNoAddress": {
+    "message": "Kontrol edilecek bir adres yok. Bağlantının içeriği:"
+  },
+  "helpButtonLabel": {
+    "message": "Daha fazla bilgi"
+  },
+  "emailForwardingDomain": {
+    "message": "E-posta yönlendirme hizmeti"
+  },
+  "emailForwardingHint": {
+    "message": "Bu adrese gelen iletiler başka bir posta kutusuna iletilir. Adresten kimin kullandığı anlaşılmaz."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "E-posta yönlendirme hizmetleri"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Her satıra bir tane girin. Alt alan adları da dahildir. Bu adresler e-posta yönlendirme hizmeti olarak gösterilir ve ziyaretlerinize göre değerlendirilmez."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Bu adrese yazacak mısınız? Adresi veren kişi gerçek adresini gizli tutuyor. Bunun nedeni genellikle istenmeyen postaları önlemek olsa da iletinizi kimin okuyacağını bilemezsiniz."
+  },
+  "emailAddressDetails": {
+    "message": "Adres bilgileri"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Adres bilgilerini yeni sekmede aç"
+  }
+}

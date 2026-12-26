@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "照你平常上网的记录，帮你认出拿相像的字和照着真网页仿出来的钓鱼网站"
+  },
+  "securityWarning": {
+    "message": "不熟识的网站"
+  },
+  "inputWarningMessage": {
+    "message": "你正往不熟识的网站上输东西哩。要填密码、银行卡资料，先从浏览器工具栏或扩展程序菜单打开 Visilant，看清楚是不是你要去的网站。"
+  },
+  "copyAction": {
+    "message": "复制"
+  },
+  "copyDone": {
+    "message": "已复制"
+  },
+  "copyFailed": {
+    "message": "这搭复制不了"
+  },
+  "copyWarningMessage": {
+    "message": "刚才在不熟识的网站上复制的东西，兴许跟你选的不一样。往要紧地方粘贴以前，先看清楚。"
+  },
+  "avoidShell": {
+    "message": "要是网站叫你按几个键，再往“运行”窗口或终端里粘贴，可甭照着做。这样会执行命令，旁人就能控制你的电脑。"
+  },
+  "verifyContent": {
+    "message": "想知道到底复制了甚，先往记事本里粘贴一下看看。"
+  },
+  "warningSilenceHint": {
+    "message": "要关掉这个网站的警告，从浏览器工具栏或扩展程序菜单打开 Visilant。要是有网站叫你关掉警告，那就是哄你哩。"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "onThisPage": {
+    "message": "这页目录"
+  },
+  "generalSettings": {
+    "message": "常规"
+  },
+  "familiaritySettings": {
+    "message": "熟识度规则"
+  },
+  "familiarityIntro": {
+    "message": "网站咋就算熟识了？警告、图标颜色、链接检查和粘贴拦截都照这来判断。"
+  },
+  "familiarityVisits": {
+    "message": "访问次数"
+  },
+  "familiarityVisitsDesc": {
+    "message": "你实实在在用过网站的回数。点、轻触、输入、滚动过页面才算，光加载或刷新不算。前后差不到一分钟就算一回。"
+  },
+  "familiarityActiveDays": {
+    "message": "活跃天数"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "看你有几天去过。一后晌去十回也就算一天。"
+  },
+  "familiarityAge": {
+    "message": "距头一回访问天数"
+  },
+  "familiarityVisitsCompact": {
+    "message": "至少访问 {n} 回"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "起码有 {n} 天去过"
+  },
+  "familiarityAgeCompact": {
+    "message": "离头一回访问起码 {n} 天"
+  },
+  "familiarityAgeDesc": {
+    "message": "打头一回有访问记录到今儿过了几天。"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "至少"
+  },
+  "familiarityVisitsUnit": {
+    "message": "回"
+  },
+  "familiarityDaysUnit": {
+    "message": "天"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "最低要求："
+  },
+  "familiarityModeLabel": {
+    "message": "得过几项检查"
+  },
+  "familiarityModeAll": {
+    "message": "所有已启用的检查"
+  },
+  "familiarityModeAny": {
+    "message": "任意一项"
+  },
+  "familiarityModeAtLeast": {
+    "message": "指定数量"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "需要通过的项数"
+  },
+  "familiarityKeepOne": {
+    "message": "起码得开着一项检查。"
+  },
+  "familiarityShowThresholds": {
+    "message": "显示每项检查起码要多少"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "在网站的实际数值旁边，显示每项检查要求达到的数值。"
+  },
+  "familiarityFactCheck": {
+    "message": "检查项"
+  },
+  "familiarityFactValue": {
+    "message": "这个网站"
+  },
+  "familiarityFactNeeded": {
+    "message": "最低要求"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "有些网站没记下日期"
+  },
+  "familiarityNeedsImportText": {
+    "message": "个网站缺少活跃天数或头一回访问日期，没法通过相应检查。完整导入浏览记录即可补齐。"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "前往导入浏览记录"
+  },
+  "displaySettings": {
+    "message": "工具栏图标"
+  },
+  "displaySettingsPinNote": {
+    "message": "使用这两项设置前，请先将 Visilant 图标固定在浏览器工具栏上。"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "这个浏览器将 Visilant 图标放在菜单的“扩展程序”中。两项设置的效果都会显示在这一个图标上。"
+  },
+  "dynamicIcon": {
+    "message": "变色图标"
+  },
+  "dynamicIconDesc": {
+    "message": "不熟识的网站上是红的。你要是把这网站的警告关了，就是灰的。"
+  },
+  "showBadge": {
+    "message": "在图标上显示数字"
+  },
+  "badgeContentLabel": {
+    "message": "显示的指标"
+  },
+  "badgeContentDesc": {
+    "message": "选择要显示的数字。颜色随判断结果变化，已关掉警告的不熟识的网站显示灰色。熟识度规则中已关掉的检查不在选项中。"
+  },
+  "badgeContentVisits": {
+    "message": "访问次数"
+  },
+  "badgeContentActiveDays": {
+    "message": "活跃天数"
+  },
+  "badgeContentAge": {
+    "message": "距头一回访问天数"
+  },
+  "badgeContentChecks": {
+    "message": "通过项数"
+  },
+  "showBadgeDesc": {
+    "message": "在图标上显示当前网站的一项数据。"
+  },
+  "notificationSettings": {
+    "message": "警告"
+  },
+  "showWarningNotification": {
+    "message": "显示警告"
+  },
+  "showWarningNotificationDesc": {
+    "message": "光在不熟识的网站上，照底下选的时候发警告。"
+  },
+  "notificationStyle": {
+    "message": "警告显示位置"
+  },
+  "browserNotifications": {
+    "message": "系统通知"
+  },
+  "browserNotificationsDesc": {
+    "message": "由系统在网页之外显示，网站没法干预。系统的勿扰模式会将通知静音。"
+  },
+  "inPageNotifications": {
+    "message": "网页内"
+  },
+  "inPageNotificationsDesc": {
+    "message": "直接显示在网页上。系统的勿扰模式不影响它，但仿冒网站可能会试图隐藏它。"
+  },
+  "bothNotifications": {
+    "message": "两处都显示"
+  },
+  "notificationStylePinNote": {
+    "message": "无论选哪种方式，Visilant 图标始终位于网页之外，网站没法让它停止提醒、移除它或用假图标盖住它。在电脑上请将它固定在工具栏上。"
+  },
+  "databaseManagement": {
+    "message": "你的数据"
+  },
+  "importing": {
+    "message": "正在导入…"
+  },
+  "importHistoryIntro": {
+    "message": "Visilant 就在这台设备上读浏览记录，好认出你常用的网站。甚资料也不往外传。"
+  },
+  "importStatusNever": {
+    "message": "还没导入哩。请在底下开始导入。"
+  },
+  "importStatusRunning": {
+    "message": "正导入浏览记录哩。"
+  },
+  "importStatusComplete": {
+    "message": "已完整导入，包括日期。"
+  },
+  "importStatusPartial": {
+    "message": "访问次数导进来咧，还缺头一回访问日期和活跃天数。再导一回就能补齐。"
+  },
+  "importStatusInterrupted": {
+    "message": "上回导入断了就没接着导。再导一回，会打上回停住的地方接着导。"
+  },
+  "importStatusCancelled": {
+    "message": "还没导完就停咧。访问次数兴许不全，请重新导入。"
+  },
+  "importStatusFailed": {
+    "message": "上回导入出了错。请再导一回。"
+  },
+  "importStatusUnsupported": {
+    "message": "这个浏览器不叫扩展程序读取浏览记录，因此没法导入。随着你不断访问，网站会逐渐被判定为熟悉。"
+  },
+  "importLastRun": {
+    "message": "上回导入"
+  },
+  "importSitesStored": {
+    "message": "个网站"
+  },
+  "importHistoryRun": {
+    "message": "重新导入浏览记录"
+  },
+  "importHistoryFirstRun": {
+    "message": "导入浏览记录"
+  },
+  "importHistoryRunDesc": {
+    "message": "可放心重复导入，访问次数会核对合并，不会重复累加。记录多时需要一些时间，取消后已读取的数据仍会保留。"
+  },
+  "statsUnknown": {
+    "message": "没记录"
+  },
+  "statsNoneYet": {
+    "message": "暂时没有"
+  },
+  "statsImportHint": {
+    "message": "导入浏览记录即可补齐"
+  },
+  "untrackedHostBadge": {
+    "message": "不计入统计"
+  },
+  "untrackedHostTitle": {
+    "message": "这搭不统计访问次数"
+  },
+  "untrackedHostText": {
+    "message": "localhost 或 printer.lan 这号名字光能在一个网络里用，互联网上注册不了，也就没法拿来冒充别的网站。Visilant 不记访问次数，也不发警告。"
+  },
+  "untrackedIpBadge": {
+    "message": "IP 地址"
+  },
+  "untrackedIpTitle": {
+    "message": "这是 IP 地址，不是域名"
+  },
+  "untrackedIpText": {
+    "message": "这是自家网络里的地址，比方家里的路由器。互联网上的人占不了它，Visilant 不记访问次数，也不发警告。"
+  },
+  "resetData": {
+    "message": "重置数据"
+  },
+  "visitsInfo": {
+    "message": "所有网站访问数据"
+  },
+  "allSettings": {
+    "message": "所有设置"
+  },
+  "resetSelectedData": {
+    "message": "重置所选数据"
+  },
+  "confirmReset": {
+    "message": "确认重置"
+  },
+  "confirmResetMessage": {
+    "message": "真要重置底下这些数据？"
+  },
+  "cannotBeUndone": {
+    "message": "重置以后就退不回去咧"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "reset": {
+    "message": "重置"
+  },
+  "languageSettings": {
+    "message": "语言设置"
+  },
+  "selectLanguage": {
+    "message": "选择语言"
+  },
+  "languageEnglish": {
+    "message": "英语"
+  },
+  "languageRussian": {
+    "message": "俄语"
+  },
+  "languageUkrainian": {
+    "message": "乌克兰语"
+  },
+  "showInputWarning": {
+    "message": "输入或粘贴时"
+  },
+  "showInputWarningDesc": {
+    "message": "密码、银行卡号或验证码发错网站前，这是末一回提醒你的机会。"
+  },
+  "showCopyWarning": {
+    "message": "复制时，包括网站代你复制时"
+  },
+  "showCopyWarningDesc": {
+    "message": "剪贴板里的东西兴许跟你选的不一样，比方说换成了终端命令。你按了个按钮，网站自己复制东西，也会提醒你。"
+  },
+  "bothWarningTriggers": {
+    "message": "两种情况都警告"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "在不熟识的网站上拦截粘贴"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "头一回粘贴先停停，好叫你核对网址。允许以后再粘贴一回，这页就再不问了。上头的警告关了也管用。"
+  },
+  "pasteInterceptTitle": {
+    "message": "已拦截粘贴"
+  },
+  "pasteInterceptMessage": {
+    "message": "甚也没粘贴。这是个不熟识的网站。要粘贴密码、银行卡号或验证码，先看清楚是不是你要打开的网站。"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "按下“允许粘贴”再粘贴一回。往后在这页上粘贴就再不问了。"
+  },
+  "pasteInterceptAllow": {
+    "message": "允许粘贴"
+  },
+  "pasteInterceptCancel": {
+    "message": "甭粘贴"
+  },
+  "pasteInterceptReveal": {
+    "message": "显示内容"
+  },
+  "pasteInterceptHide": {
+    "message": "隐藏内容"
+  },
+  "pasteInterceptChars": {
+    "message": "个字符"
+  },
+  "pasteInterceptKindText": {
+    "message": "文本"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "网址"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "电子邮箱地址"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "数字，例如银行卡号或验证码"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "警告时机"
+  },
+  "currentDomain": {
+    "message": "当前地址"
+  },
+  "checkedDomain": {
+    "message": "所查地址"
+  },
+  "baseDomain": {
+    "message": "网站"
+  },
+  "relatedDomains": {
+    "message": "这个网站下的地址"
+  },
+  "foldTotal": {
+    "message": "合计"
+  },
+  "foldMax": {
+    "message": "最高值"
+  },
+  "familySummaryTitle": {
+    "message": "这个网站所有地址的汇总数据"
+  },
+  "shortenerHostNotice": {
+    "message": "这是短链接服务，甚网站都能去。你在这搭的访问记录说明不了它到底往哪搭去。"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "这个网站没有其他地址的记录。"
+  },
+  "listNumberLabel": {
+    "message": "数值"
+  },
+  "listShowLabel": {
+    "message": "显示"
+  },
+  "listSortLabel": {
+    "message": "排序"
+  },
+  "sortByName": {
+    "message": "名称"
+  },
+  "sortToName": {
+    "message": "改为按名称排序，目前按显示的数值排序"
+  },
+  "sortToNumber": {
+    "message": "改为按显示的数值排序，目前按名称排序"
+  },
+  "firstVisitOn": {
+    "message": "头一回访问"
+  },
+  "sortOrderToAsc": {
+    "message": "改为升序，目前为降序"
+  },
+  "sortOrderToDesc": {
+    "message": "改为降序，目前为升序"
+  },
+  "caseToUpper": {
+    "message": "改为大写，目前为小写"
+  },
+  "caseToLower": {
+    "message": "改为小写，目前为大写"
+  },
+  "punycodeShowAscii": {
+    "message": "显示编码形式（Punycode），目前为可读形式"
+  },
+  "punycodeShowUnicode": {
+    "message": "显示可读形式，目前为编码形式（Punycode）"
+  },
+  "domainOriginal": {
+    "message": "可读形式"
+  },
+  "domainPunycode": {
+    "message": "编码形式（Punycode）"
+  },
+  "current": {
+    "message": "当前"
+  },
+  "noVisitData": {
+    "message": "这个网站暂无访问记录。"
+  },
+  "visitWebsite": {
+    "message": "打开个网站，就能看 Visilant 知道些甚"
+  },
+  "logoAlt": {
+    "message": "Visilant 标志"
+  },
+  "tamperingMessage": {
+    "message": "这个网页试着把 Visilant 的警告藏起来。假网站会这么做，有些真网站也会无意间这么做。甭急着输东西，先从浏览器工具栏或扩展程序菜单打开 Visilant，核对网站。"
+  },
+  "linkSafetySettings": {
+    "message": "链接检查"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "打开链接以前先看它往哪搭去。"
+  },
+  "linkSafetyEnabled": {
+    "message": "检查链接"
+  },
+  "linkTooltipTrigger": {
+    "message": "何时显示链接检查结果"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "鼠标悬停时"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "鼠标指针停在链接上时显示。要是已选择立即追踪短链接，此时就会发出访问请求。"
+  },
+  "linkHoverDelay": {
+    "message": "显示链接检查结果前的等待时间"
+  },
+  "linkHoverDelayDesc": {
+    "message": "鼠标指针得在链接上停多会儿。"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "秒"
+  },
+  "linkHoverDelayInstant": {
+    "message": "立即显示"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "右键点击时（快捷菜单）"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "右键点击链接，快捷菜单中会出现“检查这条链接”。"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "手机没有可悬停在链接上的指针，没法使用此功能。"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android 版 Firefox 不叫扩展程序向长按菜单添加选项，没法使用此功能。"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "这个设备既不能悬停也不能右键点击，因此仅在拦截链接时显示检查结果。你可以在下方选择要拦截的链接。"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "这个浏览器不叫扩展程序向长按菜单添加选项，因此会在指针停在链接上时显示检查结果。"
+  },
+  "linkShowVisitCount": {
+    "message": "检查链接时显示熟识度数据"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "选择何时在检查结果中列出判断依据，包括访问次数、活跃天数和距头一回访问天数。"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "始终显示"
+  },
+  "linkShowVisitCountNever": {
+    "message": "从不显示"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "仅不熟识的网站"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "仅熟识的网站"
+  },
+  "linkShortUrlSection": {
+    "message": "短链接"
+  },
+  "linkShortUrlModeOff": {
+    "message": "从不追踪"
+  },
+  "linkShortUrlModeButton": {
+    "message": "按下按钮后追踪"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "得按下链接检查面板上的按钮才会发出请求。"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "立即追踪"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "你看过的短链接，不管点没点，都马上给沿途每个网站发请求，连末了那个也算。"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "显示完整目标网址，而不仅是网站名称"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "显示每一步跳转"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "允许追踪任意链接，包括未识别为短链接的链接"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "适用于内置列表遗漏的短链接服务。要是还启用了“立即追踪”，你查看的每条链接都会被请求。"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "短链接服务列表"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "每行填写一个网址，指向一份纯文本格式的短链接服务列表。按下按钮后下载。"
+  },
+  "linkScopeMode": {
+    "message": "生效范围"
+  },
+  "linkScopeModeDesc": {
+    "message": "选在哪些网站上检查链接。哪搭都能碰上想不到的链接，建议选所有网站。"
+  },
+  "linkScopeEverywhere": {
+    "message": "所有网站"
+  },
+  "linkScopeWhitelist": {
+    "message": "仅以下网站"
+  },
+  "linkScopeBlacklist": {
+    "message": "以下网站除外"
+  },
+  "linkScopeDomains": {
+    "message": "每行一个域名"
+  },
+  "linkScopeDomainsNote": {
+    "message": "每行一个，也包括其子域名。"
+  },
+  "linkTooltipFamiliar": {
+    "message": "熟识的网站"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "不熟识的网站"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "从来没去过"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "链接上写的是一个网站，实际去的是另一个。"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "显示为"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "实际指向"
+  },
+  "addressMeantToReadAs": {
+    "message": "可读形式为"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ 前的名称会误导你，请忽略"
+  },
+  "domainMarkerIpHost": {
+    "message": "这是 IP 地址，不是域名"
+  },
+  "domainMarkerHostedOn": {
+    "message": "甚人都能在 {platform} 上建网站。这个网站可不是平台自家办的。"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "看起来像 {domain} 其实是 {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "子域名层级过多"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "地址的同一部分混用了多种文字"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "全部是形似拉丁字母的{alphabet}字符"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "看起来像用拉丁字母拼写的名称，实际却是另一个地址。"
+  },
+  "domainMarkerNonLatin": {
+    "message": "{alphabet}名称 {name} 后接拉丁字母后缀 {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{alphabet}名称 {name} 后接{endingAlphabet}后缀 {ending}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "{alphabet}名称 {name} 后接另一种文字的后缀 {ending}"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant 通常认为，名称和后缀应该使用同一种文字。"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant 通常认为，{alphabet}名称应搭配相同文字的后缀，例如 {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "西里尔"
+  },
+  "scriptGreek": {
+    "message": "希腊"
+  },
+  "scriptArmenian": {
+    "message": "亚美尼亚"
+  },
+  "scriptGeorgian": {
+    "message": "格鲁吉亚"
+  },
+  "scriptHebrew": {
+    "message": "希伯来"
+  },
+  "scriptArabic": {
+    "message": "阿拉伯"
+  },
+  "scriptDevanagari": {
+    "message": "天城文"
+  },
+  "scriptBengali": {
+    "message": "孟加拉"
+  },
+  "scriptThai": {
+    "message": "泰文"
+  },
+  "scriptCjk": {
+    "message": "中日韩"
+  },
+  "scriptOther": {
+    "message": "非拉丁"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "你熟识的网站"
+  },
+  "lookalikeWhoProvider": {
+    "message": "知名邮箱服务"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "兴许是拿模样相似的字换了几个字符，想冒充{who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "兴许是改了一两个字母，想冒充{who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "兴许是添了些字，想冒充{who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "兴许是想冒充{who} {site} 真正的网站是 {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "兴许是换了后缀，想冒充{who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "未检查"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "链接未经检查"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant 这阵儿没法检查这个网站，闹不清你从前去过没有。通常重新加载网页就行咧。"
+  },
+  "linkInterceptOpen": {
+    "message": "打开链接"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "在新标签页中打开"
+  },
+  "linkInterceptAllowLink": {
+    "message": "允许这条链接"
+  },
+  "mismatchVisitsHidden": {
+    "message": "已按设置隐藏"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "链接指向本地网络"
+  },
+  "linkInterceptLocalHint": {
+    "message": "这条链接通到你自家电脑或网络里的设备，比方路由器，不往互联网上的网站去。网页能拿这号链接改设备设置。"
+  },
+  "linkInterceptTitle": {
+    "message": "即将前往不熟识的网站"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "短链接"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "链接检查"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "要是你原本想去常用的网站，这兴许是个哄你密码或钱的假网站。照平常的办法，从书签进去，或自家输网址。"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "网站详情"
+  },
+  "linkInterceptContinue": {
+    "message": "仍要打开"
+  },
+  "linkInterceptStatus": {
+    "message": "状态"
+  },
+  "linkTooltipDestination": {
+    "message": "目标网站"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "在新标签页中查看网站详情"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "检查这条链接"
+  },
+  "linkTooltipShortener": {
+    "message": "短链接"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "实际目标"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "正在追踪链接…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "这条链接往你自家网络里的路由器或电脑去。Visilant 追到这搭就停，没法知道末了要去哪搭。"
+  },
+  "linkTooltipResolveError": {
+    "message": "没法确定这条链接指向哪搭"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant 追踪了链接，发现它仍指向同一个网站。"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "没法确定此短链接指向哪搭。链接可能已失效，也可能是服务商阻止了检查。"
+  },
+  "linkResolveTry": {
+    "message": "试着查查往哪搭去"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "追踪短链接得给路上的每个网站发请求，末了那个也算。它们都能看见从你 IP 地址来的访问，一次性链接兴许就用不成咧。不会显示网页，也不会运行脚本。"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "重试"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "这条链接隐藏了实际目标。"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "跳转过程"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "最可能的结果"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant 是用没登录的访客身份打开链接的。登录以后看见的网页兴许跟这不一样，所以你也许会到别处去。有些网页得真用浏览器打开才接着跳转，Visilant 不这么做。"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "标记为短链接服务"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "自定义短链接服务"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "每行一个，也包括其子域名。将补充到内置列表中。"
+  },
+  "antiTamperingSettings": {
+    "message": "防篡改"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "网页隐藏 Visilant 的警告时提醒你。可以在下方排除误报的正规网站，但这些网站之后就能悄悄隐藏警告。请只添加你确实信得过的网站。"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "排除的域名"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "每行一个，也包括其子域名。这些网站的防篡改功能会关掉。"
+  },
+  "antiTamperingProtected": {
+    "message": "正在监测这个网站是不是隐藏 Visilant 的警告"
+  },
+  "antiTamperingNotProtected": {
+    "message": "未监测这个网站是不是隐藏 Visilant 的警告"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "关掉"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "开启"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant 会监测网页是不是隐藏它的警告。仿冒网站可能会这么做。"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant 正监测这个网站哩。它要藏起警告，你就能收到提醒。非得是你很熟识的网站出了误报才关掉监测，假网站就盼着你关哩。"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant 没有监测这个网站，因而没法发现它是不是隐藏警告。误报消失后，请重新开启监测。"
+  },
+  "themeSettings": {
+    "message": "主题"
+  },
+  "themeSystem": {
+    "message": "跟随系统"
+  },
+  "themeLight": {
+    "message": "浅色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "emailTooltipTitle": {
+    "message": "电子邮箱地址"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "链接上写的是一个地址，邮件却往另一个地址寄。"
+  },
+  "emailTooltipActualAddress": {
+    "message": "实际发往"
+  },
+  "emailMismatchHowTo": {
+    "message": "不一样的部分分两列显示，相同的部分合并为一栏，只显示一次。"
+  },
+  "emailUsernameLabel": {
+    "message": "用户名"
+  },
+  "emailMismatchNoUsername": {
+    "message": "链接文字中未提供"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "实际发往（第 {n} 个，共 {total} 个）"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "一般没人直接去这个域名，不拿访问记录作判断"
+  },
+  "emailTooltipParams": {
+    "message": "已预填的邮件字段"
+  },
+  "emailSuspiciousPattern": {
+    "message": "域名中间出现了常见的域名后缀"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "用户名中有一个隐形字符。去掉它后，地址虽然看起来一样，却是另一个地址。"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "用户名中有 {n} 个隐形字符。去掉它们后，地址虽然看起来一样，却是另一个地址。"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "用户名中有 1 个字符形似拉丁字母，实际是{alphabet}字符。"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "用户名中有 {n} 个字符形似拉丁字母，实际是{alphabet}字符。"
+  },
+  "emailLocalReadsAs": {
+    "message": "看起来像 {reads} 但实际是另一个地址。"
+  },
+  "emailLocalPassesFor": {
+    "message": "看起来像用拉丁字母拼写的用户名，实际却是另一个用户名。"
+  },
+  "emailLocalStyled": {
+    "message": "用户名中有全角或特殊样式的字母或数字。看起来像 {reads} 但实际是另一个地址。"
+  },
+  "emailLocalMixed": {
+    "message": "用户名混用了拉丁字母和{alphabet}字符。部分邮箱服务没法向此类地址发信。"
+  },
+  "emailLocalMarks": {
+    "message": "用户名中的字母带有普通 a 到 z 没有的附加符号。去掉这些符号得到的 {plain} 属于另一个地址。"
+  },
+  "emailLocalScript": {
+    "message": "用户名使用{alphabet}字符，并非拉丁字母。部分邮箱服务没法向此类地址发信。"
+  },
+  "emailLocalOther": {
+    "message": "用户名含有常规拉丁字母、数字和符号以外的字符。部分邮箱服务没法向此类地址发信。"
+  },
+  "emailOpenMailApp": {
+    "message": "打开邮件应用"
+  },
+  "contextMenuCheckSelection": {
+    "message": "用 Visilant 检查所选文字"
+  },
+  "contextMenuDecodeQr": {
+    "message": "用 Visilant 扫描二维码"
+  },
+  "qrNotFound": {
+    "message": "在这张图片中未找到二维码"
+  },
+  "qrDecodeError": {
+    "message": "没法读取这张图片"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant 没法在这搭检查该二维码。请重新加载页面后再扫描。二维码内容如下："
+  },
+  "qrPayloadType": {
+    "message": "内容类型"
+  },
+  "qrTypeTel": {
+    "message": "电话号码"
+  },
+  "qrTypeWifi": {
+    "message": "Wi-Fi 网络"
+  },
+  "qrTypeSms": {
+    "message": "短信"
+  },
+  "qrTypeGeo": {
+    "message": "地理位置"
+  },
+  "qrTypeText": {
+    "message": "文本"
+  },
+  "checkFieldTitle": {
+    "message": "检查链接、电子邮箱地址或二维码"
+  },
+  "checkFieldPlaceholder": {
+    "message": "把链接、域名或邮箱地址粘贴进来"
+  },
+  "checkFieldButton": {
+    "message": "检查"
+  },
+  "checkFieldPasteHint": {
+    "message": "也能把二维码图片粘贴或拖到这搭"
+  },
+  "checkFieldInvalid": {
+    "message": "没有可检查的内容，请输入链接、域名或电子邮箱地址"
+  },
+  "checkFieldSelectFile": {
+    "message": "选择二维码图片"
+  },
+  "emailPublicProvider": {
+    "message": "公共邮箱服务"
+  },
+  "emailPublicProviderHint": {
+    "message": "甚人都能在这搭注册邮箱。得看用户名来判断，甭光看域名。"
+  },
+  "emailDisposableDomain": {
+    "message": "临时邮箱服务"
+  },
+  "emailDisposableHint": {
+    "message": "甚人都能花几秒钟匿名开个这号邮箱，正经公司极少会用。"
+  },
+  "emailCaveatTitle": {
+    "message": "收到可疑邮件才来检查的？先看看这搭"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "这搭光查了地址，没查邮件内容和发信服务器。上头的结果可保不了邮件安全。"
+  },
+  "emailCaveatReadAddress": {
+    "message": "用户名改一个字就能冒充旁人。你要是以前收过对方的邮件，把两个地址比一比。"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "真发件人的账号也兴许让人盗了，得掂量掂量邮件叫你做甚。"
+  },
+  "emailCaveatLinks": {
+    "message": "也可以用 Visilant 检查邮件中的链接或二维码。打开从未用过的网站前，可先在 {virustotal-url} 或 {urlscan} 上查看是不是有人举报过该网站有危险。"
+  },
+  "emailCaveatAttachments": {
+    "message": "拿不准附件是不是安全时，可甭打开。可以问问信得过的人，或把文件提交到 {virustotal-file}。有疑虑时，最好连下载也甭下载。"
+  },
+  "addressCompareTitle": {
+    "message": "与可信地址对比"
+  },
+  "addressCompareHint": {
+    "message": "把你能认准的地址粘贴进来，比方以前信里的地址。有甚不一样都会标出来。"
+  },
+  "addressComparePlaceholder": {
+    "message": "以前收到的邮件中的地址"
+  },
+  "addressCompareChecked": {
+    "message": "所查地址"
+  },
+  "addressCompareKnown": {
+    "message": "可信地址"
+  },
+  "addressCompareIdentical": {
+    "message": "两个地址完全相同"
+  },
+  "addressCompareCaseOnly": {
+    "message": "两个地址就大小写不一样。域名不分大小写，邮件服务器一般也不分用户名的大小写。"
+  },
+  "addressCompareDiffers": {
+    "message": "两个地址有 {n} 个字符不一样"
+  },
+  "addressCompareDiffersOne": {
+    "message": "两个地址有 1 个字符不一样"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "这段文字中没有电子邮箱地址"
+  },
+  "emailListsTitle": {
+    "message": "电子邮箱地址"
+  },
+  "emailListsDesc": {
+    "message": "在这搭补充检查电子邮箱地址时使用的内置列表。"
+  },
+  "emailCustomPublicLabel": {
+    "message": "公共邮箱服务"
+  },
+  "emailCustomPublicDesc": {
+    "message": "每行一个，也包括其子域名。这些地址会标为公共邮箱服务，不照访问记录判断。"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "临时邮箱服务"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "每行一个，也包括其子域名。这些地址会标为临时邮箱服务，不照访问记录判断。"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "临时邮箱服务列表"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "每行填写一个网址，指向一份纯文本格式的域名列表。"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "公共邮箱服务列表"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "每行填写一个网址，指向一份纯文本格式的域名列表。仅在这些列表中出现的域名仍依据访问记录判断，并提示甚人都能在这搭注册。"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "立即更新"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "已加载的域名"
+  },
+  "emailDisposableUpdateError": {
+    "message": "加载列表失败，请检查网址"
+  },
+  "checkPanelTitle": {
+    "message": "地址检查"
+  },
+  "closeDialog": {
+    "message": "关掉"
+  },
+  "emailDomainLabel": {
+    "message": "域名"
+  },
+  "externalLookupsTitle": {
+    "message": "用其他服务检查"
+  },
+  "externalLookupsCaveat": {
+    "message": "每条链接都会在后台标签页中打开另一个网站。该网站会看到所查域名和你的 IP 地址。"
+  },
+  "lookupServicesDesc": {
+    "message": "每行一项，格式为 名称 = https://example.com/check/{domain}。仅接受包含 {domain} 的 HTTPS 链接。清空后将不显示任何链接。"
+  },
+  "lookupServicesNote": {
+    "message": "这搭只列出链接，点击后才会发出请求。"
+  },
+  "optionsVerbose": {
+    "message": "显示说明"
+  },
+  "optionsVerboseDesc": {
+    "message": "在这页的每个设置下方显示一段类似这号说明。"
+  },
+  "sectionReset": {
+    "message": "恢复本节的默认设置"
+  },
+  "emailDisposableSources": {
+    "message": "来源数"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "失败数"
+  },
+  "welcomeTitle": {
+    "message": "Visilant 准备好咧"
+  },
+  "welcomeSubtitle": {
+    "message": "给你设好了一样东西。"
+  },
+  "welcomeWhyTitle": {
+    "message": "为甚得读浏览记录"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant 得提醒你当心不熟识的网站，先得知道你平常上些甚网站。为这事，它会读一回浏览记录。"
+  },
+  "welcomeStatusReading": {
+    "message": "正在读取浏览记录…"
+  },
+  "welcomeStatusSaving": {
+    "message": "正在保存读取结果…"
+  },
+  "welcomeStatusDone": {
+    "message": "经常使用的网站不会触发警告。新网站和很少访问的网站会触发警告。"
+  },
+  "welcomeStatusFailed": {
+    "message": "导入未完成，Visilant 仍会将所有网站视为新网站。你可以重新导入。"
+  },
+  "welcomeStatusCancelled": {
+    "message": "导入在完成前被停止。你可以重新导入。"
+  },
+  "welcomeDetailsRunning": {
+    "message": "已统计访问次数，正在补充头一回访问日期和活跃天数。在此期间，熟识的网站也可能触发警告。"
+  },
+  "welcomeKeepOpen": {
+    "message": "你能关了这页接着上网。要是连浏览器也关咧，下回打开会从上回停住的地方接着导。"
+  },
+  "welcomeTabDone": {
+    "message": "导入完成"
+  },
+  "welcomeDetailsFailed": {
+    "message": "已统计访问次数，但头一回访问日期和活跃天数尚未补齐。在补齐之前，熟识的网站也可能触发警告。"
+  },
+  "welcomeSavedTitle": {
+    "message": "存下了些甚"
+  },
+  "welcomeSavedHostname": {
+    "message": "网站的主机名，例如 example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "你去过几回"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "有记录的头一回访问日期"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "你上次访问的时间"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "你拢共有几天去过"
+  },
+  "welcomeSavedRetention": {
+    "message": "浏览器会清除较早的记录。因此，即使是用了多年的网站，显示的访问次数也可能偏少，头一回访问日期也可能偏晚。从这阵儿起，Visilant 会自行统计。"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "无需读取浏览记录，也没有读取任何内容。"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "为甚头里没提醒"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant 会提醒你当心不熟识的网站。这个浏览器不叫扩展程序读浏览记录，所以头一阵儿，你用过好多年的网站，连银行网站也算不熟识。等你去够回数才认得出来。"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "浏览时会记录甚"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "仅从你首次打开网站时开始记录，不会追溯之前的访问。"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "哪些数据没有保存"
+  },
+  "welcomeNotSaved": {
+    "message": "网页地址、网页标题、搜索词以及你输入的任何内容。"
+  },
+  "welcomeStorageTitle": {
+    "message": "数据存在哪搭"
+  },
+  "welcomeStorageBody": {
+    "message": "就存在这台设备上的这个浏览器里。Visilant 没有服务器，也不用账号。你能在设置里把数据全清掉。"
+  },
+  "welcomeOpenSettings": {
+    "message": "打开设置"
+  },
+  "welcomeDone": {
+    "message": "完成"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "不妨看看设置"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant 不收集使用情况数据，默认设置是开发者自家估摸大伙儿合用的。甚事要警告、多会儿警告、咋警告，你都能改。"
+  },
+  "emailMailSitesLabel": {
+    "message": "收件网站"
+  },
+  "emailMailSitesDesc": {
+    "message": "填写各邮箱域名对应的收件网站，每行一项，例如 gmail.com = mail.google.com。常见服务已内置。"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "收件网站列表"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "每行填写一个网址，指向一份按上述格式编写的列表。"
+  },
+  "mailSiteLabel": {
+    "message": "收件网站"
+  },
+  "mailSiteNote": {
+    "message": "这个域名的邮件需要在这搭列出的网站上查看，所以该网站的访问记录更有参考价值。"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "有些网站的访问记录已经过期"
+  },
+  "familiarityNoDatesText": {
+    "message": "个网站缺少活跃天数或头一回访问日期，浏览记录中也已找不到这些数据。这些网站将一直没法通过这两项检查。"
+  },
+  "familiarityNoImportTitle": {
+    "message": "有些网站在安装 Visilant 前就已访问过"
+  },
+  "familiarityNoImportText": {
+    "message": "个网站缺少活跃天数或头一回访问日期，且这个浏览器不向扩展程序提供浏览记录。这些网站将一直没法通过这两项检查。"
+  },
+  "settingsNotSaved": {
+    "message": "更改未保存。浏览器拒绝保存，原因是 {reason}。请重试。"
+  },
+  "settingsNotSavedFull": {
+    "message": "更改未保存。同步设置的存储空间已满。请缩短下方的某个列表后重试。"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "更改未保存。浏览器限制了短时间内可进行的更改次数。请等几分钟后再试一试。"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "更改未保存，浏览器没有说明原因。请重试。"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "更改未保存。Visilant 中负责保存设置的模块没有响应。请重新加载此页。要是仍无效，请在浏览器的扩展程序页面停用 Visilant，再重新启用。"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "项内容没法识别为邮箱地址，未检查"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} 位收件人 · {domains} 个域名"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} 位收件人 · 1 个域名"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "用户名 @ 域名"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "把指针移到域名上，或展开个地址，同样的域名都会加上{frame}。没框就说明再没旁的地址用这个域名。"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "紫色边框"
+  },
+  "emailRecipientsChoose": {
+    "message": "选择上方的地址即可放大查看，并与可信地址对比。"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · 第 {n} 位收件人，共 {total} 位"
+  },
+  "emailFieldToHelp": {
+    "message": "主要收件人。所有收到邮件的人都能看到这个地址。"
+  },
+  "emailFieldCcHelp": {
+    "message": "抄送给需要知悉此事的人。所有收到邮件的人都能看到这个地址。"
+  },
+  "emailFieldBccHelp": {
+    "message": "密送对象能收到邮件，但其他收件人看不到这个地址。"
+  },
+  "cautionsOne": {
+    "message": "1 处值得留意"
+  },
+  "cautionsMany": {
+    "message": "{n} 处值得留意"
+  },
+  "emailFieldTo": {
+    "message": "收件人"
+  },
+  "emailFieldCc": {
+    "message": "抄送"
+  },
+  "emailFieldBcc": {
+    "message": "密送"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "正在检查这个网站"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "正检查网站哩，粘贴先停停。还甚也没粘贴。"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "方才 Visilant 还不熟识这个网站，就把粘贴拦下咧，甚也没粘贴。这阵儿你访问的回数够咧，网站算熟识了。请再粘贴一回。"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "这个设备没顾上及时查完网站，就把粘贴拦下咧，甚也没粘贴。这是个熟识的网站，请再粘贴一回。"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "这个设备没顾上及时查完网站，就把粘贴拦下咧，甚也没粘贴。这个网站的警告关了，请再粘贴一回。"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "你所在的页面"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "没法检查这个网站"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "甚也没粘贴。Visilant 这阵儿没法检查这个网站。重新加载网页能再试，可你输的东西兴许会丢。要是认准没去错地方，按“允许粘贴”再粘贴一回。"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "知道咧"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant 自家在后台用没登录的访客身份打开链接，不传你的登录资料。可沿路每个网站，连末了那个，都能看见从你 IP 地址来的访问。要是一打开就办事，比方确认邮箱或退订，那这事就办成咧。一次性链接兴许就用不成咧。有些网页得真用浏览器先打开，碰上这号情况，Visilant 兴许查不出链接往哪搭去。"
+  },
+  "addressSpellingHelp": {
+    "message": "要是域名含有普通拉丁字母 a 到 z 以外的文字，同一个地址就会有两种写法：一种便于阅读，另一种含有 xn--，称为 Punycode 编码。有些文字的字符和拉丁字母看起来完全一样，仿冒网站可以借此冒充你熟识的网站。对于使用相应文字的网站来说，地址中出现 xn-- 很正常。"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "检查此邮件链接"
+  },
+  "antiTamperingParentRule": {
+    "message": "整个网站都已关掉此功能。重新开启时也会对整个网站生效："
+  },
+  "ignoredSiteNotice": {
+    "message": "已关掉这个网站的警告"
+  },
+  "ignoredSiteResume": {
+    "message": "开启"
+  },
+  "ignoredSiteTooltip": {
+    "message": "你已选择不再接收这个网站的警告。重新开启后，在这搭输入、复制和粘贴时会恢复警告。"
+  },
+  "warningsActiveNotice": {
+    "message": "已开启这个网站的警告"
+  },
+  "warningsActiveTooltip": {
+    "message": "在这搭输入、复制和粘贴时会发出警告。关掉后，这个网站的这三种警告都会停止，直到你在此窗口重新开启。"
+  },
+  "ignoredSiteSilence": {
+    "message": "关掉"
+  },
+  "silencedSitesTitle": {
+    "message": "已关掉警告的网站"
+  },
+  "silencedFamiliarNote": {
+    "message": "以下网站这阵儿已经熟悉，本来就不会触发警告："
+  },
+  "silencedFamiliarClear": {
+    "message": "从列表中移除这些网站"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "网站变为熟悉后从列表中移除"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "立即移除已熟识的网站。其他网站在之后的访问中达到熟悉标准时也会移除，往后收紧规则时就能恢复警告。要是关掉警告时网站已经熟悉，则会保留在列表中。"
+  },
+  "silencedSitesDesc": {
+    "message": "列出你在 Visilant 窗口中关掉了警告的网站，每行一个。删除对应的行即可恢复警告。"
+  },
+  "silencedSitesRejected": {
+    "message": "以下内容不是网站名称，未保存："
+  },
+  "addressCharInvisible": {
+    "message": "隐形字符 $1。它是地址的一部分，可你瞧不见。"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 既不是 a 到 z 的字母、0 到 9 的数字，也不是连字符"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 不是常规拉丁字母、数字或符号"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 看似一个点，实际是另一个字符"
+  },
+  "addressTrailingDot": {
+    "message": "地址末尾有一个点，仍会到达同一个网站。"
+  },
+  "familiarityFactPassed": {
+    "message": "通过"
+  },
+  "familiarityFactFailed": {
+    "message": "未通过"
+  },
+  "familiarityFactResult": {
+    "message": "结果"
+  },
+  "framesTurnOff": {
+    "message": "隐藏地址各部分的边框，目前已显示"
+  },
+  "framesTurnOn": {
+    "message": "显示地址各部分的边框，目前已隐藏"
+  },
+  "addressDisplayGroup": {
+    "message": "地址显示方式"
+  },
+  "linkInterceptCancel": {
+    "message": "甭打开"
+  },
+  "statusChecking": {
+    "message": "检查中"
+  },
+  "popupTextSize": {
+    "message": "文字大小"
+  },
+  "popupTextSmaller": {
+    "message": "缩小文字"
+  },
+  "popupTextLarger": {
+    "message": "放大文字"
+  },
+  "addressFramesLabel": {
+    "message": "为地址的各个部分添加边框"
+  },
+  "addressPartsAsk": {
+    "message": "地址每一段是甚意思"
+  },
+  "addressPartUserText": {
+    "message": "由域名所有者分配。使用公共邮箱服务时，甚人都可以自行选择用户名。"
+  },
+  "addressPartLevelsTitle": {
+    "message": "网站名称前的各级子域名"
+  },
+  "addressPartLevelsText": {
+    "message": "网站主人想在这搭写甚就写甚，随时能改。有个熟识的名字也说明不了甚。"
+  },
+  "addressPartNameTitle": {
+    "message": "网站自家的名称"
+  },
+  "addressPartNameText": {
+    "message": "注册人持有这个名称期间，其他人没法在 {ending} 下注册同名网站。"
+  },
+  "addressPartEndingTitle": {
+    "message": "域名后缀"
+  },
+  "addressPartEndingText": {
+    "message": "注册域名时打列表里选的，看不出网站归甚人。"
+  },
+  "addressPartPlatformTitle": {
+    "message": "甚人都能建站的平台"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} 是该平台的用户，并不代表平台本身。"
+  },
+  "addressFramesLegend": {
+    "message": "每个地址都分段显示，边框可以帮你辨认各部分归甚人控制："
+  },
+  "addressFramesLegendLevels": {
+    "message": "虚线框表示网站名称前的各级子域名。"
+  },
+  "addressFramesLegendName": {
+    "message": "带底色的实线框表示网站自家的名称。"
+  },
+  "addressFramesLegendEnding": {
+    "message": "灰色圆角框表示域名后缀。"
+  },
+  "addressFramesLegendTones": {
+    "message": "红框标出有危险信号的部分，橙框标出值得留意的部分。"
+  },
+  "addressFramesDesc": {
+    "message": "为地址各部分加上边框，能辨明网站归属的部分使用粗框。关掉后，该部分改用粗体显示。"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "过长的子域名可能把真正的网站名称挤出显示区域。"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "其中没有可供辨认的网站名称。"
+  },
+  "emailFieldSubject": {
+    "message": "主题"
+  },
+  "emailFieldBody": {
+    "message": "正文"
+  },
+  "emailRemotePublicHint": {
+    "message": "你下载的列表将它列为公共邮箱服务，甚人都能注册。Visilant 仍依据你的访问记录判断。"
+  },
+  "redFlagsOne": {
+    "message": "1 个危险信号"
+  },
+  "redFlagsMany": {
+    "message": "{n} 个危险信号"
+  },
+  "linkInterceptHeading": {
+    "message": "打开链接前先拦截并询问"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "打开链接前，先在对话框中显示 Visilant 查到的信息。要是不符合这搭勾选的任何条件，链接会直接打开。"
+  },
+  "linkInterceptRedFlags": {
+    "message": "出现至少 {n} 个危险信号时"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "危险信号指链接中的可疑手法，例如在 @ 前放置误导性名称、把知名域名嵌入其他域名、混用多种文字、直接使用公网 IP 地址、模仿熟识的网站名称，或显示与实际目标不一样的网站。即使目标是熟识的网站，也会按此规则拦截。"
+  },
+  "linkInterceptShortLinks": {
+    "message": "经过短链接服务时"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "短链接隐藏了实际目标。你可以在对话框中追踪链接，查看它实际指向哪搭。"
+  },
+  "linkInterceptClickAgain": {
+    "message": "这条链接在网页里一个单独的框里，Visilant 没法从那搭打开。允许以后还不会打开，请在一分钟里再点一回链接。"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "在短链接服务自家的网站上也拦截"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "有些网站的所有链接都经过自家的短链接服务，例如 X 使用 t.co。取消勾选后，在这些网站上，得有危险信号才会拦截这号链接。"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "指向不熟识的网站时"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "刚开始使用某个网站时，这可能会拦截页面上的大多数链接。即使不勾选，在不熟识的网站上输入内容时仍会收到警告。"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "这条链接有危险信号"
+  },
+  "listOr": {
+    "message": "或"
+  },
+  "mailLinkHeading": {
+    "message": "邮件链接"
+  },
+  "mailLinkNoAddress": {
+    "message": "没有可检查的邮箱地址。链接内容如下："
+  },
+  "helpButtonLabel": {
+    "message": "了解详情"
+  },
+  "emailForwardingDomain": {
+    "message": "邮件转发服务"
+  },
+  "emailForwardingHint": {
+    "message": "发往此地址的邮件会转到另一个邮箱，没法据此识别实际收件人。"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "邮件转发服务"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "每行一个，也包括其子域名。这些地址会标为邮件转发服务，不照访问记录判断。"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "想给这个地址写信？人家把真正的邮箱藏起了，多半是为躲垃圾邮件，可你不知道读信的是甚人。"
+  },
+  "emailAddressDetails": {
+    "message": "地址详情"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "在新标签页中查看地址详情"
+  }
+}

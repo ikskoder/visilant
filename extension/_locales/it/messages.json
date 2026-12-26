@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Protezione dai siti falsi che imitano indirizzi o copiano pagine, basata sulla cronologia delle visite"
+  },
+  "securityWarning": {
+    "message": "Sito sconosciuto"
+  },
+  "inputWarningMessage": {
+    "message": "Stai scrivendo su un sito sconosciuto. Prima di inserire una password o i dati della carta, apri Visilant dalla barra degli strumenti o dal menu delle estensioni e verifica di essere sul sito giusto."
+  },
+  "copyAction": {
+    "message": "Copia"
+  },
+  "copyDone": {
+    "message": "Copiato"
+  },
+  "copyFailed": {
+    "message": "Impossibile copiare qui"
+  },
+  "copyWarningMessage": {
+    "message": "È stato appena copiato qualcosa su un sito sconosciuto. Il contenuto potrebbe essere diverso da quello selezionato. Controllalo prima di incollarlo in un campo importante."
+  },
+  "avoidShell": {
+    "message": "Se il sito ti chiede di premere dei tasti e poi di incollare qualcosa, ad esempio nella finestra Esegui o in un terminale, non farlo. Potresti eseguire un comando che dà ad altri il controllo del computer."
+  },
+  "verifyContent": {
+    "message": "Per vedere cosa hai copiato davvero, incollalo prima in una nota."
+  },
+  "warningSilenceHint": {
+    "message": "Per disattivare questi avvisi sul sito, apri Visilant dalla barra degli strumenti o dal menu delle estensioni. Se un sito ti chiede di disattivarli, è una truffa."
+  },
+  "settings": {
+    "message": "Impostazioni"
+  },
+  "onThisPage": {
+    "message": "In questa pagina"
+  },
+  "generalSettings": {
+    "message": "Generali"
+  },
+  "familiaritySettings": {
+    "message": "Siti conosciuti"
+  },
+  "familiarityIntro": {
+    "message": "Quando un sito è considerato conosciuto. Da questo dipendono gli avvisi, il colore dell’icona, il controllo dei link e la conferma prima di incollare."
+  },
+  "familiarityVisits": {
+    "message": "Visite"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Una visita conta quando fai clic, tocchi, scrivi o scorri la pagina. Caricarla o ricaricarla non basta. Le visite a meno di un minuto di distanza contano come una."
+  },
+  "familiarityActiveDays": {
+    "message": "Giorni di attività"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Giorni distinti in cui hai usato il sito. Dieci visite in un pomeriggio contano come un giorno."
+  },
+  "familiarityAge": {
+    "message": "Giorni dalla prima visita"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Almeno {n} visite"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Almeno {n} giorni di attività"
+  },
+  "familiarityAgeCompact": {
+    "message": "Almeno {n} giorni dalla prima visita"
+  },
+  "familiarityAgeDesc": {
+    "message": "Giorni trascorsi dalla prima visita registrata."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "almeno"
+  },
+  "familiarityVisitsUnit": {
+    "message": "visite"
+  },
+  "familiarityDaysUnit": {
+    "message": "giorni"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Minimo:"
+  },
+  "familiarityModeLabel": {
+    "message": "Quanti criteri deve soddisfare il sito?"
+  },
+  "familiarityModeAll": {
+    "message": "Tutti quelli attivi"
+  },
+  "familiarityModeAny": {
+    "message": "Almeno uno"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Un numero preciso"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Numero di criteri richiesti"
+  },
+  "familiarityKeepOne": {
+    "message": "Lascia attivo almeno un criterio."
+  },
+  "familiarityShowThresholds": {
+    "message": "Mostra le soglie"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Affianca a ogni valore del sito il minimo richiesto."
+  },
+  "familiarityFactCheck": {
+    "message": "Criterio"
+  },
+  "familiarityFactValue": {
+    "message": "Questo sito"
+  },
+  "familiarityFactNeeded": {
+    "message": "Minimo"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Mancano le date di alcuni siti"
+  },
+  "familiarityNeedsImportText": {
+    "message": "siti senza giorni di attività o data della prima visita. Questi criteri non risultano soddisfatti. Un’importazione completa della cronologia aggiunge i dati mancanti."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Vai all’importazione della cronologia"
+  },
+  "displaySettings": {
+    "message": "Icona nella barra"
+  },
+  "displaySettingsPinNote": {
+    "message": "Per usare entrambe le opzioni, fissa l’icona di Visilant sulla barra degli strumenti del browser."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Questo browser mostra l’icona di Visilant alla voce Estensioni del menu. Entrambe le opzioni modificano l’icona in quel punto."
+  },
+  "dynamicIcon": {
+    "message": "Icona dinamica"
+  },
+  "dynamicIconDesc": {
+    "message": "Rossa sui siti sconosciuti, grigia se hai disattivato gli avvisi per quei siti."
+  },
+  "showBadge": {
+    "message": "Contatore sull’icona"
+  },
+  "badgeContentLabel": {
+    "message": "Cosa mostra il contatore"
+  },
+  "badgeContentDesc": {
+    "message": "Il colore indica se conosci il sito. È grigio sui siti sconosciuti per cui hai disattivato gli avvisi. Puoi scegliere solo tra i criteri attivi."
+  },
+  "badgeContentVisits": {
+    "message": "Visite"
+  },
+  "badgeContentActiveDays": {
+    "message": "Giorni di attività"
+  },
+  "badgeContentAge": {
+    "message": "Giorni dalla prima visita"
+  },
+  "badgeContentChecks": {
+    "message": "Criteri soddisfatti"
+  },
+  "showBadgeDesc": {
+    "message": "Mostra sull’icona un numero relativo al sito attuale."
+  },
+  "notificationSettings": {
+    "message": "Avvisi"
+  },
+  "showWarningNotification": {
+    "message": "Mostra avvisi"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Solo sui siti sconosciuti e nelle situazioni scelte qui sotto."
+  },
+  "notificationStyle": {
+    "message": "Dove mostrare gli avvisi"
+  },
+  "browserNotifications": {
+    "message": "Notifica di sistema"
+  },
+  "browserNotificationsDesc": {
+    "message": "Appare fuori dalla pagina, dove il sito non può interferire. La modalità Non disturbare la silenzia."
+  },
+  "inPageNotifications": {
+    "message": "Sulla pagina"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Appare sulla pagina stessa. Il sistema non può silenziarlo, ma un sito falso può provare a nasconderlo."
+  },
+  "bothNotifications": {
+    "message": "In entrambi i modi"
+  },
+  "notificationStylePinNote": {
+    "message": "L’icona di Visilant rimane fuori dalla pagina. Nessun sito può silenziarla, rimuoverla o coprirla con un’icona falsa. Sul computer, tienila fissa sulla barra degli strumenti."
+  },
+  "databaseManagement": {
+    "message": "I tuoi dati"
+  },
+  "importing": {
+    "message": "Importazione…"
+  },
+  "importHistoryIntro": {
+    "message": "Visilant legge la cronologia del browser su questo dispositivo per riconoscere i siti che frequenti. Nessun dato viene inviato altrove."
+  },
+  "importStatusNever": {
+    "message": "Nessun dato importato. Avvia l’importazione qui sotto."
+  },
+  "importStatusRunning": {
+    "message": "Importazione in corso."
+  },
+  "importStatusComplete": {
+    "message": "Importazione completata, date incluse."
+  },
+  "importStatusPartial": {
+    "message": "Le visite sono state contate. Avvia l’importazione per aggiungere le date delle prime visite e i giorni di attività."
+  },
+  "importStatusInterrupted": {
+    "message": "Un’importazione è stata interrotta. Riavviala per riprendere dal punto in cui si era fermata."
+  },
+  "importStatusCancelled": {
+    "message": "L’importazione è stata fermata prima della fine. Il conteggio delle visite potrebbe essere incompleto. Avviala di nuovo."
+  },
+  "importStatusFailed": {
+    "message": "L’ultima importazione si è conclusa con un errore. Riprova."
+  },
+  "importStatusUnsupported": {
+    "message": "Questo browser non dà alle estensioni accesso alla cronologia. I siti diventeranno conosciuti man mano che li visiterai."
+  },
+  "importLastRun": {
+    "message": "Ultima importazione"
+  },
+  "importSitesStored": {
+    "message": "siti"
+  },
+  "importHistoryRun": {
+    "message": "Importa di nuovo la cronologia"
+  },
+  "importHistoryFirstRun": {
+    "message": "Importa cronologia"
+  },
+  "importHistoryRunDesc": {
+    "message": "Puoi ripetere l’importazione senza contare due volte le visite. Una cronologia lunga richiede tempo. Puoi annullare senza perdere i dati già letti."
+  },
+  "statsUnknown": {
+    "message": "dato assente"
+  },
+  "statsNoneYet": {
+    "message": "nessuno"
+  },
+  "statsImportHint": {
+    "message": "Importa la cronologia del browser per completare i dati"
+  },
+  "untrackedHostBadge": {
+    "message": "non conteggiato"
+  },
+  "untrackedHostTitle": {
+    "message": "Qui le visite non vengono contate"
+  },
+  "untrackedHostText": {
+    "message": "Nomi come localhost o printer.lan funzionano solo in una rete locale. Nessuno può registrarli su Internet per imitare un altro sito. Visilant non conta le visite e non mostra avvisi."
+  },
+  "untrackedIpBadge": {
+    "message": "Indirizzo IP"
+  },
+  "untrackedIpTitle": {
+    "message": "È un indirizzo IP, non un nome di dominio"
+  },
+  "untrackedIpText": {
+    "message": "È un indirizzo di una rete privata, come quello del router di casa. Nessuno su Internet può appropriarsene. Visilant non conta le visite e non mostra avvisi."
+  },
+  "resetData": {
+    "message": "Azzera dati"
+  },
+  "visitsInfo": {
+    "message": "Tutti i dati sulle visite ai siti"
+  },
+  "allSettings": {
+    "message": "Tutte le impostazioni"
+  },
+  "resetSelectedData": {
+    "message": "Azzera i dati selezionati"
+  },
+  "confirmReset": {
+    "message": "Conferma azzeramento"
+  },
+  "confirmResetMessage": {
+    "message": "Vuoi azzerare i dati seguenti?"
+  },
+  "cannotBeUndone": {
+    "message": "L’operazione è irreversibile"
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "reset": {
+    "message": "Azzera"
+  },
+  "languageSettings": {
+    "message": "Impostazioni della lingua"
+  },
+  "selectLanguage": {
+    "message": "Lingua dell’interfaccia"
+  },
+  "languageEnglish": {
+    "message": "Inglese"
+  },
+  "languageRussian": {
+    "message": "Russo"
+  },
+  "languageUkrainian": {
+    "message": "Ucraino"
+  },
+  "showInputWarning": {
+    "message": "Quando scrivi o incolli"
+  },
+  "showInputWarningDesc": {
+    "message": "L’ultima occasione per evitare che una password, un numero di carta o un codice finisca sul sito sbagliato."
+  },
+  "showCopyWarning": {
+    "message": "Quando copi qualcosa tu o lo fa il sito"
+  },
+  "showCopyWarningDesc": {
+    "message": "Negli appunti può finire qualcosa di diverso dalla selezione, ad esempio un comando per il terminale. L’avviso appare anche se il sito copia qualcosa da solo quando premi un pulsante."
+  },
+  "bothWarningTriggers": {
+    "message": "In entrambi i casi"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Chiedi conferma prima di incollare sui siti sconosciuti"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Al primo tentativo puoi controllare l’indirizzo. Dai il permesso e incolla di nuovo. La pagina non te lo chiederà più. Funziona anche con gli avvisi precedenti disattivati."
+  },
+  "pasteInterceptTitle": {
+    "message": "Inserimento sospeso"
+  },
+  "pasteInterceptMessage": {
+    "message": "Non è stato incollato nulla. Il sito è sconosciuto. Prima di incollare una password, un numero di carta o un codice, verifica di essere sul sito giusto."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "Premi «Consenti di incollare» e incolla di nuovo. Su questa pagina non dovrai più dare il permesso."
+  },
+  "pasteInterceptAllow": {
+    "message": "Consenti di incollare"
+  },
+  "pasteInterceptCancel": {
+    "message": "Non incollare"
+  },
+  "pasteInterceptReveal": {
+    "message": "Mostra contenuto"
+  },
+  "pasteInterceptHide": {
+    "message": "Nascondi contenuto"
+  },
+  "pasteInterceptChars": {
+    "message": "caratteri"
+  },
+  "pasteInterceptKindText": {
+    "message": "Testo"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Indirizzo web"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Indirizzo email"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Cifre, ad esempio un numero di carta o un codice"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Quando avvisarti"
+  },
+  "currentDomain": {
+    "message": "Questo indirizzo"
+  },
+  "checkedDomain": {
+    "message": "Indirizzo controllato"
+  },
+  "baseDomain": {
+    "message": "Sito"
+  },
+  "relatedDomains": {
+    "message": "Indirizzi di questo sito"
+  },
+  "foldTotal": {
+    "message": "totale"
+  },
+  "foldMax": {
+    "message": "massimo"
+  },
+  "familySummaryTitle": {
+    "message": "Tutti gli indirizzi del sito insieme"
+  },
+  "shortenerHostNotice": {
+    "message": "Servizio di link brevi. I suoi link possono portare ovunque. Le visite al servizio non dicono nulla sulla destinazione."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Nessun altro dato registrato su questo sito."
+  },
+  "listNumberLabel": {
+    "message": "Numero"
+  },
+  "listShowLabel": {
+    "message": "Mostra"
+  },
+  "listSortLabel": {
+    "message": "Ordina per"
+  },
+  "sortByName": {
+    "message": "Nome"
+  },
+  "sortToName": {
+    "message": "Ordina per nome. Ora per numero mostrato"
+  },
+  "sortToNumber": {
+    "message": "Ordina per numero mostrato. Ora per nome"
+  },
+  "firstVisitOn": {
+    "message": "Prima visita il"
+  },
+  "sortOrderToAsc": {
+    "message": "Ordine crescente. Ora decrescente"
+  },
+  "sortOrderToDesc": {
+    "message": "Ordine decrescente. Ora crescente"
+  },
+  "caseToUpper": {
+    "message": "Mostra in maiuscolo. Ora in minuscolo"
+  },
+  "caseToLower": {
+    "message": "Mostra in minuscolo. Ora in maiuscolo"
+  },
+  "punycodeShowAscii": {
+    "message": "Mostra la forma codificata (Punycode). Ora in forma leggibile"
+  },
+  "punycodeShowUnicode": {
+    "message": "Mostra la forma leggibile. Ora in forma codificata (Punycode)"
+  },
+  "domainOriginal": {
+    "message": "Forma leggibile"
+  },
+  "domainPunycode": {
+    "message": "Forma codificata (Punycode)"
+  },
+  "current": {
+    "message": "Attuale"
+  },
+  "noVisitData": {
+    "message": "Ancora nessuna visita registrata su questo sito."
+  },
+  "visitWebsite": {
+    "message": "Apri un sito per vedere cosa ne sa Visilant"
+  },
+  "logoAlt": {
+    "message": "Logo di Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Questa pagina ha cercato di nascondere gli avvisi di Visilant. Lo fanno i siti falsi e a volte, per errore, anche quelli veri. Prima di scrivere, apri Visilant dalla barra degli strumenti o dal menu delle estensioni e controlla il sito."
+  },
+  "linkSafetySettings": {
+    "message": "Controllo dei link"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Mostra dove porta un link prima di aprirlo."
+  },
+  "linkSafetyEnabled": {
+    "message": "Controlla i link"
+  },
+  "linkTooltipTrigger": {
+    "message": "Mostra il controllo dei link"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "Al passaggio del mouse"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Appare quando lasci il puntatore su un link. Se i link brevi vengono seguiti subito, la richiesta parte in quel momento."
+  },
+  "linkHoverDelay": {
+    "message": "Tempo di attesa"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Quanto tempo deve restare il puntatore sul link."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "s"
+  },
+  "linkHoverDelayInstant": {
+    "message": "subito"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Con il tasto destro"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Facendo clic con il tasto destro sul link compare la voce «Controlla questo link»."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Non disponibile sul telefono perché non c’è un puntatore da lasciare sul link."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Firefox per Android non consente alle estensioni di aggiungere voci al menu della pressione prolungata."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Questo dispositivo non ha puntatore né tasto destro. Il controllo appare solo se l’apertura del link viene sospesa. Scegli qui sotto quando sospenderla."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Il browser non permette di modificare il menu della pressione prolungata. Il controllo appare quando lasci il puntatore sul link."
+  },
+  "linkShowVisitCount": {
+    "message": "Mostra le statistiche nel controllo dei link"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Quando affiancare al risultato visite, giorni di attività e giorni dalla prima visita."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Sempre"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Mai"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Solo sui siti sconosciuti"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Solo sui siti conosciuti"
+  },
+  "linkShortUrlSection": {
+    "message": "Link brevi"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Non seguirli mai"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Seguili quando premi il pulsante"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Non parte alcuna richiesta finché non premi il pulsante nel controllo del link."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Seguili subito"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Ogni link breve che esamini viene richiesto subito, fino all’ultimo sito del percorso, anche senza fare clic."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Mostra l’indirizzo di destinazione completo, percorso incluso"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Mostra tutti i reindirizzamenti"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Proponi di seguire qualsiasi link, anche se non è riconosciuto come breve"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Utile se un servizio manca dall’elenco integrato. Con «Seguili subito» partirà una richiesta per ogni link esaminato."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Elenchi di servizi di link brevi"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Un indirizzo per riga, ciascuno diretto a un elenco di servizi in testo semplice. Il download parte quando premi il pulsante."
+  },
+  "linkScopeMode": {
+    "message": "Dove controllare i link"
+  },
+  "linkScopeModeDesc": {
+    "message": "Consigliamo di controllarli su tutti i siti. Un link inatteso può apparire ovunque."
+  },
+  "linkScopeEverywhere": {
+    "message": "Su tutti i siti"
+  },
+  "linkScopeWhitelist": {
+    "message": "Solo su questi siti"
+  },
+  "linkScopeBlacklist": {
+    "message": "Ovunque tranne che su questi siti"
+  },
+  "linkScopeDomains": {
+    "message": "Un dominio per riga"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Uno per riga, sottodomini inclusi."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Sito conosciuto"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Sito sconosciuto"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Mai visitato"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Il link mostra un sito ma porta a un altro."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Mostra"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Porta a"
+  },
+  "addressMeantToReadAs": {
+    "message": "Sembra scritto come"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Il nome prima di @ è un diversivo. Ignoralo"
+  },
+  "domainMarkerIpHost": {
+    "message": "Indirizzo IP al posto di un nome di dominio"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Su {platform} chiunque può creare un sito. Questo è gestito da un utente della piattaforma."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "Il nome ricorda {domain} e in realtà porta a {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Troppi livelli di sottodomini"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Alfabeti diversi nella stessa parte dell’indirizzo"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Solo lettere della scrittura {alphabet} che sembrano latine"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Il nome sembra scritto in lettere latine, ma l’indirizzo è diverso."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Nome {name} in scrittura {alphabet} prima della terminazione latina {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "Nome {name} in scrittura {alphabet} e terminazione {ending} in scrittura {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "Nome {name} in scrittura {alphabet} e terminazione {ending} in un altro alfabeto"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant si aspetta che il nome e la terminazione usino lo stesso alfabeto."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Per un nome in scrittura {alphabet}, Visilant si aspetta una terminazione nella stessa scrittura, come {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "cirillica"
+  },
+  "scriptGreek": {
+    "message": "greca"
+  },
+  "scriptArmenian": {
+    "message": "armena"
+  },
+  "scriptGeorgian": {
+    "message": "georgiana"
+  },
+  "scriptHebrew": {
+    "message": "ebraica"
+  },
+  "scriptArabic": {
+    "message": "araba"
+  },
+  "scriptDevanagari": {
+    "message": "devanagari"
+  },
+  "scriptBengali": {
+    "message": "bengalese"
+  },
+  "scriptThai": {
+    "message": "thailandese"
+  },
+  "scriptCjk": {
+    "message": "cinese, giapponese o coreana"
+  },
+  "scriptOther": {
+    "message": "non latina"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "il sito conosciuto"
+  },
+  "lookalikeWhoProvider": {
+    "message": "il noto servizio email"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Alcuni caratteri potrebbero essere stati sostituiti con altri simili per imitare {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Una o due lettere potrebbero essere state cambiate per imitare {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Potrebbe essere stato aggiunto del testo per imitare {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "L’indirizzo potrebbe imitare {who} {site} e in realtà appartiene a {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "La terminazione potrebbe essere stata cambiata per imitare {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "Non controllato"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Link non controllato"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant non ha potuto controllare il sito e non sa se l’hai già visitato. Di solito basta ricaricare la pagina."
+  },
+  "linkInterceptOpen": {
+    "message": "Apri link"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Apri in un’altra scheda"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Consenti questo link"
+  },
+  "mismatchVisitsHidden": {
+    "message": "nascosto dalle impostazioni"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Link alla tua rete locale"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Questo link porta al tuo computer o a un dispositivo della tua rete, come il router. Una pagina web può usarlo per cambiare le impostazioni del dispositivo."
+  },
+  "linkInterceptTitle": {
+    "message": "Stai per aprire un sito sconosciuto"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Link breve"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Controllo dei link"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Se cercavi un sito che frequenti, potrebbe essere una copia creata per rubarti la password o il denaro. Apri il sito come fai di solito, dai preferiti o digitando l’indirizzo."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Dettagli sito"
+  },
+  "linkInterceptContinue": {
+    "message": "Apri comunque"
+  },
+  "linkInterceptStatus": {
+    "message": "Stato"
+  },
+  "linkTooltipDestination": {
+    "message": "Destinazione"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Dettagli del sito in un’altra scheda"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Controlla questo link"
+  },
+  "linkTooltipShortener": {
+    "message": "Link breve"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Destinazione reale"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Seguo il link…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Il link entra nella tua rete, ad esempio in un router o in un computer vicino. Visilant si ferma qui e non può sapere dove termina il percorso."
+  },
+  "linkTooltipResolveError": {
+    "message": "Impossibile trovare la destinazione del link"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant ha seguito il link senza uscire dal sito."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "Impossibile trovare la destinazione del link breve. Il link potrebbe non funzionare o il servizio potrebbe aver bloccato il controllo."
+  },
+  "linkResolveTry": {
+    "message": "Cerca la destinazione"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Seguire un link breve invia una richiesta a ogni sito del percorso, incluso l’ultimo. Tutti vedono il tuo IP. Un link monouso potrebbe scadere. Nessuna pagina viene visualizzata e nessuno script viene eseguito."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Riprova"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "La destinazione reale del link è nascosta."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Passaggi del percorso"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "probabile"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant ha aperto il link senza accedere ad alcun account. Se hai effettuato l’accesso, potresti vedere una pagina diversa. Alcune pagine reindirizzano solo se aperte in un browser completo, cosa che Visilant non fa."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Segna come servizio di link brevi"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "I tuoi servizi di link brevi"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Uno per riga, sottodomini inclusi. Si aggiungono all’elenco integrato."
+  },
+  "antiTamperingSettings": {
+    "message": "Protezione degli avvisi"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Ti avverte se una pagina nasconde gli avvisi di Visilant. Anche siti legittimi possono generare falsi allarmi. Escludi solo siti fidati, perché potranno nascondere gli avvisi senza che tu lo sappia."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Domini esclusi"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Uno per riga. La protezione degli avvisi è disattivata su questi siti e sui loro sottodomini."
+  },
+  "antiTamperingProtected": {
+    "message": "Visilant controlla se il sito nasconde gli avvisi"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Controllo degli avvisi nascosti disattivato"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Disattiva"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Attiva"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant controlla se la pagina nasconde i suoi avvisi. Un sito falso potrebbe farlo."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Riceverai un avviso se il sito nasconde quelli di Visilant. Disattiva il controllo solo in caso di falsi allarmi su siti che conosci bene. Un sito falso vorrebbe proprio che lo disattivassi."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant non si accorgerà se il sito nasconde gli avvisi. Riattiva il controllo appena cessano i falsi allarmi."
+  },
+  "themeSettings": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Di sistema"
+  },
+  "themeLight": {
+    "message": "Chiaro"
+  },
+  "themeDark": {
+    "message": "Scuro"
+  },
+  "emailTooltipTitle": {
+    "message": "Indirizzo email"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Il link mostra un indirizzo, ma l’email sarà inviata a un altro."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Invio a"
+  },
+  "emailMismatchHowTo": {
+    "message": "Le differenze appaiono in colonne separate. Le parti identiche sono mostrate una sola volta per entrambe le colonne."
+  },
+  "emailUsernameLabel": {
+    "message": "Nome utente"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Assente dal testo del link"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Invio a ({n} di {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Visite escluse dalla valutazione perché di solito questo dominio non si apre"
+  },
+  "emailTooltipParams": {
+    "message": "Campi già compilati"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Una terminazione nota compare in mezzo al dominio"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "Il nome utente contiene un carattere invisibile. Senza quel carattere l’indirizzo sembra uguale, ma è diverso."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Il nome utente contiene {n} caratteri invisibili. Senza di essi l’indirizzo sembra uguale, ma è diverso."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Una lettera del nome utente sembra latina, ma appartiene alla scrittura {alphabet}."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "Nel nome utente {n} lettere sembrano latine, ma appartengono alla scrittura {alphabet}."
+  },
+  "emailLocalReadsAs": {
+    "message": "È un altro indirizzo che si legge come {reads}"
+  },
+  "emailLocalPassesFor": {
+    "message": "Sembra un nome utente scritto in lettere latine, ma è diverso."
+  },
+  "emailLocalStyled": {
+    "message": "Il nome utente contiene lettere o cifre larghe o stilizzate. È un altro indirizzo che si legge come {reads}"
+  },
+  "emailLocalMixed": {
+    "message": "Il nome utente mescola lettere latine e scrittura {alphabet}. Alcuni servizi potrebbero non riuscire a inviare email a questo indirizzo."
+  },
+  "emailLocalMarks": {
+    "message": "Alcune lettere hanno segni che non compaiono nelle lettere semplici dalla a alla z. Senza quei segni, {plain} è un indirizzo diverso."
+  },
+  "emailLocalScript": {
+    "message": "Il nome utente usa la scrittura {alphabet} invece di quella latina. Alcuni servizi potrebbero non riuscire a inviare email a questo indirizzo."
+  },
+  "emailLocalOther": {
+    "message": "Il nome utente contiene caratteri diversi dalle normali lettere latine, cifre e segni. Alcuni servizi potrebbero non riuscire a inviare email a questo indirizzo."
+  },
+  "emailOpenMailApp": {
+    "message": "Apri l’app di posta"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Controlla la selezione con Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Scansiona il codice QR con Visilant"
+  },
+  "qrNotFound": {
+    "message": "Nessun codice QR trovato nell’immagine"
+  },
+  "qrDecodeError": {
+    "message": "Impossibile leggere l’immagine"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant non ha potuto controllare il codice qui. Ricarica la pagina e scansionalo di nuovo. Il codice contiene:"
+  },
+  "qrPayloadType": {
+    "message": "Tipo di contenuto"
+  },
+  "qrTypeTel": {
+    "message": "Telefono"
+  },
+  "qrTypeWifi": {
+    "message": "Rete Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Posizione"
+  },
+  "qrTypeText": {
+    "message": "Testo"
+  },
+  "checkFieldTitle": {
+    "message": "Controlla un link, un indirizzo email o un codice QR"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Incolla un link, un dominio o un indirizzo email"
+  },
+  "checkFieldButton": {
+    "message": "Controlla"
+  },
+  "checkFieldPasteHint": {
+    "message": "Oppure incolla o trascina qui un’immagine del codice QR"
+  },
+  "checkFieldInvalid": {
+    "message": "Inserisci un link, un dominio o un indirizzo email da controllare"
+  },
+  "checkFieldSelectFile": {
+    "message": "Scegli un’immagine del codice QR"
+  },
+  "emailPublicProvider": {
+    "message": "Servizio email aperto a tutti"
+  },
+  "emailPublicProviderHint": {
+    "message": "Chiunque può registrare un indirizzo qui. Valuta soprattutto il nome utente, il dominio dice poco."
+  },
+  "emailDisposableDomain": {
+    "message": "Email temporanea"
+  },
+  "emailDisposableHint": {
+    "message": "Chiunque può creare un indirizzo anonimo in pochi secondi. Le aziende legittime usano questi servizi molto raramente."
+  },
+  "emailCaveatTitle": {
+    "message": "Un’email ti sembra sospetta? Leggi prima qui"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "È stato controllato solo l’indirizzo. Visilant non ha visto il messaggio né il server di invio. Nulla di quanto riportato sopra garantisce che il messaggio sia sicuro."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Basta cambiare un carattere nel nome utente. Se hai un messaggio precedente di questa persona, confronta i due indirizzi."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Anche un account autentico può essere violato. Valuta cosa ti chiede di fare il messaggio."
+  },
+  "emailCaveatLinks": {
+    "message": "Con Visilant puoi controllare anche link e codici QR del messaggio. Prima di aprire un sito nuovo, consulta {virustotal-url} o {urlscan} per vedere se è stato segnalato come pericoloso."
+  },
+  "emailCaveatAttachments": {
+    "message": "Non aprire un allegato se hai dubbi. Chiedi a una persona fidata o invia il file a {virustotal-file}. Nel dubbio, evita anche di scaricarlo."
+  },
+  "addressCompareTitle": {
+    "message": "Confronta con un indirizzo di cui ti fidi"
+  },
+  "addressCompareHint": {
+    "message": "Incolla un indirizzo che sai essere corretto, ad esempio da un messaggio precedente. Ogni differenza verrà evidenziata."
+  },
+  "addressComparePlaceholder": {
+    "message": "Indirizzo di un messaggio precedente"
+  },
+  "addressCompareChecked": {
+    "message": "Verificato"
+  },
+  "addressCompareKnown": {
+    "message": "Fidato"
+  },
+  "addressCompareIdentical": {
+    "message": "Gli indirizzi sono identici"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Cambia solo l’uso di maiuscole e minuscole. Il dominio non fa distinzione e i server di posta di solito trattano allo stesso modo il nome utente."
+  },
+  "addressCompareDiffers": {
+    "message": "Gli indirizzi differiscono di {n} caratteri"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Gli indirizzi differiscono di un carattere"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "Nessun indirizzo email trovato nel testo"
+  },
+  "emailListsTitle": {
+    "message": "Indirizzi email"
+  },
+  "emailListsDesc": {
+    "message": "Le tue aggiunte agli elenchi integrati per il controllo degli indirizzi email."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Servizi email aperti a tutti"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Uno per riga, sottodomini inclusi. Gli indirizzi sono indicati come aperti a tutti e non sono valutati in base alle visite."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Servizi email temporanei"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Uno per riga, sottodomini inclusi. Gli indirizzi sono indicati come temporanei e non sono valutati in base alle visite."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Elenchi di servizi email temporanei"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Un indirizzo per riga, ciascuno diretto a un elenco di domini in testo semplice."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Elenchi di servizi email aperti a tutti"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Un indirizzo di elenco in testo semplice per riga. Per i domini presenti solo qui, le visite contano ancora e una nota segnala che la registrazione è aperta a tutti."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Aggiorna ora"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Domini caricati"
+  },
+  "emailDisposableUpdateError": {
+    "message": "Impossibile caricare l’elenco. Controlla l’indirizzo"
+  },
+  "checkPanelTitle": {
+    "message": "Controllo indirizzo"
+  },
+  "closeDialog": {
+    "message": "Chiudi"
+  },
+  "emailDomainLabel": {
+    "message": "Dominio"
+  },
+  "externalLookupsTitle": {
+    "message": "Controlla altrove"
+  },
+  "externalLookupsCaveat": {
+    "message": "Ogni link apre un altro sito in una scheda in secondo piano. Il sito vedrà il dominio e il tuo indirizzo IP."
+  },
+  "lookupServicesDesc": {
+    "message": "Uno per riga, ad esempio Nome = https://example.com/check/{domain}. Sono ammessi solo link https con {domain}. Svuota il campo per nascondere i link."
+  },
+  "lookupServicesNote": {
+    "message": "Sono solo link. Nessuna richiesta viene inviata finché non fai clic."
+  },
+  "optionsVerbose": {
+    "message": "Spiegazioni"
+  },
+  "optionsVerboseDesc": {
+    "message": "Mostra una riga come questa sotto ogni impostazione della pagina."
+  },
+  "sectionReset": {
+    "message": "Ripristina le impostazioni iniziali della sezione"
+  },
+  "emailDisposableSources": {
+    "message": "fonti"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "non riuscite"
+  },
+  "welcomeTitle": {
+    "message": "Visilant è pronto"
+  },
+  "welcomeSubtitle": {
+    "message": "Una prima configurazione è già stata eseguita."
+  },
+  "welcomeWhyTitle": {
+    "message": "Perché è stata letta la cronologia"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant ti avvisa dei siti sconosciuti. Per riconoscere quelli che già frequenti, legge una sola volta la cronologia del browser."
+  },
+  "welcomeStatusReading": {
+    "message": "Lettura della cronologia del browser…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Salvataggio dei risultati…"
+  },
+  "welcomeStatusDone": {
+    "message": "Nessun avviso sui siti che frequenti regolarmente. Gli avvisi appariranno sui siti nuovi o visitati di rado."
+  },
+  "welcomeStatusFailed": {
+    "message": "L’importazione non è terminata. Visilant considera ancora tutti i siti come nuovi. Puoi riavviarla."
+  },
+  "welcomeStatusCancelled": {
+    "message": "L’importazione è stata interrotta prima della fine. Puoi riavviarla."
+  },
+  "welcomeDetailsRunning": {
+    "message": "Le visite sono state contate. Le date delle prime visite e i giorni di attività sono ancora in fase di elaborazione. Per ora potresti vedere avvisi su siti conosciuti."
+  },
+  "welcomeKeepOpen": {
+    "message": "Puoi chiudere la pagina e continuare a navigare. Se chiudi il browser, l’importazione riprenderà dal punto di interruzione al prossimo avvio."
+  },
+  "welcomeTabDone": {
+    "message": "Importazione completata"
+  },
+  "welcomeDetailsFailed": {
+    "message": "Le visite sono state contate, ma mancano alcune date delle prime visite e giorni di attività. Finché i dati non saranno completi, potresti vedere avvisi su siti conosciuti."
+  },
+  "welcomeSavedTitle": {
+    "message": "Dati salvati"
+  },
+  "welcomeSavedHostname": {
+    "message": "il nome host del sito, ad esempio example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "quante volte lo hai visitato"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "la data della prima visita registrata"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "quando lo hai visitato l’ultima volta"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "in quanti giorni diversi lo hai visitato"
+  },
+  "welcomeSavedRetention": {
+    "message": "Il browser elimina le voci più vecchie. Un sito che usi da anni può quindi mostrare meno visite e una prima visita più recente del previsto. D’ora in poi Visilant terrà il proprio conteggio."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Non è stato necessario leggere alcun dato."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Come Visilant impara a conoscere i tuoi siti"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant ti avvisa dei siti sconosciuti. Questo browser non dà alle estensioni accesso alla cronologia. All’inizio anche siti che usi da anni, come quello della banca, appariranno sconosciuti finché non li avrai visitati abbastanza."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Dati registrati durante la navigazione"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Solo a partire dalla prima visita al sito con Visilant."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Dati non salvati"
+  },
+  "welcomeNotSaved": {
+    "message": "Indirizzi e titoli delle pagine, ricerche e tutto quello che hai digitato."
+  },
+  "welcomeStorageTitle": {
+    "message": "Dove sono conservati"
+  },
+  "welcomeStorageBody": {
+    "message": "In questo browser, su questo dispositivo. Visilant non ha server né account. Puoi cancellare tutto nelle impostazioni."
+  },
+  "welcomeOpenSettings": {
+    "message": "Apri impostazioni"
+  },
+  "welcomeDone": {
+    "message": "Fine"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Dai un’occhiata alle impostazioni"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant non raccoglie dati di telemetria. Le opzioni iniziali riflettono l’opinione di una persona su cosa vada bene per la maggioranza. Puoi scegliere quando, come e per cosa ricevere avvisi."
+  },
+  "emailMailSitesLabel": {
+    "message": "Siti di posta"
+  },
+  "emailMailSitesDesc": {
+    "message": "Dove si legge la posta di ogni dominio. Una voce per riga, ad esempio gmail.com = mail.google.com. I servizi noti sono già inclusi."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Elenchi di siti di posta"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Un indirizzo per riga, ciascuno diretto a un elenco nello stesso formato."
+  },
+  "mailSiteLabel": {
+    "message": "Posta letta su"
+  },
+  "mailSiteNote": {
+    "message": "La posta di questo dominio si legge sul sito indicato. Le visite a quel sito contano quindi più di quelle al dominio stesso."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Alcune visite non sono più nella cronologia"
+  },
+  "familiarityNoDatesText": {
+    "message": "siti senza giorni di attività o data della prima visita. La cronologia non conserva più quei dati. Questi due criteri resteranno insoddisfatti."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Usavi già alcuni siti prima di Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "siti senza giorni di attività o data della prima visita. Il browser non dà accesso alla cronologia. Questi due criteri resteranno insoddisfatti."
+  },
+  "settingsNotSaved": {
+    "message": "Modifica non salvata. Il browser ha indicato questo motivo: {reason}. Riprova."
+  },
+  "settingsNotSavedFull": {
+    "message": "Modifica non salvata. Lo spazio per le impostazioni sincronizzate è esaurito. Accorcia uno degli elenchi e riprova."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Modifica non salvata. Il browser limita il numero di modifiche in breve tempo. Attendi qualche minuto e riprova."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Modifica non salvata. Il browser non ha indicato il motivo. Riprova."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Modifica non salvata. Il componente di Visilant che salva le impostazioni non ha risposto. Ricarica la pagina. Se non basta, disattiva e riattiva Visilant dalla pagina delle estensioni."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "altri elementi non controllati perché non sembrano indirizzi email"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} destinatari · {domains} domini"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} destinatari · 1 dominio"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Nome utente @ Dominio"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Passa il puntatore su un dominio o apri un indirizzo. Una {frame} evidenzierà lo stesso dominio negli altri indirizzi. Se non appare, nessun altro indirizzo ha quel dominio."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "cornice viola"
+  },
+  "emailRecipientsChoose": {
+    "message": "Scegli un indirizzo qui sopra per ingrandirlo e confrontarlo con uno di cui ti fidi."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · Destinatario {n} di {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Destinatario principale. Tutti i destinatari vedono questo indirizzo."
+  },
+  "emailFieldCcHelp": {
+    "message": "Copia per conoscenza. Tutti i destinatari vedono questo indirizzo."
+  },
+  "emailFieldBccHelp": {
+    "message": "Copia nascosta. Riceve il messaggio, ma gli altri destinatari non vedono questo indirizzo."
+  },
+  "cautionsOne": {
+    "message": "1 dettaglio da controllare"
+  },
+  "cautionsMany": {
+    "message": "{n} dettagli da controllare"
+  },
+  "emailFieldTo": {
+    "message": "A"
+  },
+  "emailFieldCc": {
+    "message": "Cc"
+  },
+  "emailFieldBcc": {
+    "message": "Ccn"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Controllo del sito"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "L’inserimento è sospeso per il tempo necessario a controllare il sito. Non è stato ancora incollato nulla."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "L’inserimento è stato sospeso perché il sito era sconosciuto. Non è stato incollato nulla. Con le tue visite il sito è diventato conosciuto. Incolla di nuovo."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Il dispositivo non ha controllato il sito in tempo e l’inserimento è stato sospeso. Non è stato incollato nulla. Il sito è conosciuto. Incolla di nuovo."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Il dispositivo non ha controllato il sito in tempo e l’inserimento è stato sospeso. Non è stato incollato nulla. Gli avvisi sono disattivati qui. Incolla di nuovo."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Pagina attuale"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "Impossibile controllare il sito"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Non è stato incollato nulla. Visilant non ha potuto controllare il sito. Ricarica la pagina per riprovare. Potresti perdere ciò che hai scritto. Se il sito è quello giusto, premi «Consenti di incollare» e incolla di nuovo."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Ho capito"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant apre il link in secondo piano senza accedere ad alcun account. Le tue credenziali non vengono inviate. Ogni sito del percorso, incluso l’ultimo, vedrà una visita dal tuo IP. Se aprire il link conferma un indirizzo email, annulla un’iscrizione o esegue un’altra azione, accadrà durante il controllo. Un link monouso potrebbe non funzionare più. A volte Visilant non può trovare la destinazione perché la pagina va prima aperta in un browser completo."
+  },
+  "addressSpellingHelp": {
+    "message": "Un indirizzo con lettere diverse da quelle di base dalla a alla z ha una forma leggibile e una codificata con xn--, detta Punycode. È lo stesso indirizzo. Alcune lettere di altri alfabeti sembrano latine e permettono di imitare un sito conosciuto. Nei siti in quelle lingue è normale trovare indirizzi con xn--."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Controlla questo link email"
+  },
+  "antiTamperingParentRule": {
+    "message": "Il controllo è disattivato per tutto il sito e verrà riattivato per tutto il sito:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Avvisi disattivati su questo sito"
+  },
+  "ignoredSiteResume": {
+    "message": "Attiva"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Hai scelto di non ricevere più avvisi qui. Riattivali per riceverli quando scrivi, copi o incolli."
+  },
+  "warningsActiveNotice": {
+    "message": "Avvisi attivi su questo sito"
+  },
+  "warningsActiveTooltip": {
+    "message": "Qui sono attivi gli avvisi per la scrittura, la copia e l’inserimento. Se li disattivi, non appariranno più sul sito finché non li riattiverai da questa finestra."
+  },
+  "ignoredSiteSilence": {
+    "message": "Disattiva"
+  },
+  "silencedSitesTitle": {
+    "message": "Siti con avvisi disattivati"
+  },
+  "silencedFamiliarNote": {
+    "message": "Ormai sono conosciuti, quindi non riceveresti comunque avvisi:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Rimuovili dall’elenco"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Rimuovi i siti dall’elenco quando diventano conosciuti"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Rimuove subito i siti conosciuti e poi quelli che lo diventano alle visite successive. Così regole più severe potranno riattivare gli avvisi. I siti già conosciuti quando disattivi gli avvisi restano."
+  },
+  "silencedSitesDesc": {
+    "message": "Siti per cui hai disattivato gli avvisi dalla finestra di Visilant, uno per riga. Elimina una riga per ripristinare gli avvisi."
+  },
+  "silencedSitesRejected": {
+    "message": "Voci non salvate perché non sono nomi di siti:"
+  },
+  "addressCharInvisible": {
+    "message": "Carattere invisibile $1. Fa parte dell’indirizzo anche se non lo vedi."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 non è una lettera dalla a alla z, una cifra da 0 a 9 o un trattino"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 non è una lettera latina di base, una cifra o un segno comune"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 sembra un punto, ma è un altro carattere"
+  },
+  "addressTrailingDot": {
+    "message": "Punto alla fine. L’indirizzo porta allo stesso sito."
+  },
+  "familiarityFactPassed": {
+    "message": "Soddisfatto"
+  },
+  "familiarityFactFailed": {
+    "message": "Non soddisfatto"
+  },
+  "familiarityFactResult": {
+    "message": "Risultato"
+  },
+  "framesTurnOff": {
+    "message": "Nascondi le cornici dell’indirizzo. Ora sono visibili"
+  },
+  "framesTurnOn": {
+    "message": "Mostra le cornici dell’indirizzo. Ora sono nascoste"
+  },
+  "addressDisplayGroup": {
+    "message": "Visualizzazione degli indirizzi"
+  },
+  "linkInterceptCancel": {
+    "message": "Non aprire"
+  },
+  "statusChecking": {
+    "message": "Controllo in corso"
+  },
+  "popupTextSize": {
+    "message": "Dimensione del testo"
+  },
+  "popupTextSmaller": {
+    "message": "Riduci testo"
+  },
+  "popupTextLarger": {
+    "message": "Ingrandisci testo"
+  },
+  "addressFramesLabel": {
+    "message": "Cornici intorno alle parti dell’indirizzo"
+  },
+  "addressPartsAsk": {
+    "message": "Cosa significa ogni parte dell’indirizzo?"
+  },
+  "addressPartUserText": {
+    "message": "Il titolare del dominio assegna questi nomi. In un servizio email aperto a tutti, chiunque può sceglierne uno."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Livelli prima del sito"
+  },
+  "addressPartLevelsText": {
+    "message": "Il titolare del sito può scrivere ciò che vuole qui e cambiarlo in ogni momento. Un nome conosciuto in questa posizione non prova nulla."
+  },
+  "addressPartNameTitle": {
+    "message": "Nome del sito"
+  },
+  "addressPartNameText": {
+    "message": "Qualcuno lo ha registrato. Finché mantiene la registrazione, nessun altro può usarlo con la terminazione {ending}"
+  },
+  "addressPartEndingTitle": {
+    "message": "Terminazione"
+  },
+  "addressPartEndingText": {
+    "message": "Chi registra il nome la sceglie da un elenco. Non indica a chi appartiene il sito."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Piattaforma dove chiunque può creare un sito"
+  },
+  "addressPartPlatformText": {
+    "message": "Il nome {name} identifica un utente della piattaforma, non la piattaforma stessa."
+  },
+  "addressFramesLegend": {
+    "message": "Le cornici indicano chi controlla ogni parte dell’indirizzo:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Tratteggio per i livelli prima del sito."
+  },
+  "addressFramesLegendName": {
+    "message": "Linea continua su sfondo colorato per il nome del sito."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Ovale grigio per la terminazione."
+  },
+  "addressFramesLegendTones": {
+    "message": "Una cornice rossa indica un segnale di inganno. Una arancione evidenzia un dettaglio da controllare."
+  },
+  "addressFramesDesc": {
+    "message": "Ogni parte ha una cornice. La più spessa indica chi controlla il sito. Senza cornici quella parte appare in grassetto."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Una sequenza lunga può spingere il vero nome del sito fuori dalla parte visibile."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "Non c’è un nome di sito da riconoscere."
+  },
+  "emailFieldSubject": {
+    "message": "Oggetto"
+  },
+  "emailFieldBody": {
+    "message": "Corpo del messaggio"
+  },
+  "emailRemotePublicHint": {
+    "message": "Un elenco scaricato indica che chiunque può registrarsi a questo servizio. Le tue visite contano ancora."
+  },
+  "redFlagsOne": {
+    "message": "1 segnale di inganno"
+  },
+  "redFlagsMany": {
+    "message": "{n} segnali di inganno"
+  },
+  "linkInterceptHeading": {
+    "message": "Chiedi prima di aprire un link"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Una finestra mostra ciò che Visilant sa del link prima di aprirlo. Se non si verifica nessuna delle condizioni selezionate, il link si apre subito."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Se ci sono almeno {n} segnali di inganno"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Tra i segnali ci sono un nome esca prima di @, un dominio noto dentro un altro, alfabeti misti, un IP pubblico senza nome, un’imitazione o un testo che indica un altro sito. Il link viene fermato anche se la destinazione è conosciuta."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Se passa per un servizio di link brevi"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Un link breve nasconde la destinazione. Puoi seguirlo dalla finestra di controllo per vedere dove porta."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Il link è in un riquadro della pagina e Visilant non può aprirlo da lì. Il permesso da solo non apre nulla. Fai di nuovo clic sul link entro un minuto."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Anche sul sito del servizio stesso"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Alcuni siti fanno passare tutti i link dal proprio servizio, come X con t.co. Se deselezioni l’opzione, quei link verranno fermati sul sito solo in presenza di segnali di inganno."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Se porta a un sito sconosciuto"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "Su una pagina nuova per te, potrebbe riguardare quasi tutti i link. Anche con l’opzione disattivata, riceverai un avviso quando scrivi su un sito sconosciuto."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Segnali di inganno nel link"
+  },
+  "listOr": {
+    "message": "o"
+  },
+  "mailLinkHeading": {
+    "message": "Link email"
+  },
+  "mailLinkNoAddress": {
+    "message": "Non c’è un indirizzo da controllare. Il link contiene:"
+  },
+  "helpButtonLabel": {
+    "message": "Altre informazioni"
+  },
+  "emailForwardingDomain": {
+    "message": "Servizio di inoltro email"
+  },
+  "emailForwardingHint": {
+    "message": "La posta inviata qui viene inoltrata a un’altra casella. L’indirizzo non rivela chi la riceve."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Servizi di inoltro email"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Uno per riga, sottodomini inclusi. Gli indirizzi sono contrassegnati come inoltri e non sono valutati in base alle visite."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Vuoi scrivere a questo indirizzo? Chi te l’ha dato tiene privato quello vero, spesso solo per evitare lo spam. Non puoi sapere chi leggerà il messaggio."
+  },
+  "emailAddressDetails": {
+    "message": "Dettagli indirizzo"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Dettagli dell’indirizzo in un’altra scheda"
+  }
+}

@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "আপনার ব্রাউজিং ইতিহাসের ভিত্তিতে একই রকম দেখতে ঠিকানা ও আসল সাইটের নকল বানিয়ে করা প্রতারণা থেকে সুরক্ষা"
+  },
+  "securityWarning": {
+    "message": "অপরিচিত সাইট"
+  },
+  "inputWarningMessage": {
+    "message": "আপনি অপরিচিত সাইটে লিখছেন। পাসওয়ার্ড বা কার্ডের তথ্য দেওয়ার আগে ব্রাউজারের টুলবার বা এক্সটেনশন মেনু থেকে Visilant খুলে দেখুন আপনি ঠিক সাইটে আছেন কি না।"
+  },
+  "copyAction": {
+    "message": "কপি করুন"
+  },
+  "copyDone": {
+    "message": "কপি হয়েছে"
+  },
+  "copyFailed": {
+    "message": "এখানে কপি করা গেল না"
+  },
+  "copyWarningMessage": {
+    "message": "একটি অপরিচিত সাইটে এইমাত্র কিছু কপি হয়েছে। আপনি যা বেছে নিয়েছিলেন তা নাও হতে পারে। গুরুত্বপূর্ণ কোথাও পেস্ট করার আগে একবার দেখে নিন।"
+  },
+  "avoidShell": {
+    "message": "সাইটটি যদি কিবোর্ডে কয়েকটি কী চেপে কোথাও, যেমন Run বক্স বা টার্মিনালে, পেস্ট করতে বলে, তা করবেন না। এতে এমন কমান্ড চলতে পারে যা আপনার কম্পিউটারের নিয়ন্ত্রণ নিয়ে নেবে।"
+  },
+  "verifyContent": {
+    "message": "আসলে কী কপি করেছেন তা দেখতে আগে কোনো নোটে পেস্ট করুন।"
+  },
+  "warningSilenceHint": {
+    "message": "এই সাইটের সতর্কতা বন্ধ করতে ব্রাউজারের টুলবার বা এক্সটেনশন মেনু থেকে Visilant খুলুন। কোনো সাইট নিজেই এগুলো বন্ধ করতে বললে জানবেন এটি প্রতারণা।"
+  },
+  "settings": {
+    "message": "সেটিংস"
+  },
+  "onThisPage": {
+    "message": "এই পৃষ্ঠায়"
+  },
+  "generalSettings": {
+    "message": "সাধারণ"
+  },
+  "familiaritySettings": {
+    "message": "পরিচিত সাইটের শর্ত"
+  },
+  "familiarityIntro": {
+    "message": "কখন কোনো সাইটকে পরিচিত ধরা হবে। সতর্কতা, আইকনের রং, লিংক যাচাই ও পেস্ট আটকানো এই সিদ্ধান্তের ওপর নির্ভর করে।"
+  },
+  "familiarityVisits": {
+    "message": "ভিজিট"
+  },
+  "familiarityVisitsDesc": {
+    "message": "কতবার সাইট ব্যবহার করেছেন। পৃষ্ঠায় ক্লিক, ট্যাপ, টাইপ বা স্ক্রল করলে তবেই ভিজিট গোনা হয়। শুধু লোড বা রিলোড করলে হয় না। এক মিনিটের মধ্যে একাধিক ভিজিট একবার ধরা হয়।"
+  },
+  "familiarityActiveDays": {
+    "message": "সক্রিয় দিন"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "কতটি ভিন্ন দিনে সাইটে গিয়েছেন। এক বিকেলে দশবার গেলেও এক দিন ধরা হয়।"
+  },
+  "familiarityAge": {
+    "message": "প্রথম ভিজিটের পর"
+  },
+  "familiarityVisitsCompact": {
+    "message": "অন্তত {n} বার ভিজিট"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "অন্তত {n} দিন সক্রিয়"
+  },
+  "familiarityAgeCompact": {
+    "message": "প্রথম ভিজিটের পর অন্তত {n} দিন"
+  },
+  "familiarityAgeDesc": {
+    "message": "প্রথম নথিভুক্ত ভিজিটের পর যত দিন কেটেছে।"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "অন্তত"
+  },
+  "familiarityVisitsUnit": {
+    "message": "বার ভিজিট"
+  },
+  "familiarityDaysUnit": {
+    "message": "দিন"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "অন্তত প্রয়োজন:"
+  },
+  "familiarityModeLabel": {
+    "message": "কতটি শর্ত পূরণ করতে হবে"
+  },
+  "familiarityModeAll": {
+    "message": "চালু থাকা সব শর্ত"
+  },
+  "familiarityModeAny": {
+    "message": "যেকোনো একটি"
+  },
+  "familiarityModeAtLeast": {
+    "message": "নির্দিষ্ট সংখ্যক শর্ত"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "যতটি শর্ত পূরণ করতে হবে"
+  },
+  "familiarityKeepOne": {
+    "message": "অন্তত একটি শর্ত চালু রাখতে হবে।"
+  },
+  "familiarityShowThresholds": {
+    "message": "প্রতিটি শর্তের জন্য কী দরকার তা দেখান"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "সাইটের পরিসংখ্যানের পাশে শর্ত পূরণের জন্য প্রয়োজনীয় সংখ্যাও দেখায়।"
+  },
+  "familiarityFactCheck": {
+    "message": "শর্ত"
+  },
+  "familiarityFactValue": {
+    "message": "এই সাইট"
+  },
+  "familiarityFactNeeded": {
+    "message": "ন্যূনতম"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "কয়েকটি সাইটের তারিখ নথিভুক্ত নেই"
+  },
+  "familiarityNeedsImportText": {
+    "message": "টি সাইটের সক্রিয় দিন বা প্রথম ভিজিটের তারিখ নেই বলে ওই শর্তগুলো পূরণ হয় না। পুরো ইতিহাস আমদানি করলে এগুলো পাওয়া যাবে।"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "ইতিহাস আমদানিতে যান"
+  },
+  "displaySettings": {
+    "message": "টুলবারের আইকন"
+  },
+  "displaySettingsPinNote": {
+    "message": "দুটির জন্যই ব্রাউজারের টুলবারে Visilant আইকন পিন করে রাখতে হবে।"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "এই ব্রাউজারে মেনুর এক্সটেনশন বিভাগে Visilant আইকন থাকে। দুটি সেটিংসই সেখানে কাজ করে।"
+  },
+  "dynamicIcon": {
+    "message": "রং বদলানো আইকন"
+  },
+  "dynamicIconDesc": {
+    "message": "অপরিচিত সাইটে লাল। সেই সাইটের সতর্কতা বন্ধ করে রাখলে ধূসর।"
+  },
+  "showBadge": {
+    "message": "আইকনে সংখ্যা"
+  },
+  "badgeContentLabel": {
+    "message": "কোন সংখ্যা দেখাবে"
+  },
+  "badgeContentDesc": {
+    "message": "ফলাফলের ভিত্তিতে সংখ্যার রং বদলায়। অপরিচিত সাইটের সতর্কতা বন্ধ থাকলে ধূসর হয়। পরিচিতির শর্তে যা বন্ধ আছে তা বেছে নেওয়া যায় না।"
+  },
+  "badgeContentVisits": {
+    "message": "ভিজিট"
+  },
+  "badgeContentActiveDays": {
+    "message": "সক্রিয় দিন"
+  },
+  "badgeContentAge": {
+    "message": "প্রথম ভিজিটের পর"
+  },
+  "badgeContentChecks": {
+    "message": "পূরণ হওয়া শর্ত"
+  },
+  "showBadgeDesc": {
+    "message": "আইকনে বর্তমান সাইটের একটি পরিসংখ্যান দেখায়।"
+  },
+  "notificationSettings": {
+    "message": "সতর্কতা"
+  },
+  "showWarningNotification": {
+    "message": "সতর্কতা দেখান"
+  },
+  "showWarningNotificationDesc": {
+    "message": "শুধু অপরিচিত সাইটে, নিচে বেছে নেওয়া মুহূর্তগুলোতে।"
+  },
+  "notificationStyle": {
+    "message": "সতর্কতা কোথায় দেখাবে"
+  },
+  "browserNotifications": {
+    "message": "সিস্টেমের বিজ্ঞপ্তি"
+  },
+  "browserNotificationsDesc": {
+    "message": "সিস্টেম পৃষ্ঠার বাইরে দেখায় বলে কোনো সাইট এতে হস্তক্ষেপ করতে পারে না। “বিরক্ত করবেন না” মোডে এগুলো নীরব থাকে।"
+  },
+  "inPageNotifications": {
+    "message": "পৃষ্ঠায়"
+  },
+  "inPageNotificationsDesc": {
+    "message": "পৃষ্ঠাতেই দেখায়। সিস্টেম এটি থামাতে পারে না, তবে নকল সাইট লুকানোর চেষ্টা করতে পারে।"
+  },
+  "bothNotifications": {
+    "message": "দুই জায়গাতেই"
+  },
+  "notificationStylePinNote": {
+    "message": "যা-ই বেছে নিন, Visilant আইকন সব পৃষ্ঠার বাইরে থাকে। কোনো সাইট একে থামাতে, সরাতে বা এর ওপর নকল আইকন আঁকতে পারে না। কম্পিউটারে টুলবারে পিন করে রাখুন।"
+  },
+  "databaseManagement": {
+    "message": "আপনার ডেটা"
+  },
+  "importing": {
+    "message": "আমদানি হচ্ছে…"
+  },
+  "importHistoryIntro": {
+    "message": "আপনি কোন কোন সাইট ব্যবহার করেন তা জানতে এই ডিভাইসেই ব্রাউজারের ইতিহাস পড়া হয়। কোনো তথ্য কোথাও পাঠানো হয় না।"
+  },
+  "importStatusNever": {
+    "message": "এখনও কিছু আমদানি হয়নি। নিচে আমদানি শুরু করুন।"
+  },
+  "importStatusRunning": {
+    "message": "এখন আমদানি চলছে।"
+  },
+  "importStatusComplete": {
+    "message": "তারিখসহ পুরো ইতিহাস আমদানি হয়েছে।"
+  },
+  "importStatusPartial": {
+    "message": "ভিজিটের সংখ্যা পাওয়া গেছে। প্রথম ভিজিটের তারিখ ও সক্রিয় দিন যোগ করতে আমদানি চালান।"
+  },
+  "importStatusInterrupted": {
+    "message": "আমদানি মাঝপথে থেমেছে, আর শুরু হয়নি। আবার চালালে যেখানে থেমেছিল সেখান থেকেই চলবে।"
+  },
+  "importStatusCancelled": {
+    "message": "আমদানি শেষ হওয়ার আগেই থামানো হয়েছে। ভিজিটের সংখ্যা অসম্পূর্ণ হতে পারে। আবার চালান।"
+  },
+  "importStatusFailed": {
+    "message": "শেষবার আমদানির সময় ত্রুটি হয়েছিল। আবার আমদানি করুন।"
+  },
+  "importStatusUnsupported": {
+    "message": "এই ব্রাউজার এক্সটেনশনকে ইতিহাস পড়তে দেয় না। তাই আমদানি করার কিছু নেই। যেতে যেতে সাইটগুলো পরিচিত হয়ে উঠবে।"
+  },
+  "importLastRun": {
+    "message": "শেষ আমদানি"
+  },
+  "importSitesStored": {
+    "message": "সাইট"
+  },
+  "importHistoryRun": {
+    "message": "আবার ইতিহাস আমদানি করুন"
+  },
+  "importHistoryFirstRun": {
+    "message": "ইতিহাস আমদানি করুন"
+  },
+  "importHistoryRunDesc": {
+    "message": "আবার চালালেও সংখ্যা শুধু মেলানো হয়, যোগ হয় না। ইতিহাস বড় হলে সময় লাগবে। বাতিল করলেও যতটুকু পড়া হয়েছে তা হারাবে না।"
+  },
+  "statsUnknown": {
+    "message": "নথিভুক্ত নেই"
+  },
+  "statsNoneYet": {
+    "message": "নেই"
+  },
+  "statsImportHint": {
+    "message": "এটি পূরণ করতে ব্রাউজারের ইতিহাস আমদানি করুন"
+  },
+  "untrackedHostBadge": {
+    "message": "গোনা হয় না"
+  },
+  "untrackedHostTitle": {
+    "message": "এখানে ভিজিট গোনা হয় না"
+  },
+  "untrackedHostText": {
+    "message": "localhost বা printer.lan-এর মতো নাম একটি নেটওয়ার্কের মধ্যেই চলে। ইন্টারনেটে কেউ এমন নাম নিবন্ধন করতে পারে না বলে এটি অন্য সাইটের নকল হতে পারে না। Visilant এখানে ভিজিট গোনে না, সতর্কও করে না।"
+  },
+  "untrackedIpBadge": {
+    "message": "আইপি ঠিকানা"
+  },
+  "untrackedIpTitle": {
+    "message": "এটি আইপি ঠিকানা, ডোমেন নাম নয়"
+  },
+  "untrackedIpText": {
+    "message": "ব্যক্তিগত নেটওয়ার্কের ঠিকানা, যেমন আপনার বাড়ির রাউটার। ইন্টারনেটে কেউ এর মালিক হতে পারে না। তাই Visilant এখানে ভিজিট গোনে না, সতর্কও করে না।"
+  },
+  "resetData": {
+    "message": "ডেটা রিসেট করুন"
+  },
+  "visitsInfo": {
+    "message": "সাইটে ভিজিটের সব তথ্য"
+  },
+  "allSettings": {
+    "message": "সব সেটিংস"
+  },
+  "resetSelectedData": {
+    "message": "বাছাই করা ডেটা রিসেট করুন"
+  },
+  "confirmReset": {
+    "message": "রিসেট নিশ্চিত করুন"
+  },
+  "confirmResetMessage": {
+    "message": "আপনি কি সত্যিই নিচের ডেটা রিসেট করতে চান?"
+  },
+  "cannotBeUndone": {
+    "message": "এটি আর আগের অবস্থায় ফেরানো যাবে না"
+  },
+  "cancel": {
+    "message": "বাতিল"
+  },
+  "reset": {
+    "message": "রিসেট"
+  },
+  "languageSettings": {
+    "message": "ভাষার সেটিংস"
+  },
+  "selectLanguage": {
+    "message": "ভাষা বেছে নিন"
+  },
+  "languageEnglish": {
+    "message": "ইংরেজি"
+  },
+  "languageRussian": {
+    "message": "রুশ"
+  },
+  "languageUkrainian": {
+    "message": "ইউক্রেনীয়"
+  },
+  "showInputWarning": {
+    "message": "টাইপ বা পেস্ট করার সময়"
+  },
+  "showInputWarningDesc": {
+    "message": "ভুল সাইটে পাসওয়ার্ড, কার্ড নম্বর বা কোড যাওয়া ঠেকাতে সতর্ক করার শেষ সুযোগ।"
+  },
+  "showCopyWarning": {
+    "message": "আপনি বা আপনার হয়ে কোনো সাইট কিছু কপি করলে"
+  },
+  "showCopyWarningDesc": {
+    "message": "আপনি যা বেছেছেন তার বদলে ক্লিপবোর্ডে অন্য কিছু আসতে পারে, যেমন টার্মিনালের কমান্ড। সাইটের বোতাম চাপলে সাইট নিজে কিছু কপি করলেও এটি প্রযোজ্য।"
+  },
+  "bothWarningTriggers": {
+    "message": "দুই ক্ষেত্রেই"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "অপরিচিত সাইটে পেস্ট আটকান"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "ঠিকানা দেখার সুযোগ দিতে প্রথমবার পেস্ট আটকানো হয়। অনুমতি দিয়ে আবার পেস্ট করুন। এই পৃষ্ঠায় আর জিজ্ঞেস করা হবে না। ওপরের সতর্কতা বন্ধ থাকলেও এটি কাজ করে।"
+  },
+  "pasteInterceptTitle": {
+    "message": "পেস্ট আটকানো হয়েছে"
+  },
+  "pasteInterceptMessage": {
+    "message": "কিছুই পেস্ট হয়নি। এটি অপরিচিত সাইট। পাসওয়ার্ড, কার্ড নম্বর বা কোড হলে আগে নিশ্চিত হোন আপনি যে সাইটটি খুলতে চেয়েছিলেন এটিই সেই সাইট।"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "“পেস্ট করতে দিন” চেপে আবার পেস্ট করুন। এই পৃষ্ঠায় আর জিজ্ঞেস করা হবে না।"
+  },
+  "pasteInterceptAllow": {
+    "message": "পেস্ট করতে দিন"
+  },
+  "pasteInterceptCancel": {
+    "message": "পেস্ট করবেন না"
+  },
+  "pasteInterceptReveal": {
+    "message": "কী আছে দেখান"
+  },
+  "pasteInterceptHide": {
+    "message": "বিষয়বস্তু লুকান"
+  },
+  "pasteInterceptChars": {
+    "message": "অক্ষর"
+  },
+  "pasteInterceptKindText": {
+    "message": "লেখা"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "ওয়েব ঠিকানা"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "ইমেল ঠিকানা"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "অঙ্ক, যেমন কার্ড নম্বর বা কোড"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "কখন সতর্ক করবে"
+  },
+  "currentDomain": {
+    "message": "এই ঠিকানা"
+  },
+  "checkedDomain": {
+    "message": "যাচাই করা ঠিকানা"
+  },
+  "baseDomain": {
+    "message": "সাইট"
+  },
+  "relatedDomains": {
+    "message": "এই সাইটের ঠিকানাগুলো"
+  },
+  "foldTotal": {
+    "message": "মোট"
+  },
+  "foldMax": {
+    "message": "সর্বোচ্চ"
+  },
+  "familySummaryTitle": {
+    "message": "এই সাইটের সব ঠিকানা একসঙ্গে"
+  },
+  "shortenerHostNotice": {
+    "message": "লিংক ছোট করার পরিষেবা। এর লিংক যেকোনো সাইটে যেতে পারে। তাই এখানকার ভিজিট থেকে লিংকের গন্তব্য জানা যায় না।"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "এই সাইটে আর কিছু নথিভুক্ত নেই।"
+  },
+  "listNumberLabel": {
+    "message": "সংখ্যা"
+  },
+  "listShowLabel": {
+    "message": "দেখান"
+  },
+  "listSortLabel": {
+    "message": "সাজান"
+  },
+  "sortByName": {
+    "message": "নাম"
+  },
+  "sortToName": {
+    "message": "নাম অনুযায়ী সাজান। এখন দেখানো সংখ্যা অনুযায়ী সাজানো"
+  },
+  "sortToNumber": {
+    "message": "দেখানো সংখ্যা অনুযায়ী সাজান। এখন নাম অনুযায়ী সাজানো"
+  },
+  "firstVisitOn": {
+    "message": "প্রথম ভিজিটের তারিখ"
+  },
+  "sortOrderToAsc": {
+    "message": "ছোট থেকে বড় সাজান। এখন বড় থেকে ছোট"
+  },
+  "sortOrderToDesc": {
+    "message": "বড় থেকে ছোট সাজান। এখন ছোট থেকে বড়"
+  },
+  "caseToUpper": {
+    "message": "বড় হাতের অক্ষর দেখান। এখন ছোট হাতের"
+  },
+  "caseToLower": {
+    "message": "ছোট হাতের অক্ষর দেখান। এখন বড় হাতের"
+  },
+  "punycodeShowAscii": {
+    "message": "কোডের রূপ (Punycode) দেখান। এখন পাঠযোগ্য রূপ"
+  },
+  "punycodeShowUnicode": {
+    "message": "পাঠযোগ্য রূপ দেখান। এখন কোডের রূপ (Punycode)"
+  },
+  "domainOriginal": {
+    "message": "পাঠযোগ্য রূপ"
+  },
+  "domainPunycode": {
+    "message": "কোডের রূপ (Punycode)"
+  },
+  "current": {
+    "message": "বর্তমান"
+  },
+  "noVisitData": {
+    "message": "এই সাইটে এখনও কোনো ভিজিট নথিভুক্ত নেই।"
+  },
+  "visitWebsite": {
+    "message": "Visilant কোনো সাইট সম্পর্কে কী জানে তা দেখতে সাইটটি খুলুন"
+  },
+  "logoAlt": {
+    "message": "Visilant-এর লোগো"
+  },
+  "tamperingMessage": {
+    "message": "এই পৃষ্ঠা Visilant-এর সতর্কতা লুকানোর চেষ্টা করেছে। নকল সাইট এমন করে, কিছু আসল সাইটেও ভুলবশত এমন হয়। এখানে কিছু টাইপ করার আগে ব্রাউজারের টুলবার বা এক্সটেনশন মেনু থেকে Visilant খুলে সাইটটি যাচাই করুন।"
+  },
+  "linkSafetySettings": {
+    "message": "লিংক যাচাই"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "খোলার আগেই দেখায় লিংকটি কোথায় যায়।"
+  },
+  "linkSafetyEnabled": {
+    "message": "লিংক যাচাই করুন"
+  },
+  "linkTooltipTrigger": {
+    "message": "কখন লিংক যাচাই দেখাবে"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "পয়েন্টার রাখলে"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "লিংকের ওপর পয়েন্টার স্থির হলে দেখায়। ছোট লিংকের গন্তব্য সঙ্গে সঙ্গে খোঁজা চালু থাকলে তখনই অনুরোধ পাঠানো হয়।"
+  },
+  "linkHoverDelay": {
+    "message": "যাচাই দেখানোর আগে অপেক্ষা"
+  },
+  "linkHoverDelayDesc": {
+    "message": "লিংকের ওপর পয়েন্টার কতক্ষণ স্থির রাখতে হবে।"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "সে."
+  },
+  "linkHoverDelayInstant": {
+    "message": "সঙ্গে সঙ্গে"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "রাইট-ক্লিক করলে (প্রসঙ্গ মেনু)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "লিংকে রাইট-ক্লিক করলে মেনুতে “এই লিংক যাচাই করুন” দেখায়।"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "ফোনে লিংকের ওপর স্থির রাখার মতো পয়েন্টার নেই বলে এটি ব্যবহার করা যায় না।"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android-এর Firefox দীর্ঘক্ষণ চেপে ধরার মেনুতে এক্সটেনশনকে কিছু যোগ করতে দেয় না।"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "এই ডিভাইসে পয়েন্টার বা রাইট-ক্লিক নেই, তাই শুধু আটকানো লিংকের যাচাই দেখা যায়। কোন লিংক আটকাবে তা নিচে ঠিক করুন।"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "এই ব্রাউজার দীর্ঘক্ষণ চেপে ধরার মেনুতে এক্সটেনশনকে কিছু যোগ করতে দেয় না। তাই লিংকের ওপর পয়েন্টার স্থির হলে যাচাই দেখায়।"
+  },
+  "linkShowVisitCount": {
+    "message": "লিংক যাচাইয়ে পরিচিতির তথ্য দেখান"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "ফলাফলের সঙ্গে কখন ভিজিট, সক্রিয় দিন ও প্রথম ভিজিটের পর কেটে যাওয়া দিন দেখাবে।"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "সব সময়"
+  },
+  "linkShowVisitCountNever": {
+    "message": "কখনোই নয়"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "শুধু অপরিচিত সাইটে"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "শুধু পরিচিত সাইটে"
+  },
+  "linkShortUrlSection": {
+    "message": "ছোট লিংক"
+  },
+  "linkShortUrlModeOff": {
+    "message": "গন্তব্য খুঁজবেন না"
+  },
+  "linkShortUrlModeButton": {
+    "message": "বোতাম চাপলে গন্তব্য খুঁজুন"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "লিংক যাচাইয়ের বোতাম না চাপা পর্যন্ত কোনো অনুরোধ যায় না।"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "সঙ্গে সঙ্গে গন্তব্য খুঁজুন"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "আপনি যে ছোট লিংক দেখেন তার পথে শেষ সাইটসহ প্রতিটি সাইটে সঙ্গে সঙ্গে অনুরোধ যায়, ক্লিক না করলেও।"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "সাইটের নামসহ গন্তব্যের পুরো ঠিকানা দেখান"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "পথের প্রতিটি ধাপ দেখান"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "ছোট লিংক ছাড়াও সব লিংকের গন্তব্য খোঁজার সুযোগ দিন"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "কোনো লিংক ছোট করার পরিষেবা আগে থেকে থাকা তালিকায় বাদ পড়লে কাজে লাগে। “সঙ্গে সঙ্গে গন্তব্য খুঁজুন” বাছলে দেখা প্রতিটি লিংকে অনুরোধ যাবে।"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "লিংক ছোট করার পরিষেবার তালিকা"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "প্রতি লাইনে একটি ঠিকানা দিন, যেখানে পরিষেবাগুলোর সাধারণ টেক্সট তালিকা আছে। বোতাম চাপলে ডাউনলোড হবে।"
+  },
+  "linkScopeMode": {
+    "message": "যেখানে চালু"
+  },
+  "linkScopeModeDesc": {
+    "message": "কোথায় লিংক যাচাই হবে। অপ্রত্যাশিত লিংক যেকোনো জায়গায় আসতে পারে বলে সব সাইটে চালু রাখার পরামর্শ দেওয়া হয়।"
+  },
+  "linkScopeEverywhere": {
+    "message": "সব সাইটে"
+  },
+  "linkScopeWhitelist": {
+    "message": "শুধু এই সাইটগুলোতে"
+  },
+  "linkScopeBlacklist": {
+    "message": "এই সাইটগুলো ছাড়া সবখানে"
+  },
+  "linkScopeDomains": {
+    "message": "প্রতি লাইনে একটি ডোমেন"
+  },
+  "linkScopeDomainsNote": {
+    "message": "প্রতি লাইনে একটি। সাবডোমেনও অন্তর্ভুক্ত।"
+  },
+  "linkTooltipFamiliar": {
+    "message": "পরিচিত সাইট"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "অপরিচিত সাইট"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "কখনও যাননি"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "লিংকে এক সাইট দেখা যায় কিন্তু তা অন্য সাইটে নিয়ে যায়।"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "যা দেখায়"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "যেখানে যায়"
+  },
+  "addressMeantToReadAs": {
+    "message": "পড়লে মনে হয়"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@-এর আগে বিভ্রান্তিকর নাম, এটি উপেক্ষা করুন"
+  },
+  "domainMarkerIpHost": {
+    "message": "আইপি ঠিকানা, ডোমেন নাম নয়"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} সবার জন্য সাইট বানানোর সুযোগ দেয়। এই সাইটটি প্ল্যাটফর্ম নিজে চালায় না।"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} এর মতো দেখানো হয়েছে কিন্তু আসল সাইট {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "সাবডোমেনের স্তর খুব বেশি"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "ঠিকানার একই অংশে বিভিন্ন লিপি"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "সব অক্ষরই {alphabet} লিপির, দেখতে লাতিনের মতো"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "লাতিন নাম বলে মনে হলেও ঠিকানাটি আলাদা।"
+  },
+  "domainMarkerNonLatin": {
+    "message": "লাতিন লিপির {ending} এর আগে {alphabet} লিপিতে লেখা {name} আছে"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{endingAlphabet} লিপির {ending} এর আগে {alphabet} লিপিতে লেখা {name} আছে"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "অন্য লিপিতে লেখা {ending} এর আগে {alphabet} লিপিতে লেখা {name} আছে"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant ধরে নেয় নাম ও তার শেষাংশ একই লিপিতে লেখা হবে।"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant ধরে নেয় {alphabet} লিপির নামের শেষাংশও একই লিপিতে হবে, যেমন {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "সিরিলিক"
+  },
+  "scriptGreek": {
+    "message": "গ্রিক"
+  },
+  "scriptArmenian": {
+    "message": "আর্মেনীয়"
+  },
+  "scriptGeorgian": {
+    "message": "জর্জীয়"
+  },
+  "scriptHebrew": {
+    "message": "হিব্রু"
+  },
+  "scriptArabic": {
+    "message": "আরবি"
+  },
+  "scriptDevanagari": {
+    "message": "দেবনাগরী"
+  },
+  "scriptBengali": {
+    "message": "বাংলা"
+  },
+  "scriptThai": {
+    "message": "থাই"
+  },
+  "scriptCjk": {
+    "message": "চীনা, জাপানি বা কোরীয়"
+  },
+  "scriptOther": {
+    "message": "অ-লাতিন"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "পরিচিত সাইট"
+  },
+  "lookalikeWhoProvider": {
+    "message": "সুপরিচিত ইমেল পরিষেবা"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "সম্ভবত {who} {site} এর মতো দেখাতে কয়েকটি অক্ষরের বদলে একই রকম দেখতে অক্ষর বসানো হয়েছে"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "সম্ভবত {who} {site} এর মতো দেখাতে এক বা দুটি অক্ষর বদলানো হয়েছে"
+  },
+  "lookalikeReasonContains": {
+    "message": "সম্ভবত {who} {site} এর মতো দেখাতে বাড়তি লেখা যোগ করা হয়েছে"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "হয়তো {who} {site} এর মতো দেখানো হয়েছে কিন্তু আসল সাইট {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "সম্ভবত {who} {site} এর মতো দেখাতে একই নামের সঙ্গে অন্য শেষাংশ ব্যবহার করা হয়েছে"
+  },
+  "verdictUnchecked": {
+    "message": "যাচাই হয়নি"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "লিংক যাচাই হয়নি"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant এখন সাইটটি যাচাই করতে পারেনি, তাই বলতে পারছে না আপনি আগে এসেছেন কি না। পৃষ্ঠাটি আবার লোড করলে সাধারণত ঠিক হয়।"
+  },
+  "linkInterceptOpen": {
+    "message": "লিংক খুলুন"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "নতুন ট্যাবে খুলুন"
+  },
+  "linkInterceptAllowLink": {
+    "message": "এই লিংকের অনুমতি দিন"
+  },
+  "mismatchVisitsHidden": {
+    "message": "সেটিংস অনুযায়ী লুকানো"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "আপনার স্থানীয় নেটওয়ার্কের লিংক"
+  },
+  "linkInterceptLocalHint": {
+    "message": "লিংকটি ইন্টারনেটের সাইটে নয়, আপনার কম্পিউটার বা নেটওয়ার্কের কোনো ডিভাইসে, যেমন রাউটারে যায়। ওয়েব পৃষ্ঠা এমন লিংক দিয়ে তার সেটিংস বদলাতে পারে।"
+  },
+  "linkInterceptTitle": {
+    "message": "সামনে অপরিচিত সাইট"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "ছোট লিংক"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "লিংক যাচাই"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "আপনি পরিচিত কোনো সাইটে যেতে চাইলে এটি হয়তো পাসওয়ার্ড বা টাকা চুরির জন্য তৈরি নকল সাইট। সেই সাইটটি যথারীতি বুকমার্ক থেকে বা ঠিকানা লিখে খুলুন।"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "সাইটের বিবরণ"
+  },
+  "linkInterceptContinue": {
+    "message": "তবুও খুলুন"
+  },
+  "linkInterceptStatus": {
+    "message": "অবস্থা"
+  },
+  "linkTooltipDestination": {
+    "message": "গন্তব্য"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "নতুন ট্যাবে সাইটের বিবরণ"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "এই লিংক যাচাই করুন"
+  },
+  "linkTooltipShortener": {
+    "message": "ছোট লিংক"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "আসল গন্তব্য"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "লিংকের গন্তব্য খোঁজা হচ্ছে…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "লিংকটি আপনার নিজের নেটওয়ার্কের রাউটার বা কম্পিউটারে যায়। Visilant সেখানে থামে বলে শেষ গন্তব্য জানা যায়নি।"
+  },
+  "linkTooltipResolveError": {
+    "message": "লিংকের গন্তব্য পাওয়া যায়নি"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant লিংকটি অনুসরণ করে দেখেছে এটি একই সাইটে থাকে।"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "ছোট লিংকের গন্তব্য পাওয়া যায়নি। হয়তো লিংকটি অচল বা পরিষেবাটি যাচাই আটকে দিয়েছে।"
+  },
+  "linkResolveTry": {
+    "message": "গন্তব্য খুঁজে দেখুন"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "ছোট লিংক অনুসরণ করলে শেষ সাইটসহ পথের সব সাইটে অনুরোধ যায়। প্রতিটি সাইট আপনার ইন্টারনেট ঠিকানা থেকে ভিজিট দেখে। একবার ব্যবহারযোগ্য লিংক আর কাজ নাও করতে পারে। পৃষ্ঠা দেখানো বা স্ক্রিপ্ট চালানো হয় না।"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "আবার চেষ্টা করুন"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "লিংকের আসল গন্তব্য লুকানো আছে।"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "পথের ধাপ"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "সম্ভাব্য"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant সাইন ইন না করে লিংকটি খুলেছে। সাইন ইন করলে কোনো সাইট আলাদা পৃষ্ঠা দেখাতে পারে, তাই আপনি অন্য কোথাও পৌঁছাতে পারেন। কিছু পৃষ্ঠা আসল ব্রাউজারে খুললেই কেবল পরের ধাপে পাঠায়। Visilant সেভাবে খোলে না।"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "লিংক ছোট করার পরিষেবা হিসেবে চিহ্নিত করুন"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "আপনার লিংক ছোট করার পরিষেবা"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "প্রতি লাইনে একটি। সাবডোমেনসহ আগে থেকে থাকা তালিকায় যোগ হবে।"
+  },
+  "antiTamperingSettings": {
+    "message": "হস্তক্ষেপ শনাক্তকরণ"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "কোনো পৃষ্ঠা Visilant-এর সতর্কতা লুকালে আপনাকে জানায়। ভুল সংকেত দেওয়া আসল সাইট নিচে যোগ করতে পারেন। তালিকাভুক্ত সাইট অজান্তে সতর্কতা লুকাতে পারবে বলে শুধু নিশ্চিত হলেই যোগ করুন।"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "বাদ দেওয়া ডোমেন"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "প্রতি লাইনে একটি। সাবডোমেনসহ এই সাইটগুলোতে হস্তক্ষেপ শনাক্তকরণ বন্ধ।"
+  },
+  "antiTamperingProtected": {
+    "message": "সাইটটি Visilant-এর সতর্কতা লুকায় কি না নজর রাখা হচ্ছে"
+  },
+  "antiTamperingNotProtected": {
+    "message": "সাইটটি Visilant-এর সতর্কতা লুকায় কি না নজর রাখা হচ্ছে না"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "বন্ধ করুন"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "চালু করুন"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "পৃষ্ঠা সতর্কতা লুকায় কি না Visilant তা নজরে রাখে। নকল সাইট এমন করতে পারে।"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant এই সাইটে নজর রাখছে। সতর্কতা লুকালে জানাবে। শুধু ভালো করে চেনা সাইটে ভুল সংকেত পেলে বন্ধ করুন। নকল সাইটও চাইবে আপনি এটি বন্ধ করুন।"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant এই সাইটে নজর রাখছে না। সাইট সতর্কতা লুকালে তা টের পাবে না। ভুল সংকেত আসা থামলে আবার চালু করুন।"
+  },
+  "themeSettings": {
+    "message": "থিম"
+  },
+  "themeSystem": {
+    "message": "সিস্টেম অনুযায়ী"
+  },
+  "themeLight": {
+    "message": "হালকা"
+  },
+  "themeDark": {
+    "message": "গাঢ়"
+  },
+  "emailTooltipTitle": {
+    "message": "ইমেল ঠিকানা"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "লিংকে এক ঠিকানা দেখায় কিন্তু ইমেল অন্য ঠিকানায় যায়।"
+  },
+  "emailTooltipActualAddress": {
+    "message": "যেখানে যায়"
+  },
+  "emailMismatchHowTo": {
+    "message": "যেখানে অমিল সেখানে প্রতিটির আলাদা কলাম। যা এক তা দুই কলাম জুড়ে একবার দেখানো হয়।"
+  },
+  "emailUsernameLabel": {
+    "message": "ব্যবহারকারীর নাম"
+  },
+  "emailMismatchNoUsername": {
+    "message": "লিংকের লেখায় নেই"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "যেখানে যায় ({total} জনের মধ্যে #{n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "এই ডোমেন কেউ খোলে না, তাই ভিজিট দিয়ে বিচার করা হয় না"
+  },
+  "emailTooltipParams": {
+    "message": "বার্তার আগে থেকে ভরা ঘর"
+  },
+  "emailSuspiciousPattern": {
+    "message": "ডোমেনের মাঝখানে পরিচিত একটি শেষাংশ আছে"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "ব্যবহারকারীর নামে একটি অদৃশ্য অক্ষর আছে। সেটি ছাড়া ঠিকানা দেখতে একই হলেও আলাদা।"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "ব্যবহারকারীর নামে {n}টি অদৃশ্য অক্ষর আছে। এগুলো ছাড়া ঠিকানা দেখতে একই হলেও আলাদা।"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "ব্যবহারকারীর নামের ১টি অক্ষর লাতিনের মতো দেখতে হলেও {alphabet} লিপির।"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "ব্যবহারকারীর নামের {n}টি অক্ষর লাতিনের মতো দেখতে হলেও {alphabet} লিপির।"
+  },
+  "emailLocalReadsAs": {
+    "message": "পড়তে {reads} মনে হলেও ঠিকানা আলাদা।"
+  },
+  "emailLocalPassesFor": {
+    "message": "লাতিন অক্ষরে লেখা ব্যবহারকারীর নাম মনে হলেও এটি আলাদা।"
+  },
+  "emailLocalStyled": {
+    "message": "ব্যবহারকারীর নামে সাধারণ অক্ষর বা অঙ্কের চওড়া বা সাজানো রূপ আছে। পড়তে {reads} মনে হলেও ঠিকানা আলাদা।"
+  },
+  "emailLocalMixed": {
+    "message": "ব্যবহারকারীর নামে লাতিন ও {alphabet} লিপি মেশানো। কিছু ইমেল পরিষেবা এমন ঠিকানায় পাঠাতে পারে না।"
+  },
+  "emailLocalMarks": {
+    "message": "ব্যবহারকারীর নামের অক্ষরে এমন চিহ্ন আছে যা সাধারণ a থেকে z-এ নেই। সেগুলো ছাড়া {plain} অন্য ঠিকানা।"
+  },
+  "emailLocalScript": {
+    "message": "ব্যবহারকারীর নাম লাতিনের বদলে {alphabet} লিপিতে লেখা। কিছু ইমেল পরিষেবা এমন ঠিকানায় পাঠাতে পারে না।"
+  },
+  "emailLocalOther": {
+    "message": "ব্যবহারকারীর নামে সাধারণ লাতিন অক্ষর, অঙ্ক ও চিহ্নের বাইরেও কিছু আছে। কিছু ইমেল পরিষেবা এমন ঠিকানায় পাঠাতে পারে না।"
+  },
+  "emailOpenMailApp": {
+    "message": "ইমেল অ্যাপ খুলুন"
+  },
+  "contextMenuCheckSelection": {
+    "message": "বাছাই করা লেখা Visilant দিয়ে যাচাই করুন"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Visilant দিয়ে QR কোড স্ক্যান করুন"
+  },
+  "qrNotFound": {
+    "message": "ছবিতে কোনো QR কোড পাওয়া যায়নি"
+  },
+  "qrDecodeError": {
+    "message": "ছবি পড়া গেল না"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant এখানে কোডটি যাচাই করতে পারেনি। পৃষ্ঠা আবার লোড করে স্ক্যান করুন। কোডে যা আছে:"
+  },
+  "qrPayloadType": {
+    "message": "বিষয়বস্তুর ধরন"
+  },
+  "qrTypeTel": {
+    "message": "ফোন নম্বর"
+  },
+  "qrTypeWifi": {
+    "message": "ওয়াই-ফাই নেটওয়ার্ক"
+  },
+  "qrTypeSms": {
+    "message": "এসএমএস"
+  },
+  "qrTypeGeo": {
+    "message": "অবস্থান"
+  },
+  "qrTypeText": {
+    "message": "লেখা"
+  },
+  "checkFieldTitle": {
+    "message": "লিংক, ইমেল ঠিকানা বা QR কোড যাচাই করুন"
+  },
+  "checkFieldPlaceholder": {
+    "message": "লিংক, ডোমেন বা ইমেল ঠিকানা পেস্ট করুন"
+  },
+  "checkFieldButton": {
+    "message": "যাচাই করুন"
+  },
+  "checkFieldPasteHint": {
+    "message": "অথবা QR কোডের ছবি এখানে পেস্ট করুন বা টেনে ছাড়ুন"
+  },
+  "checkFieldInvalid": {
+    "message": "যাচাইয়ের কিছু নেই। লিংক, ডোমেন বা ইমেল ঠিকানা দিন"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR কোডের ছবি বেছে নিন"
+  },
+  "emailPublicProvider": {
+    "message": "সবার জন্য উন্মুক্ত ইমেল পরিষেবা"
+  },
+  "emailPublicProviderHint": {
+    "message": "এখানে যে কেউ ঠিকানা খুলতে পারে। তাই ডোমেনের বদলে ব্যবহারকারীর নাম দেখে বিচার করুন।"
+  },
+  "emailDisposableDomain": {
+    "message": "অস্থায়ী ইমেল পরিষেবা"
+  },
+  "emailDisposableHint": {
+    "message": "এখানে যে কেউ পরিচয় না দিয়ে কয়েক সেকেন্ডে ঠিকানা বানাতে পারে। আসল সংস্থাগুলো প্রায় কখনোই এমন ঠিকানা ব্যবহার করে না।"
+  },
+  "emailCaveatTitle": {
+    "message": "ইমেলে সন্দেহ হওয়ায় যাচাই করছেন? আগে এটি পড়ুন"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "এখানে শুধু ঠিকানাটি দেখা হয়েছে, বার্তা বা যে সার্ভার থেকে পাঠানো হয়েছে তা নয়। ওপরের তথ্য বার্তা নিরাপদ হওয়ার প্রমাণ নয়।"
+  },
+  "emailCaveatReadAddress": {
+    "message": "ব্যবহারকারীর নামে একটি অক্ষর বদলালেই চলে। এই ব্যক্তির পুরোনো বার্তা থাকলে দুটি ঠিকানা মিলিয়ে দেখুন।"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "আসল প্রেরকের অ্যাকাউন্টও হ্যাক হতে পারে। বার্তায় আপনাকে কী করতে বলছে তা ভেবে দেখুন।"
+  },
+  "emailCaveatLinks": {
+    "message": "বার্তার লিংক বা QR কোডও Visilant দিয়ে যাচাই করা যায়। নতুন সাইট খোলার আগে {virustotal-url} বা {urlscan} দিয়ে দেখুন কেউ সেটি বিপজ্জনক বলে জানিয়েছে কি না।"
+  },
+  "emailCaveatAttachments": {
+    "message": "সন্দেহজনক সংযুক্তি খুলবেন না। বিশ্বাস করেন এমন কাউকে জিজ্ঞেস করুন বা ফাইলটি {virustotal-file} এ পাঠান। সন্দেহ থাকলে ডাউনলোডও করবেন না।"
+  },
+  "addressCompareTitle": {
+    "message": "আগের কোনো বিশ্বস্ত ঠিকানার সঙ্গে মিলিয়ে দেখুন"
+  },
+  "addressCompareHint": {
+    "message": "যে ঠিকানা ঠিক বলে জানেন, যেমন পুরোনো বার্তা থেকে, সেটি পেস্ট করুন। প্রতিটি অমিল চিহ্নিত হবে।"
+  },
+  "addressComparePlaceholder": {
+    "message": "পুরোনো বার্তার ঠিকানা"
+  },
+  "addressCompareChecked": {
+    "message": "যাচাই করা"
+  },
+  "addressCompareKnown": {
+    "message": "বিশ্বস্ত"
+  },
+  "addressCompareIdentical": {
+    "message": "ঠিকানা দুটি হুবহু এক"
+  },
+  "addressCompareCaseOnly": {
+    "message": "ঠিকানা একই, শুধু ছোট ও বড় হাতের অক্ষরের তফাত। ডোমেনে এতে পার্থক্য হয় না এবং ইমেল সার্ভারও নামকে একইভাবে দেখে।"
+  },
+  "addressCompareDiffers": {
+    "message": "ঠিকানা আলাদা। {n}টি অক্ষর মেলেনি"
+  },
+  "addressCompareDiffersOne": {
+    "message": "ঠিকানা আলাদা। ১টি অক্ষর মেলেনি"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "লেখায় ইমেল ঠিকানা পাওয়া যায়নি"
+  },
+  "emailListsTitle": {
+    "message": "ইমেল ঠিকানা"
+  },
+  "emailListsDesc": {
+    "message": "ইমেল যাচাইয়ের জন্য আগে থেকে থাকা তালিকায় আপনার সংযোজন।"
+  },
+  "emailCustomPublicLabel": {
+    "message": "সবার জন্য উন্মুক্ত ইমেল পরিষেবা"
+  },
+  "emailCustomPublicDesc": {
+    "message": "প্রতি লাইনে একটি, সাবডোমেনও অন্তর্ভুক্ত। এই ঠিকানাগুলো উন্মুক্ত ইমেল পরিষেবা হিসেবে দেখাবে। ভিজিট দিয়ে বিচার করা হবে না।"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "অস্থায়ী ইমেল পরিষেবা"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "প্রতি লাইনে একটি, সাবডোমেনও অন্তর্ভুক্ত। এই ঠিকানাগুলো অস্থায়ী ইমেল পরিষেবা হিসেবে দেখাবে। ভিজিট দিয়ে বিচার করা হবে না।"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "অস্থায়ী ইমেল পরিষেবার তালিকা"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "প্রতি লাইনে একটি ঠিকানা, যেখানে ডোমেনের সাধারণ টেক্সট তালিকা আছে।"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "উন্মুক্ত ইমেল পরিষেবার তালিকা"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "প্রতি লাইনে ডোমেনের সাধারণ টেক্সট তালিকার একটি ঠিকানা। শুধু এই তালিকায় থাকা ডোমেন ভিজিট দিয়েই বিচার করা হবে। সঙ্গে দেখাবে যে সেখানে যে কেউ নিবন্ধন করতে পারে।"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "এখনই আপডেট করুন"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "ডোমেন লোড হয়েছে"
+  },
+  "emailDisposableUpdateError": {
+    "message": "তালিকা লোড হয়নি। ঠিকানা যাচাই করুন"
+  },
+  "checkPanelTitle": {
+    "message": "ঠিকানা যাচাই"
+  },
+  "closeDialog": {
+    "message": "বন্ধ করুন"
+  },
+  "emailDomainLabel": {
+    "message": "ডোমেন"
+  },
+  "externalLookupsTitle": {
+    "message": "অন্যত্র যাচাই করুন"
+  },
+  "externalLookupsCaveat": {
+    "message": "প্রতিটি লিংক পেছনের ট্যাবে অন্য সাইট খুলবে। সাইটটি ডোমেন ও আপনার ইন্টারনেট ঠিকানা দেখতে পাবে।"
+  },
+  "lookupServicesDesc": {
+    "message": "প্রতি লাইনে একটি, যেমন নাম = https://example.com/check/{domain}। শুধু {domain} সহ https লিংক গ্রহণ করা হয়। লিংক না দেখাতে ঘর খালি রাখুন।"
+  },
+  "lookupServicesNote": {
+    "message": "এগুলো শুধু লিংক। ক্লিক করার আগে কোনো অনুরোধ যায় না।"
+  },
+  "optionsVerbose": {
+    "message": "ব্যাখ্যা"
+  },
+  "optionsVerboseDesc": {
+    "message": "এই পৃষ্ঠার প্রতিটি সেটিংসের নিচে এমন একটি লাইন দেখায়।"
+  },
+  "sectionReset": {
+    "message": "এই বিভাগের মূল সেটিংস ফিরিয়ে আনুন"
+  },
+  "emailDisposableSources": {
+    "message": "উৎস"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "ব্যর্থ"
+  },
+  "welcomeTitle": {
+    "message": "Visilant প্রস্তুত"
+  },
+  "welcomeSubtitle": {
+    "message": "আপনার জন্য একটি কাজ করা হয়েছে।"
+  },
+  "welcomeWhyTitle": {
+    "message": "আপনার ইতিহাস কেন পড়া হয়েছে"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant অপরিচিত সাইটে সতর্ক করে। তাই প্রথমে জানতে হয় আপনি কোন সাইট চেনেন। এ জন্য একবার ব্রাউজারের ইতিহাস পড়া হয়।"
+  },
+  "welcomeStatusReading": {
+    "message": "ব্রাউজারের ইতিহাস পড়া হচ্ছে…"
+  },
+  "welcomeStatusSaving": {
+    "message": "যা পাওয়া গেছে তা সংরক্ষণ করা হচ্ছে…"
+  },
+  "welcomeStatusDone": {
+    "message": "নিয়মিত ব্যবহার করা সাইটে সতর্কতা আসবে না। নতুন বা কম ব্যবহৃত সাইটে আসবে।"
+  },
+  "welcomeStatusFailed": {
+    "message": "আমদানি শেষ হয়নি, তাই Visilant এখনও সব সাইটকে নতুন ভাবছে। আবার চালাতে পারেন।"
+  },
+  "welcomeStatusCancelled": {
+    "message": "আমদানি শেষ হওয়ার আগে থামানো হয়েছে। আবার চালাতে পারেন।"
+  },
+  "welcomeDetailsRunning": {
+    "message": "সাইট গোনা হয়েছে। প্রথম ভিজিটের তারিখ ও সক্রিয় দিন এখনও যোগ করা হচ্ছে। ততক্ষণ পরিচিত সাইটেও সতর্কতা আসতে পারে।"
+  },
+  "welcomeKeepOpen": {
+    "message": "এই পৃষ্ঠা বন্ধ করে ব্রাউজ করতে পারেন। ব্রাউজার বন্ধ করলে পরের বার যেখানে থেমেছিল সেখান থেকে আমদানি চলবে।"
+  },
+  "welcomeTabDone": {
+    "message": "আমদানি শেষ"
+  },
+  "welcomeDetailsFailed": {
+    "message": "সাইট গোনা হয়েছে কিন্তু প্রথম ভিজিটের তারিখ ও সক্রিয় দিন যোগ করা শেষ হয়নি। ততক্ষণ পরিচিত সাইটেও সতর্কতা আসতে পারে।"
+  },
+  "welcomeSavedTitle": {
+    "message": "কী সংরক্ষণ করা হয়েছে"
+  },
+  "welcomeSavedHostname": {
+    "message": "সাইটের হোস্ট নাম, যেমন example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "সেখানে কতবার গিয়েছেন"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "প্রথম নথিভুক্ত ভিজিটের তারিখ"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "শেষ কবে সেখানে গিয়েছেন"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "কতটি ভিন্ন দিনে সেখানে গিয়েছেন"
+  },
+  "welcomeSavedRetention": {
+    "message": "ব্রাউজার পুরোনো ইতিহাস মুছে দেয়। তাই বহু বছরের পরিচিত সাইটেও প্রত্যাশার চেয়ে কম ভিজিট ও প্রথম ভিজিটের পরের কোনো তারিখ দেখা যেতে পারে। এখন থেকে Visilant নিজেই হিসাব রাখবে।"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "কিছু পড়া হয়নি, দরকারও ছিল না।"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "শুরুতে কিছু হয়নি কেন"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant অপরিচিত সাইটে সতর্ক করে। এই ব্রাউজার এক্সটেনশনকে ইতিহাস দেয় না বলে আগের পরিচিতি জানার উপায় নেই। যথেষ্ট বার যাওয়ার আগে আপনার ব্যাংকসহ বহু বছর ব্যবহার করা সাইটও অপরিচিত দেখাবে।"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "ব্রাউজ করার সময় কী নথিভুক্ত হয়"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "সাইট প্রথম খোলার সময় থেকে। তার আগের কিছুই নয়।"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "যা সংরক্ষণ করা হয়নি"
+  },
+  "welcomeNotSaved": {
+    "message": "পৃষ্ঠার ঠিকানা, শিরোনাম, অনুসন্ধানের শব্দ বা আপনার টাইপ করা কোনো কিছু।"
+  },
+  "welcomeStorageTitle": {
+    "message": "কোথায় রাখা হয়"
+  },
+  "welcomeStorageBody": {
+    "message": "এই ডিভাইসের এই ব্রাউজারে। Visilant-এর সার্ভার বা অ্যাকাউন্ট নেই। সেটিংস থেকে সব মুছে ফেলতে পারেন।"
+  },
+  "welcomeOpenSettings": {
+    "message": "সেটিংস খুলুন"
+  },
+  "welcomeDone": {
+    "message": "হয়েছে"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "সেটিংস একবার দেখে নিন"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant ব্যবহারের তথ্য সংগ্রহ করে না। তাই বেশির ভাগ মানুষের জন্য কী সুবিধাজনক হবে তা একজনের অনুমান থেকে প্রাথমিক সেটিংস ঠিক করা। কীসে, কখন আর কীভাবে সতর্ক করবে সব বদলানো যায়।"
+  },
+  "emailMailSitesLabel": {
+    "message": "ইমেল পরিষেবার সাইট"
+  },
+  "emailMailSitesDesc": {
+    "message": "কোন ডোমেনের ইমেল কোথায় পড়া হয়। প্রতি লাইনে একটি জোড়া, যেমন gmail.com = mail.google.com। পরিচিত পরিষেবাগুলো আগে থেকেই আছে।"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "ইমেল পরিষেবা সাইটের তালিকা"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "প্রতি লাইনে একটি ঠিকানা, যেখানে একই ধরনের জোড়ার তালিকা আছে।"
+  },
+  "mailSiteLabel": {
+    "message": "ইমেল পড়া হয়"
+  },
+  "mailSiteNote": {
+    "message": "এই ডোমেনের ইমেল এখানে দেখানো সাইটে পড়া হয়। তাই ডোমেনের নিজের ভিজিটের চেয়ে ওই সাইটের ভিজিট বেশি কাজে লাগে।"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "কিছু সাইটের তথ্য ব্রাউজারের ইতিহাসের চেয়েও পুরোনো"
+  },
+  "familiarityNoDatesText": {
+    "message": "সাইটের সক্রিয় দিন বা প্রথম ভিজিটের তারিখ নেই। ব্রাউজারের ইতিহাসেও আর পাওয়া যায় না। এই দুটি শর্ত সাইটগুলো পূরণ করতে পারবে না।"
+  },
+  "familiarityNoImportTitle": {
+    "message": "কিছু সাইট Visilant-এর আগে থেকেই ছিল"
+  },
+  "familiarityNoImportText": {
+    "message": "সাইটের সক্রিয় দিন বা প্রথম ভিজিটের তারিখ নেই। এই ব্রাউজার এক্সটেনশনকে ইতিহাস পড়তে দেয় না। এই দুটি শর্ত সাইটগুলো পূরণ করতে পারবে না।"
+  },
+  "settingsNotSaved": {
+    "message": "পরিবর্তন সংরক্ষণ হয়নি। ব্রাউজার যে কারণ জানিয়েছে তা হলো {reason}। আবার চেষ্টা করুন।"
+  },
+  "settingsNotSavedFull": {
+    "message": "পরিবর্তন সংরক্ষণ হয়নি। সিঙ্ক করা সেটিংসের জায়গা ফুরিয়েছে। নিচের কোনো তালিকা ছোট করে আবার চেষ্টা করুন।"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "পরিবর্তন সংরক্ষণ হয়নি। অল্প সময়ে ব্রাউজার সীমিত সংখ্যক পরিবর্তন গ্রহণ করে। কয়েক মিনিট পরে আবার চেষ্টা করুন।"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "পরিবর্তন সংরক্ষণ হয়নি। ব্রাউজার কারণ জানায়নি। আবার চেষ্টা করুন।"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "পরিবর্তন সংরক্ষণ হয়নি। Visilant-এর যে অংশ সেটিংস রাখে সেটি সাড়া দেয়নি। পৃষ্ঠা আবার লোড করুন। তাতে কাজ না হলে ব্রাউজারের এক্সটেনশন পৃষ্ঠায় Visilant বন্ধ করে আবার চালু করুন।"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "টি অতিরিক্ত লেখা ইমেল ঠিকানা মনে হয়নি বলে যাচাই করা হয়নি"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} জন প্রাপক · {domains}টি ডোমেন"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} জন প্রাপক · ১টি ডোমেন"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "ব্যবহারকারীর নাম @ ডোমেন"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "ডোমেনে পয়েন্টার রাখুন বা ঠিকানা খুলুন। একই ডোমেনের সব ঠিকানায় ডোমেন ঘিরে {frame} দেখা যাবে। কোথাও না দেখালে অন্য কোনো ঠিকানায় এই ডোমেন নেই।"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "বেগুনি ফ্রেম"
+  },
+  "emailRecipientsChoose": {
+    "message": "বড় করে দেখতে ও বিশ্বস্ত ঠিকানার সঙ্গে মিলিয়ে নিতে ওপরের একটি ঠিকানা বেছে নিন।"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · {total} জন প্রাপকের মধ্যে #{n}"
+  },
+  "emailFieldToHelp": {
+    "message": "মূল প্রাপক। যাঁরা বার্তা পাবেন সবাই এই ঠিকানা দেখবেন।"
+  },
+  "emailFieldCcHelp": {
+    "message": "অনুলিপি। অবগত রাখার জন্য বার্তা পাঠানো হয়। সব প্রাপক এই ঠিকানা দেখবেন।"
+  },
+  "emailFieldBccHelp": {
+    "message": "গোপন অনুলিপি। এই প্রাপক বার্তা পাবেন, তবে অন্য কোনো প্রাপক এই ঠিকানা দেখবেন না।"
+  },
+  "cautionsOne": {
+    "message": "১টি বিষয় খেয়াল করুন"
+  },
+  "cautionsMany": {
+    "message": "{n}টি বিষয় খেয়াল করুন"
+  },
+  "emailFieldTo": {
+    "message": "প্রাপক"
+  },
+  "emailFieldCc": {
+    "message": "অনুলিপি"
+  },
+  "emailFieldBcc": {
+    "message": "গোপন অনুলিপি"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "সাইট যাচাই হচ্ছে"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "সাইট যাচাইয়ের সময় কিছুক্ষণ পেস্ট আটকে রাখা হচ্ছে। এখনও কিছুই পেস্ট হয়নি।"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "সাইটটি Visilant-এর অপরিচিত ছিল বলে পেস্ট আটকানো হয়েছিল। কিছু পেস্ট হয়নি। আপনার ভিজিটের ফলে এখন সাইটটি পরিচিত। আবার পেস্ট করুন।"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "ডিভাইসটি সময়মতো যাচাই করতে পারেনি বলে পেস্ট আটকানো হয়েছিল। কিছু পেস্ট হয়নি। সাইটটি পরিচিত। আবার পেস্ট করুন।"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "ডিভাইসটি সময়মতো যাচাই করতে পারেনি বলে পেস্ট আটকানো হয়েছিল। কিছু পেস্ট হয়নি। এই সাইটের সতর্কতা বন্ধ। আবার পেস্ট করুন।"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "আপনি যে পৃষ্ঠায় আছেন"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "সাইট যাচাই করা গেল না"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "কিছু পেস্ট হয়নি। Visilant এখন সাইটটি যাচাই করতে পারেনি। আবার চেষ্টা করতে পৃষ্ঠা রিলোড করুন। এতে লেখা হারাতে পারে। সঠিক সাইটে আছেন বলে নিশ্চিত হলে “পেস্ট করতে দিন” চেপে আবার পেস্ট করুন।"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "বুঝেছি"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant নিজে পেছনে লিংকটি খোলে, কোথাও সাইন ইন না করে। আপনার লগইন তথ্য যায় না। তবে শেষ সাইটসহ পথের সব সাইট আপনার ইন্টারনেট ঠিকানা থেকে ভিজিট দেখে। লিংক খোলামাত্র কোনো কাজ হলে, যেমন ইমেল নিশ্চিত করা বা সদস্যতা বাতিল করা, সেটি হয়ে যাবে। একবার ব্যবহারযোগ্য লিংক পরে আর কাজ নাও করতে পারে। কিছু পৃষ্ঠা আগে আসল ব্রাউজারে খুলতে হয় বলে Visilant সব সময় গন্তব্য জানতে পারে না।"
+  },
+  "addressSpellingHelp": {
+    "message": "সাধারণ লাতিন a থেকে z ছাড়াও অন্য অক্ষর থাকা ঠিকানার দুটি রূপ আছে। একটি পড়ার উপযোগী, অন্যটিতে xn-- থাকে এবং তাকে Punycode বলে। ঠিকানা একটিই। অন্য লিপির কিছু অক্ষর দেখতে লাতিনের মতো হওয়ায় নকল সাইটও পরিচিত সাইটের মতো দেখতে হতে পারে। সেই ভাষার সাইটে xn-- থাকা স্বাভাবিক।"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "এই ইমেল লিংক যাচাই করুন"
+  },
+  "antiTamperingParentRule": {
+    "message": "এটি পুরো সাইটের জন্য বন্ধ। আবার চালু করলে পুরো সাইটের জন্যই হবে:"
+  },
+  "ignoredSiteNotice": {
+    "message": "এই সাইটের সতর্কতা বন্ধ"
+  },
+  "ignoredSiteResume": {
+    "message": "চালু করুন"
+  },
+  "ignoredSiteTooltip": {
+    "message": "আপনি এই সাইটের সতর্কতা বন্ধ রেখেছেন। চালু করলে টাইপ, কপি ও পেস্ট করার সময় আবার সতর্কতা আসবে।"
+  },
+  "warningsActiveNotice": {
+    "message": "এই সাইটের সতর্কতা চালু"
+  },
+  "warningsActiveTooltip": {
+    "message": "এখানে টাইপ, কপি ও পেস্টের সতর্কতা চালু। বন্ধ করলে এই উইন্ডো থেকে আবার চালু না করা পর্যন্ত এই সাইটে সবগুলো বন্ধ থাকবে।"
+  },
+  "ignoredSiteSilence": {
+    "message": "বন্ধ করুন"
+  },
+  "silencedSitesTitle": {
+    "message": "যেসব সাইটের সতর্কতা বন্ধ"
+  },
+  "silencedFamiliarNote": {
+    "message": "এখন পরিচিত বলে এমনিতেও সেখানে সতর্কতা আসবে না:"
+  },
+  "silencedFamiliarClear": {
+    "message": "এগুলো তালিকা থেকে সরান"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "সাইট পরিচিত হলেই তালিকা থেকে সরান"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "এখন পরিচিত সাইটগুলো সরিয়ে দেয়। বাকিগুলো পরিচিত হলে পরের ভিজিটে সরায়, যাতে পরে শর্ত কঠোর করলে আবার সতর্কতা আসে। সতর্কতা বন্ধ করার সময়ই পরিচিত ছিল এমন সাইট থেকে যায়।"
+  },
+  "silencedSitesDesc": {
+    "message": "Visilant-এর নিজস্ব উইন্ডো থেকে যেসব সাইটের সতর্কতা বন্ধ করেছেন, প্রতি লাইনে একটি। সতর্কতা ফেরাতে সেই লাইন মুছুন।"
+  },
+  "silencedSitesRejected": {
+    "message": "সংরক্ষণ হয়নি। এগুলো সাইটের নাম নয়:"
+  },
+  "addressCharInvisible": {
+    "message": "অদৃশ্য অক্ষর $1 ঠিকানায় আছে কিন্তু দেখতে পাচ্ছেন না।"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 a থেকে z, 0 থেকে 9 বা হাইফেনের কোনোটিই নয়"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 সাধারণ লাতিন অক্ষর, অঙ্ক বা চিহ্ন নয়"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 বিন্দুর মতো দেখতে হলেও অন্য অক্ষর"
+  },
+  "addressTrailingDot": {
+    "message": "একেবারে শেষে একটি বিন্দু। একই সাইটে পৌঁছায়।"
+  },
+  "familiarityFactPassed": {
+    "message": "পূরণ হয়েছে"
+  },
+  "familiarityFactFailed": {
+    "message": "পূরণ হয়নি"
+  },
+  "familiarityFactResult": {
+    "message": "ফলাফল"
+  },
+  "framesTurnOff": {
+    "message": "ঠিকানার অংশগুলোর ফ্রেম বন্ধ করুন। এখন চালু"
+  },
+  "framesTurnOn": {
+    "message": "ঠিকানার অংশগুলোর ফ্রেম চালু করুন। এখন বন্ধ"
+  },
+  "addressDisplayGroup": {
+    "message": "ঠিকানা যেভাবে দেখায়"
+  },
+  "linkInterceptCancel": {
+    "message": "খুলবেন না"
+  },
+  "statusChecking": {
+    "message": "যাচাই চলছে"
+  },
+  "popupTextSize": {
+    "message": "লেখার আকার"
+  },
+  "popupTextSmaller": {
+    "message": "লেখা ছোট করুন"
+  },
+  "popupTextLarger": {
+    "message": "লেখা বড় করুন"
+  },
+  "addressFramesLabel": {
+    "message": "ঠিকানার অংশগুলোর চারপাশে ফ্রেম"
+  },
+  "addressPartsAsk": {
+    "message": "এই ঠিকানার কোন অংশের কী অর্থ"
+  },
+  "addressPartUserText": {
+    "message": "ডোমেনের মালিক এগুলো বরাদ্দ করেন। উন্মুক্ত ইমেল পরিষেবায় যে কেউ নিজেরটি বেছে নিতে পারেন।"
+  },
+  "addressPartLevelsTitle": {
+    "message": "সাইটের নামের আগের স্তরগুলো"
+  },
+  "addressPartLevelsText": {
+    "message": "সাইটের মালিক এখানে যা খুশি লিখতে বা যেকোনো সময় বদলাতে পারেন। এখানে চেনা নাম কিছু প্রমাণ করে না।"
+  },
+  "addressPartNameTitle": {
+    "message": "সাইটের নিজের নাম"
+  },
+  "addressPartNameText": {
+    "message": "কেউ নিজের জন্য নামটি নিবন্ধন করেছেন। যতদিন তা রাখেন ততদিন {ending} এর অধীনে অন্য কেউ এই নাম নিতে পারেন না।"
+  },
+  "addressPartEndingTitle": {
+    "message": "শেষাংশ"
+  },
+  "addressPartEndingText": {
+    "message": "যিনি নাম নিবন্ধন করেন তিনি একটি তালিকা থেকে এটি বেছে নেন। এতে সাইটের মালিকের পরিচয় জানা যায় না।"
+  },
+  "addressPartPlatformTitle": {
+    "message": "যে প্ল্যাটফর্মে যে কেউ সাইট বানাতে পারেন"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} এর একজন ব্যবহারকারী, প্ল্যাটফর্ম নিজে নয়।"
+  },
+  "addressFramesLegend": {
+    "message": "প্রতিটি ঠিকানা ভাগ করে দেখানো হয়। ফ্রেম বলে দেয় কোন অংশ কার:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "ভাঙা রেখায় সাইটের নামের আগের স্তরগুলো।"
+  },
+  "addressFramesLegendName": {
+    "message": "হালকা রঙের ওপর টানা রেখায় সাইটের নিজের নাম।"
+  },
+  "addressFramesLegendEnding": {
+    "message": "ধূসর গোলাকার ঘরে শেষাংশ।"
+  },
+  "addressFramesLegendTones": {
+    "message": "লাল ফ্রেম বিপদের সংকেত থাকা অংশ চিহ্নিত করে। কমলা ফ্রেম মানে একটু খেয়াল করুন।"
+  },
+  "addressFramesDesc": {
+    "message": "ঠিকানার প্রতিটি অংশে ফ্রেম থাকে। মালিকানা বোঝায় যে অংশ, তার ফ্রেম মোটা হয়। বন্ধ করলে সেটি মোটা অক্ষরে দেখায়।"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "এত লম্বা সারিতে সাইটের আসল নাম চোখের আড়ালে চলে যেতে পারে।"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "এতে চিনতে পারার মতো সাইটের নাম নেই।"
+  },
+  "emailFieldSubject": {
+    "message": "বিষয়"
+  },
+  "emailFieldBody": {
+    "message": "বার্তা"
+  },
+  "emailRemotePublicHint": {
+    "message": "আপনার ডাউনলোড করা তালিকায় এটি উন্মুক্ত ইমেল পরিষেবা, যেখানে যে কেউ নিবন্ধন করতে পারেন। তবু আপনার ভিজিট দিয়েই বিচার করা হচ্ছে।"
+  },
+  "redFlagsOne": {
+    "message": "বিপদের ১টি সংকেত"
+  },
+  "redFlagsMany": {
+    "message": "বিপদের {n}টি সংকেত"
+  },
+  "linkInterceptHeading": {
+    "message": "লিংক খোলার আগে থামিয়ে জিজ্ঞেস করুন"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "লিংক খোলার আগে একটি উইন্ডোতে Visilant তার সম্পর্কে যা জানে তা দেখায়। বাছাই করা কোনো কারণ না থাকলে লিংক সঙ্গে সঙ্গে খোলে।"
+  },
+  "linkInterceptRedFlags": {
+    "message": "বিপদের অন্তত {n}টি সংকেত থাকলে"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "বিপদের সংকেত মানে লিংকেই কোনো ফাঁকি। যেমন @-এর আগে ভুল বোঝানো নাম, অন্য ডোমেনের ভেতরে পরিচিত ডোমেন, মিশ্র লিপি, শুধু প্রকাশ্য আইপি ঠিকানা, চেনা সাইটের মতো নাম বা অন্য সাইট দেখানো লেখা। পরিচিত সাইটে গেলেও এমন লিংক আটকায়।"
+  },
+  "linkInterceptShortLinks": {
+    "message": "লিংক ছোট করার পরিষেবার মধ্য দিয়ে গেলে"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "ছোট লিংক গন্তব্য লুকায়। যাচাইয়ের উইন্ডো থেকে লিংক অনুসরণ করে আসল গন্তব্য দেখতে পারেন।"
+  },
+  "linkInterceptClickAgain": {
+    "message": "লিংকটি পৃষ্ঠার আলাদা ঘরে আছে। Visilant সেখান থেকে খুলতে পারে না। অনুমতি দিলেও এখন কিছু খুলবে না। এক মিনিটের মধ্যে আবার লিংকে ক্লিক করুন।"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "পরিষেবার নিজের সাইটেও"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "কিছু সাইট সব লিংক নিজেদের পরিষেবায় পাঠায়, যেমন X ব্যবহার করে t.co। এটি বাদ দিলে সেখানে বিপদের সংকেত থাকলেই শুধু এসব লিংক আটকাবে।"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "অপরিচিত সাইটে গেলে"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "আপনার জন্য নতুন পৃষ্ঠার বেশির ভাগ লিংকই এমন হতে পারে। এটি বন্ধ থাকলেও অপরিচিত সাইটে টাইপ করলে সতর্কতা আসবে।"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "এই লিংকে বিপদের সংকেত"
+  },
+  "listOr": {
+    "message": "অথবা"
+  },
+  "mailLinkHeading": {
+    "message": "ইমেল লিংক"
+  },
+  "mailLinkNoAddress": {
+    "message": "এতে যাচাইয়ের কোনো ঠিকানা নেই। যা আছে:"
+  },
+  "helpButtonLabel": {
+    "message": "আরও জানুন"
+  },
+  "emailForwardingDomain": {
+    "message": "ইমেল ফরওয়ার্ড করার পরিষেবা"
+  },
+  "emailForwardingHint": {
+    "message": "এই ঠিকানায় পাঠানো ইমেল অন্য মেলবক্সে চলে যায়। তাই এই ঠিকানা থেকে এর পেছনে কে আছেন বোঝা যায় না।"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "ইমেল ফরওয়ার্ড করার পরিষেবাগুলো"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "প্রতি লাইনে একটি, সাবডোমেনও অন্তর্ভুক্ত। এই ঠিকানায় ইমেল ফরওয়ার্ড করার পরিষেবা দেখাবে। ভিজিট দিয়ে বিচার করা হবে না।"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "এখানে লিখছেন? ঠিকানা যিনি দিয়েছেন তিনি আসল ঠিকানা গোপন রেখেছেন, প্রায়ই শুধু স্প্যাম এড়াতে। কিন্তু আপনার বার্তা কে পড়বেন তা জানতে পারবেন না।"
+  },
+  "emailAddressDetails": {
+    "message": "ঠিকানার বিবরণ"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "নতুন ট্যাবে ঠিকানার বিবরণ"
+  }
+}

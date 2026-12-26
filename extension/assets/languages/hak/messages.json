@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "照你个瀏覽紀錄，𢯭你認出用相像个字元抑係仿造網頁來騙人个釣魚網站"
+  },
+  "securityWarning": {
+    "message": "生份个網站"
+  },
+  "inputWarningMessage": {
+    "message": "你在生份个網站頂高打字。愛輸入密碼抑係金融卡資料進前，請先對瀏覽器个工具列抑係擴充功能選單開啟 Visilant，看清楚係毋係你想愛去个網站。"
+  },
+  "copyAction": {
+    "message": "複製"
+  },
+  "copyDone": {
+    "message": "已複製"
+  },
+  "copyFailed": {
+    "message": "這位複製毋得"
+  },
+  "copyWarningMessage": {
+    "message": "頭先在生份个網站複製个東西，可能摎你揀个無共樣。愛貼到要緊个地方進前，請先看清楚。"
+  },
+  "avoidShell": {
+    "message": "網站係喊你撳幾隻鍵，再貼到「執行」視窗抑係終端機，千萬莫照佢个話做。恁樣可能會執行指令，分別人控制你个電腦。"
+  },
+  "verifyContent": {
+    "message": "想愛知實際複製著麼个，做得先貼到記事本看啊仔。"
+  },
+  "warningSilenceHint": {
+    "message": "愛關忒這隻網站个警告，請對瀏覽器工具列抑係擴充功能選單開啟 Visilant。係有網站喊你關忒警告，該就係詐騙。"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "onThisPage": {
+    "message": "這頁目錄"
+  },
+  "generalSettings": {
+    "message": "常規"
+  },
+  "familiaritySettings": {
+    "message": "熟悉度規則"
+  },
+  "familiarityIntro": {
+    "message": "仰般正算係熟似个網站？警告、圖示个色目、連結檢查摎擋貼上全部照這結果來判斷。"
+  },
+  "familiarityVisits": {
+    "message": "瀏覽擺數"
+  },
+  "familiarityVisitsDesc": {
+    "message": "你實際用網站个擺數。有點、摸、打字抑係捲動網頁正算，淨載入抑係重新整理毋算。隔無一分鐘个算一擺。"
+  },
+  "familiarityActiveDays": {
+    "message": "有瀏覽个日數"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "看你有幾多日去過。一隻下晝去十擺乜淨算一日。"
+  },
+  "familiarityAge": {
+    "message": "對頭擺到今个日數"
+  },
+  "familiarityVisitsCompact": {
+    "message": "最少瀏覽 {n} 擺"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "最少有 {n} 日瀏覽過"
+  },
+  "familiarityAgeCompact": {
+    "message": "對頭擺瀏覽到今最少 {n} 日"
+  },
+  "familiarityAgeDesc": {
+    "message": "對有紀錄个頭一擺瀏覽到今晡日過幾多日。"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "最少"
+  },
+  "familiarityVisitsUnit": {
+    "message": "擺"
+  },
+  "familiarityDaysUnit": {
+    "message": "日"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "最少愛有："
+  },
+  "familiarityModeLabel": {
+    "message": "愛通過幾多項檢查"
+  },
+  "familiarityModeAll": {
+    "message": "全部已啟用个檢查"
+  },
+  "familiarityModeAny": {
+    "message": "其中一項就好"
+  },
+  "familiarityModeAtLeast": {
+    "message": "指定數量"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "愛通過个項數"
+  },
+  "familiarityKeepOne": {
+    "message": "最少愛留一項檢查開等。"
+  },
+  "familiarityShowThresholds": {
+    "message": "顯示逐項檢查最少愛幾多"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "在網站个數字脣頭，列出逐項檢查最少愛達到个數字。"
+  },
+  "familiarityFactCheck": {
+    "message": "檢查項"
+  },
+  "familiarityFactValue": {
+    "message": "這隻網站"
+  },
+  "familiarityFactNeeded": {
+    "message": "最少愛有"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "有兜網站無日期紀錄"
+  },
+  "familiarityNeedsImportText": {
+    "message": "隻網站無瀏覽日數抑係頭擺瀏覽日期，無法度通過這兜檢查。完整匯入瀏覽紀錄就補得齊。"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "前往匯入瀏覽紀錄"
+  },
+  "displaySettings": {
+    "message": "工具列圖示"
+  },
+  "displaySettingsPinNote": {
+    "message": "這兩項設定都愛先摎 Visilant 圖示固定在瀏覽器个工具列。"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "這隻瀏覽器將 Visilant 圖示放在選單个「擴充功能」中。兩項設定个效果都會顯示在這隻圖示上。"
+  },
+  "dynamicIcon": {
+    "message": "動態圖示"
+  },
+  "dynamicIconDesc": {
+    "message": "在生份个網站會變紅色。你係關忒該隻網站个警告，就會變灰色。"
+  },
+  "showBadge": {
+    "message": "在圖示上顯示數字"
+  },
+  "badgeContentLabel": {
+    "message": "顯示个游標"
+  },
+  "badgeContentDesc": {
+    "message": "揀圖示愛顯示个數字。色目跈判斷結果變，關忒警告个生份網站係灰色。熟悉度規則肚無開个檢查做毋得揀。"
+  },
+  "badgeContentVisits": {
+    "message": "瀏覽擺數"
+  },
+  "badgeContentActiveDays": {
+    "message": "有瀏覽个日數"
+  },
+  "badgeContentAge": {
+    "message": "對頭擺到今个日數"
+  },
+  "badgeContentChecks": {
+    "message": "通過項數"
+  },
+  "showBadgeDesc": {
+    "message": "在圖示上顯示當前網站个一項資料。"
+  },
+  "notificationSettings": {
+    "message": "警告"
+  },
+  "showWarningNotification": {
+    "message": "顯示警告"
+  },
+  "showWarningNotificationDesc": {
+    "message": "淨在生份个網站，照下背揀个時節發警告。"
+  },
+  "notificationStyle": {
+    "message": "警告顯示位置"
+  },
+  "browserNotifications": {
+    "message": "系統通知"
+  },
+  "browserNotificationsDesc": {
+    "message": "系統在網頁外背顯示，網站管毋著。開等勿擾模式就毋會出聲。"
+  },
+  "inPageNotifications": {
+    "message": "網頁內"
+  },
+  "inPageNotificationsDesc": {
+    "message": "直接顯示在網頁頂高。系統个勿擾模式毋會影響佢，毋過假網站可能會摎佢藏起來。"
+  },
+  "bothNotifications": {
+    "message": "兩處都顯示"
+  },
+  "notificationStylePinNote": {
+    "message": "毋管揀哪一種，Visilant 圖示都在網頁外背。網站無法度分佢恬忒、摎佢拿走，抑係用假圖示摎佢蓋等。用電腦請摎圖示固定在工具列。"
+  },
+  "databaseManagement": {
+    "message": "你个資料"
+  },
+  "importing": {
+    "message": "當在匯入…"
+  },
+  "importHistoryIntro": {
+    "message": "Visilant 淨在這臺裝置讀瀏覽紀錄，認識你平常有在用个網站。資料毋會傳出去。"
+  },
+  "importStatusNever": {
+    "message": "還吂匯入。請在下背開始匯入。"
+  },
+  "importStatusRunning": {
+    "message": "這下當在匯入瀏覽紀錄。"
+  },
+  "importStatusComplete": {
+    "message": "已完整匯入，包括日期。"
+  },
+  "importStatusPartial": {
+    "message": "瀏覽擺數匯入咧，還欠頭擺瀏覽日期摎有瀏覽个日數。請再匯入一擺補齊。"
+  },
+  "importStatusInterrupted": {
+    "message": "頂擺匯入斷忒以後就無繼續。再匯入一擺會對停下來个地方繼續。"
+  },
+  "importStatusCancelled": {
+    "message": "還吂匯入好就停忒咧，瀏覽擺數可能無齊。請再匯入一擺。"
+  },
+  "importStatusFailed": {
+    "message": "頂擺匯入出差錯。請再匯入一擺。"
+  },
+  "importStatusUnsupported": {
+    "message": "這隻瀏覽器無分擴充功能讀瀏覽紀錄，無東西好匯入。網站去加幾擺就會熟似。"
+  },
+  "importLastRun": {
+    "message": "頂擺匯入"
+  },
+  "importSitesStored": {
+    "message": "隻網站"
+  },
+  "importHistoryRun": {
+    "message": "重新匯入瀏覽紀錄"
+  },
+  "importHistoryFirstRun": {
+    "message": "匯入瀏覽紀錄"
+  },
+  "importHistoryRunDesc": {
+    "message": "做得放心再匯入，擺數會核對，毋會重複算。紀錄多个時節愛等一下仔，中途取消乜會留等已經讀著个資料。"
+  },
+  "statsUnknown": {
+    "message": "無紀錄"
+  },
+  "statsNoneYet": {
+    "message": "還無"
+  },
+  "statsImportHint": {
+    "message": "匯入瀏覽紀錄即可補齊"
+  },
+  "untrackedHostBadge": {
+    "message": "不計入統計"
+  },
+  "untrackedHostTitle": {
+    "message": "這位無算瀏覽擺數"
+  },
+  "untrackedHostText": {
+    "message": "localhost 抑係 printer.lan 這種名淨在共一隻網路肚用得，無法度在網際網路註冊來假做別隻網站。Visilant 毋會算擺數，乜毋會發警告。"
+  },
+  "untrackedIpBadge": {
+    "message": "IP 位址"
+  },
+  "untrackedIpTitle": {
+    "message": "這係 IP 位址，毋係網域"
+  },
+  "untrackedIpText": {
+    "message": "這係屋下分享器該種私人網路个位址，網際網路頂高个人無法度占忒。Visilant 毋會算擺數，乜毋會發警告。"
+  },
+  "resetData": {
+    "message": "重設資料"
+  },
+  "visitsInfo": {
+    "message": "全部網站瀏覽資料"
+  },
+  "allSettings": {
+    "message": "全部設定"
+  },
+  "resetSelectedData": {
+    "message": "重設所選資料"
+  },
+  "confirmReset": {
+    "message": "確認重設"
+  },
+  "confirmResetMessage": {
+    "message": "確定愛重設下背這兜資料無？"
+  },
+  "cannotBeUndone": {
+    "message": "重設過就轉毋得咧"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "reset": {
+    "message": "重設"
+  },
+  "languageSettings": {
+    "message": "語言設定"
+  },
+  "selectLanguage": {
+    "message": "揀語言"
+  },
+  "languageEnglish": {
+    "message": "英語"
+  },
+  "languageRussian": {
+    "message": "俄語"
+  },
+  "languageUkrainian": {
+    "message": "烏克蘭語"
+  },
+  "showInputWarning": {
+    "message": "輸入抑係貼上時"
+  },
+  "showInputWarningDesc": {
+    "message": "密碼、卡號抑係驗證碼送毋著網站進前，這係最尾一擺提醒你个機會。"
+  },
+  "showCopyWarning": {
+    "message": "複製時，包括網站代你複製時"
+  },
+  "showCopyWarningDesc": {
+    "message": "剪貼簿肚个東西可能摎你揀个無共樣，譬如講變做終端機个指令。你撳按鈕過後，網站自家複製東西乜會提醒你。"
+  },
+  "bothWarningTriggers": {
+    "message": "兩種情況都警告"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "在生份个網站擋貼上"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "頭擺貼上會先擋等，分你核對網址。允許過後再貼一擺，這頁就毋會再問。就算關忒頂高个警告乜有效。"
+  },
+  "pasteInterceptTitle": {
+    "message": "貼上擋等咧"
+  },
+  "pasteInterceptMessage": {
+    "message": "還吂貼上半項東西。這係生份个網站。愛貼密碼、卡號抑係驗證碼，先看清楚係毋係你愛去个網站。"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "撳「允許貼上」過後，請再貼一擺。後擺在這頁貼上就毋會再問。"
+  },
+  "pasteInterceptAllow": {
+    "message": "允許貼上"
+  },
+  "pasteInterceptCancel": {
+    "message": "莫貼上"
+  },
+  "pasteInterceptReveal": {
+    "message": "顯示內容"
+  },
+  "pasteInterceptHide": {
+    "message": "隱藏內容"
+  },
+  "pasteInterceptChars": {
+    "message": "隻字元"
+  },
+  "pasteInterceptKindText": {
+    "message": "文本"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "網址"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "電子信箱地址"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "數字，例如銀行卡號抑係驗證碼"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "警告時機"
+  },
+  "currentDomain": {
+    "message": "當前地址"
+  },
+  "checkedDomain": {
+    "message": "所查地址"
+  },
+  "baseDomain": {
+    "message": "網站"
+  },
+  "relatedDomains": {
+    "message": "這隻網站下个地址"
+  },
+  "foldTotal": {
+    "message": "合計"
+  },
+  "foldMax": {
+    "message": "最高值"
+  },
+  "familySummaryTitle": {
+    "message": "這隻網站全部地址个彙總資料"
+  },
+  "shortenerHostNotice": {
+    "message": "這係短連結服務。佢个連結哪隻網站都去得，這位个瀏覽紀錄看毋出你摎目的地熟似無。"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "這隻網站無其他地址个紀錄。"
+  },
+  "listNumberLabel": {
+    "message": "數值"
+  },
+  "listShowLabel": {
+    "message": "顯示"
+  },
+  "listSortLabel": {
+    "message": "排序"
+  },
+  "sortByName": {
+    "message": "名稱"
+  },
+  "sortToName": {
+    "message": "改為按名稱排序，這下按顯示个數值排序"
+  },
+  "sortToNumber": {
+    "message": "改為按顯示个數值排序，這下按名稱排序"
+  },
+  "firstVisitOn": {
+    "message": "頭擺瀏覽"
+  },
+  "sortOrderToAsc": {
+    "message": "改為升序，這下為降序"
+  },
+  "sortOrderToDesc": {
+    "message": "改為降序，這下為升序"
+  },
+  "caseToUpper": {
+    "message": "改為大寫，這下為小寫"
+  },
+  "caseToLower": {
+    "message": "改為小寫，這下為大寫"
+  },
+  "punycodeShowAscii": {
+    "message": "顯示編碼形式（Punycode），這下為可讀形式"
+  },
+  "punycodeShowUnicode": {
+    "message": "顯示可讀形式，這下為編碼形式（Punycode）"
+  },
+  "domainOriginal": {
+    "message": "可讀形式"
+  },
+  "domainPunycode": {
+    "message": "編碼形式（Punycode）"
+  },
+  "current": {
+    "message": "當前"
+  },
+  "noVisitData": {
+    "message": "這隻網站暫無瀏覽紀錄。"
+  },
+  "visitWebsite": {
+    "message": "開一隻網站，就看得著 Visilant 知麼个"
+  },
+  "logoAlt": {
+    "message": "Visilant 標誌"
+  },
+  "tamperingMessage": {
+    "message": "這張網頁想摎 Visilant 个警告藏起來。假網站會恁樣做，有兜真網站乜會無細義恁樣做。打字進前，請先對瀏覽器工具列抑係擴充功能選單開啟 Visilant，核對網站。"
+  },
+  "linkSafetySettings": {
+    "message": "連結檢查"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "開連結進前先看會去哪位。"
+  },
+  "linkSafetyEnabled": {
+    "message": "檢查連結"
+  },
+  "linkTooltipTrigger": {
+    "message": "何時顯示連結檢查結果"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "滑鼠懸停時"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "滑鼠游標停在連結上時顯示。係講已揀立即追蹤短連結，此時就會發出瀏覽請求。"
+  },
+  "linkHoverDelay": {
+    "message": "顯示連結檢查結果前个等待時間"
+  },
+  "linkHoverDelayDesc": {
+    "message": "滑鼠游標愛在連結頂高停幾久。"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "秒"
+  },
+  "linkHoverDelayInstant": {
+    "message": "立即顯示"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "右鍵點選時（快捷選單）"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "右鍵點選連結，快捷選單中會出現「檢查這條連結」。"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "手機無可懸停在連結頂高个游標，無法度使用此功能。"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android 版 Firefox 無分擴充功能向長按選單新增選項，無法度使用此功能。"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "這臺裝置既做毋得懸停乜做毋得右鍵點選，所以僅在攔截連結時顯示檢查結果。你做得在下背揀要攔截个連結。"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "這隻瀏覽器無分擴充功能向長按選單新增選項，所以會在游標停在連結上時顯示檢查結果。"
+  },
+  "linkShowVisitCount": {
+    "message": "檢查連結時顯示熟悉度資料"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "揀哪時愛在檢查結果列出判斷依據，包含瀏覽擺數、有瀏覽个日數摎對頭擺到今个日數。"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "始終顯示"
+  },
+  "linkShowVisitCountNever": {
+    "message": "從不顯示"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "僅生份个網站"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "僅熟似个網站"
+  },
+  "linkShortUrlSection": {
+    "message": "短連結"
+  },
+  "linkShortUrlModeOff": {
+    "message": "從不追蹤"
+  },
+  "linkShortUrlModeButton": {
+    "message": "撳按鈕後追蹤"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "撳連結檢查面板个按鈕，正會發出請求。"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "立即追蹤"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "你看个逐條短連結，有撳無撳都會黏時向沿路个網站發請求，包尾該隻網站乜算。"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "顯示完整目標網址，而不僅係網站名稱"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "顯示每一步跳轉"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "允許追蹤任意連結，包括未識別為短連結个連結"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "內建清單係有漏忒短連結服務就用得這項。係又開「立即追蹤」，你看个逐條連結都會收著請求。"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "短連結服務清單"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "每行填寫一隻網址，指向一份純文字格式个短連結服務清單。撳按鈕後下載。"
+  },
+  "linkScopeMode": {
+    "message": "生效範圍"
+  },
+  "linkScopeModeDesc": {
+    "message": "揀愛在哪兜網站檢查連結。哪位都可能堵著想毋著个連結，建議揀全部網站。"
+  },
+  "linkScopeEverywhere": {
+    "message": "全部網站"
+  },
+  "linkScopeWhitelist": {
+    "message": "僅以下網站"
+  },
+  "linkScopeBlacklist": {
+    "message": "以下網站除外"
+  },
+  "linkScopeDomains": {
+    "message": "每行一隻網域"
+  },
+  "linkScopeDomainsNote": {
+    "message": "每行一隻，乜包括其子網域。"
+  },
+  "linkTooltipFamiliar": {
+    "message": "熟似个網站"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "生份个網站"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "毋曾去過"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "連結寫个係一隻網站，實際去个係另外一隻。"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "顯示為"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "實際指向"
+  },
+  "addressMeantToReadAs": {
+    "message": "可讀形式為"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ 前个名稱會誤導你，請忽略"
+  },
+  "domainMarkerIpHost": {
+    "message": "這係 IP 位址，毋係網域"
+  },
+  "domainMarkerHostedOn": {
+    "message": "麼人都做得在 {platform} 起網站。這隻網站毋係平台自家經營个。"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "看起來像 {domain} 其實係 {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "子網域層級過多"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "地址个同一部分混用了多種文字"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "全部係形似拉丁字母个{alphabet}字元"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "看起來像用拉丁字母拼寫个名稱，實際卻係另一隻地址。"
+  },
+  "domainMarkerNonLatin": {
+    "message": "{alphabet}名稱 {name} 後接拉丁字母后綴 {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{alphabet}名稱 {name} 後接{endingAlphabet}後綴 {ending}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "{alphabet}名稱 {name} 後接另一種文字个後綴 {ending}"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant 通常認為，名稱摎後綴應該使用同一種文字。"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant 通常認為，{alphabet}名稱應搭配共樣文字个後綴，例如 {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "西里爾"
+  },
+  "scriptGreek": {
+    "message": "希臘"
+  },
+  "scriptArmenian": {
+    "message": "亞美尼亞"
+  },
+  "scriptGeorgian": {
+    "message": "喬治亞"
+  },
+  "scriptHebrew": {
+    "message": "希伯來"
+  },
+  "scriptArabic": {
+    "message": "阿拉伯"
+  },
+  "scriptDevanagari": {
+    "message": "天城文"
+  },
+  "scriptBengali": {
+    "message": "孟加拉"
+  },
+  "scriptThai": {
+    "message": "泰文"
+  },
+  "scriptCjk": {
+    "message": "中日韓"
+  },
+  "scriptOther": {
+    "message": "非拉丁"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "你熟似个網站"
+  },
+  "lookalikeWhoProvider": {
+    "message": "知名信箱服務"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "可能有人換過幾隻當相像个字元，想愛假做{who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "可能有人改過一兩隻字母，想愛假做{who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "可能有人加兜字，想愛假做{who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "可能有人想愛假做{who} {site} 其實網站係 {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "可能有人換過後綴，想愛假做{who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "未檢查"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "連結未經檢查"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant 這下無法度檢查這隻網站，毋知你以前有去過無。一般再載入一擺就好。"
+  },
+  "linkInterceptOpen": {
+    "message": "開啟連結"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "在新分頁中開啟"
+  },
+  "linkInterceptAllowLink": {
+    "message": "允許這條連結"
+  },
+  "mismatchVisitsHidden": {
+    "message": "已按設定隱藏"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "連結指向本地網路"
+  },
+  "linkInterceptLocalHint": {
+    "message": "這條連結連到你个電腦抑係網路肚个裝置，譬如講分享器，毋係網際網路个網站。網頁做得用這種連結改裝置个設定。"
+  },
+  "linkInterceptTitle": {
+    "message": "即將前往生份个網站"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "短連結"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "連結檢查"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "你係想愛去平常用開个網站，這可能係騙你密碼抑係錢个假網站。請照平常个方法，對書籤入去，抑係自家打網址。"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "網站詳情"
+  },
+  "linkInterceptContinue": {
+    "message": "還係要開啟"
+  },
+  "linkInterceptStatus": {
+    "message": "狀態"
+  },
+  "linkTooltipDestination": {
+    "message": "目標網站"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "在新分頁中檢視網站詳情"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "檢查這條連結"
+  },
+  "linkTooltipShortener": {
+    "message": "短連結"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "實際目標"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "當在追蹤連結…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "這條連結連到自家網路肚个分享器抑係電腦。Visilant 追蹤到這位就停，毋知最尾會去哪位。"
+  },
+  "linkTooltipResolveError": {
+    "message": "無法度確定這條連結指向哪位"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant 追蹤了連結，發現佢還係指向同一隻網站。"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "無法度確定這條短連結指向哪位。連結可能已失效，乜可能係服務商阻止了檢查。"
+  },
+  "linkResolveTry": {
+    "message": "試看會去哪位"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "追蹤短連結會向沿路逐隻網站發請求，最尾該隻乜算。佢兜都看得著對你个 IP 位址來个瀏覽。淨做得用一擺个連結可能就用毋得咧。毋會顯示網頁乜毋會執行指令碼。"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "重試"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "這條連結隱藏了實際目標。"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "跳轉過程"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "最可能个結果"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant 用無登入个訪客身分開連結。網站分有登入个人看个網頁可能無共樣，所以你實際去到个地方乜可能無共樣。有兜網頁愛用正經个瀏覽器開正會繼續跳轉，Visilant 無恁樣做。"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "標記為短連結服務"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "自定義短連結服務"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "每行一隻，乜包括其子網域。將補充到內建清單中。"
+  },
+  "antiTamperingSettings": {
+    "message": "防篡改"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "網頁摎 Visilant 个警告藏起來个時節會提醒你。做得在下背排除誤報个真網站，毋過這兜網站就做得偷偷仔摎警告藏起來。請淨加入你信得過个網站。"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "排除个網域"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "每行一隻，乜包括其子網域。這兜網站个防篡改功能會關忒。"
+  },
+  "antiTamperingProtected": {
+    "message": "當在監測這隻網站係毋係隱藏 Visilant 个警告"
+  },
+  "antiTamperingNotProtected": {
+    "message": "未監測這隻網站係毋係隱藏 Visilant 个警告"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "關忒"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "開啟"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant 會監測網頁係毋係隱藏佢个警告。仿冒網站可能會恁樣做。"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant 當在監測這隻網站。佢係摎警告藏起來，你會收著提醒。淨在當熟似个網站有誤報个時節正好關忒監測。假網站就係希望你關忒。"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant 無監測這隻網站，因而無法度發現佢係毋係隱藏警告。誤報消失後，請重新開啟監測。"
+  },
+  "themeSettings": {
+    "message": "主題"
+  },
+  "themeSystem": {
+    "message": "跟隨系統"
+  },
+  "themeLight": {
+    "message": "淺色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "emailTooltipTitle": {
+    "message": "電子信箱地址"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "連結寫个係一隻地址，電郵嗄會寄去另外一隻地址。"
+  },
+  "emailTooltipActualAddress": {
+    "message": "實際發往"
+  },
+  "emailMismatchHowTo": {
+    "message": "無共樣个地方分兩欄顯示，共樣个地方合做一欄，淨顯示一擺。"
+  },
+  "emailUsernameLabel": {
+    "message": "使用者名稱"
+  },
+  "emailMismatchNoUsername": {
+    "message": "連結文字中未提供"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "實際發往（第 {n} 個，共 {total} 個）"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "一般無人直接去這隻網域，所以毋照瀏覽紀錄判斷"
+  },
+  "emailTooltipParams": {
+    "message": "已預填个電郵欄位"
+  },
+  "emailSuspiciousPattern": {
+    "message": "網域中間出現了常見个網域後綴"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "使用者名稱中有一隻看毋著个字元。去掉佢後，地址雖然看起來共樣，卻係另一隻地址。"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "使用者名稱中有 {n} 個看毋著个字元。去掉佢兜後，地址雖然看起來共樣，卻係另一隻地址。"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "使用者名稱中有 1 隻字元形似拉丁字母，實際係{alphabet}字元。"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "使用者名稱中有 {n} 隻字元形似拉丁字母，實際係{alphabet}字元。"
+  },
+  "emailLocalReadsAs": {
+    "message": "看起來像 {reads} 但實際係另一隻地址。"
+  },
+  "emailLocalPassesFor": {
+    "message": "看起來像用拉丁字母拼寫个使用者名稱，實際卻係另一隻使用者名稱。"
+  },
+  "emailLocalStyled": {
+    "message": "使用者名稱中有全形抑係特殊樣式个字母抑係數字。看起來像 {reads} 但實際係另一隻地址。"
+  },
+  "emailLocalMixed": {
+    "message": "使用者名稱混用了拉丁字母摎{alphabet}字元。部分信箱服務無法度向此類地址發信。"
+  },
+  "emailLocalMarks": {
+    "message": "使用者名稱中个字母帶有普通 a 到 z 無个附加符號。去掉這兜符號得到个 {plain} 屬於另一隻地址。"
+  },
+  "emailLocalScript": {
+    "message": "使用者名稱使用{alphabet}字元，並非拉丁字母。部分信箱服務無法度向此類地址發信。"
+  },
+  "emailLocalOther": {
+    "message": "使用者名稱含有常規拉丁字母、數字摎符號以外个字元。部分信箱服務無法度向此類地址發信。"
+  },
+  "emailOpenMailApp": {
+    "message": "開啟電郵應用"
+  },
+  "contextMenuCheckSelection": {
+    "message": "用 Visilant 檢查所選文字"
+  },
+  "contextMenuDecodeQr": {
+    "message": "用 Visilant 掃描 QR 碼"
+  },
+  "qrNotFound": {
+    "message": "這張圖尋無 QR 碼"
+  },
+  "qrDecodeError": {
+    "message": "無法度讀取這張圖片"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant 無法度在這位檢查這隻 QR 碼。請重新載入頁面後再掃描。QR 碼內容如下："
+  },
+  "qrPayloadType": {
+    "message": "內容型別"
+  },
+  "qrTypeTel": {
+    "message": "電話號碼"
+  },
+  "qrTypeWifi": {
+    "message": "Wi-Fi 網路"
+  },
+  "qrTypeSms": {
+    "message": "簡訊"
+  },
+  "qrTypeGeo": {
+    "message": "地理位置"
+  },
+  "qrTypeText": {
+    "message": "文本"
+  },
+  "checkFieldTitle": {
+    "message": "檢查連結、電子信箱地址抑係 QR 碼"
+  },
+  "checkFieldPlaceholder": {
+    "message": "貼上連結、網域抑係電子信箱地址"
+  },
+  "checkFieldButton": {
+    "message": "檢查"
+  },
+  "checkFieldPasteHint": {
+    "message": "乜做得摎 QR 碼圖片貼上抑係拖來這位"
+  },
+  "checkFieldInvalid": {
+    "message": "無可檢查个內容，請輸入連結、網域抑係電子信箱地址"
+  },
+  "checkFieldSelectFile": {
+    "message": "揀 QR 碼圖片"
+  },
+  "emailPublicProvider": {
+    "message": "公共信箱服務"
+  },
+  "emailPublicProviderHint": {
+    "message": "麼人都做得在這位註冊信箱。請看使用者名稱判斷，莫淨看網域。"
+  },
+  "emailDisposableDomain": {
+    "message": "臨時信箱服務"
+  },
+  "emailDisposableHint": {
+    "message": "麼人都做得在幾秒鐘肚匿名開一隻恁樣个信箱。正經个公司當少用。"
+  },
+  "emailCaveatTitle": {
+    "message": "收著可疑个電郵正來檢查？請先看這位"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "這位淨檢查地址，無檢查電郵內容抑係寄信个伺服器。頂高个結果無法度保證電郵安全。"
+  },
+  "emailCaveatReadAddress": {
+    "message": "使用者名稱改一隻字元就做得假做別人。你係有收過對方个電郵，請摎兩隻地址比看啊仔。"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "正經寄信个人个帳號乜可能分人盜用，愛想清楚電郵肚喊你做麼个。"
+  },
+  "emailCaveatLinks": {
+    "message": "電郵肚个連結摎 QR 碼乜做得用 Visilant 檢查。愛開毋曾用過个網站進前，先去 {virustotal-url} 抑係 {urlscan} 看有無人通報過該隻網站有危險。"
+  },
+  "emailCaveatAttachments": {
+    "message": "毋知附件安全無就莫開。做得問信得過个人，抑係摎檔案送到 {virustotal-file}。係有疑問，連下載乜莫下載。"
+  },
+  "addressCompareTitle": {
+    "message": "與可信地址對比"
+  },
+  "addressCompareHint": {
+    "message": "貼上一隻你確認無誤个地址，例如以前收到个電郵中个地址。全部無共樣之處都會標出來。"
+  },
+  "addressComparePlaceholder": {
+    "message": "以前收到个電郵中个地址"
+  },
+  "addressCompareChecked": {
+    "message": "所查地址"
+  },
+  "addressCompareKnown": {
+    "message": "可信地址"
+  },
+  "addressCompareIdentical": {
+    "message": "兩隻地址完全共樣"
+  },
+  "addressCompareCaseOnly": {
+    "message": "兩隻地址只有大小寫無共樣。網域無分大小寫，電郵伺服器通常乜無分使用者名稱个大小寫。"
+  },
+  "addressCompareDiffers": {
+    "message": "兩隻地址有 {n} 隻字元無共樣"
+  },
+  "addressCompareDiffersOne": {
+    "message": "兩隻地址有 1 隻字元無共樣"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "這段文字中無電子信箱地址"
+  },
+  "emailListsTitle": {
+    "message": "電子信箱地址"
+  },
+  "emailListsDesc": {
+    "message": "在這位補充檢查電子信箱地址時使用个內建清單。"
+  },
+  "emailCustomPublicLabel": {
+    "message": "公共信箱服務"
+  },
+  "emailCustomPublicDesc": {
+    "message": "每行一隻，乜包括其子網域。這兜地址會標為公共信箱服務，毋照瀏覽紀錄判斷。"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "臨時信箱服務"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "每行一隻，乜包括其子網域。這兜地址會標為臨時信箱服務，毋照瀏覽紀錄判斷。"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "臨時信箱服務清單"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "每行填寫一隻網址，指向一份純文字格式个網域清單。"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "公共信箱服務清單"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "每行填寫一隻網址，指向一份純文字格式个網域清單。僅在這兜清單中出現个網域還係依據瀏覽紀錄判斷，並提示麼人均可在這位註冊。"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "立即更新"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "已載入个網域"
+  },
+  "emailDisposableUpdateError": {
+    "message": "載入清單失敗，請檢查網址"
+  },
+  "checkPanelTitle": {
+    "message": "地址檢查"
+  },
+  "closeDialog": {
+    "message": "關忒"
+  },
+  "emailDomainLabel": {
+    "message": "網域"
+  },
+  "externalLookupsTitle": {
+    "message": "用其他服務檢查"
+  },
+  "externalLookupsCaveat": {
+    "message": "逐隻連結都會在背景分頁中開啟另一隻網站。該網站會看著所查網域摎你个 IP 位址。"
+  },
+  "lookupServicesDesc": {
+    "message": "每行一項，格式為 名稱 = https://example.com/check/{domain}。僅接受包含 {domain} 个 HTTPS 連結。清空後將不顯示任何連結。"
+  },
+  "lookupServicesNote": {
+    "message": "這位只列出連結，點選後正會發出請求。"
+  },
+  "optionsVerbose": {
+    "message": "顯示說明"
+  },
+  "optionsVerboseDesc": {
+    "message": "在這頁个逐隻設定下背顯示一段類似恁樣个說明。"
+  },
+  "sectionReset": {
+    "message": "恢復本節个預設設定"
+  },
+  "emailDisposableSources": {
+    "message": "來源數"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "失敗數"
+  },
+  "welcomeTitle": {
+    "message": "Visilant 準備好咧"
+  },
+  "welcomeSubtitle": {
+    "message": "已經𢯭你設定好一項。"
+  },
+  "welcomeWhyTitle": {
+    "message": "做麼个愛讀瀏覽紀錄"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant 會提醒你注意生份个網站，所以愛先知你平常用哪兜網站。為著這件事，佢會讀一擺瀏覽紀錄。"
+  },
+  "welcomeStatusReading": {
+    "message": "當在讀取瀏覽紀錄…"
+  },
+  "welcomeStatusSaving": {
+    "message": "當在儲存讀取結果…"
+  },
+  "welcomeStatusDone": {
+    "message": "經常使用个網站毋會觸發警告。新網站摎很少瀏覽个網站會觸發警告。"
+  },
+  "welcomeStatusFailed": {
+    "message": "匯入未完成，Visilant 還係會將全部網站視為新網站。你做得重新匯入。"
+  },
+  "welcomeStatusCancelled": {
+    "message": "匯入在完成前被停止。你做得重新匯入。"
+  },
+  "welcomeDetailsRunning": {
+    "message": "已統計瀏覽擺數，當在補充頭擺瀏覽日期摎有瀏覽个日數。這段時間，熟似个網站乜可能觸發警告。"
+  },
+  "welcomeKeepOpen": {
+    "message": "你做得關忒這頁繼續上網。就算連瀏覽器乜關忒，下擺開个時節，會對頂擺停下來个地方繼續匯入。"
+  },
+  "welcomeTabDone": {
+    "message": "匯入完成"
+  },
+  "welcomeDetailsFailed": {
+    "message": "已統計瀏覽擺數，但頭擺瀏覽日期摎有瀏覽个日數還吂補齊。在補齊之前，熟似个網站乜可能觸發警告。"
+  },
+  "welcomeSavedTitle": {
+    "message": "儲存麼个資料"
+  },
+  "welcomeSavedHostname": {
+    "message": "網站个主機名稱，例如 example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "你去過幾多擺"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "有紀錄个頭擺瀏覽日期"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "你上次瀏覽个時間"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "你有幾多日去過"
+  },
+  "welcomeSavedRetention": {
+    "message": "瀏覽器會清除較早个紀錄。所以，就算係用了多年个網站，顯示个瀏覽擺數乜可能偏少，頭擺瀏覽日期乜可能偏晚。從這下起，Visilant 會自行統計。"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "無需讀取瀏覽紀錄，乜無讀取任何內容。"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "做麼个一開始無提醒"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant 會提醒你注意生份个網站。這隻瀏覽器無分擴充功能讀瀏覽紀錄，一開始就算用過幾下年个網站，連銀行个網站乜算生份。等你去有罅多擺正會熟似。"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "瀏覽時會紀錄麼个"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "僅從你頭擺開啟網站時開始紀錄，毋會追溯之前个瀏覽。"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "哪兜資料無儲存"
+  },
+  "welcomeNotSaved": {
+    "message": "網頁網址、網頁標題、搜尋詞以及你輸入个任何內容。"
+  },
+  "welcomeStorageTitle": {
+    "message": "資料存在哪位"
+  },
+  "welcomeStorageBody": {
+    "message": "就存在這臺裝置个這隻瀏覽器肚。Visilant 無伺服器，乜毋使帳號。你做得在設定肚摎資料全部清忒。"
+  },
+  "welcomeOpenSettings": {
+    "message": "開啟設定"
+  },
+  "welcomeDone": {
+    "message": "完成"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "建議看一下仔設定"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant 無收集使用情形个資料，預設值淨係開發者自家想大部分人用得慣勢个設定。麼个情形愛警告、哪時警告、仰般警告，都做得自家調整。"
+  },
+  "emailMailSitesLabel": {
+    "message": "收件網站"
+  },
+  "emailMailSitesDesc": {
+    "message": "填寫各信箱網域對應个收件網站，每行一項，例如 gmail.com = mail.google.com。常見服務已內建。"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "收件網站清單"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "每行填寫一隻網址，指向一份按上述格式編寫个清單。"
+  },
+  "mailSiteLabel": {
+    "message": "收件網站"
+  },
+  "mailSiteNote": {
+    "message": "這隻網域个電郵愛在這位列出个網站上檢視，所以該網站个瀏覽紀錄更有參考價值。"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "有兜網站个瀏覽紀錄已經過期"
+  },
+  "familiarityNoDatesText": {
+    "message": "隻網站缺少有瀏覽个日數抑係頭擺瀏覽日期，瀏覽紀錄中乜已找不到這兜資料。這兜網站將一直無法度通過這兩項檢查。"
+  },
+  "familiarityNoImportTitle": {
+    "message": "有兜網站在安裝 Visilant 前就已瀏覽過"
+  },
+  "familiarityNoImportText": {
+    "message": "隻網站缺少有瀏覽个日數抑係頭擺瀏覽日期，且這隻瀏覽器不向擴充功能提供瀏覽紀錄。這兜網站將一直無法度通過這兩項檢查。"
+  },
+  "settingsNotSaved": {
+    "message": "更改未儲存。瀏覽器拒絕儲存，原因係 {reason}。請重試。"
+  },
+  "settingsNotSavedFull": {
+    "message": "更改未儲存。同步設定个儲存空間已滿。請縮短下背个某個清單後重試。"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "更改未儲存。瀏覽器限制了短時間內可進行个更改次數。請等幾分鐘後再試。"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "更改未儲存，瀏覽器無說明原因。請重試。"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "更改未儲存。Visilant 中負責儲存設定个模組無反應。請重新載入這頁。係講還係無效，請在瀏覽器个擴充功能頁面停用 Visilant，再重新啟用。"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "項內容無法度識別為信箱地址，未檢查"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} 位收件人 · {domains} 個網域"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} 位收件人 · 1 個網域"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "使用者名稱 @ 網域"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "游標移到網域頂高抑係展開一隻地址，共樣个網域全部會加上{frame}。係無框，就表示無別隻地址用這隻網域。"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "紫色邊框"
+  },
+  "emailRecipientsChoose": {
+    "message": "揀上方个地址即可放大檢視，並與可信地址對比。"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · 第 {n} 位收件人，共 {total} 位"
+  },
+  "emailFieldToHelp": {
+    "message": "主要收件人。全部收到電郵个人都能看著這隻地址。"
+  },
+  "emailFieldCcHelp": {
+    "message": "抄送給愛知悉此事个人。全部收到電郵个人都能看著這隻地址。"
+  },
+  "emailFieldBccHelp": {
+    "message": "密送物件能收到電郵，但其他收件人看毋著這隻地址。"
+  },
+  "cautionsOne": {
+    "message": "1 處值得留意"
+  },
+  "cautionsMany": {
+    "message": "{n} 處值得留意"
+  },
+  "emailFieldTo": {
+    "message": "收件人"
+  },
+  "emailFieldCc": {
+    "message": "抄送"
+  },
+  "emailFieldBcc": {
+    "message": "密送"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "當在檢查這隻網站"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "當在檢查網站，貼上先擋等。還吂貼上半項東西。"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "頭先 Visilant 還毋熟似這隻網站，摎貼上擋等，無貼上半項東西。這下你去有罅多擺，算熟似咧。請再貼一擺。"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "這臺裝置來毋掣檢查好，摎貼上擋等，無貼上半項東西。這係熟似个網站，請再貼一擺。"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "這臺裝置來毋掣檢查好，摎貼上擋等，無貼上半項東西。這隻網站个警告關忒咧，請再貼一擺。"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "你所在个頁面"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "無法度檢查這隻網站"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "無貼上半項東西。Visilant 這下無法度檢查這隻網站。做得重新載入網頁再試，毋過打入去个東西可能會毋見忒。係講你確定無去毋著網站，請撳「允許貼上」，再貼一擺。"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "知咧"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant 在背景用無登入个訪客身分開連結，毋會送出你个登入資料。毋過沿路逐隻網站，連最尾該隻都會看著對你个 IP 位址來个瀏覽。係講連結一開就會做某件事，譬如確認信箱抑係取消訂閱，該件事就做好咧。淨做得用一擺个連結可能就用毋得。有兜網頁愛先用正經个瀏覽器開，恁樣 Visilant 可能查毋出連結去哪位。"
+  },
+  "addressSpellingHelp": {
+    "message": "係講網域含有普通拉丁字母 a 到 z 以外个文字，同一隻地址就會有兩種寫法：一種便於閱讀，另一種含有 xn--，稱為 Punycode 編碼。有兜文字个字元摎拉丁字母看起來完全共樣，仿冒網站做得藉此冒充你熟似个網站。對於使用相應文字个網站來說，地址中出現 xn-- 很正常。"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "檢查此電郵連結"
+  },
+  "antiTamperingParentRule": {
+    "message": "整隻網站都已關忒此功能。重新開啟个時節乜會對整隻網站生效："
+  },
+  "ignoredSiteNotice": {
+    "message": "已關忒這隻網站个警告"
+  },
+  "ignoredSiteResume": {
+    "message": "開啟"
+  },
+  "ignoredSiteTooltip": {
+    "message": "你已揀毋再接收這隻網站个警告。重新開啟後，在這位輸入、複製摎貼上時會恢復警告。"
+  },
+  "warningsActiveNotice": {
+    "message": "已開啟這隻網站个警告"
+  },
+  "warningsActiveTooltip": {
+    "message": "在這位輸入、複製摎貼上時會發出警告。關忒後，這隻網站个這三種警告都會停止，直到你在這隻視窗重新開啟。"
+  },
+  "ignoredSiteSilence": {
+    "message": "關忒"
+  },
+  "silencedSitesTitle": {
+    "message": "已關忒警告个網站"
+  },
+  "silencedFamiliarNote": {
+    "message": "以下網站這下已經熟悉，本來就毋會觸發警告："
+  },
+  "silencedFamiliarClear": {
+    "message": "從清單中移除這兜網站"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "網站變為熟悉後從清單中移除"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "立即移除已熟似个網站。其他網站在之後个瀏覽中達到熟悉標準時乜會移除，恁樣日後收緊規則時就能恢復警告。係講關忒警告時網站已經熟悉，則會保留在清單中。"
+  },
+  "silencedSitesDesc": {
+    "message": "列出你在 Visilant 視窗中關忒了警告个網站，每行一隻。刪除對應个行即可恢復警告。"
+  },
+  "silencedSitesRejected": {
+    "message": "以下內容毋係網站名稱，未儲存："
+  },
+  "addressCharInvisible": {
+    "message": "看毋著个字元 $1。佢係地址个一部分，毋過你看毋著佢。"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 既毋係 a 到 z 个字母、0 到 9 个數字，乜毋係連字號"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 毋係常規拉丁字母、數字抑係符號"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 看似一隻點，實際係另一隻字元"
+  },
+  "addressTrailingDot": {
+    "message": "地址末尾有一隻點，還係會到達同一隻網站。"
+  },
+  "familiarityFactPassed": {
+    "message": "通過"
+  },
+  "familiarityFactFailed": {
+    "message": "未通過"
+  },
+  "familiarityFactResult": {
+    "message": "結果"
+  },
+  "framesTurnOff": {
+    "message": "隱藏地址各部分个邊框，這下已顯示"
+  },
+  "framesTurnOn": {
+    "message": "顯示地址各部分个邊框，這下已隱藏"
+  },
+  "addressDisplayGroup": {
+    "message": "地址顯示方式"
+  },
+  "linkInterceptCancel": {
+    "message": "莫開啟"
+  },
+  "statusChecking": {
+    "message": "檢查中"
+  },
+  "popupTextSize": {
+    "message": "文字大小"
+  },
+  "popupTextSmaller": {
+    "message": "縮小文字"
+  },
+  "popupTextLarger": {
+    "message": "放大文字"
+  },
+  "addressFramesLabel": {
+    "message": "為地址个各個部分新增邊框"
+  },
+  "addressPartsAsk": {
+    "message": "地址逐段係麼个意思"
+  },
+  "addressPartUserText": {
+    "message": "由網域主人分配。使用公共信箱服務時，麼人都做得自行揀使用者名稱。"
+  },
+  "addressPartLevelsTitle": {
+    "message": "網站名稱前个各級子網域"
+  },
+  "addressPartLevelsText": {
+    "message": "網站主人想愛在這位寫麼个都做得，隨時改得。這位有熟似个名乜無法度證明係麼人个網站。"
+  },
+  "addressPartNameTitle": {
+    "message": "網站自家个名稱"
+  },
+  "addressPartNameText": {
+    "message": "註冊个人還有這隻名个時節，別人就無法度在 {ending} 下背註冊共名个網站。"
+  },
+  "addressPartEndingTitle": {
+    "message": "網域後綴"
+  },
+  "addressPartEndingText": {
+    "message": "註冊網域个時節對清單揀个。看這看毋出係麼人个網站。"
+  },
+  "addressPartPlatformTitle": {
+    "message": "麼人都能建站个平台"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} 係該平台个使用者，並不代表平台本身。"
+  },
+  "addressFramesLegend": {
+    "message": "逐隻地址都分段顯示，邊框做得幫你辨認各部分歸麼人控制："
+  },
+  "addressFramesLegendLevels": {
+    "message": "虛線框表示網站名稱前个各級子網域。"
+  },
+  "addressFramesLegendName": {
+    "message": "帶底色个實線框表示網站自家个名稱。"
+  },
+  "addressFramesLegendEnding": {
+    "message": "灰色圓角框表示網域後綴。"
+  },
+  "addressFramesLegendTones": {
+    "message": "紅框標出有危險訊號个部分，橙框標出值得留意个部分。"
+  },
+  "addressFramesDesc": {
+    "message": "為地址各部分加上邊框，能辨明網站歸屬个部分使用粗框。關忒後，該部分改用粗體顯示。"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "過長个子網域可能把真正个網站名稱擠出顯示區域。"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "其中無可供辨認个網站名稱。"
+  },
+  "emailFieldSubject": {
+    "message": "主題"
+  },
+  "emailFieldBody": {
+    "message": "正文"
+  },
+  "emailRemotePublicHint": {
+    "message": "你下載个清單將佢列為公共信箱服務，麼人都能註冊。Visilant 還係依據你个瀏覽紀錄判斷。"
+  },
+  "redFlagsOne": {
+    "message": "1 個危險訊號"
+  },
+  "redFlagsMany": {
+    "message": "{n} 個危險訊號"
+  },
+  "linkInterceptHeading": {
+    "message": "開啟連結前先攔截並詢問"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "開啟連結前，先在對話方塊中顯示 Visilant 查到个資訊。係講無符合這位打勾个任何條件，連結會直接開啟。"
+  },
+  "linkInterceptRedFlags": {
+    "message": "出現至少 {n} 個危險訊號時"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "危險訊號指連結中个可疑手法，例如在 @ 前放置誤導性名稱、把知名網域嵌入其他網域、混用多種文字、直接使用公網 IP 位址、模仿熟似个網站名稱，抑係顯示與實際目標無共樣个網站。就算目標係熟似个網站，乜會按此規則攔截。"
+  },
+  "linkInterceptShortLinks": {
+    "message": "經過短連結服務時"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "短連結隱藏了實際目標。你做得在對話方塊中追蹤連結，檢視佢實際指向哪位。"
+  },
+  "linkInterceptClickAgain": {
+    "message": "這條連結在網頁肚一隻獨立个框仔，Visilant 無法度對該位直接開啟。允許過後還毋會開，請在一分鐘內再撳一擺連結。"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "在短連結服務自家个網站上乜攔截"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "有兜網站个全部連結都經過自家个短連結服務，例如 X 使用 t.co。取消打勾後，在這兜網站上，只有出現危險訊號正會攔截這種連結。"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "指向生份个網站時"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "剛開始使用某隻網站時，這可能會攔截頁面頂高个大多數連結。就算無打勾，在生份个網站上輸入內容時還係會收到警告。"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "這條連結有危險訊號"
+  },
+  "listOr": {
+    "message": "抑係"
+  },
+  "mailLinkHeading": {
+    "message": "電郵連結"
+  },
+  "mailLinkNoAddress": {
+    "message": "無可檢查个信箱地址。連結內容如下："
+  },
+  "helpButtonLabel": {
+    "message": "瞭解詳情"
+  },
+  "emailForwardingDomain": {
+    "message": "電郵轉發服務"
+  },
+  "emailForwardingHint": {
+    "message": "發往此地址个電郵會轉到另一隻信箱，無法度據此識別實際收件人。"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "電郵轉發服務"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "每行一隻，乜包括其子網域。這兜地址會標為電郵轉發服務，毋照瀏覽紀錄判斷。"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "想愛寄信去這隻地址？對方摎正經个信箱藏起來，輒輒係為著閃垃圾信，毋過你毋知麼人會讀你个信。"
+  },
+  "emailAddressDetails": {
+    "message": "地址詳情"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "在新分頁中檢視地址詳情"
+  }
+}

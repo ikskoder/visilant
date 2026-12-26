@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "E dey use your own visit history protect you from fake sites wey copy another site name or the way e look"
+  },
+  "securityWarning": {
+    "message": "Site wey you no sabi well"
+  },
+  "inputWarningMessage": {
+    "message": "You dey type for site wey you no sabi well. Before you put password or card details, open Visilant from your browser toolbar or extensions menu. Check say na the site wey you mean to open."
+  },
+  "copyAction": {
+    "message": "Copy"
+  },
+  "copyDone": {
+    "message": "Don copy"
+  },
+  "copyFailed": {
+    "message": "E no fit copy here"
+  },
+  "copyWarningMessage": {
+    "message": "Something just enter your clipboard for site wey you no sabi well. E fit different from wetin you select. Check am before you paste am anywhere wey matter."
+  },
+  "avoidShell": {
+    "message": "If the site say make you press some keys come paste, like for Run box or terminal, no do am. E fit run command wey go let person take over your computer."
+  },
+  "verifyContent": {
+    "message": "Paste am for note first make you see wetin really copy."
+  },
+  "warningSilenceHint": {
+    "message": "To off these warnings for this site, open Visilant from your browser toolbar or extensions menu. If any site ask you make you off dem, na scam."
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "onThisPage": {
+    "message": "For this page"
+  },
+  "generalSettings": {
+    "message": "General"
+  },
+  "familiaritySettings": {
+    "message": "How we take know sites wey you sabi"
+  },
+  "familiarityIntro": {
+    "message": "Na here you go set when site go count as one wey you sabi well. Warnings, icon colour, link check and when to hold paste all follow this result."
+  },
+  "familiarityVisits": {
+    "message": "Visits"
+  },
+  "familiarityVisitsDesc": {
+    "message": "How many times you use the site. We count am when you click, tap, type or scroll. Just to load or reload no count. Visits wey no reach one minute apart count as one."
+  },
+  "familiarityActiveDays": {
+    "message": "Days you use am"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Different days wey you visit. Ten visits for one afternoon na one day."
+  },
+  "familiarityAge": {
+    "message": "Days since first visit"
+  },
+  "familiarityVisitsCompact": {
+    "message": "At least {n} visits"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Use am for at least {n} different days"
+  },
+  "familiarityAgeCompact": {
+    "message": "At least {n} days since first visit"
+  },
+  "familiarityAgeDesc": {
+    "message": "Days since the first visit wey we record."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "at least"
+  },
+  "familiarityVisitsUnit": {
+    "message": "visits"
+  },
+  "familiarityDaysUnit": {
+    "message": "days"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Minimum wey e need:"
+  },
+  "familiarityModeLabel": {
+    "message": "How many checks e need to pass?"
+  },
+  "familiarityModeAll": {
+    "message": "All the checks wey dey on"
+  },
+  "familiarityModeAny": {
+    "message": "Any one of dem"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Number wey you pick"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Checks wey e need to pass"
+  },
+  "familiarityKeepOne": {
+    "message": "At least one check must dey on."
+  },
+  "familiarityShowThresholds": {
+    "message": "Show wetin each check need"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "E dey show wetin each check need beside the number wey the site get."
+  },
+  "familiarityFactCheck": {
+    "message": "Check"
+  },
+  "familiarityFactValue": {
+    "message": "This site"
+  },
+  "familiarityFactNeeded": {
+    "message": "Minimum"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Some sites no get date for record"
+  },
+  "familiarityNeedsImportText": {
+    "message": "sites no get days wey you use dem or first visit date for record, so dem no pass those checks. Import all your history to fill the gap."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Go where you fit import history"
+  },
+  "displaySettings": {
+    "message": "Icon for toolbar"
+  },
+  "displaySettingsPinNote": {
+    "message": "For these two settings to work, pin Visilant icon for your browser toolbar."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "This browser keep Visilant icon under Extensions for the menu. Na there you go see wetin the two settings do."
+  },
+  "dynamicIcon": {
+    "message": "Icon wey dey change colour"
+  },
+  "dynamicIconDesc": {
+    "message": "Red for site wey you no sabi well. Grey if you don off warnings for that kind site."
+  },
+  "showBadge": {
+    "message": "Counter for icon"
+  },
+  "badgeContentLabel": {
+    "message": "Wetin the counter go show"
+  },
+  "badgeContentDesc": {
+    "message": "Pick the number wey you wan see. Colour follow the result. If you off warnings for site wey you no sabi well, e go grey. Check wey you off no go show for this list."
+  },
+  "badgeContentVisits": {
+    "message": "Visits"
+  },
+  "badgeContentActiveDays": {
+    "message": "Days you use am"
+  },
+  "badgeContentAge": {
+    "message": "Days since first visit"
+  },
+  "badgeContentChecks": {
+    "message": "Checks wey e pass"
+  },
+  "showBadgeDesc": {
+    "message": "E dey show one number on top icon for the site wey you dey."
+  },
+  "notificationSettings": {
+    "message": "Warnings"
+  },
+  "showWarningNotification": {
+    "message": "Show warnings"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Only for sites wey you no sabi well, and only for the times wey you pick below."
+  },
+  "notificationStyle": {
+    "message": "Where warnings go show"
+  },
+  "browserNotifications": {
+    "message": "System notification"
+  },
+  "browserNotificationsDesc": {
+    "message": "Your device show am outside the page where site no fit touch am. Do Not Disturb fit silence am."
+  },
+  "inPageNotifications": {
+    "message": "For the page"
+  },
+  "inPageNotificationsDesc": {
+    "message": "E dey show inside the page. Your device no fit silence am, but fake site fit try hide am."
+  },
+  "bothNotifications": {
+    "message": "Both"
+  },
+  "notificationStylePinNote": {
+    "message": "Any one wey you pick, Visilant icon dey outside the page. No site fit silence am, comot am or cover am with fake one. For computer, pin am for toolbar."
+  },
+  "databaseManagement": {
+    "message": "Your data"
+  },
+  "importing": {
+    "message": "Import dey go on…"
+  },
+  "importHistoryIntro": {
+    "message": "Na for this device we dey read your browser history to know sites wey you don dey use. We no send anything go anywhere."
+  },
+  "importStatusNever": {
+    "message": "Nothing don enter yet. Start import below."
+  },
+  "importStatusRunning": {
+    "message": "Import dey go on now."
+  },
+  "importStatusComplete": {
+    "message": "Everything don enter, dates join."
+  },
+  "importStatusPartial": {
+    "message": "Visit counts don enter but first visit dates and days wey you use the sites never enter. Run import to complete am."
+  },
+  "importStatusInterrupted": {
+    "message": "Import stop halfway and e never continue. Start am again, e go continue from where e stop."
+  },
+  "importStatusCancelled": {
+    "message": "You stop import before e finish. Visit counts fit no complete, so run am again."
+  },
+  "importStatusFailed": {
+    "message": "Error happen for the last import. Run import to try again."
+  },
+  "importStatusUnsupported": {
+    "message": "This browser no let extensions read history, so nothing dey to import. As you dey visit sites, dem go count as sites wey you sabi."
+  },
+  "importLastRun": {
+    "message": "Last import"
+  },
+  "importSitesStored": {
+    "message": "sites"
+  },
+  "importHistoryRun": {
+    "message": "Import history again"
+  },
+  "importHistoryFirstRun": {
+    "message": "Import history"
+  },
+  "importHistoryRunDesc": {
+    "message": "You fit repeat am safely. We match the numbers so we no go count visits twice. Long history fit take time. If you cancel, wetin we don read no go loss."
+  },
+  "statsUnknown": {
+    "message": "no dey for record"
+  },
+  "statsNoneYet": {
+    "message": "none"
+  },
+  "statsImportHint": {
+    "message": "Import your browser history to fill this one"
+  },
+  "untrackedHostBadge": {
+    "message": "we no count am"
+  },
+  "untrackedHostTitle": {
+    "message": "We no dey count visits here"
+  },
+  "untrackedHostText": {
+    "message": "Name like localhost or printer.lan dey work for only one network. Nobody fit register am for internet to pose as another site. Visilant no dey count am or warn you about am."
+  },
+  "untrackedIpBadge": {
+    "message": "IP address"
+  },
+  "untrackedIpTitle": {
+    "message": "Na IP address be this, no be domain name"
+  },
+  "untrackedIpText": {
+    "message": "Na address for private network, like your house router. Nobody for internet fit own am, so Visilant no dey count visits or warn you about am."
+  },
+  "resetData": {
+    "message": "Reset data"
+  },
+  "visitsInfo": {
+    "message": "Everything about site visits"
+  },
+  "allSettings": {
+    "message": "All settings"
+  },
+  "resetSelectedData": {
+    "message": "Reset data wey you pick"
+  },
+  "confirmReset": {
+    "message": "Confirm reset"
+  },
+  "confirmResetMessage": {
+    "message": "You sure say you wan reset this data?"
+  },
+  "cannotBeUndone": {
+    "message": "You no fit undo this one"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "languageSettings": {
+    "message": "Language settings"
+  },
+  "selectLanguage": {
+    "message": "Pick language"
+  },
+  "languageEnglish": {
+    "message": "English"
+  },
+  "languageRussian": {
+    "message": "Russian"
+  },
+  "languageUkrainian": {
+    "message": "Ukrainian"
+  },
+  "showInputWarning": {
+    "message": "When you dey type or paste"
+  },
+  "showInputWarningDesc": {
+    "message": "Na the last chance wey warning fit stop password, card number or code from entering wrong site."
+  },
+  "showCopyWarning": {
+    "message": "When you copy or site copy something for you"
+  },
+  "showCopyWarningDesc": {
+    "message": "Wetin enter clipboard fit different from wetin you select. E fit be command for terminal. E cover when site copy something by itself as you press one of im buttons too."
+  },
+  "bothWarningTriggers": {
+    "message": "For both cases"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Hold paste for sites wey you no sabi well"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "The first time wey you paste for site wey you no sabi well, e go hold am make you check the address. Allow am, paste again and e no go ask again for this page. E work even if warnings above dey off."
+  },
+  "pasteInterceptTitle": {
+    "message": "We hold your paste"
+  },
+  "pasteInterceptMessage": {
+    "message": "Nothing enter. You no sabi this site well. If na password, card number or code, first check say na the site wey you mean to open."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "“Allow paste” go let the next paste enter. After you press am, paste again. E no go ask you again for this page."
+  },
+  "pasteInterceptAllow": {
+    "message": "Allow paste"
+  },
+  "pasteInterceptCancel": {
+    "message": "No paste"
+  },
+  "pasteInterceptReveal": {
+    "message": "Show wetin dey inside"
+  },
+  "pasteInterceptHide": {
+    "message": "Hide content"
+  },
+  "pasteInterceptChars": {
+    "message": "characters"
+  },
+  "pasteInterceptKindText": {
+    "message": "Text"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Web address"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Email address"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Numbers, like card number or code"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "When to warn you"
+  },
+  "currentDomain": {
+    "message": "This address"
+  },
+  "checkedDomain": {
+    "message": "Address wey we check"
+  },
+  "baseDomain": {
+    "message": "Site"
+  },
+  "relatedDomains": {
+    "message": "Addresses for this site"
+  },
+  "foldTotal": {
+    "message": "total"
+  },
+  "foldMax": {
+    "message": "highest"
+  },
+  "familySummaryTitle": {
+    "message": "All the addresses for this site together"
+  },
+  "shortenerHostNotice": {
+    "message": "Na service wey dey shorten links. Im links fit carry you go any site, so your visits here no tell you where the links go land."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Nothing else dey for record for this site."
+  },
+  "listNumberLabel": {
+    "message": "Number"
+  },
+  "listShowLabel": {
+    "message": "Show"
+  },
+  "listSortLabel": {
+    "message": "Arrange"
+  },
+  "sortByName": {
+    "message": "Name"
+  },
+  "sortToName": {
+    "message": "Arrange by name, na by the number wey dey show now"
+  },
+  "sortToNumber": {
+    "message": "Arrange by the number wey dey show, na by name now"
+  },
+  "firstVisitOn": {
+    "message": "First visit na"
+  },
+  "sortOrderToAsc": {
+    "message": "Arrange from small to big, na big to small now"
+  },
+  "sortOrderToDesc": {
+    "message": "Arrange from big to small, na small to big now"
+  },
+  "caseToUpper": {
+    "message": "Show capital letters, na small letters now"
+  },
+  "caseToLower": {
+    "message": "Show small letters, na capital letters now"
+  },
+  "punycodeShowAscii": {
+    "message": "Show the code (punycode), na the one wey you fit read dey show now"
+  },
+  "punycodeShowUnicode": {
+    "message": "Show the one wey you fit read, na the code (punycode) dey show now"
+  },
+  "domainOriginal": {
+    "message": "How you fit read am"
+  },
+  "domainPunycode": {
+    "message": "Code form (punycode)"
+  },
+  "current": {
+    "message": "This one"
+  },
+  "noVisitData": {
+    "message": "No visit don enter record for this site yet."
+  },
+  "visitWebsite": {
+    "message": "Open site make you see wetin Visilant know about am"
+  },
+  "logoAlt": {
+    "message": "Visilant logo"
+  },
+  "tamperingMessage": {
+    "message": "This page try hide Visilant warnings. Fake sites dey do am and sometimes e fit happen by mistake for real sites. Before you type anything here, open Visilant from your browser toolbar or extensions menu and check the site."
+  },
+  "linkSafetySettings": {
+    "message": "Link check"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "E show where link dey go before you open am."
+  },
+  "linkSafetyEnabled": {
+    "message": "Check links"
+  },
+  "linkTooltipTrigger": {
+    "message": "Show link check"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "When pointer rest on link"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "E show when you leave pointer on top link. If you set short links to follow sharp sharp, na that time request go go."
+  },
+  "linkHoverDelay": {
+    "message": "How long before link check go show"
+  },
+  "linkHoverDelayDesc": {
+    "message": "How long you go leave pointer on top link."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "sec"
+  },
+  "linkHoverDelayInstant": {
+    "message": "sharp sharp"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "When you right-click (menu)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Right-click link and you go see “Check this link” for the menu."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "E no dey for phone. No pointer dey to rest on top link."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "E no dey for Firefox for Android. E no let extensions add anything to the menu wey show when you press and hold."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "This device no get pointer or right-click. Link check go only show when e stop link. Pick which links e go stop below."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "This browser no let extensions add to press-and-hold menu. The check go show when pointer rest on top link."
+  },
+  "linkShowVisitCount": {
+    "message": "Show how well you sabi the site when you check link"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "When to show the facts behind the result too. Visits, days you use am and days since first visit."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Every time"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Never"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Only sites wey you no sabi well"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Only sites wey you sabi well"
+  },
+  "linkShortUrlSection": {
+    "message": "Short links"
+  },
+  "linkShortUrlModeOff": {
+    "message": "No follow at all"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Follow when you press the button"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "We no go send any request till you press the button for link check."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Follow sharp sharp"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Every short link wey you look get request sharp sharp, down to the last site for the road, whether you click am or not."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Show the full address wey e lead to, no be just site name"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Show every step for the road"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Let me follow any link, even the ones wey no look short"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "For service wey dey shorten links wey no dey the built-in list. With “Follow sharp sharp”, every link wey you look go get request."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Lists of services wey dey shorten links"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "One address per line. Each one na plain-text list of services wey dey shorten links. Press the button to download dem."
+  },
+  "linkScopeMode": {
+    "message": "Where e go work"
+  },
+  "linkScopeModeDesc": {
+    "message": "Where to check links. We advise say make you pick every site because strange link fit show anywhere."
+  },
+  "linkScopeEverywhere": {
+    "message": "Every site"
+  },
+  "linkScopeWhitelist": {
+    "message": "Only these sites"
+  },
+  "linkScopeBlacklist": {
+    "message": "Everywhere apart from these sites"
+  },
+  "linkScopeDomains": {
+    "message": "One domain per line"
+  },
+  "linkScopeDomainsNote": {
+    "message": "One per line. Subdomains join too."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Site wey you sabi well"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Site wey you no sabi well"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "You never visit am"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "The link show one site but e carry you go another one."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Wetin e show"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Where e go"
+  },
+  "addressMeantToReadAs": {
+    "message": "How e suppose read"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Ignore the name before @, na to fool person"
+  },
+  "domainMarkerIpHost": {
+    "message": "Na IP address, no be domain name"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Anybody fit make site for {platform} but no be the platform itself dey run this one."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "E look like {domain} but the real site na {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Too many levels of subdomain"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Different kinds of writing for one part of the address"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Only {alphabet} letters wey look like Latin letters"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "E read like Latin name, but na different address."
+  },
+  "domainMarkerNonLatin": {
+    "message": "The name {name} get {alphabet} letters before the Latin ending {ending}"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "The name {name} get {alphabet} letters before the ending {ending} wey get {endingAlphabet} letters"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "The name {name} get {alphabet} letters before the ending {ending} wey use another kind of writing"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant expect say name and ending go use the same kind of writing."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "For name wey use {alphabet} letters, Visilant expect ending wey use the same letters, like {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Cyrillic"
+  },
+  "scriptGreek": {
+    "message": "Greek"
+  },
+  "scriptArmenian": {
+    "message": "Armenian"
+  },
+  "scriptGeorgian": {
+    "message": "Georgian"
+  },
+  "scriptHebrew": {
+    "message": "Hebrew"
+  },
+  "scriptArabic": {
+    "message": "Arabic"
+  },
+  "scriptDevanagari": {
+    "message": "Devanagari"
+  },
+  "scriptBengali": {
+    "message": "Bengali"
+  },
+  "scriptThai": {
+    "message": "Thai"
+  },
+  "scriptCjk": {
+    "message": "Chinese, Japanese or Korean"
+  },
+  "scriptOther": {
+    "message": "non-Latin"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "the site wey you sabi"
+  },
+  "lookalikeWhoProvider": {
+    "message": "the popular email service"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Dem fit don swap some letters with ones wey resemble dem to make am look like {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Dem fit don change one or two letters to make am look like {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Dem fit don add extra text to make am look like {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Dem fit don make am look like {who} {site} but the real site na {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Dem fit don use another ending to make am look like {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "We no check am"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "We no check this link"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant no fit check this site just now, so e no know whether you don visit am before. Reload the page, e dey usually solve am."
+  },
+  "linkInterceptOpen": {
+    "message": "Open link"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Open for new tab"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Allow this link"
+  },
+  "mismatchVisitsHidden": {
+    "message": "settings hide am"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Link to your own network"
+  },
+  "linkInterceptLocalHint": {
+    "message": "This link dey go your computer or device for your network, like your router. E no go site for internet. Web page fit use this kind link change the device settings."
+  },
+  "linkInterceptTitle": {
+    "message": "You no sabi the next site well"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Short link"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Link check"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "If you wan go site wey you dey use, this one fit be fake to steal your password or money. Open the site as you dey normally do, from bookmark or type the address."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Site details"
+  },
+  "linkInterceptContinue": {
+    "message": "Open am still"
+  },
+  "linkInterceptStatus": {
+    "message": "Status"
+  },
+  "linkTooltipDestination": {
+    "message": "Where e go"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Site details for new tab"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Check this link"
+  },
+  "linkTooltipShortener": {
+    "message": "Short link"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Where e really go"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "We dey follow the link…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "This link enter your own network, go router or computer wey dey near you. Visilant stop there, so we no know where e end."
+  },
+  "linkTooltipResolveError": {
+    "message": "We no fit find where this link go"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant follow the link and e stay for the same site."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "We no fit find where this short link go. E fit don spoil, or the service block the check."
+  },
+  "linkResolveTry": {
+    "message": "Try find where e go"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "As we follow short link, every site for the road get request, even the last one. Each site see visit from your internet address. Link wey work once fit stop to work. No page go show, no script go run."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Try again"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "This link hide where e really dey go."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Steps for the road"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "most likely"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant open this link like visitor wey no sign in. Site fit show another page to person wey sign in, so you fit land for different place. Some pages no go send you go next place unless real browser open dem. Visilant no dey do that one."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Mark as service wey dey shorten links"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Your own services wey dey shorten links"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "One per line, subdomains join. Dem go join the built-in list."
+  },
+  "antiTamperingSettings": {
+    "message": "Watch for hidden warnings"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "E go tell you if page hide Visilant warnings. Some real sites fit cause false alarm. You fit list dem below, but dem go fit hide warnings without you knowing. Only add sites wey you sure of."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Domains to leave out"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "One per line, subdomains join. We no go watch for hidden warnings for these sites."
+  },
+  "antiTamperingProtected": {
+    "message": "We dey watch if this site hide Visilant warnings"
+  },
+  "antiTamperingNotProtected": {
+    "message": "We no dey watch if this site hide Visilant warnings"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Off am"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "On am"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant dey watch if page hide im warnings. Fake site fit do am."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant dey watch this site. If e hide warnings, you go know. Only off am for site wey you sabi well wey dey cause false alarm. Fake site go want make you off am."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant no dey watch this site, so e no go know if the site hide warnings. On am again once the false alarms stop."
+  },
+  "themeSettings": {
+    "message": "Theme"
+  },
+  "themeSystem": {
+    "message": "Follow device"
+  },
+  "themeLight": {
+    "message": "Light"
+  },
+  "themeDark": {
+    "message": "Dark"
+  },
+  "emailTooltipTitle": {
+    "message": "Email address"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "The link show one address but the email go enter another one."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Who go get am"
+  },
+  "emailMismatchHowTo": {
+    "message": "Where dem different, each one get im own column. Where dem match, e show once across both columns."
+  },
+  "emailUsernameLabel": {
+    "message": "Username"
+  },
+  "emailMismatchNoUsername": {
+    "message": "E no dey inside the link text"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Who go get am (#{n} out of {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "We no use visits judge am because nobody dey open this domain"
+  },
+  "emailTooltipParams": {
+    "message": "Parts of the message wey dem don fill"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Ending wey people sabi dey middle of the domain"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "One character wey eye no fit see dey the username. Address wey look the same without am na different address."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "The username get {n} characters wey eye no fit see. Address wey look the same without dem na different address."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "One letter for the username look like Latin letter but na {alphabet}."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "{n} letters for the username look like Latin letters but na {alphabet}."
+  },
+  "emailLocalReadsAs": {
+    "message": "E read like {reads} but na different address."
+  },
+  "emailLocalPassesFor": {
+    "message": "E look like username for Latin letters but na different one."
+  },
+  "emailLocalStyled": {
+    "message": "The username get wide or fancy form of normal letters or numbers. E read like {reads} but na different address."
+  },
+  "emailLocalMixed": {
+    "message": "The username mix Latin letters with {alphabet} letters. Some email services no fit send to this kind address."
+  },
+  "emailLocalMarks": {
+    "message": "The username get marks on top letters wey plain a to z no get. Without dem, {plain} na different address."
+  },
+  "emailLocalScript": {
+    "message": "The username use {alphabet} letters instead of Latin ones. Some email services no fit send to this kind address."
+  },
+  "emailLocalOther": {
+    "message": "The username get characters apart from normal Latin letters, numbers and signs. Some email services no fit send to this kind address."
+  },
+  "emailOpenMailApp": {
+    "message": "Open email app"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Use Visilant check text wey you select"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Use Visilant scan QR code"
+  },
+  "qrNotFound": {
+    "message": "We no see QR code for this picture"
+  },
+  "qrDecodeError": {
+    "message": "We no fit read this picture"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant no fit check this code here. Reload the page and scan am again. Wetin dey inside the code:"
+  },
+  "qrPayloadType": {
+    "message": "Kind of content"
+  },
+  "qrTypeTel": {
+    "message": "Phone number"
+  },
+  "qrTypeWifi": {
+    "message": "Wi-Fi network"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Location"
+  },
+  "qrTypeText": {
+    "message": "Text"
+  },
+  "checkFieldTitle": {
+    "message": "Check link, email address or QR code"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Paste link, domain or email address"
+  },
+  "checkFieldButton": {
+    "message": "Check am"
+  },
+  "checkFieldPasteHint": {
+    "message": "Or paste / drop QR code picture here"
+  },
+  "checkFieldInvalid": {
+    "message": "Nothing to check. Put link, domain or email address"
+  },
+  "checkFieldSelectFile": {
+    "message": "Pick QR code picture"
+  },
+  "emailPublicProvider": {
+    "message": "Public email service"
+  },
+  "emailPublicProviderHint": {
+    "message": "Anybody fit register address here. Na username you suppose check, no just trust the domain."
+  },
+  "emailDisposableDomain": {
+    "message": "Temporary email service"
+  },
+  "emailDisposableHint": {
+    "message": "Anybody fit open address here for seconds without giving name. Real companies hardly use am."
+  },
+  "emailCaveatTitle": {
+    "message": "Na email wey you suspect make you dey check? Read this one first"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Na only the address we check. We no see the message or server wey send am. Nothing for up there mean say the message dey safe."
+  },
+  "emailCaveatReadAddress": {
+    "message": "One character wey dem change for username don do. If you get old message from this person, compare the two addresses."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Person fit hack the real sender account too. Think well about wetin the message ask you to do."
+  },
+  "emailCaveatLinks": {
+    "message": "Visilant fit check link or QR code for the message too. Before you open site wey you never use, check {virustotal-url} or {urlscan} to see if anybody don report am as dangerous."
+  },
+  "emailCaveatAttachments": {
+    "message": "No open attachment wey you no sure of. Ask person wey you trust or send the file to {virustotal-file}. If doubt still dey, no download am at all."
+  },
+  "addressCompareTitle": {
+    "message": "Compare with address wey you trust"
+  },
+  "addressCompareHint": {
+    "message": "Paste address wey you know say correct, like one from old message. Every difference go show."
+  },
+  "addressComparePlaceholder": {
+    "message": "Address from old message"
+  },
+  "addressCompareChecked": {
+    "message": "Wey we check"
+  },
+  "addressCompareKnown": {
+    "message": "Wey you trust"
+  },
+  "addressCompareIdentical": {
+    "message": "Both addresses na exactly the same"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Both addresses na the same. Na just capital and small letters differ. Domain no dey mind that one and mail servers treat the name like that too."
+  },
+  "addressCompareDiffers": {
+    "message": "The addresses different by {n} characters"
+  },
+  "addressCompareDiffersOne": {
+    "message": "One character dey different for the two addresses"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "We no see email address for that text"
+  },
+  "emailListsTitle": {
+    "message": "Email addresses"
+  },
+  "emailListsDesc": {
+    "message": "Wetin you wan add to the built-in lists wey we use check email addresses."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Public email services"
+  },
+  "emailCustomPublicDesc": {
+    "message": "One per line, subdomains join. Addresses here go show as public email service. We no go use your visits judge dem."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Temporary email services"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "One per line, subdomains join. Addresses here go show as temporary email service. We no go use your visits judge dem."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Lists of temporary email services"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "One address per line, each one na plain-text list of domains."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Lists of public email services"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "One address per line, each one na plain-text list of domains. If domain dey only for these lists, we go still use visits judge am but tell you say anybody fit register there."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Update now"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Domains wey load"
+  },
+  "emailDisposableUpdateError": {
+    "message": "List no load. Check the address"
+  },
+  "checkPanelTitle": {
+    "message": "Address check"
+  },
+  "closeDialog": {
+    "message": "Close"
+  },
+  "emailDomainLabel": {
+    "message": "Domain"
+  },
+  "externalLookupsTitle": {
+    "message": "Check for another place"
+  },
+  "externalLookupsCaveat": {
+    "message": "Each link open another site for tab for background. That site go see the domain and your internet address."
+  },
+  "lookupServicesDesc": {
+    "message": "One per line like Name = https://example.com/check/{domain}. Na only https links wey get {domain} we accept. Clear the box if you no want any links to show."
+  },
+  "lookupServicesNote": {
+    "message": "Na just links. We no go send anything until you click one."
+  },
+  "optionsVerbose": {
+    "message": "Explanations"
+  },
+  "optionsVerboseDesc": {
+    "message": "E show line like this one under every setting for this page."
+  },
+  "sectionReset": {
+    "message": "Put this section back as e be before"
+  },
+  "emailDisposableSources": {
+    "message": "sources"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "wey fail"
+  },
+  "welcomeTitle": {
+    "message": "Visilant don ready"
+  },
+  "welcomeSubtitle": {
+    "message": "We don set one thing for you."
+  },
+  "welcomeWhyTitle": {
+    "message": "Why we read your history"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant warn you about sites wey you no sabi, so e need to first know the ones wey you sabi. Na why e read your browser history once."
+  },
+  "welcomeStatusReading": {
+    "message": "We dey read your browser history…"
+  },
+  "welcomeStatusSaving": {
+    "message": "We dey save wetin we see…"
+  },
+  "welcomeStatusDone": {
+    "message": "No warning go show for sites wey you dey use steady. E go show for new sites and the ones wey you no dey visit often."
+  },
+  "welcomeStatusFailed": {
+    "message": "Import no finish, so Visilant still dey treat every site as new. You fit run am again."
+  },
+  "welcomeStatusCancelled": {
+    "message": "Import stop before e finish. You fit run am again."
+  },
+  "welcomeDetailsRunning": {
+    "message": "We don count your visits. First visit dates and days wey you use the sites still dey enter. Till e finish, warning fit show for site wey you sabi."
+  },
+  "welcomeKeepOpen": {
+    "message": "You fit close this page and continue to browse. If you close the browser itself, import go continue from where e stop next time."
+  },
+  "welcomeTabDone": {
+    "message": "Import don finish"
+  },
+  "welcomeDetailsFailed": {
+    "message": "We don count visits, but we no finish to fill first visit dates and days wey you use the sites. Till e finish, warning fit show for sites wey you sabi."
+  },
+  "welcomeSavedTitle": {
+    "message": "Wetin we save"
+  },
+  "welcomeSavedHostname": {
+    "message": "the site host name, like example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "how many times you don go there"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "date of your first visit wey enter record"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "when last you go there"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "how many different days you go there"
+  },
+  "welcomeSavedRetention": {
+    "message": "Browsers dey clear old history, so even site wey you don use for years fit show fewer visits and first visit date wey late pass wetin you expect. From now Visilant go keep im own count."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "We no read anything and we no need to."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Why e quiet for start"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant dey warn about sites wey you no sabi. This browser no dey give extensions history to learn from. For some time, even sites wey you don use for years, like your bank, go count as sites wey you no sabi well till you visit dem enough."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Wetin e record as you dey browse"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "From the first time you open site. Nothing from before then."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Wetin we no save"
+  },
+  "welcomeNotSaved": {
+    "message": "Page addresses, page titles, wetin you search for and anything wey you type."
+  },
+  "welcomeStorageTitle": {
+    "message": "Where we keep am"
+  },
+  "welcomeStorageBody": {
+    "message": "Inside this browser for this device. Visilant no get server or account. You fit clear everything for settings."
+  },
+  "welcomeOpenSettings": {
+    "message": "Open settings"
+  },
+  "welcomeDone": {
+    "message": "Done"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Check the settings too"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant no collect data about how you use am. Na one person guess wetin go fit most people for the settings wey e come with. You fit change wetin go warn you, when and how."
+  },
+  "emailMailSitesLabel": {
+    "message": "Email service sites"
+  },
+  "emailMailSitesDesc": {
+    "message": "Where you dey read mail for each domain. One per line like gmail.com = mail.google.com. The popular services don dey inside."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Lists of email service sites"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "One address per line, each one get list like the one above."
+  },
+  "mailSiteLabel": {
+    "message": "Where dem dey read mail"
+  },
+  "mailSiteNote": {
+    "message": "Na for the site wey show here dem dey read mail for this domain, so visits there tell you more than visits to the domain itself."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Some sites old pass wetin your browser remember"
+  },
+  "familiarityNoDatesText": {
+    "message": "sites no get days wey you use dem or first visit date, and the browser history no keep dem again. Those two checks go still fail for these sites."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Some sites don dey before Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "sites no get days wey you use dem or first visit date. This browser no give extensions history to get dem from. Those two checks go still fail for these sites."
+  },
+  "settingsNotSaved": {
+    "message": "Change no save. Your browser refuse to keep am for this reason: {reason}. Try again."
+  },
+  "settingsNotSavedFull": {
+    "message": "Change no save. Space for settings wey dey sync don full. Shorten one list below and try again."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Change no save. Browser get limit for how many changes e fit take at once. Wait small for some minutes, then try again."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Change no save and browser no talk why. Try again."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Change no save. The part of Visilant wey dey save settings no answer. Reload this page. If e no work, go your browser extensions page, off Visilant and on am again."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "more wey no look like email addresses, so we no check dem"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} people · {domains} domains"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} people · 1 domain"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Username @ Domain"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Point at domain or open address. Every address wey get that domain go get {frame} round the domain. If none show, no other address get that domain."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "purple frame"
+  },
+  "emailRecipientsChoose": {
+    "message": "Pick address for top make you see am big and compare am with one wey you trust."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · person #{n} out of {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Na the main person wey go get am. Everybody wey get the message go see this address."
+  },
+  "emailFieldCcHelp": {
+    "message": "Copy to keep this person informed. Everybody wey get the message go see this address."
+  },
+  "emailFieldBccHelp": {
+    "message": "Hidden copy. Message go reach this person but the other people wey get am no go see this address."
+  },
+  "cautionsOne": {
+    "message": "1 thing to check well"
+  },
+  "cautionsMany": {
+    "message": "{n} things to check well"
+  },
+  "emailFieldTo": {
+    "message": "To"
+  },
+  "emailFieldCc": {
+    "message": "Cc"
+  },
+  "emailFieldBcc": {
+    "message": "Bcc"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "We dey check this site"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "We hold your paste small as we dey check this site. Nothing don enter yet."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "We hold your paste because Visilant no sabi this site well. Nothing enter. Your visits don make am site wey you sabi now. Paste again."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Your device no fit check this site in time, so we hold your paste. Nothing enter. You sabi this site well. Paste again."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Your device no fit check this site in time, so we hold your paste. Nothing enter. Warnings dey off for this site. Paste again."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Page wey you dey"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "We no fit check this site"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Nothing enter. Visilant no fit check this site just now. Reload the page to try again, but wetin you type here fit loss. If you sure say you dey the right place, press “Allow paste” come paste again."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "I understand"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant go open the link by itself for background, like visitor wey no sign in anywhere. E no send any of your login details, but every site for the road, even the last one, go see visit from your internet address. If the link dey do something once e open, like confirm email or stop subscription, that thing go happen. Link wey work only once fit no work for you again. Sometimes Visilant no fit tell where link go because you need open the page for real browser first."
+  },
+  "addressSpellingHelp": {
+    "message": "Address wey get letters apart from plain Latin a to z get two forms. One na the one wey you fit read, the other one na code wey get xn-- inside, wey dem call punycode. Na one address. Letters from another kind of writing fit look exactly like Latin letters, so fake site fit look exactly like site wey you sabi. For site wey use that language, xn-- dey normal."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Check this email link"
+  },
+  "antiTamperingParentRule": {
+    "message": "E dey off for the whole site. When you on am again, na for the whole site:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Warnings dey off for this site"
+  },
+  "ignoredSiteResume": {
+    "message": "On am"
+  },
+  "ignoredSiteTooltip": {
+    "message": "You don choose say make warnings no show for this site again. If you on am, typing, copying and paste warnings go come back here."
+  },
+  "warningsActiveNotice": {
+    "message": "Warnings dey on for this site"
+  },
+  "warningsActiveTooltip": {
+    "message": "Typing, copying and paste warnings dey on here. If you off dem, all of dem go stop for this site till you on dem again from this window."
+  },
+  "ignoredSiteSilence": {
+    "message": "Off am"
+  },
+  "silencedSitesTitle": {
+    "message": "Sites wey you off warnings for"
+  },
+  "silencedFamiliarNote": {
+    "message": "You don sabi these ones well, so warning no go show there anyway:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Comot dem from the list"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Comot sites from this list once you sabi dem well"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "E comot the ones wey you sabi now. For other sites, e comot each one next time you visit after you sabi am, so stricter rules fit warn you later. If you off warnings when you don already sabi the site, e stay."
+  },
+  "silencedSitesDesc": {
+    "message": "Sites wey you off warnings for inside Visilant window. One per line. Delete line to bring the warnings back."
+  },
+  "silencedSitesRejected": {
+    "message": "We no save these ones because dem no be site names:"
+  },
+  "addressCharInvisible": {
+    "message": "Character $1 wey eye no fit see. Na part of the address even though you no see am."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 no be a to z, 0 to 9 or hyphen"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 no be plain Latin letter, number or sign"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 look like dot but na different character"
+  },
+  "addressTrailingDot": {
+    "message": "Dot dey the very end. E go the same site."
+  },
+  "familiarityFactPassed": {
+    "message": "E pass"
+  },
+  "familiarityFactFailed": {
+    "message": "E fail"
+  },
+  "familiarityFactResult": {
+    "message": "Result"
+  },
+  "framesTurnOff": {
+    "message": "Off frames round address parts, dem dey on now"
+  },
+  "framesTurnOn": {
+    "message": "On frames round address parts, dem dey off now"
+  },
+  "addressDisplayGroup": {
+    "message": "How addresses dey show"
+  },
+  "linkInterceptCancel": {
+    "message": "No open am"
+  },
+  "statusChecking": {
+    "message": "We dey check"
+  },
+  "popupTextSize": {
+    "message": "Text size"
+  },
+  "popupTextSmaller": {
+    "message": "Make text smaller"
+  },
+  "popupTextLarger": {
+    "message": "Make text bigger"
+  },
+  "addressFramesLabel": {
+    "message": "Frames round address parts"
+  },
+  "addressPartsAsk": {
+    "message": "Wetin each part of this address mean"
+  },
+  "addressPartUserText": {
+    "message": "Na the domain owner dey give these ones out. For public email service, anybody fit pick one."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Levels before the site"
+  },
+  "addressPartLevelsText": {
+    "message": "The site owner fit write anything here and change am anytime. Even if you sabi name wey dey here, e no prove anything."
+  },
+  "addressPartNameTitle": {
+    "message": "The site own name"
+  },
+  "addressPartNameText": {
+    "message": "Somebody register am for imself. As long as e keep am, nobody else fit get the name under {ending} again."
+  },
+  "addressPartEndingTitle": {
+    "message": "The ending"
+  },
+  "addressPartEndingText": {
+    "message": "Person wey register name go pick am from list. E no tell you who get the site."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Platform wey anybody fit make site on"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} na one of the people wey dey use am, no be the platform itself."
+  },
+  "addressFramesLegend": {
+    "message": "Each address show in parts. The frame tell you who get each part:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Broken line: levels before the site."
+  },
+  "addressFramesLegendName": {
+    "message": "Solid line with colour inside: the site own name."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Grey round box: the ending."
+  },
+  "addressFramesLegendTones": {
+    "message": "Red frame show which part get red flag. Orange frame show part wey you need look well."
+  },
+  "addressFramesDesc": {
+    "message": "Every part of the address get frame. Frame thick pass for the part wey show who own the site. If you off am, na bold letters go show that part."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Long chain like this fit push the real site name go where you no go see am."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "No site name dey inside wey you fit recognise."
+  },
+  "emailFieldSubject": {
+    "message": "Subject"
+  },
+  "emailFieldBody": {
+    "message": "Message"
+  },
+  "emailRemotePublicHint": {
+    "message": "One list wey you download say na public email service wey anybody fit register for. We still use your visits judge am."
+  },
+  "redFlagsOne": {
+    "message": "1 red flag"
+  },
+  "redFlagsMany": {
+    "message": "{n} red flags"
+  },
+  "linkInterceptHeading": {
+    "message": "Stop and ask before link open"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "One box go show wetin Visilant know about the link before e open. If none of the reasons wey you tick here apply, the link go open sharp sharp."
+  },
+  "linkInterceptRedFlags": {
+    "message": "When e get {n} or more red flags"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Red flag na trick for the link itself. E fit be name to fool you before @, popular domain inside another one, different kinds of writing mixed, ordinary public IP alone, name wey resemble site wey you sabi or text wey show another site. E go stop link even if you sabi the destination."
+  },
+  "linkInterceptShortLinks": {
+    "message": "When e pass service wey dey shorten links"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Short link dey hide where e go. From the box you fit follow am see the real destination."
+  },
+  "linkInterceptClickAgain": {
+    "message": "This link dey inside separate box for the page, and Visilant no fit open am from there. To allow am no go open anything yet. Click the link again before one minute pass."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Even for the service own site"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Some sites send every link through their own service, like X with t.co. If you untick this one, na only red flag go stop those links there."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "When e go site wey you no sabi well"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "For new page, e fit be most of the links there. Even if you off am, warning go still show when you type for site wey you no sabi well."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Red flags for this link"
+  },
+  "listOr": {
+    "message": "or"
+  },
+  "mailLinkHeading": {
+    "message": "Email link"
+  },
+  "mailLinkNoAddress": {
+    "message": "No address dey inside to check. Na this dey inside:"
+  },
+  "helpButtonLabel": {
+    "message": "More about this one"
+  },
+  "emailForwardingDomain": {
+    "message": "Email forwarding service"
+  },
+  "emailForwardingHint": {
+    "message": "Mail wey you send to this address dey go another mailbox, so the address no tell you who dey behind am."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Email forwarding services"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "One per line, subdomains join. These addresses go show as email forwarding service and we no go use visits judge dem."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "You wan write to this address? Person wey give you am hide im real address, many times just to avoid spam. But you no fit know who go read your message."
+  },
+  "emailAddressDetails": {
+    "message": "Address details"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Address details for new tab"
+  }
+}

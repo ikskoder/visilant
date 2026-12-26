@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "閲覧履歴をもとに、よく似た文字やページのコピーを使って本物を装う偽サイトからあなたを守ります"
+  },
+  "securityWarning": {
+    "message": "見慣れないサイト"
+  },
+  "inputWarningMessage": {
+    "message": "見慣れないサイトで入力しています。パスワードやカード情報を入力する前に、ブラウザーのツールバーか拡張機能メニューから Visilant を開き、本当に目的のサイトか確認してください。"
+  },
+  "copyAction": {
+    "message": "コピー"
+  },
+  "copyDone": {
+    "message": "コピーしました"
+  },
+  "copyFailed": {
+    "message": "ここではコピーできません"
+  },
+  "copyWarningMessage": {
+    "message": "見慣れないサイトでコピーが行われました。選択したものと違うかもしれません。大事な場所に貼り付ける前に中身を確認してください。"
+  },
+  "avoidShell": {
+    "message": "サイトからキー操作を指示され、「ファイル名を指定して実行」や端末などに貼り付けるように言われても、従わないでください。コマンドが実行され、パソコンを乗っ取られるおそれがあります。"
+  },
+  "verifyContent": {
+    "message": "実際に何をコピーしたかは、まずメモ帳などに貼り付けて確認してください。"
+  },
+  "warningSilenceHint": {
+    "message": "このサイトの警告をオフにするには、ブラウザーのツールバーか拡張機能メニューから Visilant を開きます。サイトが警告をオフにするよう求めてきたら詐欺です。"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "onThisPage": {
+    "message": "このページの項目"
+  },
+  "generalSettings": {
+    "message": "一般"
+  },
+  "familiaritySettings": {
+    "message": "利用実績の判定基準"
+  },
+  "familiarityIntro": {
+    "message": "どのようなサイトを利用実績ありとするかを決めます。警告、アイコンの色、リンクの確認、貼り付けの保留には、この判定が使われます。"
+  },
+  "familiarityVisits": {
+    "message": "訪問回数"
+  },
+  "familiarityVisitsDesc": {
+    "message": "実際にサイトを使った回数です。クリック、タップ、入力、スクロールのいずれかで訪問と数えます。読み込みや再読み込みだけでは数えず、間隔が 1 分未満の訪問は 1 回にまとめます。"
+  },
+  "familiarityActiveDays": {
+    "message": "利用日数"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "サイトを使った日を数えます。同じ日に 10 回訪問しても 1 日です。"
+  },
+  "familiarityAge": {
+    "message": "初回からの日数"
+  },
+  "familiarityVisitsCompact": {
+    "message": "訪問回数が {n} 回以上"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "利用日数が {n} 日以上"
+  },
+  "familiarityAgeCompact": {
+    "message": "初回訪問から {n} 日以上経過"
+  },
+  "familiarityAgeDesc": {
+    "message": "記録に残っている最初の訪問からの経過日数です。"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "最低"
+  },
+  "familiarityVisitsUnit": {
+    "message": "回"
+  },
+  "familiarityDaysUnit": {
+    "message": "日"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "最低条件："
+  },
+  "familiarityModeLabel": {
+    "message": "満たす必要がある条件の数"
+  },
+  "familiarityModeAll": {
+    "message": "有効な条件をすべて満たす"
+  },
+  "familiarityModeAny": {
+    "message": "どれか 1 つを満たす"
+  },
+  "familiarityModeAtLeast": {
+    "message": "指定した数を満たす"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "必要な条件数"
+  },
+  "familiarityKeepOne": {
+    "message": "少なくとも 1 つの条件を有効にしてください。"
+  },
+  "familiarityShowThresholds": {
+    "message": "各条件の基準値を表示"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "サイトの実績値の横に、条件を満たすために必要な値を表示します。"
+  },
+  "familiarityFactCheck": {
+    "message": "判定項目"
+  },
+  "familiarityFactValue": {
+    "message": "このサイト"
+  },
+  "familiarityFactNeeded": {
+    "message": "最低条件"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "日付の記録がないサイトがあります"
+  },
+  "familiarityNeedsImportText": {
+    "message": "サイトで利用日数または初回訪問日が不明なため、該当する条件を満たせません。履歴をすべて取り込むと補えます。"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "履歴の取り込みへ"
+  },
+  "displaySettings": {
+    "message": "ツールバーのアイコン"
+  },
+  "displaySettingsPinNote": {
+    "message": "どちらの設定も、Visilant のアイコンをブラウザーのツールバーに固定してお使いください。"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "このブラウザーでは、メニューの「拡張機能」に Visilant のアイコンがあります。どちらの設定もそのアイコンに反映されます。"
+  },
+  "dynamicIcon": {
+    "message": "アイコンの色を変える"
+  },
+  "dynamicIconDesc": {
+    "message": "見慣れないサイトでは赤、その中で警告をオフにしたサイトではグレーになります。"
+  },
+  "showBadge": {
+    "message": "アイコンに数値を表示"
+  },
+  "badgeContentLabel": {
+    "message": "表示する数値"
+  },
+  "badgeContentDesc": {
+    "message": "判定に応じて色が変わり、警告をオフにした見慣れないサイトではグレーになります。判定基準で無効にした項目は選べません。"
+  },
+  "badgeContentVisits": {
+    "message": "訪問回数"
+  },
+  "badgeContentActiveDays": {
+    "message": "利用日数"
+  },
+  "badgeContentAge": {
+    "message": "初回からの日数"
+  },
+  "badgeContentChecks": {
+    "message": "満たした条件数"
+  },
+  "showBadgeDesc": {
+    "message": "現在のサイトの数値をアイコンに表示します。"
+  },
+  "notificationSettings": {
+    "message": "警告"
+  },
+  "showWarningNotification": {
+    "message": "警告を表示"
+  },
+  "showWarningNotificationDesc": {
+    "message": "見慣れないサイトで、以下で選んだタイミングに限って警告します。"
+  },
+  "notificationStyle": {
+    "message": "警告の表示場所"
+  },
+  "browserNotifications": {
+    "message": "システム通知"
+  },
+  "browserNotificationsDesc": {
+    "message": "サイトが干渉できないページの外に、システムが表示します。通知を制限するモードでは警告が届かないことがあります。"
+  },
+  "inPageNotifications": {
+    "message": "ページ内"
+  },
+  "inPageNotificationsDesc": {
+    "message": "ページ上に直接表示します。システムの通知設定に左右されませんが、偽サイトが隠そうとすることがあります。"
+  },
+  "bothNotifications": {
+    "message": "両方"
+  },
+  "notificationStylePinNote": {
+    "message": "どちらを選んでも Visilant のアイコンはページの外にあるため、サイトから通知を止めたり、消したり、偽物を重ねたりできません。パソコンではツールバーに固定してください。"
+  },
+  "databaseManagement": {
+    "message": "データ"
+  },
+  "importing": {
+    "message": "取り込み中…"
+  },
+  "importHistoryIntro": {
+    "message": "普段使うサイトを把握するため、この端末内でブラウザーの履歴を読み取ります。データを外部に送信することはありません。"
+  },
+  "importStatusNever": {
+    "message": "まだ取り込んでいません。下のボタンから開始してください。"
+  },
+  "importStatusRunning": {
+    "message": "履歴の取り込み中です。"
+  },
+  "importStatusComplete": {
+    "message": "日付を含め、すべて取り込みました。"
+  },
+  "importStatusPartial": {
+    "message": "訪問回数は取り込み済みです。もう一度取り込むと、初回訪問日と利用日数も補えます。"
+  },
+  "importStatusInterrupted": {
+    "message": "取り込みが中断したままです。もう一度実行すると、中断したところから再開します。"
+  },
+  "importStatusCancelled": {
+    "message": "取り込みが途中で停止しました。訪問回数が不完全な可能性があるため、もう一度取り込んでください。"
+  },
+  "importStatusFailed": {
+    "message": "前回はエラーで終了しました。もう一度取り込んでください。"
+  },
+  "importStatusUnsupported": {
+    "message": "このブラウザーでは拡張機能が履歴を読めないため、取り込めません。サイトを訪問するうちに利用実績がたまります。"
+  },
+  "importLastRun": {
+    "message": "前回の取り込み"
+  },
+  "importSitesStored": {
+    "message": "サイト"
+  },
+  "importHistoryRun": {
+    "message": "履歴を再度取り込む"
+  },
+  "importHistoryFirstRun": {
+    "message": "履歴を取り込む"
+  },
+  "importHistoryRunDesc": {
+    "message": "訪問回数は照合するため、何度取り込んでも重複しません。履歴が多いと時間がかかりますが、途中で中止しても読み取り済みのデータは残ります。"
+  },
+  "statsUnknown": {
+    "message": "記録なし"
+  },
+  "statsNoneYet": {
+    "message": "まだなし"
+  },
+  "statsImportHint": {
+    "message": "ブラウザーの履歴を取り込むと補えます"
+  },
+  "untrackedHostBadge": {
+    "message": "集計対象外"
+  },
+  "untrackedHostTitle": {
+    "message": "ここでの訪問は数えません"
+  },
+  "untrackedHostText": {
+    "message": "localhost や printer.lan などの名前は同じネットワーク内でしか使えません。インターネット上で登録して他のサイトを装うことはできないため、Visilant は訪問を数えず、警告も出しません。"
+  },
+  "untrackedIpBadge": {
+    "message": "IP アドレス"
+  },
+  "untrackedIpTitle": {
+    "message": "ドメイン名ではなく IP アドレスです"
+  },
+  "untrackedIpText": {
+    "message": "自宅のルーターなど、プライベートネットワーク内のアドレスです。インターネット上の第三者は取得できないため、Visilant は訪問を数えず、警告も出しません。"
+  },
+  "resetData": {
+    "message": "データのリセット"
+  },
+  "visitsInfo": {
+    "message": "サイトの訪問に関するすべての情報"
+  },
+  "allSettings": {
+    "message": "すべての設定"
+  },
+  "resetSelectedData": {
+    "message": "選択したデータをリセット"
+  },
+  "confirmReset": {
+    "message": "リセットの確認"
+  },
+  "confirmResetMessage": {
+    "message": "次のデータをリセットしますか？"
+  },
+  "cannotBeUndone": {
+    "message": "この操作は取り消せません"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "reset": {
+    "message": "リセット"
+  },
+  "languageSettings": {
+    "message": "言語設定"
+  },
+  "selectLanguage": {
+    "message": "言語を選択"
+  },
+  "languageEnglish": {
+    "message": "英語"
+  },
+  "languageRussian": {
+    "message": "ロシア語"
+  },
+  "languageUkrainian": {
+    "message": "ウクライナ語"
+  },
+  "showInputWarning": {
+    "message": "入力時または貼り付け時"
+  },
+  "showInputWarningDesc": {
+    "message": "パスワードやカード番号、認証コードが誤ったサイトに渡るのを防ぐ最後の機会です。"
+  },
+  "showCopyWarning": {
+    "message": "コピーしたとき、またはサイトが代わりにコピーしたとき"
+  },
+  "showCopyWarningDesc": {
+    "message": "選択した内容とは違うものがクリップボードに入ることがあります。端末で実行するコマンドなどです。ボタンを押してサイト側がコピーした場合も警告します。"
+  },
+  "bothWarningTriggers": {
+    "message": "どちらの場合も警告"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "見慣れないサイトで貼り付けを保留"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "初回の貼り付けを止め、アドレスを確認できるようにします。許可してもう一度貼り付けると、そのページでは以後確認しません。上の警告をオフにしていても機能します。"
+  },
+  "pasteInterceptTitle": {
+    "message": "貼り付けを保留しました"
+  },
+  "pasteInterceptMessage": {
+    "message": "まだ何も貼り付けていません。見慣れないサイトです。パスワードやカード番号、認証コードなら、まず本当に目的のサイトか確認してください。"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "「貼り付けを許可」を押してから、もう一度貼り付けてください。このページでは以後確認しません。"
+  },
+  "pasteInterceptAllow": {
+    "message": "貼り付けを許可"
+  },
+  "pasteInterceptCancel": {
+    "message": "貼り付けない"
+  },
+  "pasteInterceptReveal": {
+    "message": "内容を表示"
+  },
+  "pasteInterceptHide": {
+    "message": "内容を隠す"
+  },
+  "pasteInterceptChars": {
+    "message": "文字"
+  },
+  "pasteInterceptKindText": {
+    "message": "テキスト"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "ウェブアドレス"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "メールアドレス"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "カード番号や認証コードなどの数字"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "警告のタイミング"
+  },
+  "currentDomain": {
+    "message": "現在のアドレス"
+  },
+  "checkedDomain": {
+    "message": "確認したアドレス"
+  },
+  "baseDomain": {
+    "message": "サイト"
+  },
+  "relatedDomains": {
+    "message": "このサイトのアドレス"
+  },
+  "foldTotal": {
+    "message": "合計"
+  },
+  "foldMax": {
+    "message": "最大"
+  },
+  "familySummaryTitle": {
+    "message": "このサイトの全アドレスの集計"
+  },
+  "shortenerHostNotice": {
+    "message": "短縮 URL サービスです。リンク先はどのサイトにもなり得るため、ここでの訪問履歴からはリンク先の利用実績はわかりません。"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "このサイトに他のアドレスの記録はありません。"
+  },
+  "listNumberLabel": {
+    "message": "数値"
+  },
+  "listShowLabel": {
+    "message": "表示"
+  },
+  "listSortLabel": {
+    "message": "並べ替え"
+  },
+  "sortByName": {
+    "message": "名前"
+  },
+  "sortToName": {
+    "message": "名前順にする（現在は表示中の数値順）"
+  },
+  "sortToNumber": {
+    "message": "表示中の数値順にする（現在は名前順）"
+  },
+  "firstVisitOn": {
+    "message": "初回訪問日"
+  },
+  "sortOrderToAsc": {
+    "message": "昇順にする（現在は降順）"
+  },
+  "sortOrderToDesc": {
+    "message": "降順にする（現在は昇順）"
+  },
+  "caseToUpper": {
+    "message": "大文字で表示（現在は小文字）"
+  },
+  "caseToLower": {
+    "message": "小文字で表示（現在は大文字）"
+  },
+  "punycodeShowAscii": {
+    "message": "符号化表記（Punycode）を表示（現在は通常表記）"
+  },
+  "punycodeShowUnicode": {
+    "message": "通常表記を表示（現在は符号化表記の Punycode）"
+  },
+  "domainOriginal": {
+    "message": "通常表記"
+  },
+  "domainPunycode": {
+    "message": "符号化表記（Punycode）"
+  },
+  "current": {
+    "message": "現在"
+  },
+  "noVisitData": {
+    "message": "このサイトにはまだ訪問記録がありません。"
+  },
+  "visitWebsite": {
+    "message": "サイトを開くと、Visilant が記録した情報を確認できます"
+  },
+  "logoAlt": {
+    "message": "Visilant のロゴ"
+  },
+  "tamperingMessage": {
+    "message": "このページが Visilant の警告を隠そうとしました。偽サイトに見られる動作ですが、正規のサイトでも意図せず起きることがあります。何か入力する前に、ブラウザーのツールバーか拡張機能メニューから Visilant を開き、サイトを確認してください。"
+  },
+  "linkSafetySettings": {
+    "message": "リンクの確認"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "リンクを開く前に、移動先を表示します。"
+  },
+  "linkSafetyEnabled": {
+    "message": "リンクを確認する"
+  },
+  "linkTooltipTrigger": {
+    "message": "確認結果を表示するタイミング"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "ポインターを合わせたとき"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "リンクにポインターを合わせると表示します。短縮 URL をすぐにたどる設定では、この時点でリンク先にアクセスします。"
+  },
+  "linkHoverDelay": {
+    "message": "確認結果を表示するまでの時間"
+  },
+  "linkHoverDelayDesc": {
+    "message": "リンクにポインターを合わせておく時間です。"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "秒"
+  },
+  "linkHoverDelayInstant": {
+    "message": "すぐに表示"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "右クリックしたとき（コンテキストメニュー）"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "リンクを右クリックすると、メニューに「このリンクを確認」が表示されます。"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "スマートフォンにはリンクに合わせるポインターがないため使えません。"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android 版 Firefox では拡張機能が長押しメニューに項目を追加できないため、使えません。"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "この端末ではポインターを合わせたり右クリックしたりできないため、開く前に止めたリンクだけに確認結果を表示します。対象は下で指定できます。"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "このブラウザーでは拡張機能が長押しメニューに項目を追加できないため、リンクにポインターを合わせると表示します。"
+  },
+  "linkShowVisitCount": {
+    "message": "リンクの確認時に利用実績を表示"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "判定の根拠となる訪問回数、利用日数、初回からの日数を表示する場合を選びます。"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "常に表示"
+  },
+  "linkShowVisitCountNever": {
+    "message": "表示しない"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "見慣れないサイトのみ"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "利用実績のあるサイトのみ"
+  },
+  "linkShortUrlSection": {
+    "message": "短縮 URL"
+  },
+  "linkShortUrlModeOff": {
+    "message": "たどらない"
+  },
+  "linkShortUrlModeButton": {
+    "message": "ボタンを押したときにたどる"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "リンクの確認画面でボタンを押すまで、アクセスしません。"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "すぐにたどる"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "クリックしなくても、確認する短縮 URL ごとに、経由先から最終的な移動先まで直ちにアクセスします。"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "サイト名だけでなく移動先のアドレス全体を表示"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "すべての経由先を表示"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "既知の短縮 URL 以外のリンクもたどれるようにする"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "内蔵リストにない短縮 URL サービスにも対応できます。「すぐにたどる」と併用すると、確認するすべてのリンクにアクセスします。"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "短縮 URL サービスのリスト"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "サービスの一覧を記載したプレーンテキストの URL を 1 行に 1 つ入力します。ボタンを押すとダウンロードします。"
+  },
+  "linkScopeMode": {
+    "message": "対象サイト"
+  },
+  "linkScopeModeDesc": {
+    "message": "リンクを確認するサイトを選びます。予想外のリンクはどこにでもあるため、すべてのサイトをおすすめします。"
+  },
+  "linkScopeEverywhere": {
+    "message": "すべてのサイト"
+  },
+  "linkScopeWhitelist": {
+    "message": "次のサイトのみ"
+  },
+  "linkScopeBlacklist": {
+    "message": "次のサイトを除くすべて"
+  },
+  "linkScopeDomains": {
+    "message": "ドメインを 1 行に 1 つ入力"
+  },
+  "linkScopeDomainsNote": {
+    "message": "1 行に 1 つ入力します。サブドメインも対象です。"
+  },
+  "linkTooltipFamiliar": {
+    "message": "利用実績のあるサイト"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "見慣れないサイト"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "訪問歴なし"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "リンクに表示されたサイトと実際の移動先が違います。"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "表示上のサイト"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "実際の移動先"
+  },
+  "addressMeantToReadAs": {
+    "message": "読みやすい表記"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ の前はおとりの名前です。無視してください"
+  },
+  "domainMarkerIpHost": {
+    "message": "ドメイン名ではなく IP アドレスです"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} では誰でもサイトを作れます。このサイトを運営しているのはプラットフォーム自体ではありません。"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} に見せかけていますが、実際のサイトは {site} です"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "サブドメインの階層が多すぎます"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "アドレスの同じ部分に複数の文字体系が混在しています"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "すべてラテン文字に似た{alphabet}です"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "ラテン文字の名前に見えますが、別のアドレスです。"
+  },
+  "domainMarkerNonLatin": {
+    "message": "{alphabet}の {name} の後にラテン文字の末尾 {ending} が続きます"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{alphabet}の {name} の後に{endingAlphabet}の末尾 {ending} が続きます"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "{alphabet}の {name} の後に別の文字体系の末尾 {ending} が続きます"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant は通常、名前と末尾が同じ文字体系で書かれていると想定します。"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant は、{alphabet}の名前には同じ文字体系の末尾が続くと想定します。例として {examples} があります"
+  },
+  "scriptCyrillic": {
+    "message": "キリル文字"
+  },
+  "scriptGreek": {
+    "message": "ギリシャ文字"
+  },
+  "scriptArmenian": {
+    "message": "アルメニア文字"
+  },
+  "scriptGeorgian": {
+    "message": "ジョージア文字"
+  },
+  "scriptHebrew": {
+    "message": "ヘブライ文字"
+  },
+  "scriptArabic": {
+    "message": "アラビア文字"
+  },
+  "scriptDevanagari": {
+    "message": "デーヴァナーガリー文字"
+  },
+  "scriptBengali": {
+    "message": "ベンガル文字"
+  },
+  "scriptThai": {
+    "message": "タイ文字"
+  },
+  "scriptCjk": {
+    "message": "中国語・日本語・韓国語の文字"
+  },
+  "scriptOther": {
+    "message": "ラテン文字以外の文字"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "普段使っている"
+  },
+  "lookalikeWhoProvider": {
+    "message": "有名なメールサービスの"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "似た文字に置き換えて、{who} {site} を装っている可能性があります"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "文字を 1、2 か所変えて、{who} {site} を装っている可能性があります"
+  },
+  "lookalikeReasonContains": {
+    "message": "文字を付け足して、{who} {site} を装っている可能性があります"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "{who} {site} を装っている可能性があります。実際のサイトは {real} です"
+  },
+  "lookalikeReasonSameName": {
+    "message": "末尾を変えて、{who} {site} を装っている可能性があります"
+  },
+  "verdictUnchecked": {
+    "message": "未確認"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "未確認のリンク"
+  },
+  "linkUncheckedNotice": {
+    "message": "今回はサイトを確認できず、以前に訪問したことがあるか判断できません。通常はページの再読み込みで解決します。"
+  },
+  "linkInterceptOpen": {
+    "message": "リンクを開く"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "新しいタブで開く"
+  },
+  "linkInterceptAllowLink": {
+    "message": "このリンクを許可"
+  },
+  "mismatchVisitsHidden": {
+    "message": "設定により非表示"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "ローカルネットワークへのリンク"
+  },
+  "linkInterceptLocalHint": {
+    "message": "インターネット上のサイトではなく、ご利用のパソコンやルーターなどのネットワーク内の機器につながります。ウェブページからこうしたリンクを使って機器の設定を変えることができます。"
+  },
+  "linkInterceptTitle": {
+    "message": "移動先は見慣れないサイトです"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "短縮 URL"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "リンクの確認"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "普段使うサイトに行くつもりなら、このリンクはパスワードやお金を盗むための偽物かもしれません。ブックマークやアドレスの直接入力など、いつもの方法で開いてください。"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "サイトの詳細"
+  },
+  "linkInterceptContinue": {
+    "message": "それでも開く"
+  },
+  "linkInterceptStatus": {
+    "message": "状態"
+  },
+  "linkTooltipDestination": {
+    "message": "移動先"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "新しいタブでサイトの詳細を表示"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "このリンクを確認"
+  },
+  "linkTooltipShortener": {
+    "message": "短縮 URL"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "実際の移動先"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "リンクをたどっています…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "このリンクはお使いのネットワーク内のルーターやパソコンにつながります。Visilant はそこで追跡を止めるため、最終的な移動先は不明です。"
+  },
+  "linkTooltipResolveError": {
+    "message": "リンク先を特定できませんでした"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "リンクをたどりましたが、同じサイト内にとどまりました。"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "短縮 URL の移動先を特定できませんでした。リンクが無効か、サービス側が確認を拒否した可能性があります。"
+  },
+  "linkResolveTry": {
+    "message": "移動先を調べる"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "短縮 URL をたどると、最終的な移動先を含むすべての経由先にアクセスします。各サイトにあなたの IP アドレスが伝わり、使い切りのリンクが無効になることがあります。ページの表示やスクリプトの実行はしません。"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "再試行"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "このリンクは実際の移動先が隠されています。"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "経由先"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "推定"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant はログインしていない訪問者としてリンクを開きました。ログインすると別のページが表示され、移動先が変わることがあります。また、実際のブラウザーで開かないと次のページに進まないサイトもあります。Visilant はそのようなページを開きません。"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "短縮 URL サービスとして登録"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "追加の短縮 URL サービス"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "1 行に 1 つ入力します。サブドメインも含めて内蔵リストに追加します。"
+  },
+  "antiTamperingSettings": {
+    "message": "改ざん対策"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "ページが Visilant の警告を隠すとお知らせします。誤検出される正規サイトを下で除外できますが、警告を隠されても気づけなくなります。確実に信頼できるサイトだけを追加してください。"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "除外するドメイン"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "1 行に 1 つ入力します。サブドメインも含め、これらのサイトでは改ざん対策がオフになります。"
+  },
+  "antiTamperingProtected": {
+    "message": "このサイトが Visilant の警告を隠さないか監視中"
+  },
+  "antiTamperingNotProtected": {
+    "message": "このサイトが Visilant の警告を隠しても検出しません"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "オフにする"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "オンにする"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant はページが警告を隠さないか監視します。偽サイトが警告を隠すことがあります。"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "このサイトを監視しています。警告が隠されたらお知らせします。よく知っているサイトで誤検出が起きた場合だけオフにしてください。監視の解除は偽サイトの狙いでもあります。"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "このサイトを監視していないため、警告が隠されても検出できません。誤検出がなくなったら監視をオンに戻してください。"
+  },
+  "themeSettings": {
+    "message": "テーマ"
+  },
+  "themeSystem": {
+    "message": "システムに合わせる"
+  },
+  "themeLight": {
+    "message": "ライト"
+  },
+  "themeDark": {
+    "message": "ダーク"
+  },
+  "emailTooltipTitle": {
+    "message": "メールアドレス"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "表示されたアドレスと実際の送信先が違います。"
+  },
+  "emailTooltipActualAddress": {
+    "message": "実際の送信先"
+  },
+  "emailMismatchHowTo": {
+    "message": "異なる箇所は左右に分け、同じ箇所は 1 つにまとめて表示します。"
+  },
+  "emailUsernameLabel": {
+    "message": "ユーザー名"
+  },
+  "emailMismatchNoUsername": {
+    "message": "リンクの文字列に記載なし"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "送信先（{total} 件中 {n} 件目）"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "このドメインを直接開くことはないため、訪問履歴では判定しません"
+  },
+  "emailTooltipParams": {
+    "message": "入力済みのメール項目"
+  },
+  "emailSuspiciousPattern": {
+    "message": "よく知られたドメインの末尾が途中にあります"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "ユーザー名に見えない文字が 1 つあります。取り除いても同じに見えますが、別のアドレスになります。"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "ユーザー名に見えない文字が {n} 個あります。取り除いても同じに見えますが、別のアドレスになります。"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "ユーザー名の 1 文字がラテン文字に見えますが、実際は{alphabet}です。"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "ユーザー名の {n} 文字がラテン文字に見えますが、実際は{alphabet}です。"
+  },
+  "emailLocalReadsAs": {
+    "message": "{reads} に見えますが、別のアドレスです。"
+  },
+  "emailLocalPassesFor": {
+    "message": "ラテン文字のユーザー名に見えますが、別の名前です。"
+  },
+  "emailLocalStyled": {
+    "message": "ユーザー名に全角や装飾付きの英数字があります。{reads} に見えますが、別のアドレスです。"
+  },
+  "emailLocalMixed": {
+    "message": "ユーザー名にラテン文字と{alphabet}が混在しています。メールサービスによっては送信できません。"
+  },
+  "emailLocalMarks": {
+    "message": "ユーザー名に通常の a～z にはない記号が付いています。記号を外した {plain} は別のアドレスになります。"
+  },
+  "emailLocalScript": {
+    "message": "ユーザー名がラテン文字ではなく{alphabet}です。メールサービスによっては送信できません。"
+  },
+  "emailLocalOther": {
+    "message": "ユーザー名に通常のラテン文字、数字、記号以外の文字があります。メールサービスによっては送信できません。"
+  },
+  "emailOpenMailApp": {
+    "message": "メールアプリを開く"
+  },
+  "contextMenuCheckSelection": {
+    "message": "選択したテキストを Visilant で確認"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Visilant で QR コードを読み取る"
+  },
+  "qrNotFound": {
+    "message": "画像に QR コードが見つかりません"
+  },
+  "qrDecodeError": {
+    "message": "画像を読み取れませんでした"
+  },
+  "qrNotificationContents": {
+    "message": "ここではコードを確認できませんでした。ページを再読み込みして、もう一度スキャンしてください。コードの内容："
+  },
+  "qrPayloadType": {
+    "message": "内容の種類"
+  },
+  "qrTypeTel": {
+    "message": "電話番号"
+  },
+  "qrTypeWifi": {
+    "message": "Wi-Fi ネットワーク"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "位置情報"
+  },
+  "qrTypeText": {
+    "message": "テキスト"
+  },
+  "checkFieldTitle": {
+    "message": "リンク、メールアドレス、QR コードを確認"
+  },
+  "checkFieldPlaceholder": {
+    "message": "リンク、ドメイン、メールアドレスを貼り付け"
+  },
+  "checkFieldButton": {
+    "message": "確認"
+  },
+  "checkFieldPasteHint": {
+    "message": "または QR コードの画像をここに貼り付けるかドロップ"
+  },
+  "checkFieldInvalid": {
+    "message": "確認できる内容がありません。リンク、ドメイン、メールアドレスを入力してください"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR コードの画像を選択"
+  },
+  "emailPublicProvider": {
+    "message": "一般向けメールサービス"
+  },
+  "emailPublicProviderHint": {
+    "message": "誰でもアドレスを取得できるため、ドメインではなくユーザー名で判断してください。"
+  },
+  "emailDisposableDomain": {
+    "message": "使い捨てメールサービス"
+  },
+  "emailDisposableHint": {
+    "message": "誰でも匿名で数秒でアドレスを作れます。正規の企業が使うことはほとんどありません。"
+  },
+  "emailCaveatTitle": {
+    "message": "不審なメールが届きましたか？ まずこちらをお読みください"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "確認したのはアドレスだけで、本文や送信元のサーバーは確認していません。上の結果だけではメールの安全性は判断できません。"
+  },
+  "emailCaveatReadAddress": {
+    "message": "ユーザー名は 1 文字変えるだけでなりすませます。以前に同じ人から届いたメールがあれば、アドレスを比べてください。"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "本物の送信者のアカウントが乗っ取られることもあります。メールで何を求められているか、よく考えてください。"
+  },
+  "emailCaveatLinks": {
+    "message": "メール内のリンクや QR コードも Visilant で確認できます。初めてのサイトを開く前に、{virustotal-url} や {urlscan} で危険なサイトとして報告されていないか調べてください。"
+  },
+  "emailCaveatAttachments": {
+    "message": "不安な添付ファイルは開かず、信頼できる人に相談するか、{virustotal-file} に送って確認してください。迷ったらダウンロードも控えてください。"
+  },
+  "addressCompareTitle": {
+    "message": "信頼できるアドレスと比較"
+  },
+  "addressCompareHint": {
+    "message": "以前のメールなどから、正しいとわかっているアドレスを貼り付けると、違いをすべて強調表示します。"
+  },
+  "addressComparePlaceholder": {
+    "message": "以前のメールのアドレス"
+  },
+  "addressCompareChecked": {
+    "message": "確認対象"
+  },
+  "addressCompareKnown": {
+    "message": "信頼済み"
+  },
+  "addressCompareIdentical": {
+    "message": "アドレスは完全に一致します"
+  },
+  "addressCompareCaseOnly": {
+    "message": "大文字と小文字の違いだけです。ドメインは大文字と小文字を区別せず、メールサーバーも通常はユーザー名の大文字と小文字を区別しません。"
+  },
+  "addressCompareDiffers": {
+    "message": "アドレスが異なります（{n} 文字の違い）"
+  },
+  "addressCompareDiffersOne": {
+    "message": "アドレスが異なります（1 文字の違い）"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "テキストにメールアドレスが見つかりません"
+  },
+  "emailListsTitle": {
+    "message": "メールアドレス"
+  },
+  "emailListsDesc": {
+    "message": "メールアドレスの確認に使う内蔵リストに項目を追加できます。"
+  },
+  "emailCustomPublicLabel": {
+    "message": "一般向けメールサービス"
+  },
+  "emailCustomPublicDesc": {
+    "message": "1 行に 1 つ入力します。サブドメインも含め、一般向けメールサービスとして表示し、訪問履歴では判定しません。"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "使い捨てメールサービス"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "1 行に 1 つ入力します。サブドメインも含め、使い捨てメールサービスとして表示し、訪問履歴では判定しません。"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "使い捨てメールサービスのリスト"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "ドメインを列挙したプレーンテキストの URL を 1 行に 1 つ入力します。"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "一般向けメールサービスのリスト"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "ドメインを列挙したプレーンテキストの URL を 1 行に 1 つ入力します。このリストにしかないドメインは、誰でも登録できる旨を表示し、訪問履歴でも判定します。"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "今すぐ更新"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "読み込んだドメイン"
+  },
+  "emailDisposableUpdateError": {
+    "message": "リストの読み込みに失敗しました。アドレスを確認してください"
+  },
+  "checkPanelTitle": {
+    "message": "アドレスの確認"
+  },
+  "closeDialog": {
+    "message": "閉じる"
+  },
+  "emailDomainLabel": {
+    "message": "ドメイン"
+  },
+  "externalLookupsTitle": {
+    "message": "他のサービスで確認"
+  },
+  "externalLookupsCaveat": {
+    "message": "リンクごとに別のサイトをバックグラウンドのタブで開きます。確認するドメインとあなたの IP アドレスがそのサイトに伝わります。"
+  },
+  "lookupServicesDesc": {
+    "message": "1 行に 1 つ、名前 = https://example.com/check/{domain} の形式で入力します。{domain} を含む HTTPS リンクのみ使えます。空にするとリンクは表示されません。"
+  },
+  "lookupServicesNote": {
+    "message": "リンクだけを表示し、クリックするまでアクセスしません。"
+  },
+  "optionsVerbose": {
+    "message": "説明を表示"
+  },
+  "optionsVerboseDesc": {
+    "message": "このページの各設定の下に、このような説明を表示します。"
+  },
+  "sectionReset": {
+    "message": "このセクションを初期設定に戻す"
+  },
+  "emailDisposableSources": {
+    "message": "取得元"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "失敗"
+  },
+  "welcomeTitle": {
+    "message": "Visilant の準備ができました"
+  },
+  "welcomeSubtitle": {
+    "message": "初期設定を 1 つ行いました。"
+  },
+  "welcomeWhyTitle": {
+    "message": "履歴を読み取った理由"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant は見慣れないサイトで警告するため、まず普段使っているサイトを把握する必要があります。そのためにブラウザーの履歴を一度だけ読み取ります。"
+  },
+  "welcomeStatusReading": {
+    "message": "ブラウザーの履歴を読み取っています…"
+  },
+  "welcomeStatusSaving": {
+    "message": "読み取った情報を保存しています…"
+  },
+  "welcomeStatusDone": {
+    "message": "普段使うサイトでは警告しません。新しいサイトやめったに訪れないサイトでは警告します。"
+  },
+  "welcomeStatusFailed": {
+    "message": "取り込みが終わらなかったため、まだすべてのサイトを初めての訪問先として扱っています。もう一度取り込めます。"
+  },
+  "welcomeStatusCancelled": {
+    "message": "取り込みが途中で停止しました。もう一度取り込めます。"
+  },
+  "welcomeDetailsRunning": {
+    "message": "訪問回数を集計しました。初回訪問日と利用日数を取り込んでいるため、完了するまでは普段使うサイトでも警告が出ることがあります。"
+  },
+  "welcomeKeepOpen": {
+    "message": "このページを閉じて閲覧を続けられます。ブラウザーを閉じても、次回は中断したところから取り込みを再開します。"
+  },
+  "welcomeTabDone": {
+    "message": "取り込み完了"
+  },
+  "welcomeDetailsFailed": {
+    "message": "訪問回数は集計しましたが、初回訪問日と利用日数の取り込みが終わりませんでした。完了するまでは普段使うサイトでも警告が出ることがあります。"
+  },
+  "welcomeSavedTitle": {
+    "message": "保存した情報"
+  },
+  "welcomeSavedHostname": {
+    "message": "サイトのホスト名（example.com など）"
+  },
+  "welcomeSavedCount": {
+    "message": "訪問した回数"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "記録に残っている最初の訪問日"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "最後に訪問した日時"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "訪問した日数"
+  },
+  "welcomeSavedRetention": {
+    "message": "ブラウザーは古い履歴を削除します。長年使ってきたサイトでも訪問回数が少なかったり、初回訪問日が実際より遅かったりします。今後は Visilant が独自に集計します。"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "履歴を読み取る必要がなく、何も読み取っていません。"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "最初は通知がない理由"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant は見慣れないサイトで警告しますが、このブラウザーでは拡張機能が履歴を読めません。しばらくは、銀行など長年使っているサイトでも、十分な回数を訪れるまでは見慣れないサイトと判定します。"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "閲覧中に記録する情報"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "サイトを最初に開いたときから記録します。それより前の情報は含まれません。"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "保存しなかった情報"
+  },
+  "welcomeNotSaved": {
+    "message": "ページのアドレス、タイトル、検索語、入力した内容すべて。"
+  },
+  "welcomeStorageTitle": {
+    "message": "保存場所"
+  },
+  "welcomeStorageBody": {
+    "message": "この端末のこのブラウザー内です。Visilant にはサーバーもアカウントもありません。設定ですべてのデータを消去できます。"
+  },
+  "welcomeOpenSettings": {
+    "message": "設定を開く"
+  },
+  "welcomeDone": {
+    "message": "完了"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "設定もご確認ください"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant は利用状況を収集しません。初期設定は、開発者が多くの方に合うと考えたものです。何を、いつ、どのように警告するかは変更できます。"
+  },
+  "emailMailSitesLabel": {
+    "message": "メールを読むサイト"
+  },
+  "emailMailSitesDesc": {
+    "message": "各ドメインのメールを読むサイトを gmail.com = mail.google.com の形式で 1 行に 1 つ入力します。主なサービスは登録済みです。"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "メールを読むサイトのリスト"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "上記と同じ形式のリストの URL を 1 行に 1 つ入力します。"
+  },
+  "mailSiteLabel": {
+    "message": "メールを読むサイト"
+  },
+  "mailSiteNote": {
+    "message": "このドメインのメールはここに示すサイトで読むため、ドメイン自体よりもそのサイトの訪問実績が参考になります。"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "古い履歴が残っていないサイトがあります"
+  },
+  "familiarityNoDatesText": {
+    "message": "サイトで利用日数または初回訪問日が不明で、ブラウザーの履歴にも残っていません。これらのサイトは今後もこの 2 つの条件を満たせません。"
+  },
+  "familiarityNoImportTitle": {
+    "message": "Visilant の導入前から記録のあるサイトがあります"
+  },
+  "familiarityNoImportText": {
+    "message": "サイトで利用日数または初回訪問日が不明で、このブラウザーでは拡張機能が履歴を読めません。これらのサイトは今後もこの 2 つの条件を満たせません。"
+  },
+  "settingsNotSaved": {
+    "message": "変更を保存できませんでした。ブラウザーが保存を拒否しました。理由は「{reason}」です。もう一度お試しください。"
+  },
+  "settingsNotSavedFull": {
+    "message": "同期する設定の保存領域がいっぱいです。下のリストをどれか短くして、もう一度保存してください。"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "変更を保存できませんでした。短時間での変更回数がブラウザーの上限に達しました。数分待ってからやり直してください。"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "変更を保存できませんでした。ブラウザーから理由が示されませんでした。もう一度お試しください。"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "設定を保存する機能が応答せず、変更を保存できませんでした。このページを再読み込みしてください。解決しなければ、ブラウザーの拡張機能ページで Visilant を一度オフにしてからオンにしてください。"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "件はメールアドレスとして認識できず、確認していません"
+  },
+  "emailRecipientsSummary": {
+    "message": "宛先 {recipients} 件 · ドメイン {domains} 件"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "宛先 {recipients} 件 · ドメイン 1 件"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "ユーザー名 @ ドメイン"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "ドメインにポインターを合わせるかアドレスを展開すると、同じドメインがすべて{frame}で囲まれます。枠が付かない場合、そのドメインのアドレスは他にありません。"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "紫色の枠"
+  },
+  "emailRecipientsChoose": {
+    "message": "上でアドレスを選択すると、拡大して表示し、信頼できるアドレスと比較できます。"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · 宛先 {total} 件中 {n} 件目"
+  },
+  "emailFieldToHelp": {
+    "message": "主な宛先です。メールを受け取った全員にこのアドレスが見えます。"
+  },
+  "emailFieldCcHelp": {
+    "message": "写しを送って情報を共有する相手です。メールを受け取った全員にこのアドレスが見えます。"
+  },
+  "emailFieldBccHelp": {
+    "message": "この宛先にも届きますが、他の受信者にはこのアドレスが見えません。"
+  },
+  "cautionsOne": {
+    "message": "注意点 1 件"
+  },
+  "cautionsMany": {
+    "message": "注意点 {n} 件"
+  },
+  "emailFieldTo": {
+    "message": "宛先"
+  },
+  "emailFieldCc": {
+    "message": "Cc"
+  },
+  "emailFieldBcc": {
+    "message": "Bcc"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "サイトを確認中"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "確認が終わるまで貼り付けを保留しています。まだ何も貼り付けていません。"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "見慣れないサイトだったため、貼り付けを止めました。まだ何も貼り付けていません。その後の訪問で利用実績の条件を満たしました。もう一度貼り付けてください。"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "端末での確認が間に合わず、貼り付けを止めました。まだ何も貼り付けていません。利用実績のあるサイトです。もう一度貼り付けてください。"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "端末での確認が間に合わず、貼り付けを止めました。まだ何も貼り付けていません。このサイトの警告はオフです。もう一度貼り付けてください。"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "現在のページ"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "サイトを確認できませんでした"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "まだ何も貼り付けていません。今回はサイトを確認できませんでした。ページの再読み込みで再試行できますが、入力した内容が失われる場合があります。サイトに間違いがなければ「貼り付けを許可」を押し、もう一度貼り付けてください。"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "わかりました"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant は、どこにもログインしていない訪問者として、バックグラウンドでリンクを開きます。ログイン情報は送りませんが、最後のサイトを含むすべての経由先にあなたの IP アドレスからのアクセスが伝わります。メールアドレスの確認や配信停止など、開くだけで行われる操作は実行されます。使い切りのリンクは使えなくなることがあります。実際のブラウザーで開く必要があるページでは、移動先がわからないこともあります。"
+  },
+  "addressSpellingHelp": {
+    "message": "通常の英字 a～z 以外の文字を含むドメインには、読みやすい表記と、xn-- を含む Punycode という符号化表記があります。どちらも同じアドレスです。別の文字体系に英字とそっくりな文字があり、普段使うサイトのように見せかけることができます。その言語を使うサイトでは、xn-- が含まれていても普通です。"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "このメールリンクを確認"
+  },
+  "antiTamperingParentRule": {
+    "message": "サイト全体でオフです。オンに戻すと次のサイト全体に適用されます："
+  },
+  "ignoredSiteNotice": {
+    "message": "このサイトの警告はオフです"
+  },
+  "ignoredSiteResume": {
+    "message": "オンにする"
+  },
+  "ignoredSiteTooltip": {
+    "message": "このサイトでは警告しない設定です。オンに戻すと、入力、コピー、貼り付けの警告が再開します。"
+  },
+  "warningsActiveNotice": {
+    "message": "このサイトの警告はオンです"
+  },
+  "warningsActiveTooltip": {
+    "message": "ここでは入力、コピー、貼り付けの際に警告します。オフにすると、このウィンドウでオンに戻すまで、このサイトでの 3 種類の警告がすべて停止します。"
+  },
+  "ignoredSiteSilence": {
+    "message": "オフにする"
+  },
+  "silencedSitesTitle": {
+    "message": "警告をオフにしたサイト"
+  },
+  "silencedFamiliarNote": {
+    "message": "すでに利用実績があり、どのみち警告が出ないサイト："
+  },
+  "silencedFamiliarClear": {
+    "message": "リストから削除"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "利用実績の条件を満たしたサイトをリストから削除"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "現在すでに条件を満たすサイトを削除し、その後は条件を満たしたサイトへの次の訪問時に削除します。後で基準を厳しくしたときに再び警告できます。警告をオフにした時点で条件を満たしていたサイトは残ります。"
+  },
+  "silencedSitesDesc": {
+    "message": "Visilant のウィンドウで警告をオフにしたサイトを 1 行に 1 つ表示します。行を削除すると警告が再開します。"
+  },
+  "silencedSitesRejected": {
+    "message": "次の項目はサイト名ではないため保存していません："
+  },
+  "addressCharInvisible": {
+    "message": "見えない文字 $1。アドレスの一部ですが、目には見えません。"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 は a～z、0～9、ハイフンのいずれでもありません"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 は通常のラテン文字、数字、記号のいずれでもありません"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 は点に見えますが、別の文字です"
+  },
+  "addressTrailingDot": {
+    "message": "末尾に点が付いています。同じサイトにつながります。"
+  },
+  "familiarityFactPassed": {
+    "message": "条件達成"
+  },
+  "familiarityFactFailed": {
+    "message": "未達成"
+  },
+  "familiarityFactResult": {
+    "message": "結果"
+  },
+  "framesTurnOff": {
+    "message": "アドレス各部の枠を非表示（現在は表示中）"
+  },
+  "framesTurnOn": {
+    "message": "アドレス各部の枠を表示（現在は非表示）"
+  },
+  "addressDisplayGroup": {
+    "message": "アドレスの表示方法"
+  },
+  "linkInterceptCancel": {
+    "message": "開かない"
+  },
+  "statusChecking": {
+    "message": "確認中"
+  },
+  "popupTextSize": {
+    "message": "文字サイズ"
+  },
+  "popupTextSmaller": {
+    "message": "文字を小さくする"
+  },
+  "popupTextLarger": {
+    "message": "文字を大きくする"
+  },
+  "addressFramesLabel": {
+    "message": "アドレスの各部分を枠で囲む"
+  },
+  "addressPartsAsk": {
+    "message": "アドレスの各部分の意味"
+  },
+  "addressPartUserText": {
+    "message": "ドメインの所有者が割り当てます。一般向けメールサービスでは誰でも好きな名前を選べます。"
+  },
+  "addressPartLevelsTitle": {
+    "message": "サイト名の前の階層"
+  },
+  "addressPartLevelsText": {
+    "message": "サイトの所有者が自由に付けられ、いつでも変更できます。ここに見慣れた名前があっても、サイトの身元はわかりません。"
+  },
+  "addressPartNameTitle": {
+    "message": "サイト自体の名前"
+  },
+  "addressPartNameText": {
+    "message": "登録者が保有している間は、{ending} の下で他の人が同じ名前を使うことはできません。"
+  },
+  "addressPartEndingTitle": {
+    "message": "末尾"
+  },
+  "addressPartEndingText": {
+    "message": "名前を登録する人が一覧から選びます。サイトの所有者はこれだけではわかりません。"
+  },
+  "addressPartPlatformTitle": {
+    "message": "誰でもサイトを作れるプラットフォーム"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} は利用者の一人で、プラットフォームそのものではありません。"
+  },
+  "addressFramesLegend": {
+    "message": "アドレスは部分ごとに表示されます。枠の形で各部分の管理者を見分けられます。"
+  },
+  "addressFramesLegendLevels": {
+    "message": "破線の枠はサイト名の前の階層です。"
+  },
+  "addressFramesLegendName": {
+    "message": "背景色付きの実線の枠はサイト自体の名前です。"
+  },
+  "addressFramesLegendEnding": {
+    "message": "グレーの丸みのある枠は末尾です。"
+  },
+  "addressFramesLegendTones": {
+    "message": "赤い枠は危険の兆候がある部分、オレンジの枠は注意したい部分です。"
+  },
+  "addressFramesDesc": {
+    "message": "各部分を枠で囲み、サイトの所有者を見分ける部分は太い枠にします。オフにすると、その部分は太字になります。"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "階層が長いと、本当のサイト名が画面の外に押し出されることがあります。"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "見分けるためのサイト名が含まれていません。"
+  },
+  "emailFieldSubject": {
+    "message": "件名"
+  },
+  "emailFieldBody": {
+    "message": "本文"
+  },
+  "emailRemotePublicHint": {
+    "message": "ダウンロードしたリストでは、誰でも登録できる一般向けメールサービスとされています。判定には引き続き訪問履歴を使います。"
+  },
+  "redFlagsOne": {
+    "message": "危険の兆候 1 件"
+  },
+  "redFlagsMany": {
+    "message": "危険の兆候 {n} 件"
+  },
+  "linkInterceptHeading": {
+    "message": "リンクを開く前に止めて確認する"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "開く前にリンクの情報をダイアログで表示します。チェックした条件に 1 つも該当しなければ、すぐにリンクを開きます。"
+  },
+  "linkInterceptRedFlags": {
+    "message": "危険の兆候が {n} 件以上ある場合"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "危険の兆候とは、@ の前のおとりの名前、別のドメインに埋め込まれた有名なドメイン、複数の文字体系の混在、公開 IP アドレスの直接指定、普段使うサイトに似せた名前、移動先と異なるサイトを示すリンク文字列などです。移動先に利用実績があってもリンクを止めます。"
+  },
+  "linkInterceptShortLinks": {
+    "message": "短縮 URL サービスを経由する場合"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "短縮 URL は移動先が隠れています。ダイアログからリンクをたどって実際の移動先を調べられます。"
+  },
+  "linkInterceptClickAgain": {
+    "message": "このリンクはページ内の別の枠にあり、Visilant から直接開けません。許可してもまだ開きません。1 分以内にもう一度リンクをクリックしてください。"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "サービス自体のサイトでも止める"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "X の t.co のように、すべてのリンクを自社の短縮サービスに通すサイトがあります。チェックを外すと、そのサイトでは危険の兆候がある場合だけこれらのリンクを止めます。"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "見慣れないサイトにつながる場合"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "初めてのページでは、ほとんどのリンクが対象になる場合があります。チェックを外しても、見慣れないサイトで入力すると警告が出ます。"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "このリンクには危険の兆候があります"
+  },
+  "listOr": {
+    "message": "または"
+  },
+  "mailLinkHeading": {
+    "message": "メールリンク"
+  },
+  "mailLinkNoAddress": {
+    "message": "確認できるアドレスがありません。リンクの内容："
+  },
+  "helpButtonLabel": {
+    "message": "詳しく見る"
+  },
+  "emailForwardingDomain": {
+    "message": "メール転送サービス"
+  },
+  "emailForwardingHint": {
+    "message": "このアドレスへのメールは別のメールボックスへ転送されるため、アドレスから実際の受信者を特定できません。"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "メール転送サービス"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "1 行に 1 つ入力します。サブドメインも含め、メール転送サービスとして表示し、訪問履歴では判定しません。"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "この宛先にメールを送りますか？ 相手は本当のアドレスを非公開にしています。多くは迷惑メール対策ですが、誰がメールを読むかはわかりません。"
+  },
+  "emailAddressDetails": {
+    "message": "アドレスの詳細"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "新しいタブでアドレスの詳細を表示"
+  }
+}

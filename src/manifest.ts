@@ -158,6 +158,7 @@ export async function getManifest() {
         resources: [
           'dist/contentScripts/style.css',
           '_locales/*/messages.json',
+          'assets/languages/*/messages.json',
         ],
         matches: ['<all_urls>'],
       },

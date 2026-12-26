@@ -27,7 +27,7 @@ watch([currentLanguage, isLoaded], () => {
 
 <template>
   <!-- eslint-disable-next-line vue/no-v-html -- our own asset, no user input -->
-  <div class="logo-mark" role="img" :aria-label="altText" v-html="logoMarkup" />
+  <div dir="ltr" class="logo-mark" role="img" :aria-label="altText" v-html="logoMarkup" />
 </template>
 
 <style>

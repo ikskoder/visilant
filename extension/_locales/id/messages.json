@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "Mendeteksi situs palsu yang memakai karakter mirip atau salinan halaman asli berdasarkan riwayat kunjungan Anda"
+  },
+  "securityWarning": {
+    "message": "Situs tak dikenal"
+  },
+  "inputWarningMessage": {
+    "message": "Anda sedang mengetik di situs yang belum dikenal. Sebelum memasukkan kata sandi atau data kartu, buka Visilant dari bilah alat atau menu ekstensi peramban dan pastikan ini benar situs yang Anda tuju."
+  },
+  "copyAction": {
+    "message": "Salin"
+  },
+  "copyDone": {
+    "message": "Disalin"
+  },
+  "copyFailed": {
+    "message": "Tidak bisa menyalin di sini"
+  },
+  "copyWarningMessage": {
+    "message": "Ada yang baru saja disalin di situs yang belum dikenal. Isinya mungkin berbeda dari yang Anda pilih. Periksa dahulu sebelum menempelkannya di tempat penting."
+  },
+  "avoidShell": {
+    "message": "Jika situs menyuruh Anda menekan beberapa tombol lalu menempelkan sesuatu, misalnya di kotak Run atau terminal, jangan lakukan. Itu bisa menjalankan perintah yang memungkinkan orang lain menguasai komputer Anda."
+  },
+  "verifyContent": {
+    "message": "Untuk melihat apa yang benar-benar disalin, tempelkan dahulu di aplikasi catatan."
+  },
+  "warningSilenceHint": {
+    "message": "Untuk mematikan peringatan di situs ini, buka Visilant dari bilah alat atau menu ekstensi peramban. Jika situs menyuruh Anda mematikannya, itu penipuan."
+  },
+  "settings": {
+    "message": "Setelan"
+  },
+  "onThisPage": {
+    "message": "Di halaman ini"
+  },
+  "generalSettings": {
+    "message": "Umum"
+  },
+  "familiaritySettings": {
+    "message": "Kriteria situs yang dikenal"
+  },
+  "familiarityIntro": {
+    "message": "Menentukan kapan situs dianggap dikenal. Peringatan, warna ikon, pemeriksaan tautan, dan penahanan tindakan tempel mengacu pada penilaian ini."
+  },
+  "familiarityVisits": {
+    "message": "Kunjungan"
+  },
+  "familiarityVisitsDesc": {
+    "message": "Berapa kali Anda memakai situs. Halaman dihitung setelah Anda mengeklik, mengetuk, mengetik, atau menggulir, bukan saat dimuat atau dimuat ulang saja. Kunjungan berselang kurang dari semenit dihitung sekali."
+  },
+  "familiarityActiveDays": {
+    "message": "Hari aktif"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "Jumlah hari yang berbeda saat Anda berkunjung. Sepuluh kali dalam satu sore tetap dihitung satu hari."
+  },
+  "familiarityAge": {
+    "message": "Hari sejak awal"
+  },
+  "familiarityVisitsCompact": {
+    "message": "Minimal {n} kunjungan"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "Minimal {n} hari aktif"
+  },
+  "familiarityAgeCompact": {
+    "message": "Minimal {n} hari sejak kunjungan pertama"
+  },
+  "familiarityAgeDesc": {
+    "message": "Jumlah hari sejak kunjungan pertama yang tercatat."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "minimal"
+  },
+  "familiarityVisitsUnit": {
+    "message": "kunjungan"
+  },
+  "familiarityDaysUnit": {
+    "message": "hari"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "Minimal:"
+  },
+  "familiarityModeLabel": {
+    "message": "Berapa kriteria yang harus terpenuhi"
+  },
+  "familiarityModeAll": {
+    "message": "Semua kriteria aktif"
+  },
+  "familiarityModeAny": {
+    "message": "Salah satu saja"
+  },
+  "familiarityModeAtLeast": {
+    "message": "Sejumlah kriteria tertentu"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "Jumlah kriteria wajib"
+  },
+  "familiarityKeepOne": {
+    "message": "Setidaknya satu kriteria harus tetap aktif."
+  },
+  "familiarityShowThresholds": {
+    "message": "Tampilkan batas minimum tiap kriteria"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "Tampilkan angka yang diperlukan di samping angka sebenarnya untuk situs ini."
+  },
+  "familiarityFactCheck": {
+    "message": "Kriteria"
+  },
+  "familiarityFactValue": {
+    "message": "Situs ini"
+  },
+  "familiarityFactNeeded": {
+    "message": "Minimum"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "Beberapa situs tidak memiliki catatan tanggal"
+  },
+  "familiarityNeedsImportText": {
+    "message": "situs tidak memiliki catatan hari aktif atau tanggal kunjungan pertama sehingga tidak memenuhi kriteria itu. Impor seluruh riwayat untuk melengkapinya."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "Buka impor riwayat"
+  },
+  "displaySettings": {
+    "message": "Ikon bilah alat"
+  },
+  "displaySettingsPinNote": {
+    "message": "Untuk kedua setelan ini, sematkan ikon Visilant di bilah alat peramban."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "Peramban ini menaruh ikon Visilant di bagian Ekstensi dalam menu. Kedua setelan ditampilkan pada ikon itu."
+  },
+  "dynamicIcon": {
+    "message": "Ikon dinamis"
+  },
+  "dynamicIconDesc": {
+    "message": "Merah di situs yang belum dikenal, abu-abu di situs yang belum dikenal yang peringatannya Anda matikan."
+  },
+  "showBadge": {
+    "message": "Angka pada ikon"
+  },
+  "badgeContentLabel": {
+    "message": "Angka yang ditampilkan"
+  },
+  "badgeContentDesc": {
+    "message": "Warna mengikuti hasil penilaian dan menjadi abu-abu di situs yang belum dikenal yang peringatannya dimatikan. Kriteria yang dinonaktifkan tidak bisa dipilih."
+  },
+  "badgeContentVisits": {
+    "message": "Kunjungan"
+  },
+  "badgeContentActiveDays": {
+    "message": "Hari aktif"
+  },
+  "badgeContentAge": {
+    "message": "Hari sejak awal"
+  },
+  "badgeContentChecks": {
+    "message": "Kriteria terpenuhi"
+  },
+  "showBadgeDesc": {
+    "message": "Tampilkan satu angka tentang situs saat ini pada ikon."
+  },
+  "notificationSettings": {
+    "message": "Peringatan"
+  },
+  "showWarningNotification": {
+    "message": "Tampilkan peringatan"
+  },
+  "showWarningNotificationDesc": {
+    "message": "Hanya di situs yang belum dikenal dan pada saat yang dipilih di bawah."
+  },
+  "notificationStyle": {
+    "message": "Tempat munculnya peringatan"
+  },
+  "browserNotifications": {
+    "message": "Notifikasi sistem"
+  },
+  "browserNotificationsDesc": {
+    "message": "Ditampilkan sistem di luar halaman sehingga situs tidak bisa mengusiknya. Mode Jangan Ganggu membisukan notifikasi ini."
+  },
+  "inPageNotifications": {
+    "message": "Di halaman"
+  },
+  "inPageNotificationsDesc": {
+    "message": "Ditampilkan langsung di halaman. Sistem tidak bisa membisukannya, tetapi situs palsu bisa berusaha menyembunyikannya."
+  },
+  "bothNotifications": {
+    "message": "Keduanya"
+  },
+  "notificationStylePinNote": {
+    "message": "Apa pun pilihan Anda, ikon Visilant berada di luar halaman. Situs tidak bisa membisukan, menghapus, atau menutupinya dengan ikon palsu. Di komputer, sematkan ikon di bilah alat."
+  },
+  "databaseManagement": {
+    "message": "Data Anda"
+  },
+  "importing": {
+    "message": "Mengimpor…"
+  },
+  "importHistoryIntro": {
+    "message": "Riwayat peramban dibaca di perangkat ini untuk mengenali situs yang biasa Anda gunakan. Tidak ada data yang dikirim ke mana pun."
+  },
+  "importStatusNever": {
+    "message": "Belum ada yang diimpor. Mulai impor di bawah."
+  },
+  "importStatusRunning": {
+    "message": "Impor sedang berlangsung."
+  },
+  "importStatusComplete": {
+    "message": "Semua data sudah diimpor, termasuk tanggal."
+  },
+  "importStatusPartial": {
+    "message": "Jumlah kunjungan sudah ada, tetapi tanggal kunjungan pertama dan hari aktif belum ada. Jalankan impor untuk melengkapinya."
+  },
+  "importStatusInterrupted": {
+    "message": "Impor terputus dan belum dilanjutkan. Jalankan lagi untuk melanjutkan dari tempat terakhir."
+  },
+  "importStatusCancelled": {
+    "message": "Impor dihentikan sebelum selesai. Jumlah kunjungan mungkin belum lengkap, jadi jalankan lagi."
+  },
+  "importStatusFailed": {
+    "message": "Impor terakhir berakhir dengan kesalahan. Coba impor lagi."
+  },
+  "importStatusUnsupported": {
+    "message": "Peramban ini tidak mengizinkan ekstensi membaca riwayat sehingga tidak ada yang bisa diimpor. Situs akan dikenal setelah cukup sering Anda kunjungi."
+  },
+  "importLastRun": {
+    "message": "Impor terakhir"
+  },
+  "importSitesStored": {
+    "message": "situs"
+  },
+  "importHistoryRun": {
+    "message": "Impor ulang riwayat"
+  },
+  "importHistoryFirstRun": {
+    "message": "Impor riwayat"
+  },
+  "importHistoryRunDesc": {
+    "message": "Aman diulang karena hitungan dicocokkan tanpa dijumlahkan lagi. Riwayat panjang perlu waktu. Anda bisa membatalkannya tanpa kehilangan data yang sudah dibaca."
+  },
+  "statsUnknown": {
+    "message": "tidak tercatat"
+  },
+  "statsNoneYet": {
+    "message": "belum ada"
+  },
+  "statsImportHint": {
+    "message": "Impor riwayat peramban untuk melengkapinya"
+  },
+  "untrackedHostBadge": {
+    "message": "tidak dihitung"
+  },
+  "untrackedHostTitle": {
+    "message": "Kunjungan ke sini tidak dihitung"
+  },
+  "untrackedHostText": {
+    "message": "Nama seperti localhost atau printer.lan hanya berlaku di satu jaringan. Tidak ada yang bisa mendaftarkannya di internet untuk menyamar sebagai situs lain. Visilant tidak menghitung kunjungan atau memberi peringatan di sini."
+  },
+  "untrackedIpBadge": {
+    "message": "Alamat IP"
+  },
+  "untrackedIpTitle": {
+    "message": "Ini alamat IP, bukan nama domain"
+  },
+  "untrackedIpText": {
+    "message": "Alamat di jaringan pribadi, misalnya router rumah Anda. Orang lain di internet tidak bisa memilikinya, jadi Visilant tidak menghitung kunjungan atau memberi peringatan di sini."
+  },
+  "resetData": {
+    "message": "Setel ulang data"
+  },
+  "visitsInfo": {
+    "message": "Semua informasi kunjungan situs"
+  },
+  "allSettings": {
+    "message": "Semua setelan"
+  },
+  "resetSelectedData": {
+    "message": "Setel ulang data terpilih"
+  },
+  "confirmReset": {
+    "message": "Konfirmasi penyetelan ulang"
+  },
+  "confirmResetMessage": {
+    "message": "Yakin ingin menyetel ulang data berikut?"
+  },
+  "cannotBeUndone": {
+    "message": "Tindakan ini tidak dapat diurungkan"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "reset": {
+    "message": "Setel ulang"
+  },
+  "languageSettings": {
+    "message": "Setelan bahasa"
+  },
+  "selectLanguage": {
+    "message": "Pilih bahasa"
+  },
+  "languageEnglish": {
+    "message": "Inggris"
+  },
+  "languageRussian": {
+    "message": "Rusia"
+  },
+  "languageUkrainian": {
+    "message": "Ukraina"
+  },
+  "showInputWarning": {
+    "message": "Saat mengetik atau menempel"
+  },
+  "showInputWarningDesc": {
+    "message": "Kesempatan terakhir untuk memperingatkan Anda sebelum kata sandi, nomor kartu, atau kode terkirim ke situs yang salah."
+  },
+  "showCopyWarning": {
+    "message": "Saat Anda menyalin atau situs menyalin untuk Anda"
+  },
+  "showCopyWarningDesc": {
+    "message": "Isi papan klip bisa berbeda dari yang Anda pilih, misalnya berupa perintah untuk terminal. Berlaku juga saat situs menyalin sendiri setelah Anda menekan tombolnya."
+  },
+  "bothWarningTriggers": {
+    "message": "Dalam kedua situasi"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "Tahan tindakan tempel di situs yang belum dikenal"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "Penempelan pertama ditahan agar Anda bisa memeriksa alamat. Setelah memberi izin, tempel lagi. Halaman tidak akan bertanya lagi. Fitur ini tetap berfungsi meski peringatan di atas dimatikan."
+  },
+  "pasteInterceptTitle": {
+    "message": "Penempelan ditahan"
+  },
+  "pasteInterceptMessage": {
+    "message": "Belum ada yang ditempel. Ini situs yang belum dikenal. Jika Anda hendak menempelkan kata sandi, nomor kartu, atau kode, pastikan dahulu ini situs yang ingin dibuka."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "Tekan “Izinkan tempel” lalu tempel lagi. Anda tidak akan ditanya lagi di halaman ini."
+  },
+  "pasteInterceptAllow": {
+    "message": "Izinkan tempel"
+  },
+  "pasteInterceptCancel": {
+    "message": "Jangan tempel"
+  },
+  "pasteInterceptReveal": {
+    "message": "Tampilkan isi"
+  },
+  "pasteInterceptHide": {
+    "message": "Sembunyikan isi"
+  },
+  "pasteInterceptChars": {
+    "message": "karakter"
+  },
+  "pasteInterceptKindText": {
+    "message": "Teks"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "Alamat web"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "Alamat email"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "Angka, seperti nomor kartu atau kode"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "Kapan harus memperingatkan"
+  },
+  "currentDomain": {
+    "message": "Alamat saat ini"
+  },
+  "checkedDomain": {
+    "message": "Alamat yang diperiksa"
+  },
+  "baseDomain": {
+    "message": "Situs"
+  },
+  "relatedDomains": {
+    "message": "Alamat di situs ini"
+  },
+  "foldTotal": {
+    "message": "total"
+  },
+  "foldMax": {
+    "message": "tertinggi"
+  },
+  "familySummaryTitle": {
+    "message": "Gabungan semua alamat di situs ini"
+  },
+  "shortenerHostNotice": {
+    "message": "Layanan pemendek tautan. Tautannya bisa mengarah ke situs mana pun, jadi riwayat Anda di sini tidak memberi petunjuk tentang situs tujuan."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "Tidak ada alamat lain yang tercatat di situs ini."
+  },
+  "listNumberLabel": {
+    "message": "Angka"
+  },
+  "listShowLabel": {
+    "message": "Tampilkan"
+  },
+  "listSortLabel": {
+    "message": "Urutkan"
+  },
+  "sortByName": {
+    "message": "Nama"
+  },
+  "sortToName": {
+    "message": "Urutkan berdasarkan nama, kini berdasarkan angka yang ditampilkan"
+  },
+  "sortToNumber": {
+    "message": "Urutkan berdasarkan angka yang ditampilkan, kini berdasarkan nama"
+  },
+  "firstVisitOn": {
+    "message": "Kunjungan pertama pada"
+  },
+  "sortOrderToAsc": {
+    "message": "Urutkan menaik, kini menurun"
+  },
+  "sortOrderToDesc": {
+    "message": "Urutkan menurun, kini menaik"
+  },
+  "caseToUpper": {
+    "message": "Tampilkan huruf besar, kini huruf kecil"
+  },
+  "caseToLower": {
+    "message": "Tampilkan huruf kecil, kini huruf besar"
+  },
+  "punycodeShowAscii": {
+    "message": "Tampilkan bentuk tersandi (punycode), kini bentuk yang mudah dibaca"
+  },
+  "punycodeShowUnicode": {
+    "message": "Tampilkan bentuk yang mudah dibaca, kini bentuk tersandi (punycode)"
+  },
+  "domainOriginal": {
+    "message": "Bentuk yang mudah dibaca"
+  },
+  "domainPunycode": {
+    "message": "Bentuk tersandi (punycode)"
+  },
+  "current": {
+    "message": "Saat ini"
+  },
+  "noVisitData": {
+    "message": "Belum ada kunjungan yang tercatat di situs ini."
+  },
+  "visitWebsite": {
+    "message": "Buka situs untuk melihat apa yang diketahui Visilant tentangnya"
+  },
+  "logoAlt": {
+    "message": "Logo Visilant"
+  },
+  "tamperingMessage": {
+    "message": "Halaman ini mencoba menyembunyikan peringatan Visilant. Situs palsu biasa melakukannya, tetapi situs asli pun terkadang melakukannya tanpa sengaja. Sebelum mengetik, buka Visilant dari bilah alat atau menu ekstensi peramban dan periksa situsnya."
+  },
+  "linkSafetySettings": {
+    "message": "Pemeriksaan tautan"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "Tampilkan tujuan tautan sebelum Anda membukanya."
+  },
+  "linkSafetyEnabled": {
+    "message": "Periksa tautan"
+  },
+  "linkTooltipTrigger": {
+    "message": "Tampilkan hasil pemeriksaan"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "Saat penunjuk diarahkan"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "Muncul saat penunjuk dibiarkan di atas tautan. Jika tautan pendek langsung ditelusuri, permintaan dikirim saat itu juga."
+  },
+  "linkHoverDelay": {
+    "message": "Jeda sebelum hasil muncul"
+  },
+  "linkHoverDelayDesc": {
+    "message": "Berapa lama penunjuk harus berada di atas tautan."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "dtk"
+  },
+  "linkHoverDelayInstant": {
+    "message": "langsung"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "Saat diklik kanan (menu konteks)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "Klik kanan tautan untuk melihat “Periksa tautan ini” di menu konteks."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "Tidak tersedia di ponsel karena tidak ada penunjuk untuk diarahkan ke tautan."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Tidak tersedia di Firefox untuk Android karena ekstensi tidak bisa menambah item ke menu tekan lama."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "Perangkat ini tidak memiliki penunjuk maupun klik kanan. Hasil hanya tampil saat tautan dihentikan. Pilih tautan yang akan dihentikan di bawah."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "Peramban ini tidak mengizinkan ekstensi menambah item ke menu tekan lama. Hasil ditampilkan saat penunjuk berada di atas tautan."
+  },
+  "linkShowVisitCount": {
+    "message": "Tampilkan data pengenalan situs saat memeriksa tautan"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "Pilih kapan dasar penilaian ditampilkan, yaitu jumlah kunjungan, hari aktif, dan hari sejak awal kunjungan."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "Selalu"
+  },
+  "linkShowVisitCountNever": {
+    "message": "Tidak pernah"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "Hanya situs tak dikenal"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "Hanya untuk situs yang dikenal"
+  },
+  "linkShortUrlSection": {
+    "message": "Tautan pendek"
+  },
+  "linkShortUrlModeOff": {
+    "message": "Jangan pernah telusuri"
+  },
+  "linkShortUrlModeButton": {
+    "message": "Telusuri saat tombol ditekan"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "Tidak ada permintaan yang dikirim sampai Anda menekan tombol pada hasil pemeriksaan tautan."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "Langsung telusuri"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "Setiap tautan pendek yang Anda lihat langsung diakses hingga situs terakhir, baik Anda mengekliknya maupun tidak."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "Tampilkan alamat tujuan lengkap, bukan hanya nama situs"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "Tampilkan setiap langkah pengalihan"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "Tawarkan penelusuran semua tautan, termasuk yang belum dikenali sebagai tautan pendek"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "Berguna jika layanan pemendek tidak ada dalam daftar bawaan. Dengan “Langsung telusuri”, setiap tautan yang Anda lihat akan diakses."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "Daftar layanan pemendek tautan"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "Satu alamat per baris, masing-masing menuju daftar layanan pemendek dalam teks biasa. Tekan tombol untuk mengunduh."
+  },
+  "linkScopeMode": {
+    "message": "Aktif di"
+  },
+  "linkScopeModeDesc": {
+    "message": "Tempat tautan diperiksa. Sebaiknya pilih semua situs karena tautan tak terduga bisa muncul di mana saja."
+  },
+  "linkScopeEverywhere": {
+    "message": "Semua situs"
+  },
+  "linkScopeWhitelist": {
+    "message": "Hanya situs berikut"
+  },
+  "linkScopeBlacklist": {
+    "message": "Semua kecuali situs berikut"
+  },
+  "linkScopeDomains": {
+    "message": "Satu domain per baris"
+  },
+  "linkScopeDomainsNote": {
+    "message": "Satu per baris, termasuk subdomainnya."
+  },
+  "linkTooltipFamiliar": {
+    "message": "Situs yang dikenal"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "Situs tak dikenal"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "Belum pernah dikunjungi"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "Tautan menampilkan satu situs tetapi menuju situs lain."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "Tertulis"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "Menuju"
+  },
+  "addressMeantToReadAs": {
+    "message": "Terbaca sebagai"
+  },
+  "domainMarkerUserinfo": {
+    "message": "Abaikan nama pengecoh sebelum @"
+  },
+  "domainMarkerIpHost": {
+    "message": "Alamat IP, bukan nama domain"
+  },
+  "domainMarkerHostedOn": {
+    "message": "Siapa pun bisa membuat situs di {platform} dan situs ini tidak dikelola langsung oleh platform tersebut."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "Dibuat agar terlihat seperti {domain} padahal situs sebenarnya adalah {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "Terlalu banyak tingkat subdomain"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "Satu bagian alamat memakai beberapa jenis aksara"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "Semuanya huruf {alphabet} yang mirip huruf Latin"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "Terbaca seperti nama dalam huruf Latin, tetapi alamatnya berbeda."
+  },
+  "domainMarkerNonLatin": {
+    "message": "Nama {name} dalam aksara {alphabet} diikuti akhiran {ending} dalam huruf Latin"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "Nama {name} dalam aksara {alphabet} diikuti akhiran {ending} dalam aksara {endingAlphabet}"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "Nama {name} dalam aksara {alphabet} diikuti akhiran {ending} dalam aksara lain"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant biasanya mengharapkan nama dan akhirannya ditulis dalam aksara yang sama."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant biasanya mengharapkan nama beraksara {alphabet} memakai akhiran dengan aksara yang sama, misalnya {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "Sirilik"
+  },
+  "scriptGreek": {
+    "message": "Yunani"
+  },
+  "scriptArmenian": {
+    "message": "Armenia"
+  },
+  "scriptGeorgian": {
+    "message": "Georgia"
+  },
+  "scriptHebrew": {
+    "message": "Ibrani"
+  },
+  "scriptArabic": {
+    "message": "Arab"
+  },
+  "scriptDevanagari": {
+    "message": "Dewanagari"
+  },
+  "scriptBengali": {
+    "message": "Bengali"
+  },
+  "scriptThai": {
+    "message": "Thai"
+  },
+  "scriptCjk": {
+    "message": "Tionghoa, Jepang, atau Korea"
+  },
+  "scriptOther": {
+    "message": "non-Latin"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "situs yang Anda kenal"
+  },
+  "lookalikeWhoProvider": {
+    "message": "layanan email terkenal"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "Beberapa karakter mungkin diganti dengan yang serupa untuk meniru {who} {site}"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "Satu atau dua huruf mungkin diubah untuk meniru {who} {site}"
+  },
+  "lookalikeReasonContains": {
+    "message": "Teks tambahan mungkin dipakai untuk meniru {who} {site}"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "Mungkin dibuat untuk meniru {who} {site} padahal situs sebenarnya adalah {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "Akhirannya mungkin diganti untuk meniru {who} {site}"
+  },
+  "verdictUnchecked": {
+    "message": "Belum diperiksa"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "Tautan belum diperiksa"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant belum bisa memeriksa situs ini, jadi belum tahu apakah Anda pernah mengunjunginya. Biasanya cukup muat ulang halaman."
+  },
+  "linkInterceptOpen": {
+    "message": "Buka tautan"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "Buka di tab baru"
+  },
+  "linkInterceptAllowLink": {
+    "message": "Izinkan tautan ini"
+  },
+  "mismatchVisitsHidden": {
+    "message": "disembunyikan sesuai setelan"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "Tautan ke jaringan lokal"
+  },
+  "linkInterceptLocalHint": {
+    "message": "Tautan ini menuju komputer Anda atau perangkat di jaringan Anda, seperti router, bukan ke situs internet. Halaman web bisa memakai tautan seperti ini untuk mengubah setelan perangkat."
+  },
+  "linkInterceptTitle": {
+    "message": "Anda akan membuka situs yang belum dikenal"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "Tautan pendek"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "Pemeriksaan tautan"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "Jika Anda hendak ke situs langganan, ini mungkin tiruan untuk mencuri kata sandi atau uang. Buka situs itu seperti biasa, lewat markah atau dengan mengetik alamatnya."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "Detail situs"
+  },
+  "linkInterceptContinue": {
+    "message": "Tetap buka"
+  },
+  "linkInterceptStatus": {
+    "message": "Status"
+  },
+  "linkTooltipDestination": {
+    "message": "Tujuan"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "Detail situs di tab baru"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "Periksa tautan ini"
+  },
+  "linkTooltipShortener": {
+    "message": "Tautan pendek"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "Tujuan sebenarnya"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "Menelusuri tautan…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "Tautan ini masuk ke jaringan Anda, menuju router atau komputer di sekitar Anda. Visilant berhenti di sana, jadi tujuan akhirnya tidak diketahui."
+  },
+  "linkTooltipResolveError": {
+    "message": "Tujuan tautan tidak ditemukan"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant menelusuri tautan dan tetap berada di situs yang sama."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "Tujuan tautan pendek tidak ditemukan. Tautan mungkin rusak atau layanannya memblokir pemeriksaan."
+  },
+  "linkResolveTry": {
+    "message": "Coba cari tujuannya"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "Saat tautan pendek ditelusuri, setiap situs yang dilalui, termasuk yang terakhir, menerima permintaan dan melihat kunjungan dari alamat IP Anda. Tautan sekali pakai bisa tidak berlaku lagi. Halaman tidak ditampilkan dan skrip tidak dijalankan."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "Coba lagi"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "Tujuan sebenarnya dari tautan ini disembunyikan."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "Urutan pengalihan"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "kemungkinan besar"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant membuka tautan sebagai pengunjung yang belum masuk. Situs bisa menampilkan halaman berbeda setelah Anda masuk, jadi tujuan Anda mungkin berbeda. Beberapa halaman baru mengalihkan setelah dibuka di peramban sungguhan, hal yang tidak dilakukan Visilant."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "Tandai sebagai layanan pemendek tautan"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "Layanan pemendek tautan Anda"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "Satu per baris, termasuk subdomainnya. Ditambahkan ke daftar bawaan."
+  },
+  "antiTamperingSettings": {
+    "message": "Perlindungan dari gangguan"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "Peringatkan jika halaman menyembunyikan peringatan Visilant. Situs asli yang memicu peringatan keliru bisa dikecualikan di bawah, tetapi kemudian bisa menyembunyikan peringatan tanpa terdeteksi. Tambahkan hanya situs tepercaya."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "Domain yang dikecualikan"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "Satu per baris, termasuk subdomainnya. Perlindungan dari gangguan dinonaktifkan di situs ini."
+  },
+  "antiTamperingProtected": {
+    "message": "Memantau apakah situs ini menyembunyikan peringatan Visilant"
+  },
+  "antiTamperingNotProtected": {
+    "message": "Tidak memantau apakah situs ini menyembunyikan peringatan Visilant"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "Matikan"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "Aktifkan"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "Visilant memantau apakah halaman menyembunyikan peringatan. Situs palsu bisa melakukannya."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant memantau situs ini dan akan memberi tahu jika peringatannya disembunyikan. Matikan hanya jika ada peringatan keliru di situs yang Anda kenal baik. Situs palsu justru ingin Anda mematikannya."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant tidak memantau situs ini sehingga tak akan tahu jika peringatannya disembunyikan. Aktifkan kembali setelah tidak ada lagi peringatan keliru."
+  },
+  "themeSettings": {
+    "message": "Tema"
+  },
+  "themeSystem": {
+    "message": "Ikuti sistem"
+  },
+  "themeLight": {
+    "message": "Terang"
+  },
+  "themeDark": {
+    "message": "Gelap"
+  },
+  "emailTooltipTitle": {
+    "message": "Alamat email"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "Tautan menampilkan satu alamat, tetapi email dikirim ke alamat lain."
+  },
+  "emailTooltipActualAddress": {
+    "message": "Dikirim ke"
+  },
+  "emailMismatchHowTo": {
+    "message": "Bagian yang berbeda tampil dalam dua kolom. Bagian yang sama hanya tampil sekali, melintasi kedua kolom."
+  },
+  "emailUsernameLabel": {
+    "message": "Nama pengguna"
+  },
+  "emailMismatchNoUsername": {
+    "message": "Tidak ada di teks tautan"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "Dikirim ke (ke-{n} dari {total})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "Tidak dinilai dari kunjungan karena domain ini tidak dibuka langsung"
+  },
+  "emailTooltipParams": {
+    "message": "Kolom email yang sudah diisi"
+  },
+  "emailSuspiciousPattern": {
+    "message": "Akhiran yang terkenal muncul di tengah domain"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "Nama pengguna berisi satu karakter tak terlihat. Jika dihapus, alamat tampak sama tetapi sebenarnya berbeda."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "Nama pengguna berisi {n} karakter tak terlihat. Jika dihapus, alamat tampak sama tetapi sebenarnya berbeda."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "Satu huruf dalam nama pengguna mirip huruf Latin, tetapi sebenarnya huruf {alphabet}."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "Ada {n} huruf dalam nama pengguna yang mirip huruf Latin, tetapi sebenarnya huruf {alphabet}."
+  },
+  "emailLocalReadsAs": {
+    "message": "Terbaca sebagai {reads} tetapi alamatnya berbeda."
+  },
+  "emailLocalPassesFor": {
+    "message": "Terlihat seperti nama pengguna dengan huruf Latin, tetapi namanya berbeda."
+  },
+  "emailLocalStyled": {
+    "message": "Nama pengguna memakai huruf atau angka bentuk lebar atau bergaya. Terbaca sebagai {reads} tetapi alamatnya berbeda."
+  },
+  "emailLocalMixed": {
+    "message": "Nama pengguna mencampur huruf Latin dan {alphabet}. Beberapa layanan email tidak bisa mengirim ke alamat seperti ini."
+  },
+  "emailLocalMarks": {
+    "message": "Nama pengguna memakai tanda tambahan yang tidak ada pada huruf a sampai z biasa. Tanpa tanda itu, {plain} menjadi alamat lain."
+  },
+  "emailLocalScript": {
+    "message": "Nama pengguna memakai aksara {alphabet}, bukan Latin. Beberapa layanan email tidak bisa mengirim ke alamat seperti ini."
+  },
+  "emailLocalOther": {
+    "message": "Nama pengguna berisi karakter selain huruf Latin, angka, dan tanda biasa. Beberapa layanan email tidak bisa mengirim ke alamat seperti ini."
+  },
+  "emailOpenMailApp": {
+    "message": "Buka aplikasi email"
+  },
+  "contextMenuCheckSelection": {
+    "message": "Periksa teks terpilih dengan Visilant"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Pindai kode QR dengan Visilant"
+  },
+  "qrNotFound": {
+    "message": "Tidak ada kode QR di gambar ini"
+  },
+  "qrDecodeError": {
+    "message": "Gambar ini tidak bisa dibaca"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant tidak bisa memeriksa kode di sini. Muat ulang halaman dan pindai lagi. Isi kode:"
+  },
+  "qrPayloadType": {
+    "message": "Jenis isi"
+  },
+  "qrTypeTel": {
+    "message": "Nomor telepon"
+  },
+  "qrTypeWifi": {
+    "message": "Jaringan Wi-Fi"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "Lokasi"
+  },
+  "qrTypeText": {
+    "message": "Teks"
+  },
+  "checkFieldTitle": {
+    "message": "Periksa tautan, alamat email, atau kode QR"
+  },
+  "checkFieldPlaceholder": {
+    "message": "Tempel tautan, domain, atau alamat email"
+  },
+  "checkFieldButton": {
+    "message": "Periksa"
+  },
+  "checkFieldPasteHint": {
+    "message": "Atau tempel atau jatuhkan gambar kode QR di sini"
+  },
+  "checkFieldInvalid": {
+    "message": "Tidak ada yang bisa diperiksa. Masukkan tautan, domain, atau alamat email"
+  },
+  "checkFieldSelectFile": {
+    "message": "Pilih gambar kode QR"
+  },
+  "emailPublicProvider": {
+    "message": "Layanan email umum"
+  },
+  "emailPublicProviderHint": {
+    "message": "Siapa pun bisa mendaftar di sini. Nilailah dari nama pengguna, bukan dari domainnya."
+  },
+  "emailDisposableDomain": {
+    "message": "Layanan email sementara"
+  },
+  "emailDisposableHint": {
+    "message": "Siapa pun bisa membuat alamat anonim di sini dalam hitungan detik. Perusahaan sungguhan hampir tidak pernah memakainya."
+  },
+  "emailCaveatTitle": {
+    "message": "Memeriksa karena menerima email mencurigakan? Baca ini dulu"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "Hanya alamat yang diperiksa, bukan isi pesan atau server pengirimnya. Hasil di atas tidak menjamin pesan aman."
+  },
+  "emailCaveatReadAddress": {
+    "message": "Satu karakter yang diganti dalam nama pengguna sudah cukup untuk menyamar. Jika Anda pernah menerima pesan dari orang ini, bandingkan kedua alamatnya."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "Akun pengirim asli pun bisa diretas. Pertimbangkan baik-baik apa yang diminta dalam pesan."
+  },
+  "emailCaveatLinks": {
+    "message": "Tautan dan kode QR di pesan juga bisa diperiksa dengan Visilant. Sebelum membuka situs baru, cek di {virustotal-url} atau {urlscan} apakah situs itu pernah dilaporkan berbahaya."
+  },
+  "emailCaveatAttachments": {
+    "message": "Jangan buka lampiran yang meragukan. Tanyakan kepada orang tepercaya atau kirim berkas ke {virustotal-file}. Jika ragu, sebaiknya jangan unduh sama sekali."
+  },
+  "addressCompareTitle": {
+    "message": "Bandingkan dengan alamat tepercaya"
+  },
+  "addressCompareHint": {
+    "message": "Tempel alamat yang Anda tahu benar, misalnya dari pesan sebelumnya. Semua perbedaan akan ditandai."
+  },
+  "addressComparePlaceholder": {
+    "message": "Alamat dari pesan sebelumnya"
+  },
+  "addressCompareChecked": {
+    "message": "Diperiksa"
+  },
+  "addressCompareKnown": {
+    "message": "Tepercaya"
+  },
+  "addressCompareIdentical": {
+    "message": "Kedua alamat sama persis"
+  },
+  "addressCompareCaseOnly": {
+    "message": "Kedua alamat sama, hanya huruf besar dan kecilnya berbeda. Domain tidak membedakan kapitalisasi dan server email biasanya memperlakukan nama pengguna dengan cara yang sama."
+  },
+  "addressCompareDiffers": {
+    "message": "Alamat berbeda pada {n} karakter"
+  },
+  "addressCompareDiffersOne": {
+    "message": "Alamat berbeda pada 1 karakter"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "Tidak ada alamat email di teks itu"
+  },
+  "emailListsTitle": {
+    "message": "Alamat email"
+  },
+  "emailListsDesc": {
+    "message": "Tambahan Anda untuk daftar bawaan yang dipakai saat memeriksa alamat email."
+  },
+  "emailCustomPublicLabel": {
+    "message": "Layanan email umum"
+  },
+  "emailCustomPublicDesc": {
+    "message": "Satu per baris, termasuk subdomainnya. Alamat di sana ditandai sebagai layanan email umum dan tidak dinilai dari kunjungan Anda."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "Layanan email sementara"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "Satu per baris, termasuk subdomainnya. Alamat di sana ditandai sebagai layanan email sementara dan tidak dinilai dari kunjungan Anda."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "Daftar layanan email sementara"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "Satu alamat per baris, masing-masing menuju daftar domain dalam teks biasa."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "Daftar layanan email umum"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "Satu alamat per baris, masing-masing menuju daftar domain dalam teks biasa. Domain yang hanya ada di daftar ini tetap dinilai dari kunjungan Anda, dengan catatan bahwa siapa pun bisa mendaftar."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "Perbarui sekarang"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "Domain dimuat"
+  },
+  "emailDisposableUpdateError": {
+    "message": "Gagal memuat daftar. Periksa alamatnya"
+  },
+  "checkPanelTitle": {
+    "message": "Pemeriksaan alamat"
+  },
+  "closeDialog": {
+    "message": "Tutup"
+  },
+  "emailDomainLabel": {
+    "message": "Domain"
+  },
+  "externalLookupsTitle": {
+    "message": "Periksa di layanan lain"
+  },
+  "externalLookupsCaveat": {
+    "message": "Setiap tautan membuka situs lain di tab latar belakang. Situs itu akan melihat domain yang diperiksa dan alamat IP Anda."
+  },
+  "lookupServicesDesc": {
+    "message": "Satu per baris dengan format Nama = https://example.com/check/{domain}. Hanya tautan HTTPS yang memuat {domain} yang diterima. Kosongkan untuk menyembunyikan semua tautan."
+  },
+  "lookupServicesNote": {
+    "message": "Hanya tautan. Tidak ada permintaan yang dikirim sebelum Anda mengekliknya."
+  },
+  "optionsVerbose": {
+    "message": "Penjelasan"
+  },
+  "optionsVerboseDesc": {
+    "message": "Tampilkan penjelasan seperti ini di bawah setiap setelan pada halaman ini."
+  },
+  "sectionReset": {
+    "message": "Kembalikan bagian ini ke setelan awal"
+  },
+  "emailDisposableSources": {
+    "message": "sumber"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "gagal"
+  },
+  "welcomeTitle": {
+    "message": "Visilant siap digunakan"
+  },
+  "welcomeSubtitle": {
+    "message": "Satu hal sudah disiapkan untuk Anda."
+  },
+  "welcomeWhyTitle": {
+    "message": "Mengapa riwayat Anda dibaca"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant memperingatkan Anda tentang situs yang belum dikenal sehingga perlu mengenali situs yang Anda gunakan dahulu. Untuk itu, riwayat peramban dibaca sekali."
+  },
+  "welcomeStatusReading": {
+    "message": "Membaca riwayat peramban…"
+  },
+  "welcomeStatusSaving": {
+    "message": "Menyimpan hasilnya…"
+  },
+  "welcomeStatusDone": {
+    "message": "Situs yang sering Anda pakai tidak memicu peringatan. Situs baru dan yang jarang dikunjungi akan memicunya."
+  },
+  "welcomeStatusFailed": {
+    "message": "Impor belum selesai, jadi Visilant masih menganggap semua situs baru. Anda bisa mengimpor lagi."
+  },
+  "welcomeStatusCancelled": {
+    "message": "Impor dihentikan sebelum selesai. Anda bisa mengimpor lagi."
+  },
+  "welcomeDetailsRunning": {
+    "message": "Kunjungan sudah dihitung. Tanggal kunjungan pertama dan hari aktif masih dilengkapi. Sebelum selesai, situs yang Anda kenal mungkin masih memicu peringatan."
+  },
+  "welcomeKeepOpen": {
+    "message": "Anda bisa menutup halaman ini dan terus menjelajah. Jika peramban ditutup, impor akan dilanjutkan dari tempat terakhir saat dibuka lagi."
+  },
+  "welcomeTabDone": {
+    "message": "Impor selesai"
+  },
+  "welcomeDetailsFailed": {
+    "message": "Kunjungan sudah dihitung, tetapi pengisian tanggal kunjungan pertama dan hari aktif belum selesai. Sampai selesai, situs yang Anda kenal mungkin masih memicu peringatan."
+  },
+  "welcomeSavedTitle": {
+    "message": "Yang disimpan"
+  },
+  "welcomeSavedHostname": {
+    "message": "nama host situs, misalnya example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "berapa kali Anda mengunjunginya"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "tanggal kunjungan pertama yang tercatat"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "waktu kunjungan terakhir"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "jumlah hari berbeda saat Anda berkunjung"
+  },
+  "welcomeSavedRetention": {
+    "message": "Peramban membuang riwayat lama, jadi situs yang sudah dipakai bertahun-tahun bisa menampilkan lebih sedikit kunjungan dan tanggal awal yang lebih baru. Mulai sekarang Visilant menghitung sendiri."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "Tidak ada yang dibaca karena memang tidak diperlukan."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "Mengapa awalnya tidak ada notifikasi"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant memperingatkan Anda tentang situs yang belum dikenal, tetapi peramban ini tidak membagikan riwayat kepada ekstensi. Untuk sementara, situs yang sudah dipakai bertahun-tahun, termasuk bank Anda, akan dianggap belum dikenal sampai cukup sering dikunjungi."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "Yang dicatat saat Anda menjelajah"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "Mulai dari pertama kali Anda membuka situs, tanpa mencatat apa pun sebelumnya."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "Yang tidak disimpan"
+  },
+  "welcomeNotSaved": {
+    "message": "Alamat halaman, judul halaman, kata pencarian, dan apa pun yang Anda ketik."
+  },
+  "welcomeStorageTitle": {
+    "message": "Tempat penyimpanan"
+  },
+  "welcomeStorageBody": {
+    "message": "Di peramban ini, pada perangkat ini. Visilant tidak memiliki server atau akun. Anda bisa menghapus semuanya di setelan."
+  },
+  "welcomeOpenSettings": {
+    "message": "Buka setelan"
+  },
+  "welcomeDone": {
+    "message": "Selesai"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "Coba lihat setelan"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant tidak mengumpulkan data penggunaan, jadi setelan awal hanyalah perkiraan pengembang tentang kebutuhan kebanyakan orang. Anda bisa mengatur apa yang memicu peringatan, kapan, dan bagaimana caranya."
+  },
+  "emailMailSitesLabel": {
+    "message": "Situs untuk membaca email"
+  },
+  "emailMailSitesDesc": {
+    "message": "Situs tempat membaca email dari suatu domain, satu per baris seperti gmail.com = mail.google.com. Layanan terkenal sudah disertakan."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "Daftar situs untuk membaca email"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "Satu alamat per baris, masing-masing menuju daftar dengan format di atas."
+  },
+  "mailSiteLabel": {
+    "message": "Email dibaca di"
+  },
+  "mailSiteNote": {
+    "message": "Email untuk domain ini dibaca di situs yang tertera, jadi kunjungan ke situs itu lebih bermakna daripada kunjungan ke domainnya sendiri."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "Riwayat beberapa situs sudah tidak tersimpan di peramban"
+  },
+  "familiarityNoDatesText": {
+    "message": "situs tidak memiliki catatan hari aktif atau tanggal kunjungan pertama, dan riwayat peramban tidak lagi menyimpannya. Kedua kriteria itu tetap tidak akan terpenuhi."
+  },
+  "familiarityNoImportTitle": {
+    "message": "Beberapa situs sudah ada sebelum Visilant"
+  },
+  "familiarityNoImportText": {
+    "message": "situs tidak memiliki catatan hari aktif atau tanggal kunjungan pertama, dan peramban tidak memberi ekstensi akses ke riwayat. Kedua kriteria itu tetap tidak akan terpenuhi."
+  },
+  "settingsNotSaved": {
+    "message": "Perubahan tidak tersimpan. Peramban menolak menyimpannya dengan alasan berikut: {reason}. Coba lagi."
+  },
+  "settingsNotSavedFull": {
+    "message": "Perubahan tidak tersimpan karena ruang setelan tersinkron penuh. Persingkat salah satu daftar di bawah lalu coba lagi."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "Perubahan tidak tersimpan karena peramban membatasi jumlah perubahan dalam waktu singkat. Tunggu beberapa menit lalu coba lagi."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "Perubahan tidak tersimpan dan peramban tidak memberi alasan. Coba lagi."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "Perubahan tidak tersimpan karena bagian Visilant yang menyimpan setelan tidak merespons. Muat ulang halaman. Jika belum berhasil, matikan dan aktifkan lagi Visilant di halaman ekstensi peramban."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "lainnya tidak terbaca sebagai alamat email sehingga tidak diperiksa"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} penerima · {domains} domain"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} penerima · 1 domain"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "Nama pengguna @ Domain"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "Arahkan penunjuk ke domain atau buka alamat untuk memberi {frame} di sekeliling setiap domain yang sama. Jika tidak muncul, tidak ada alamat lain dengan domain itu."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "bingkai ungu"
+  },
+  "emailRecipientsChoose": {
+    "message": "Pilih alamat di atas untuk memperbesar dan membandingkannya dengan alamat tepercaya."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · penerima ke-{n} dari {total}"
+  },
+  "emailFieldToHelp": {
+    "message": "Penerima utama. Semua penerima pesan bisa melihat alamat ini."
+  },
+  "emailFieldCcHelp": {
+    "message": "Menerima salinan agar tetap mendapat informasi. Semua penerima pesan bisa melihat alamat ini."
+  },
+  "emailFieldBccHelp": {
+    "message": "Menerima salinan tersembunyi. Penerima lain tidak bisa melihat alamat ini."
+  },
+  "cautionsOne": {
+    "message": "1 hal perlu diperhatikan"
+  },
+  "cautionsMany": {
+    "message": "{n} hal perlu diperhatikan"
+  },
+  "emailFieldTo": {
+    "message": "Kepada"
+  },
+  "emailFieldCc": {
+    "message": "Cc"
+  },
+  "emailFieldBcc": {
+    "message": "Bcc"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "Memeriksa situs ini"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "Tindakan tempel ditahan sebentar saat situs diperiksa. Belum ada yang ditempel."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Tindakan tempel ditahan karena Visilant belum mengenal situs ini dan tidak ada yang ditempel. Setelah kunjungan Anda, situs kini sudah dikenal. Tempel lagi."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "Perangkat ini terlambat memeriksa situs sehingga tindakan tempel ditahan dan belum ada yang ditempel. Situs ini dikenal. Tempel lagi."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "Perangkat ini terlambat memeriksa situs sehingga tindakan tempel ditahan dan belum ada yang ditempel. Peringatan untuk situs ini dimatikan. Tempel lagi."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "Halaman yang Anda buka"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "Situs tidak bisa diperiksa"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "Belum ada yang ditempel. Visilant tidak bisa memeriksa situs ini sekarang. Muat ulang untuk mencoba lagi, tetapi teks yang diketik mungkin hilang. Jika yakin ini situs yang benar, tekan “Izinkan tempel” lalu tempel lagi."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "Mengerti"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant membuka tautan di latar belakang sebagai pengunjung yang belum masuk. Data masuk Anda tidak dikirim, tetapi semua situs yang dilalui, termasuk yang terakhir, akan melihat kunjungan dari alamat IP Anda. Jika tautan langsung menjalankan tindakan saat dibuka, misalnya mengonfirmasi email atau berhenti berlangganan, tindakan itu akan terlaksana. Tautan sekali pakai mungkin tak bisa Anda gunakan lagi. Terkadang tujuan tidak diketahui karena halaman harus dibuka di peramban sungguhan terlebih dahulu."
+  },
+  "addressSpellingHelp": {
+    "message": "Domain dengan huruf selain a sampai z Latin biasa memiliki dua bentuk: bentuk yang mudah dibaca dan bentuk tersandi bernama punycode yang memuat xn--. Alamatnya sama. Huruf dari aksara lain bisa sangat mirip dengan huruf Latin sehingga situs palsu tampak seperti situs yang Anda kenal. Pada situs berbahasa itu, alamat dengan xn-- wajar ditemukan."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "Periksa tautan email ini"
+  },
+  "antiTamperingParentRule": {
+    "message": "Nonaktif untuk seluruh situs. Mengaktifkannya kembali juga berlaku untuk seluruh situs:"
+  },
+  "ignoredSiteNotice": {
+    "message": "Peringatan di situs ini dimatikan"
+  },
+  "ignoredSiteResume": {
+    "message": "Aktifkan"
+  },
+  "ignoredSiteTooltip": {
+    "message": "Anda memilih tidak diperingatkan lagi di situs ini. Aktifkan kembali agar peringatan saat mengetik, menyalin, dan menempel muncul lagi."
+  },
+  "warningsActiveNotice": {
+    "message": "Peringatan di situs ini aktif"
+  },
+  "warningsActiveTooltip": {
+    "message": "Peringatan saat mengetik, menyalin, dan menempel aktif di sini. Mematikannya menghentikan ketiganya untuk situs ini sampai Anda mengaktifkannya lagi dari jendela ini."
+  },
+  "ignoredSiteSilence": {
+    "message": "Matikan"
+  },
+  "silencedSitesTitle": {
+    "message": "Situs dengan peringatan dimatikan"
+  },
+  "silencedFamiliarNote": {
+    "message": "Sudah dikenal sehingga tidak akan memicu peringatan:"
+  },
+  "silencedFamiliarClear": {
+    "message": "Hapus dari daftar"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "Hapus situs dari daftar setelah dikenal"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "Situs yang kini dikenal langsung dihapus. Situs lain dihapus saat dikunjungi lagi setelah dikenal agar peringatan bisa muncul jika kriteria diperketat. Situs yang sudah dikenal saat peringatannya Anda matikan akan tetap ada."
+  },
+  "silencedSitesDesc": {
+    "message": "Situs yang peringatannya Anda matikan dari jendela Visilant, satu per baris. Hapus baris untuk mengaktifkan kembali peringatannya."
+  },
+  "silencedSitesRejected": {
+    "message": "Tidak disimpan karena berikut ini bukan nama situs:"
+  },
+  "addressCharInvisible": {
+    "message": "Karakter tak terlihat $1. Karakter ini bagian dari alamat meski tidak tampak."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 bukan huruf a sampai z, angka 0 sampai 9, atau tanda hubung"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 bukan huruf Latin, angka, atau tanda biasa"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 terlihat seperti titik tetapi sebenarnya karakter lain"
+  },
+  "addressTrailingDot": {
+    "message": "Ada titik di ujung alamat. Tujuannya tetap sama."
+  },
+  "familiarityFactPassed": {
+    "message": "Terpenuhi"
+  },
+  "familiarityFactFailed": {
+    "message": "Belum terpenuhi"
+  },
+  "familiarityFactResult": {
+    "message": "Hasil"
+  },
+  "framesTurnOff": {
+    "message": "Sembunyikan bingkai tiap bagian alamat, kini aktif"
+  },
+  "framesTurnOn": {
+    "message": "Tampilkan bingkai tiap bagian alamat, kini nonaktif"
+  },
+  "addressDisplayGroup": {
+    "message": "Tampilan alamat"
+  },
+  "linkInterceptCancel": {
+    "message": "Jangan buka"
+  },
+  "statusChecking": {
+    "message": "Memeriksa"
+  },
+  "popupTextSize": {
+    "message": "Ukuran teks"
+  },
+  "popupTextSmaller": {
+    "message": "Perkecil teks"
+  },
+  "popupTextLarger": {
+    "message": "Perbesar teks"
+  },
+  "addressFramesLabel": {
+    "message": "Bingkai tiap bagian alamat"
+  },
+  "addressPartsAsk": {
+    "message": "Arti tiap bagian alamat ini"
+  },
+  "addressPartUserText": {
+    "message": "Nama ini diberikan oleh pemilik domain. Di layanan email umum siapa pun bisa memilihnya."
+  },
+  "addressPartLevelsTitle": {
+    "message": "Tingkatan sebelum nama situs"
+  },
+  "addressPartLevelsText": {
+    "message": "Pemilik situs bisa menulis apa saja di sini dan mengubahnya kapan saja. Nama yang Anda kenal di sini tidak membuktikan apa pun."
+  },
+  "addressPartNameTitle": {
+    "message": "Nama situs itu sendiri"
+  },
+  "addressPartNameText": {
+    "message": "Selama pendaftar masih memegang nama itu, orang lain tidak bisa memakai nama yang sama di bawah {ending}"
+  },
+  "addressPartEndingTitle": {
+    "message": "Akhiran"
+  },
+  "addressPartEndingText": {
+    "message": "Pendaftar nama memilihnya dari daftar. Bagian ini tidak menunjukkan siapa pemilik situs."
+  },
+  "addressPartPlatformTitle": {
+    "message": "Platform tempat siapa pun bisa membuat situs"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} adalah salah satu penggunanya, bukan platform itu sendiri."
+  },
+  "addressFramesLegend": {
+    "message": "Alamat ditampilkan per bagian. Bingkai menunjukkan siapa yang mengendalikan tiap bagian:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "Garis putus-putus: tingkatan sebelum nama situs."
+  },
+  "addressFramesLegendName": {
+    "message": "Garis utuh berlatar warna: nama situs itu sendiri."
+  },
+  "addressFramesLegendEnding": {
+    "message": "Kotak abu-abu membulat: akhiran."
+  },
+  "addressFramesLegendTones": {
+    "message": "Bingkai merah menandai bagian dengan tanda bahaya, bingkai oranye menandai bagian yang perlu diperhatikan."
+  },
+  "addressFramesDesc": {
+    "message": "Tiap bagian alamat diberi bingkai, lebih tebal pada bagian yang menunjukkan pemilik situs. Jika nonaktif, bagian itu dicetak tebal."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "Rangkaian sepanjang ini bisa mendorong nama situs sebenarnya keluar dari tampilan."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "Tidak ada nama situs yang bisa dikenali di dalamnya."
+  },
+  "emailFieldSubject": {
+    "message": "Subjek"
+  },
+  "emailFieldBody": {
+    "message": "Isi pesan"
+  },
+  "emailRemotePublicHint": {
+    "message": "Daftar yang Anda unduh menyebutnya layanan email umum tempat siapa pun bisa mendaftar. Penilaian tetap berdasarkan kunjungan Anda."
+  },
+  "redFlagsOne": {
+    "message": "1 tanda bahaya"
+  },
+  "redFlagsMany": {
+    "message": "{n} tanda bahaya"
+  },
+  "linkInterceptHeading": {
+    "message": "Berhenti dan tanya sebelum membuka tautan"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "Dialog menampilkan informasi yang diketahui Visilant sebelum tautan dibuka. Jika tidak ada alasan terpilih yang berlaku, tautan langsung terbuka."
+  },
+  "linkInterceptRedFlags": {
+    "message": "Jika ada minimal {n} tanda bahaya"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "Tanda bahaya adalah trik dalam tautan: nama pengecoh sebelum @, domain terkenal di dalam domain lain, campuran aksara, alamat IP publik tanpa nama, nama yang meniru situs yang Anda kenal, atau teks yang menyebut situs berbeda. Tautan dihentikan meski menuju situs yang dikenal."
+  },
+  "linkInterceptShortLinks": {
+    "message": "Jika melewati layanan pemendek tautan"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "Tautan pendek menyembunyikan tujuannya. Di dialog, Anda bisa menelusurinya untuk melihat tujuan sebenarnya."
+  },
+  "linkInterceptClickAgain": {
+    "message": "Tautan berada di bingkai terpisah dalam halaman sehingga Visilant tidak bisa membukanya langsung. Memberi izin belum membuka tautan. Klik lagi dalam satu menit."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "Juga di situs layanan itu sendiri"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "Beberapa situs mengarahkan semua tautan lewat layanan sendiri, seperti X dengan t.co. Jika tidak dicentang, tautan semacam itu di sana hanya dihentikan bila ada tanda bahaya."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "Jika menuju situs yang belum dikenal"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "Di halaman yang baru Anda kunjungi, ini bisa mencakup hampir semua tautan. Meski tidak dicentang, Anda tetap diperingatkan saat mengetik di situs yang belum dikenal."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "Tanda bahaya pada tautan ini"
+  },
+  "listOr": {
+    "message": "atau"
+  },
+  "mailLinkHeading": {
+    "message": "Tautan email"
+  },
+  "mailLinkNoAddress": {
+    "message": "Tidak ada alamat untuk diperiksa. Berikut isinya:"
+  },
+  "helpButtonLabel": {
+    "message": "Pelajari lebih lanjut"
+  },
+  "emailForwardingDomain": {
+    "message": "Layanan penerusan email"
+  },
+  "emailForwardingHint": {
+    "message": "Pesan ke alamat ini diteruskan ke kotak surat lain sehingga alamatnya tidak menunjukkan siapa penerima sebenarnya."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "Layanan penerusan email"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "Satu per baris, termasuk subdomainnya. Alamat di sana ditandai sebagai layanan penerusan email dan tidak dinilai dari kunjungan Anda."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "Ingin mengirim email ke sini? Pemilik alamat merahasiakan alamat aslinya, biasanya untuk menghindari spam, tetapi Anda tidak bisa tahu siapa yang akan membaca pesan Anda."
+  },
+  "emailAddressDetails": {
+    "message": "Detail alamat"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "Detail alamat di tab baru"
+  }
+}

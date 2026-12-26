@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "ଆପଣଙ୍କ ବ୍ରାଉଜିଂ ଇତିହାସ ଆଧାରରେ ଏକା ଭଳି ଦିଶୁଥିବା ଠିକଣା ଓ ନକଲି ସାଇଟ୍ ଜରିଆରେ ହେଉଥିବା ଠକେଇରୁ ସୁରକ୍ଷା"
+  },
+  "securityWarning": {
+    "message": "ଅପରିଚିତ ସାଇଟ୍"
+  },
+  "inputWarningMessage": {
+    "message": "ଆପଣ ଅପରିଚିତ ସାଇଟ୍‌ରେ ଲେଖୁଛନ୍ତି। ପାସୱାର୍ଡ କିମ୍ବା କାର୍ଡ ତଥ୍ୟ ଦେବା ପୂର୍ବରୁ ବ୍ରାଉଜରର ଟୁଲବାର୍ କିମ୍ବା ଏକ୍ସଟେନ୍ସନ୍ ମେନୁରୁ Visilant ଖୋଲି ଦେଖନ୍ତୁ ଯେ ଏହା ଆପଣ ଭାବିଥିବା ସାଇଟ୍ ତ।"
+  },
+  "copyAction": {
+    "message": "କପି କରନ୍ତୁ"
+  },
+  "copyDone": {
+    "message": "କପି ହେଲା"
+  },
+  "copyFailed": {
+    "message": "ଏଠାରେ କପି କରିହେଲା ନାହିଁ"
+  },
+  "copyWarningMessage": {
+    "message": "ଅପରିଚିତ ସାଇଟ୍‌ରେ ଏବେ କିଛି କପି ହେଲା। ଏହା ଆପଣ ବାଛିଥିବା ଜିନିଷଠାରୁ ଭିନ୍ନ ହୋଇପାରେ। କୌଣସି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଜାଗାରେ ପେଷ୍ଟ କରିବା ପୂର୍ବରୁ ଦେଖି ନିଅନ୍ତୁ।"
+  },
+  "avoidShell": {
+    "message": "ସାଇଟ୍ କିଛି କୀ ଦବାଇ ତା’ପରେ Run ବକ୍ସ କିମ୍ବା ଟର୍ମିନାଲ୍ ପରି ଜାଗାରେ ପେଷ୍ଟ କରିବାକୁ କହିଲେ କରନ୍ତୁ ନାହିଁ। ଏହା ଦ୍ୱାରା ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରର ନିୟନ୍ତ୍ରଣ ନେଇପାରୁଥିବା କମାଣ୍ଡ ଚାଲିପାରେ।"
+  },
+  "verifyContent": {
+    "message": "ପ୍ରକୃତରେ କ’ଣ କପି ହେଲା ଦେଖିବାକୁ ପ୍ରଥମେ ଏକ ନୋଟ୍‌ରେ ପେଷ୍ଟ କରନ୍ତୁ।"
+  },
+  "warningSilenceHint": {
+    "message": "ଏହି ସାଇଟ୍‌ର ଚେତାବନୀ ବନ୍ଦ କରିବାକୁ ବ୍ରାଉଜରର ଟୁଲବାର୍ କିମ୍ବା ଏକ୍ସଟେନ୍ସନ୍ ମେନୁରୁ Visilant ଖୋଲନ୍ତୁ। କୌଣସି ସାଇଟ୍ ନିଜେ ଏହା ବନ୍ଦ କରିବାକୁ କହିଲେ ତାହା ଠକେଇ।"
+  },
+  "settings": {
+    "message": "ସେଟିଂସ୍"
+  },
+  "onThisPage": {
+    "message": "ଏହି ପୃଷ୍ଠାରେ"
+  },
+  "generalSettings": {
+    "message": "ସାଧାରଣ"
+  },
+  "familiaritySettings": {
+    "message": "ପରିଚିତ ସାଇଟ୍‌ର ନିୟମ"
+  },
+  "familiarityIntro": {
+    "message": "କେବେ ସାଇଟ୍‌କୁ ପରିଚିତ ଧରାଯିବ। ଚେତାବନୀ, ଆଇକନ୍‌ର ରଙ୍ଗ, ଲିଙ୍କ୍ ଯାଞ୍ଚ ଓ ପେଷ୍ଟ ରୋକିବା ଏହି ନିଷ୍ପତ୍ତି ଉପରେ ନିର୍ଭର କରେ।"
+  },
+  "familiarityVisits": {
+    "message": "ଭିଜିଟ୍"
+  },
+  "familiarityVisitsDesc": {
+    "message": "ଆପଣ କେତେ ଥର ସାଇଟ୍ ବ୍ୟବହାର କରିଛନ୍ତି। ପୃଷ୍ଠାରେ କ୍ଲିକ୍, ଟ୍ୟାପ୍, ଟାଇପ୍ କିମ୍ବା ସ୍କ୍ରଲ୍ କଲେ ହିଁ ଗଣାଯାଏ। କେବଳ ଲୋଡ୍ କିମ୍ବା ରିଲୋଡ୍ କଲେ ନୁହେଁ। ମିନିଟେ ଭିତରେ ଯେତେ ଥର ଗଲେ ବି ଗୋଟିଏ।"
+  },
+  "familiarityActiveDays": {
+    "message": "ସକ୍ରିୟ ଦିନ"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "କେତେ ଅଲଗା ଅଲଗା ଦିନ ସାଇଟ୍‌କୁ ଗଲେ। ଗୋଟିଏ ଅପରାହ୍ନରେ ଦଶ ଥର ଗଲେ ବି ଗୋଟିଏ ଦିନ।"
+  },
+  "familiarityAge": {
+    "message": "ପ୍ରଥମ ଭିଜିଟ୍‌ରୁ"
+  },
+  "familiarityVisitsCompact": {
+    "message": "ଅତି କମରେ {n} ଥର ଭିଜିଟ୍"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "ଅତି କମରେ {n} ଦିନ ସକ୍ରିୟ"
+  },
+  "familiarityAgeCompact": {
+    "message": "ପ୍ରଥମ ଭିଜିଟ୍‌ରୁ ଅତି କମରେ {n} ଦିନ"
+  },
+  "familiarityAgeDesc": {
+    "message": "ପ୍ରଥମ ରେକର୍ଡ ହୋଇଥିବା ଭିଜିଟ୍‌ରୁ ବିତିଥିବା ଦିନ।"
+  },
+  "familiarityAtLeastLabel": {
+    "message": "ଅତି କମରେ"
+  },
+  "familiarityVisitsUnit": {
+    "message": "ଥର ଭିଜିଟ୍"
+  },
+  "familiarityDaysUnit": {
+    "message": "ଦିନ"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "ଅତି କମରେ ଦରକାର:"
+  },
+  "familiarityModeLabel": {
+    "message": "କେତୋଟି ସର୍ତ୍ତ ପୂରଣ ହେବା ଦରକାର"
+  },
+  "familiarityModeAll": {
+    "message": "ଚାଲୁ ଥିବା ସବୁ ସର୍ତ୍ତ"
+  },
+  "familiarityModeAny": {
+    "message": "ସେଥିରୁ ଯେକୌଣସି ଗୋଟିଏ"
+  },
+  "familiarityModeAtLeast": {
+    "message": "ନିର୍ଦ୍ଦିଷ୍ଟ ସଂଖ୍ୟକ ସର୍ତ୍ତ"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "ପୂରଣ ହେବାକୁ ଥିବା ସର୍ତ୍ତ ସଂଖ୍ୟା"
+  },
+  "familiarityKeepOne": {
+    "message": "ଅତି କମରେ ଗୋଟିଏ ସର୍ତ୍ତ ଚାଲୁ ରଖିବାକୁ ହେବ।"
+  },
+  "familiarityShowThresholds": {
+    "message": "ପ୍ରତି ସର୍ତ୍ତ ପାଇଁ କ’ଣ ଦରକାର ଦେଖାନ୍ତୁ"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "ସାଇଟ୍‌ର ସଂଖ୍ୟା ପାଖରେ ସର୍ତ୍ତ ପୂରଣ ପାଇଁ ଦରକାରୀ ସଂଖ୍ୟା ଦିଶେ।"
+  },
+  "familiarityFactCheck": {
+    "message": "ସର୍ତ୍ତ"
+  },
+  "familiarityFactValue": {
+    "message": "ଏହି ସାଇଟ୍"
+  },
+  "familiarityFactNeeded": {
+    "message": "ସର୍ବନିମ୍ନ"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "କିଛି ସାଇଟ୍‌ର ତାରିଖ ରେକର୍ଡ ହୋଇନାହିଁ"
+  },
+  "familiarityNeedsImportText": {
+    "message": "ଟି ସାଇଟ୍‌ର ସକ୍ରିୟ ଦିନ କିମ୍ବା ପ୍ରଥମ ଭିଜିଟ୍ ତାରିଖ ନାହିଁ, ତେଣୁ ସେହି ସର୍ତ୍ତ ପୂରଣ ହୁଏ ନାହିଁ। ପୂରା ଇତିହାସ ଇମ୍ପୋର୍ଟ କଲେ ତଥ୍ୟ ମିଳିବ।"
+  },
+  "familiarityNeedsImportLink": {
+    "message": "ଇତିହାସ ଇମ୍ପୋର୍ଟକୁ ଯାଆନ୍ତୁ"
+  },
+  "displaySettings": {
+    "message": "ଟୁଲବାର୍ ଆଇକନ୍"
+  },
+  "displaySettingsPinNote": {
+    "message": "ଉଭୟ ସେଟିଂ ପାଇଁ Visilant ଆଇକନ୍ ବ୍ରାଉଜରର ଟୁଲବାର୍‌ରେ ପିନ୍ କରନ୍ତୁ।"
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "ଏହି ବ୍ରାଉଜରର ମେନୁରେ ଏକ୍ସଟେନ୍ସନ୍ ତଳେ Visilant ଆଇକନ୍ ରହେ। ଉଭୟ ସେଟିଂର ପ୍ରଭାବ ସେଠାରେ ଦିଶେ।"
+  },
+  "dynamicIcon": {
+    "message": "ରଙ୍ଗ ବଦଳୁଥିବା ଆଇକନ୍"
+  },
+  "dynamicIconDesc": {
+    "message": "ଅପରିଚିତ ସାଇଟ୍‌ରେ ଲାଲ୍। ତାହାର ଚେତାବନୀ ବନ୍ଦ କରିଥିଲେ ଧୂସର।"
+  },
+  "showBadge": {
+    "message": "ଆଇକନ୍‌ରେ ସଂଖ୍ୟା"
+  },
+  "badgeContentLabel": {
+    "message": "କେଉଁ ସଂଖ୍ୟା ଦେଖାଇବ"
+  },
+  "badgeContentDesc": {
+    "message": "ଫଳ ଅନୁସାରେ ସଂଖ୍ୟାର ରଙ୍ଗ ବଦଳେ। ଅପରିଚିତ ସାଇଟ୍‌ର ଚେତାବନୀ ବନ୍ଦ ଥିଲେ ଧୂସର ହୁଏ। ପରିଚୟ ନିୟମରେ ବନ୍ଦ ଥିବା ସର୍ତ୍ତ ବାଛିହେବ ନାହିଁ।"
+  },
+  "badgeContentVisits": {
+    "message": "ଭିଜିଟ୍"
+  },
+  "badgeContentActiveDays": {
+    "message": "ସକ୍ରିୟ ଦିନ"
+  },
+  "badgeContentAge": {
+    "message": "ପ୍ରଥମ ଭିଜିଟ୍‌ରୁ"
+  },
+  "badgeContentChecks": {
+    "message": "ପୂରଣ ହୋଇଥିବା ସର୍ତ୍ତ"
+  },
+  "showBadgeDesc": {
+    "message": "ବର୍ତ୍ତମାନର ସାଇଟ୍‌ର ଏକ ସଂଖ୍ୟା ଆଇକନ୍‌ରେ ଦିଶେ।"
+  },
+  "notificationSettings": {
+    "message": "ଚେତାବନୀ"
+  },
+  "showWarningNotification": {
+    "message": "ଚେତାବନୀ ଦେଖାନ୍ତୁ"
+  },
+  "showWarningNotificationDesc": {
+    "message": "କେବଳ ଅପରିଚିତ ସାଇଟ୍‌ରେ ଓ ତଳେ ବାଛିଥିବା ସମୟରେ।"
+  },
+  "notificationStyle": {
+    "message": "ଚେତାବନୀ କେଉଁଠି ଦିଶିବ"
+  },
+  "browserNotifications": {
+    "message": "ସିଷ୍ଟମ୍ ସୂଚନା"
+  },
+  "browserNotificationsDesc": {
+    "message": "ସିଷ୍ଟମ୍ ପୃଷ୍ଠା ବାହାରେ ଦେଖାଏ। କୌଣସି ସାଇଟ୍ ଏଥିରେ ହସ୍ତକ୍ଷେପ କରିପାରେ ନାହିଁ। “ବିରକ୍ତ କରନ୍ତୁ ନାହିଁ” ମୋଡ୍‌ରେ ଏହା ନିରବ ରହେ।"
+  },
+  "inPageNotifications": {
+    "message": "ପୃଷ୍ଠାରେ"
+  },
+  "inPageNotificationsDesc": {
+    "message": "ପୃଷ୍ଠାରେ ହିଁ ଦିଶେ। ସିଷ୍ଟମ୍ ଏହାକୁ ରୋକିପାରେ ନାହିଁ, କିନ୍ତୁ ନକଲି ସାଇଟ୍ ଲୁଚାଇବାକୁ ଚେଷ୍ଟା କରିପାରେ।"
+  },
+  "bothNotifications": {
+    "message": "ଉଭୟ ସ୍ଥାନରେ"
+  },
+  "notificationStylePinNote": {
+    "message": "ଯାହା ବାଛିଲେ ବି Visilant ଆଇକନ୍ ପୃଷ୍ଠା ବାହାରେ ରହେ। ସାଇଟ୍ ତାକୁ ବନ୍ଦ କରିପାରେ ନାହିଁ, ହଟାଇପାରେ ନାହିଁ କି ତା’ ଉପରେ ନକଲି ଆଇକନ୍ ଦେଖାଇପାରେ ନାହିଁ। କମ୍ପ୍ୟୁଟରରେ ଟୁଲବାର୍‌ରେ ପିନ୍ ରଖନ୍ତୁ।"
+  },
+  "databaseManagement": {
+    "message": "ଆପଣଙ୍କ ଡାଟା"
+  },
+  "importing": {
+    "message": "ଇମ୍ପୋର୍ଟ ହେଉଛି…"
+  },
+  "importHistoryIntro": {
+    "message": "ଆପଣ କେଉଁ ସାଇଟ୍ ବ୍ୟବହାର କରନ୍ତି ଜାଣିବାକୁ ଏହି ଡିଭାଇସ୍‌ରେ ହିଁ ବ୍ରାଉଜର ଇତିହାସ ପଢ଼ାଯାଏ। କେଉଁଠିକୁ କିଛି ପଠାଯାଏ ନାହିଁ।"
+  },
+  "importStatusNever": {
+    "message": "ଏଯାଏ କିଛି ଇମ୍ପୋର୍ଟ ହୋଇନାହିଁ। ତଳେ ଆରମ୍ଭ କରନ୍ତୁ।"
+  },
+  "importStatusRunning": {
+    "message": "ଏବେ ଇମ୍ପୋର୍ଟ ଚାଲିଛି।"
+  },
+  "importStatusComplete": {
+    "message": "ତାରିଖ ସହ ପୂରା ଇମ୍ପୋର୍ଟ ହୋଇଛି।"
+  },
+  "importStatusPartial": {
+    "message": "ଭିଜିଟ୍ ସଂଖ୍ୟା ମିଳିଛି। ପ୍ରଥମ ଭିଜିଟ୍ ତାରିଖ ଓ ସକ୍ରିୟ ଦିନ ଯୋଡ଼ିବାକୁ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ।"
+  },
+  "importStatusInterrupted": {
+    "message": "ଇମ୍ପୋର୍ଟ ମଝିରେ ଅଟକିଛି। ପୁଣି ଆରମ୍ଭ କଲେ ଅଟକିଥିବା ଜାଗାରୁ ଆଗେଇବ।"
+  },
+  "importStatusCancelled": {
+    "message": "ସରିବା ପୂର୍ବରୁ ଇମ୍ପୋର୍ଟ ବନ୍ଦ କରାଗଲା। ଭିଜିଟ୍ ଗଣନା ଅଧୁରା ଥାଇପାରେ। ପୁଣି ଚଲାନ୍ତୁ।"
+  },
+  "importStatusFailed": {
+    "message": "ଗତ ଇମ୍ପୋର୍ଟରେ ତ୍ରୁଟି ହୋଇଥିଲା। ପୁଣି ଇମ୍ପୋର୍ଟ କରନ୍ତୁ।"
+  },
+  "importStatusUnsupported": {
+    "message": "ଏହି ବ୍ରାଉଜର ଏକ୍ସଟେନ୍ସନ୍‌କୁ ଇତିହାସ ପଢ଼ିବାକୁ ଦିଏ ନାହିଁ। ତେଣୁ ଇମ୍ପୋର୍ଟ କରିବାକୁ କିଛି ନାହିଁ। ଆପଣ ଯିବା ସହ ସାଇଟ୍ ପରିଚିତ ହେବ।"
+  },
+  "importLastRun": {
+    "message": "ଶେଷ ଇମ୍ପୋର୍ଟ"
+  },
+  "importSitesStored": {
+    "message": "ସାଇଟ୍"
+  },
+  "importHistoryRun": {
+    "message": "ଇତିହାସ ପୁଣି ଇମ୍ପୋର୍ଟ କରନ୍ତୁ"
+  },
+  "importHistoryFirstRun": {
+    "message": "ଇତିହାସ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ"
+  },
+  "importHistoryRunDesc": {
+    "message": "ପୁଣି କଲେ ଗଣନା ମିଳାଯାଏ, ଯୋଡ଼ାଯାଏ ନାହିଁ। ବଡ଼ ଇତିହାସ ପାଇଁ ସମୟ ଲାଗେ। ରଦ୍ଦ କଲେ ବି ପଢ଼ା ହୋଇଥିବା ତଥ୍ୟ ରହିବ।"
+  },
+  "statsUnknown": {
+    "message": "ରେକର୍ଡ ନାହିଁ"
+  },
+  "statsNoneYet": {
+    "message": "କିଛି ନାହିଁ"
+  },
+  "statsImportHint": {
+    "message": "ଏହା ପାଇବା ପାଇଁ ବ୍ରାଉଜର ଇତିହାସ ଇମ୍ପୋର୍ଟ କରନ୍ତୁ"
+  },
+  "untrackedHostBadge": {
+    "message": "ଗଣାଯାଏ ନାହିଁ"
+  },
+  "untrackedHostTitle": {
+    "message": "ଏଠି ଭିଜିଟ୍ ଗଣାଯାଏ ନାହିଁ"
+  },
+  "untrackedHostText": {
+    "message": "localhost କିମ୍ବା printer.lan ପରି ନାମ ଗୋଟିଏ ନେଟୱାର୍କରେ ଚାଲେ। ଇଣ୍ଟରନେଟ୍‌ରେ କେହି ଏହାକୁ ପଞ୍ଜୀକରଣ କରିପାରିବେ ନାହିଁ, ତେଣୁ ଏହା ଆଉ ଏକ ସାଇଟ୍‌ର ନକଲ ହୋଇପାରିବ ନାହିଁ। Visilant ଏଠି ଭିଜିଟ୍ ଗଣେ ନାହିଁ କି ଚେତାବନୀ ଦିଏ ନାହିଁ।"
+  },
+  "untrackedIpBadge": {
+    "message": "IP ଠିକଣା"
+  },
+  "untrackedIpTitle": {
+    "message": "ଏହା IP ଠିକଣା, ଡୋମେନ୍ ନାମ ନୁହେଁ"
+  },
+  "untrackedIpText": {
+    "message": "ଘରର ରାଉଟର ପରି ଘରୋଇ ନେଟୱାର୍କର ଠିକଣା। ଇଣ୍ଟରନେଟ୍‌ରେ କେହି ଏହାର ମାଲିକ ହୋଇପାରିବେ ନାହିଁ, ତେଣୁ Visilant ଏଠି ଭିଜିଟ୍ ଗଣେ ନାହିଁ କି ଚେତାବନୀ ଦିଏ ନାହିଁ।"
+  },
+  "resetData": {
+    "message": "ଡାଟା ରିସେଟ୍ କରନ୍ତୁ"
+  },
+  "visitsInfo": {
+    "message": "ସାଇଟ୍ ଭିଜିଟ୍‌ର ସବୁ ତଥ୍ୟ"
+  },
+  "allSettings": {
+    "message": "ସବୁ ସେଟିଂସ୍"
+  },
+  "resetSelectedData": {
+    "message": "ବାଛିଥିବା ଡାଟା ରିସେଟ୍ କରନ୍ତୁ"
+  },
+  "confirmReset": {
+    "message": "ରିସେଟ୍ ନିଶ୍ଚିତ କରନ୍ତୁ"
+  },
+  "confirmResetMessage": {
+    "message": "ତଳେ ଥିବା ଡାଟା ନିଶ୍ଚୟ ରିସେଟ୍ କରିବେ କି?"
+  },
+  "cannotBeUndone": {
+    "message": "ଏହାକୁ ପୂର୍ବ ପରି କରିହେବ ନାହିଁ"
+  },
+  "cancel": {
+    "message": "ରଦ୍ଦ କରନ୍ତୁ"
+  },
+  "reset": {
+    "message": "ରିସେଟ୍ କରନ୍ତୁ"
+  },
+  "languageSettings": {
+    "message": "ଭାଷା ସେଟିଂସ୍"
+  },
+  "selectLanguage": {
+    "message": "ଭାଷା ବାଛନ୍ତୁ"
+  },
+  "languageEnglish": {
+    "message": "ଇଂରାଜୀ"
+  },
+  "languageRussian": {
+    "message": "ରୁଷୀୟ"
+  },
+  "languageUkrainian": {
+    "message": "ୟୁକ୍ରେନୀୟ"
+  },
+  "showInputWarning": {
+    "message": "ଟାଇପ୍ କିମ୍ବା ପେଷ୍ଟ କଲାବେଳେ"
+  },
+  "showInputWarningDesc": {
+    "message": "ପାସୱାର୍ଡ, କାର୍ଡ ନମ୍ବର କିମ୍ବା କୋଡ୍ ଭୁଲ୍ ସାଇଟ୍‌କୁ ଯିବାରୁ ରୋକିବାକୁ ଚେତାବନୀ ଦେବାର ଶେଷ ସୁଯୋଗ।"
+  },
+  "showCopyWarning": {
+    "message": "ଆପଣ କିମ୍ବା ଆପଣଙ୍କ ପାଇଁ ସାଇଟ୍ କିଛି କପି କଲେ"
+  },
+  "showCopyWarningDesc": {
+    "message": "ଆପଣ ବାଛିଥିବା ଜିନିଷ ବଦଳରେ କ୍ଲିପ୍‌ବୋର୍ଡକୁ ଟର୍ମିନାଲ୍ କମାଣ୍ଡ ପରି ଅନ୍ୟ କିଛି ଆସିପାରେ। ବଟନ୍ ଦବାଇଲେ ସାଇଟ୍ ନିଜେ କିଛି କପି କଲେ ବି ଏହା ଲାଗୁ ହୁଏ।"
+  },
+  "bothWarningTriggers": {
+    "message": "ଉଭୟ କ୍ଷେତ୍ରରେ"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "ଅପରିଚିତ ସାଇଟ୍‌ରେ ପେଷ୍ଟ ରୋକନ୍ତୁ"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "ଠିକଣା ଦେଖିବାକୁ ପ୍ରଥମ ଥର ପେଷ୍ଟ ରୋକାଯାଏ। ଅନୁମତି ଦେଇ ପୁଣି ପେଷ୍ଟ କରନ୍ତୁ। ଏହି ପୃଷ୍ଠାରେ ପୁଣି ପଚରାଯିବ ନାହିଁ। ଉପର ଚେତାବନୀ ବନ୍ଦ ଥିଲେ ବି ଏହା ଚାଲେ।"
+  },
+  "pasteInterceptTitle": {
+    "message": "ପେଷ୍ଟ ରୋକାଗଲା"
+  },
+  "pasteInterceptMessage": {
+    "message": "କିଛି ପେଷ୍ଟ ହୋଇନାହିଁ। ଏହା ଅପରିଚିତ ସାଇଟ୍। ପାସୱାର୍ଡ, କାର୍ଡ ନମ୍ବର କିମ୍ବା କୋଡ୍ ହେଲେ ପ୍ରଥମେ ଦେଖନ୍ତୁ ଏହା ଆପଣ ଖୋଲିବାକୁ ଚାହିଁଥିବା ସାଇଟ୍ ତ।"
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "“ପେଷ୍ଟ କରିବାକୁ ଦିଅନ୍ତୁ” ଦବାଇ ପୁଣି ପେଷ୍ଟ କରନ୍ତୁ। ଏହି ପୃଷ୍ଠାରେ ପୁଣି ପଚରାଯିବ ନାହିଁ।"
+  },
+  "pasteInterceptAllow": {
+    "message": "ପେଷ୍ଟ କରିବାକୁ ଦିଅନ୍ତୁ"
+  },
+  "pasteInterceptCancel": {
+    "message": "ପେଷ୍ଟ କରନ୍ତୁ ନାହିଁ"
+  },
+  "pasteInterceptReveal": {
+    "message": "ବିଷୟବସ୍ତୁ ଦେଖାନ୍ତୁ"
+  },
+  "pasteInterceptHide": {
+    "message": "ବିଷୟବସ୍ତୁ ଲୁଚାନ୍ତୁ"
+  },
+  "pasteInterceptChars": {
+    "message": "ଅକ୍ଷର"
+  },
+  "pasteInterceptKindText": {
+    "message": "ଲେଖା"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "ୱେବ୍ ଠିକଣା"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "ଇମେଲ୍ ଠିକଣା"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "ଅଙ୍କ, ଯେପରି କାର୍ଡ ନମ୍ବର କିମ୍ବା କୋଡ୍"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "କେବେ ଚେତାବନୀ ଦେବ"
+  },
+  "currentDomain": {
+    "message": "ଏହି ଠିକଣା"
+  },
+  "checkedDomain": {
+    "message": "ଯାଞ୍ଚ ହୋଇଥିବା ଠିକଣା"
+  },
+  "baseDomain": {
+    "message": "ସାଇଟ୍"
+  },
+  "relatedDomains": {
+    "message": "ଏହି ସାଇଟ୍‌ର ଠିକଣା"
+  },
+  "foldTotal": {
+    "message": "ମୋଟ"
+  },
+  "foldMax": {
+    "message": "ସର୍ବାଧିକ"
+  },
+  "familySummaryTitle": {
+    "message": "ଏହି ସାଇଟ୍‌ର ସବୁ ଠିକଣା ମିଶି"
+  },
+  "shortenerHostNotice": {
+    "message": "ଲିଙ୍କ୍ ଛୋଟ କରିବା ସେବା। ଏହାର ଲିଙ୍କ୍ ଯେକୌଣସି ସାଇଟ୍‌କୁ ଯାଇପାରେ। ଏଠିକା ଭିଜିଟ୍ ଇତିହାସରୁ ଲିଙ୍କ୍ କେଉଁଠିକୁ ଯିବ ଜଣାପଡ଼େ ନାହିଁ।"
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "ଏହି ସାଇଟ୍‌ରେ ଆଉ କିଛି ରେକର୍ଡ ନାହିଁ।"
+  },
+  "listNumberLabel": {
+    "message": "ସଂଖ୍ୟା"
+  },
+  "listShowLabel": {
+    "message": "ଦେଖାନ୍ତୁ"
+  },
+  "listSortLabel": {
+    "message": "କ୍ରମ"
+  },
+  "sortByName": {
+    "message": "ନାମ"
+  },
+  "sortToName": {
+    "message": "ନାମ ଅନୁସାରେ ସଜାନ୍ତୁ। ଏବେ ଦେଖାଯାଉଥିବା ସଂଖ୍ୟା କ୍ରମରେ ଅଛି"
+  },
+  "sortToNumber": {
+    "message": "ଦେଖାଯାଉଥିବା ସଂଖ୍ୟା କ୍ରମରେ ସଜାନ୍ତୁ। ଏବେ ନାମ କ୍ରମରେ ଅଛି"
+  },
+  "firstVisitOn": {
+    "message": "ପ୍ରଥମ ଭିଜିଟ୍ ତାରିଖ"
+  },
+  "sortOrderToAsc": {
+    "message": "ସାନରୁ ବଡ଼ କ୍ରମରେ ସଜାନ୍ତୁ। ଏବେ ବଡ଼ରୁ ସାନ"
+  },
+  "sortOrderToDesc": {
+    "message": "ବଡ଼ରୁ ସାନ କ୍ରମରେ ସଜାନ୍ତୁ। ଏବେ ସାନରୁ ବଡ଼"
+  },
+  "caseToUpper": {
+    "message": "ବଡ଼ ଅକ୍ଷର ଦେଖାନ୍ତୁ। ଏବେ ସାନ"
+  },
+  "caseToLower": {
+    "message": "ସାନ ଅକ୍ଷର ଦେଖାନ୍ତୁ। ଏବେ ବଡ଼"
+  },
+  "punycodeShowAscii": {
+    "message": "କୋଡ୍ ରୂପ (Punycode) ଦେଖାନ୍ତୁ। ଏବେ ପଢ଼ିହେବା ରୂପ"
+  },
+  "punycodeShowUnicode": {
+    "message": "ପଢ଼ିହେବା ରୂପ ଦେଖାନ୍ତୁ। ଏବେ କୋଡ୍ ରୂପ (Punycode)"
+  },
+  "domainOriginal": {
+    "message": "ପଢ଼ିହେବା ରୂପ"
+  },
+  "domainPunycode": {
+    "message": "କୋଡ୍ ରୂପ (Punycode)"
+  },
+  "current": {
+    "message": "ବର୍ତ୍ତମାନର"
+  },
+  "noVisitData": {
+    "message": "ଏହି ସାଇଟ୍‌ରେ ଏଯାଏ ଭିଜିଟ୍ ରେକର୍ଡ ନାହିଁ।"
+  },
+  "visitWebsite": {
+    "message": "ସାଇଟ୍ ବିଷୟରେ Visilant କ’ଣ ଜାଣେ ଦେଖିବାକୁ ସାଇଟ୍ ଖୋଲନ୍ତୁ"
+  },
+  "logoAlt": {
+    "message": "Visilant ଲୋଗୋ"
+  },
+  "tamperingMessage": {
+    "message": "ଏହି ପୃଷ୍ଠା Visilant ଚେତାବନୀ ଲୁଚାଇବାକୁ ଚେଷ୍ଟା କରିଛି। ନକଲି ସାଇଟ୍ ଏପରି କରେ। ଅସଲି ସାଇଟ୍‌ରେ ଭୁଲ୍‌ରେ ବି ହୋଇପାରେ। କିଛି ଟାଇପ୍ କରିବା ପୂର୍ବରୁ ବ୍ରାଉଜର ଟୁଲବାର୍ କିମ୍ବା ଏକ୍ସଟେନ୍ସନ୍ ମେନୁରୁ Visilant ଖୋଲି ସାଇଟ୍ ଯାଞ୍ଚ କରନ୍ତୁ।"
+  },
+  "linkSafetySettings": {
+    "message": "ଲିଙ୍କ୍ ଯାଞ୍ଚ"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "ଖୋଲିବା ଆଗରୁ ଲିଙ୍କ୍ କେଉଁଠିକୁ ନିଏ ଦେଖାଏ।"
+  },
+  "linkSafetyEnabled": {
+    "message": "ଲିଙ୍କ୍ ଯାଞ୍ଚ କରନ୍ତୁ"
+  },
+  "linkTooltipTrigger": {
+    "message": "ଲିଙ୍କ୍ ଯାଞ୍ଚ କେବେ ଦେଖାଇବ"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "ପଏଣ୍ଟର ରଖିଲେ"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "ଲିଙ୍କ୍ ଉପରେ ପଏଣ୍ଟର ଅଟକିଲେ ଦିଶେ। ଛୋଟ ଲିଙ୍କ୍‌କୁ ତୁରନ୍ତ ଅନୁସରଣ କରିବା ଚାଲୁ ଥିଲେ ସେତେବେଳେ ଅନୁରୋଧ ଯାଏ।"
+  },
+  "linkHoverDelay": {
+    "message": "ଯାଞ୍ଚ ଦିଶିବା ପୂର୍ବରୁ ଅପେକ୍ଷା"
+  },
+  "linkHoverDelayDesc": {
+    "message": "ଲିଙ୍କ୍ ଉପରେ ପଏଣ୍ଟର କେତେ ସମୟ ରଖିବେ।"
+  },
+  "linkHoverDelaySeconds": {
+    "message": "ସେ."
+  },
+  "linkHoverDelayInstant": {
+    "message": "ତୁରନ୍ତ"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "ରାଇଟ୍ କ୍ଲିକ୍ କଲେ (ପ୍ରସଙ୍ଗ ମେନୁ)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "ଲିଙ୍କ୍‌ରେ ରାଇଟ୍ କ୍ଲିକ୍ କଲେ ମେନୁରେ “ଏହି ଲିଙ୍କ୍ ଯାଞ୍ଚ କରନ୍ତୁ” ଦିଶେ।"
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "ଫୋନ୍‌ରେ ଲିଙ୍କ୍ ଉପରେ ରଖିବାକୁ ପଏଣ୍ଟର ନଥିବାରୁ ଏହା ଉପଲବ୍ଧ ନାହିଁ।"
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android ପାଇଁ Firefox ରେ ଦବାଇ ରଖିଲେ ଖୋଲୁଥିବା ମେନୁରେ ଏକ୍ସଟେନ୍ସନ୍ ବିକଳ୍ପ ଯୋଡ଼ିପାରେ ନାହିଁ।"
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "ଏହି ଡିଭାଇସ୍‌ରେ ପଏଣ୍ଟର କିମ୍ବା ରାଇଟ୍ କ୍ଲିକ୍ ନାହିଁ। କେବଳ ରୋକାଯାଇଥିବା ଲିଙ୍କ୍‌ର ଯାଞ୍ଚ ଦିଶେ। କେଉଁ ଲିଙ୍କ୍ ରୋକିବେ ତଳେ ବାଛନ୍ତୁ।"
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "ଦବାଇ ରଖିଲେ ଖୋଲୁଥିବା ମେନୁରେ ବିକଳ୍ପ ଯୋଡ଼ିବାକୁ ଏହି ବ୍ରାଉଜର ଏକ୍ସଟେନ୍ସନ୍‌କୁ ଦିଏ ନାହିଁ। ତେଣୁ ଲିଙ୍କ୍ ଉପରେ ପଏଣ୍ଟର ରଖିଲେ ଯାଞ୍ଚ ଦିଶେ।"
+  },
+  "linkShowVisitCount": {
+    "message": "ଲିଙ୍କ୍ ଯାଞ୍ଚରେ ପରିଚୟର ତଥ୍ୟ ଦେଖାନ୍ତୁ"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "ଫଳ ସହ ଭିଜିଟ୍, ସକ୍ରିୟ ଦିନ ଓ ପ୍ରଥମ ଭିଜିଟ୍‌ରୁ ବିତିଥିବା ଦିନ କେବେ ଦେଖାଇବ।"
+  },
+  "linkShowVisitCountAlways": {
+    "message": "ସବୁବେଳେ"
+  },
+  "linkShowVisitCountNever": {
+    "message": "କେବେ ନୁହେଁ"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "କେବଳ ଅପରିଚିତ ସାଇଟ୍ ପାଇଁ"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "କେବଳ ପରିଚିତ ସାଇଟ୍ ପାଇଁ"
+  },
+  "linkShortUrlSection": {
+    "message": "ଛୋଟ ଲିଙ୍କ୍"
+  },
+  "linkShortUrlModeOff": {
+    "message": "କେବେ ଅନୁସରଣ କରନ୍ତୁ ନାହିଁ"
+  },
+  "linkShortUrlModeButton": {
+    "message": "ବଟନ୍ ଦବାଇଲେ ଅନୁସରଣ କରନ୍ତୁ"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "ଲିଙ୍କ୍ ଯାଞ୍ଚରେ ବଟନ୍ ଦବାଇବା ଯାଏ ଅନୁରୋଧ ଯାଏ ନାହିଁ।"
+  },
+  "linkShortUrlModeAuto": {
+    "message": "ତୁରନ୍ତ ଅନୁସରଣ କରନ୍ତୁ"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "ଆପଣ ଦେଖୁଥିବା ପ୍ରତି ଛୋଟ ଲିଙ୍କ୍‌ର ବାଟରେ ଶେଷ ସାଇଟ୍ ସହ ସବୁ ସାଇଟ୍‌କୁ ତୁରନ୍ତ ଅନୁରୋଧ ଯାଏ, କ୍ଲିକ୍ ନ କଲେ ବି।"
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "ସାଇଟ୍ ନାମ ସହ ଗନ୍ତବ୍ୟର ପୂରା ଠିକଣା ଦେଖାନ୍ତୁ"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "ବାଟର ପ୍ରତି ପଦକ୍ଷେପ ଦେଖାନ୍ତୁ"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "ଜଣାଶୁଣା ଛୋଟ ଲିଙ୍କ୍ ସହ ଯେକୌଣସି ଲିଙ୍କ୍ ଅନୁସରଣ କରିବାର ସୁଯୋଗ ଦିଅନ୍ତୁ"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "ମୂଳ ତାଲିକାରୁ କୌଣସି ସେବା ଛାଡ଼ି ଯାଇଥିଲେ କାମ ଦିଏ। “ତୁରନ୍ତ ଅନୁସରଣ କରନ୍ତୁ” ବାଛିଲେ ଦେଖୁଥିବା ପ୍ରତି ଲିଙ୍କ୍‌କୁ ଅନୁରୋଧ ଯିବ।"
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "ଲିଙ୍କ୍ ଛୋଟ କରିବା ସେବାର ତାଲିକା"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ ଠିକଣା, ଯେଉଁଠି ସେବାଗୁଡ଼ିକର ସାଧା ଟେକ୍ସଟ୍ ତାଲିକା ଥିବ। ବଟନ୍ ଦବାଇଲେ ଡାଉନଲୋଡ୍ ହେବ।"
+  },
+  "linkScopeMode": {
+    "message": "କେଉଁଠି ଚାଲୁ ରହିବ"
+  },
+  "linkScopeModeDesc": {
+    "message": "ଲିଙ୍କ୍ କେଉଁଠି ଯାଞ୍ଚ ହେବ। ଅପ୍ରତ୍ୟାଶିତ ଲିଙ୍କ୍ ଯେକୌଣସି ଜାଗାରେ ଆସିପାରେ, ତେଣୁ ସବୁ ସାଇଟ୍‌ରେ ଯାଞ୍ଚ କରିବା ଭଲ।"
+  },
+  "linkScopeEverywhere": {
+    "message": "ସବୁ ସାଇଟ୍‌ରେ"
+  },
+  "linkScopeWhitelist": {
+    "message": "କେବଳ ଏହି ସାଇଟ୍‌ଗୁଡ଼ିକରେ"
+  },
+  "linkScopeBlacklist": {
+    "message": "ଏହି ସାଇଟ୍‌ଗୁଡ଼ିକ ଛାଡ଼ି ସବୁଠି"
+  },
+  "linkScopeDomains": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ ଡୋମେନ୍"
+  },
+  "linkScopeDomainsNote": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ। ସବ୍‌ଡୋମେନ୍ ମଧ୍ୟ ସାମିଲ।"
+  },
+  "linkTooltipFamiliar": {
+    "message": "ପରିଚିତ ସାଇଟ୍"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "ଅପରିଚିତ ସାଇଟ୍"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "କେବେ ଯାଇନାହାନ୍ତି"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "ଲିଙ୍କ୍ ଗୋଟିଏ ସାଇଟ୍ ଦେଖାଏ କିନ୍ତୁ ଅନ୍ୟ ସାଇଟ୍‌କୁ ନିଏ।"
+  },
+  "linkTooltipShowsDomain": {
+    "message": "ଦେଖାଏ"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "ନିଏ"
+  },
+  "addressMeantToReadAs": {
+    "message": "ପଢ଼ିଲେ ଏପରି ଲାଗେ"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ ଆଗରେ ଭ୍ରମ ସୃଷ୍ଟି କରୁଥିବା ନାମ, ଅଣଦେଖା କରନ୍ତୁ"
+  },
+  "domainMarkerIpHost": {
+    "message": "IP ଠିକଣା, ଡୋମେନ୍ ନାମ ନୁହେଁ"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} ରେ ଯେକେହି ସାଇଟ୍ ତିଆରି କରିପାରିବେ। ଏହି ସାଇଟ୍ ପ୍ଲାଟଫର୍ମ ନିଜେ ଚଳାଏ ନାହିଁ।"
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} ପରି ଦେଖାଯାଉଛି କିନ୍ତୁ ଅସଲି ସାଇଟ୍ ହେଲା {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "ସବ୍‌ଡୋମେନ୍‌ର ବହୁତ ସ୍ତର"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "ଠିକଣାର ଗୋଟିଏ ଅଂଶରେ ଭିନ୍ନ ଭିନ୍ନ ଲିପି"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "ସବୁ ଅକ୍ଷର ଲାଟିନ୍ ପରି ଦିଶୁଥିବା {alphabet} ଲିପିର"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "ପଢ଼ିଲେ ଲାଟିନ୍ ନାମ ଲାଗେ, କିନ୍ତୁ ଠିକଣା ଭିନ୍ନ।"
+  },
+  "domainMarkerNonLatin": {
+    "message": "ଲାଟିନ୍ ଲିପିର {ending} ପୂର୍ବରୁ {alphabet} ଲିପିରେ {name} ଅଛି"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{endingAlphabet} ଲିପିର {ending} ପୂର୍ବରୁ {alphabet} ଲିପିରେ {name} ଅଛି"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "ଅନ୍ୟ ଲିପିର {ending} ପୂର୍ବରୁ {alphabet} ଲିପିରେ {name} ଅଛି"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "Visilant ଅନୁସାରେ ନାମ ଓ ଶେଷ ଅଂଶ ଏକା ଲିପିରେ ଲେଖା ହେବା କଥା।"
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "Visilant ଅନୁସାରେ {alphabet} ଲିପିରେ ଲେଖା ନାମର ଶେଷ ଅଂଶ ବି ସେହି ଲିପିରେ ଥିବା କଥା, ଯେପରି {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "ସିରିଲିକ୍"
+  },
+  "scriptGreek": {
+    "message": "ଗ୍ରୀକ୍"
+  },
+  "scriptArmenian": {
+    "message": "ଆର୍ମେନୀୟ"
+  },
+  "scriptGeorgian": {
+    "message": "ଜର୍ଜୀୟ"
+  },
+  "scriptHebrew": {
+    "message": "ହିବ୍ରୁ"
+  },
+  "scriptArabic": {
+    "message": "ଆରବୀ"
+  },
+  "scriptDevanagari": {
+    "message": "ଦେବନାଗରୀ"
+  },
+  "scriptBengali": {
+    "message": "ବଙ୍ଗଳା"
+  },
+  "scriptThai": {
+    "message": "ଥାଇ"
+  },
+  "scriptCjk": {
+    "message": "ଚୀନା, ଜାପାନୀ କିମ୍ବା କୋରିଆନ୍"
+  },
+  "scriptOther": {
+    "message": "ଅଣଲାଟିନ୍"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "ପରିଚିତ ସାଇଟ୍"
+  },
+  "lookalikeWhoProvider": {
+    "message": "ଜଣାଶୁଣା ଇମେଲ୍ ସେବା"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "{who} {site} ପରି ଦେଖାଇବାକୁ କିଛି ଅକ୍ଷର ବଦଳରେ ଏକାଭଳି ଦିଶୁଥିବା ଅକ୍ଷର ରଖାଯାଇଥାଇପାରେ"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "{who} {site} ପରି ଦେଖାଇବାକୁ ଗୋଟିଏ ଦୁଇଟି ଅକ୍ଷର ବଦଳାଯାଇଥାଇପାରେ"
+  },
+  "lookalikeReasonContains": {
+    "message": "{who} {site} ପରି ଦେଖାଇବାକୁ ଅଧିକ ଲେଖା ଯୋଡ଼ାଯାଇଥାଇପାରେ"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "{who} {site} ପରି ଦେଖାଯାଇଥାଇପାରେ କିନ୍ତୁ ଅସଲି ସାଇଟ୍ ହେଲା {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "{who} {site} ପରି ଦେଖାଇବାକୁ ସେହି ନାମର ଶେଷ ଅଂଶ ବଦଳାଯାଇଥାଇପାରେ"
+  },
+  "verdictUnchecked": {
+    "message": "ଯାଞ୍ଚ ହୋଇନାହିଁ"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "ଲିଙ୍କ୍ ଯାଞ୍ଚ ହୋଇନାହିଁ"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ଏବେ ସାଇଟ୍ ଯାଞ୍ଚ କରିପାରିଲା ନାହିଁ। ଆପଣ ପୂର୍ବରୁ ଆସିଛନ୍ତି କି ନାହିଁ କହିହେବ ନାହିଁ। ପୃଷ୍ଠା ପୁଣି ଲୋଡ୍ କଲେ ସାଧାରଣତଃ ଠିକ୍ ହୁଏ।"
+  },
+  "linkInterceptOpen": {
+    "message": "ଲିଙ୍କ୍ ଖୋଲନ୍ତୁ"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "ନୂଆ ଟ୍ୟାବ୍‌ରେ ଖୋଲନ୍ତୁ"
+  },
+  "linkInterceptAllowLink": {
+    "message": "ଏହି ଲିଙ୍କ୍‌କୁ ଅନୁମତି ଦିଅନ୍ତୁ"
+  },
+  "mismatchVisitsHidden": {
+    "message": "ସେଟିଂ ଅନୁସାରେ ଲୁଚିଛି"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "ଆପଣଙ୍କ ସ୍ଥାନୀୟ ନେଟୱାର୍କକୁ ଲିଙ୍କ୍"
+  },
+  "linkInterceptLocalHint": {
+    "message": "ଏହି ଲିଙ୍କ୍ ଇଣ୍ଟରନେଟ୍ ସାଇଟ୍ ବଦଳରେ ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟର କିମ୍ବା ନେଟୱାର୍କର ରାଉଟର ପରି ଡିଭାଇସ୍‌କୁ ଯାଏ। ୱେବ୍ ପୃଷ୍ଠା ଏପରି ଲିଙ୍କ୍‌ରେ ତାହାର ସେଟିଂ ବଦଳାଇପାରେ।"
+  },
+  "linkInterceptTitle": {
+    "message": "ଆଗରେ ଅପରିଚିତ ସାଇଟ୍"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "ଛୋଟ ଲିଙ୍କ୍"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "ଲିଙ୍କ୍ ଯାଞ୍ଚ"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "ପରିଚିତ ସାଇଟ୍‌କୁ ଯିବାକୁ ଚାହିଁଥିଲେ ଏହା ପାସୱାର୍ଡ କିମ୍ବା ଟଙ୍କା ଚୋରି ପାଇଁ ତିଆରି ନକଲି ସାଇଟ୍ ହୋଇପାରେ। ସବୁବେଳେ ଯେପରି କରନ୍ତି, ବୁକମାର୍କରୁ କିମ୍ବା ଠିକଣା ଟାଇପ୍ କରି ଖୋଲନ୍ତୁ।"
+  },
+  "linkInterceptDomainInfo": {
+    "message": "ସାଇଟ୍ ବିବରଣୀ"
+  },
+  "linkInterceptContinue": {
+    "message": "ତଥାପି ଖୋଲନ୍ତୁ"
+  },
+  "linkInterceptStatus": {
+    "message": "ସ୍ଥିତି"
+  },
+  "linkTooltipDestination": {
+    "message": "ଗନ୍ତବ୍ୟ"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "ନୂଆ ଟ୍ୟାବ୍‌ରେ ସାଇଟ୍ ବିବରଣୀ"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "ଏହି ଲିଙ୍କ୍ ଯାଞ୍ଚ କରନ୍ତୁ"
+  },
+  "linkTooltipShortener": {
+    "message": "ଛୋଟ ଲିଙ୍କ୍"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "ପ୍ରକୃତ ଗନ୍ତବ୍ୟ"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "ଲିଙ୍କ୍ ଅନୁସରଣ ହେଉଛି…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "ଏହି ଲିଙ୍କ୍ ଆପଣଙ୍କ ନେଟୱାର୍କର ରାଉଟର କିମ୍ବା କମ୍ପ୍ୟୁଟରକୁ ଯାଏ। Visilant ସେଠାରେ ଅଟକେ, ତେଣୁ ଶେଷ ଗନ୍ତବ୍ୟ ଅଜଣା।"
+  },
+  "linkTooltipResolveError": {
+    "message": "ଲିଙ୍କ୍ କେଉଁଠିକୁ ଯାଏ ଜଣାପଡ଼ିଲା ନାହିଁ"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant ଅନୁସରଣ କଲା ପରେ ଲିଙ୍କ୍ ସେହି ସାଇଟ୍‌ରେ ରହିଲା।"
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "ଛୋଟ ଲିଙ୍କ୍‌ର ଗନ୍ତବ୍ୟ ମିଳିଲା ନାହିଁ। ଏହା ଅଚଳ ଥାଇପାରେ କିମ୍ବା ସେବା ଯାଞ୍ଚ ରୋକିଥାଇପାରେ।"
+  },
+  "linkResolveTry": {
+    "message": "ଗନ୍ତବ୍ୟ ଖୋଜନ୍ତୁ"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "ଛୋଟ ଲିଙ୍କ୍ ଅନୁସରଣ କଲେ ଶେଷ ସାଇଟ୍ ସହ ବାଟର ସବୁ ସାଇଟ୍‌କୁ ଅନୁରୋଧ ଯାଏ। ସମସ୍ତେ ଆପଣଙ୍କ ଇଣ୍ଟରନେଟ୍ ଠିକଣାରୁ ଭିଜିଟ୍ ଦେଖନ୍ତି। ଥରେ ଚାଲୁଥିବା ଲିଙ୍କ୍ ଆଉ ନ ଚାଲିପାରେ। ପୃଷ୍ଠା ଦିଶେ ନାହିଁ କି ସ୍କ୍ରିପ୍ଟ ଚାଲେ ନାହିଁ।"
+  },
+  "linkTooltipRetryResolve": {
+    "message": "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "ଲିଙ୍କ୍‌ର ପ୍ରକୃତ ଗନ୍ତବ୍ୟ ଲୁଚିଛି।"
+  },
+  "linkTooltipRedirectChain": {
+    "message": "ବାଟର ପଦକ୍ଷେପ"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "ସମ୍ଭବତଃ"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant ସାଇନ୍ ଇନ୍ ନ କରି ଲିଙ୍କ୍ ଖୋଲିଛି। ସାଇନ୍ ଇନ୍ କଲେ ସାଇଟ୍ ଅଲଗା ପୃଷ୍ଠା ଦେଖାଇପାରେ, ତେଣୁ ଆପଣ ଅନ୍ୟ ଜାଗାରେ ପହଞ୍ଚିପାରନ୍ତି। କିଛି ପୃଷ୍ଠା ଅସଲି ବ୍ରାଉଜରରେ ଖୋଲିଲେ ହିଁ ଆଗକୁ ପଠାଏ। Visilant ଏପରି ଖୋଲେ ନାହିଁ।"
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "ଲିଙ୍କ୍ ଛୋଟ କରିବା ସେବା ଭାବେ ଚିହ୍ନିତ କରନ୍ତୁ"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "ଆପଣଙ୍କ ଲିଙ୍କ୍ ଛୋଟ କରିବା ସେବା"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ। ସବ୍‌ଡୋମେନ୍ ସହ ମୂଳ ତାଲିକାରେ ଯୋଡ଼ାଯିବ।"
+  },
+  "antiTamperingSettings": {
+    "message": "ହସ୍ତକ୍ଷେପରୁ ସୁରକ୍ଷା"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "ପୃଷ୍ଠା Visilant ଚେତାବନୀ ଲୁଚାଇଲେ ଜଣାଏ। ଭୁଲ୍ ସଙ୍କେତ ଦେଉଥିବା ଅସଲି ସାଇଟ୍ ତଳେ ଯୋଡ଼ିପାରିବେ। ପରେ ସେମାନେ ଆପଣଙ୍କ ଅଜାଣତରେ ଚେତାବନୀ ଲୁଚାଇପାରିବେ। ନିଶ୍ଚିତ ଥିଲେ ହିଁ ଯୋଡ଼ନ୍ତୁ।"
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "ବାଦ୍ ଦିଆଯାଇଥିବା ଡୋମେନ୍"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ। ସବ୍‌ଡୋମେନ୍ ସହ ଏହି ସାଇଟ୍‌ଗୁଡ଼ିକରେ ହସ୍ତକ୍ଷେପରୁ ସୁରକ୍ଷା ବନ୍ଦ।"
+  },
+  "antiTamperingProtected": {
+    "message": "ସାଇଟ୍ Visilant ଚେତାବନୀ ଲୁଚାଉଛି କି ନାହିଁ ନଜର ରଖାଯାଇଛି"
+  },
+  "antiTamperingNotProtected": {
+    "message": "ସାଇଟ୍ Visilant ଚେତାବନୀ ଲୁଚାଉଛି କି ନାହିଁ ନଜର ରଖାଯାଇନାହିଁ"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "ବନ୍ଦ କରନ୍ତୁ"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "ଚାଲୁ କରନ୍ତୁ"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "ପୃଷ୍ଠା ଚେତାବନୀ ଲୁଚାଉଛି କି ନାହିଁ Visilant ନଜର ରଖେ। ନକଲି ସାଇଟ୍ ଏପରି କରିପାରେ।"
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant ନଜର ରଖିଛି। ଚେତାବନୀ ଲୁଚାଇଲେ ଆପଣ ଜାଣିବେ। ଭଲ ଭାବେ ଚିହ୍ନିଥିବା ସାଇଟ୍‌ରେ ଭୁଲ୍ ସଙ୍କେତ ଆସିଲେ ହିଁ ବନ୍ଦ କରନ୍ତୁ। ନକଲି ସାଇଟ୍ ବି ଆପଣ ଏହା ବନ୍ଦ କରନ୍ତୁ ବୋଲି ଚାହିଁବ।"
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ନଜର ରଖିନାହିଁ, ତେଣୁ ସାଇଟ୍ ଚେତାବନୀ ଲୁଚାଇଲେ ଜଣାପଡ଼ିବ ନାହିଁ। ଭୁଲ୍ ସଙ୍କେତ ଆସିବା ବନ୍ଦ ହେଲେ ପୁଣି ଚାଲୁ କରନ୍ତୁ।"
+  },
+  "themeSettings": {
+    "message": "ଥିମ୍"
+  },
+  "themeSystem": {
+    "message": "ସିଷ୍ଟମ୍ ଅନୁସାରେ"
+  },
+  "themeLight": {
+    "message": "ହାଲୁକା"
+  },
+  "themeDark": {
+    "message": "ଗାଢ଼"
+  },
+  "emailTooltipTitle": {
+    "message": "ଇମେଲ୍ ଠିକଣା"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "ଲିଙ୍କ୍ ଗୋଟିଏ ଠିକଣା ଦେଖାଏ କିନ୍ତୁ ଇମେଲ୍ ଅନ୍ୟ ଠିକଣାକୁ ଯାଏ।"
+  },
+  "emailTooltipActualAddress": {
+    "message": "ଯାଏ"
+  },
+  "emailMismatchHowTo": {
+    "message": "ଫରକ ଥିଲେ ଅଲଗା ସ୍ତମ୍ଭରେ ଦିଶେ। ଯାହା ସମାନ ତାହା ଉଭୟ ସ୍ତମ୍ଭରେ ଥରେ ଦିଶେ।"
+  },
+  "emailUsernameLabel": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମ"
+  },
+  "emailMismatchNoUsername": {
+    "message": "ଲିଙ୍କ୍ ଲେଖାରେ ନାହିଁ"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "ଯାଏ ({total} ଜଣଙ୍କ ମଧ୍ୟରୁ #{n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "ଏହି ଡୋମେନ୍ କେହି ଖୋଲନ୍ତି ନାହିଁ, ତେଣୁ ଭିଜିଟ୍ ଆଧାରରେ ବିଚାର ହୁଏ ନାହିଁ"
+  },
+  "emailTooltipParams": {
+    "message": "ଆଗରୁ ଭରା ହୋଇଥିବା ସନ୍ଦେଶ ତଥ୍ୟ"
+  },
+  "emailSuspiciousPattern": {
+    "message": "ଡୋମେନ୍ ମଝିରେ ଏକ ପରିଚିତ ଶେଷ ଅଂଶ ଅଛି"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମରେ ଗୋଟିଏ ଅଦୃଶ୍ୟ ଅକ୍ଷର ଅଛି। ଏହା ବିନା ଦେଖିବାକୁ ଏକା ପରି ହେଲେ ବି ଠିକଣା ଅଲଗା।"
+  },
+  "emailLocalInvisibleMany": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମରେ {n}ଟି ଅଦୃଶ୍ୟ ଅକ୍ଷର ଅଛି। ଏଗୁଡ଼ିକ ବିନା ଦେଖିବାକୁ ଏକା ପରି ହେଲେ ବି ଠିକଣା ଅଲଗା।"
+  },
+  "emailLocalLookalikeOne": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମର ଗୋଟିଏ ଅକ୍ଷର ଲାଟିନ୍ ପରି ଦିଶେ କିନ୍ତୁ ତାହା {alphabet} ଲିପିର।"
+  },
+  "emailLocalLookalikeMany": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମର {n}ଟି ଅକ୍ଷର ଲାଟିନ୍ ପରି ଦିଶେ କିନ୍ତୁ ସେଗୁଡ଼ିକ {alphabet} ଲିପିର।"
+  },
+  "emailLocalReadsAs": {
+    "message": "ପଢ଼ିଲେ {reads} ଲାଗେ କିନ୍ତୁ ଠିକଣା ଅଲଗା।"
+  },
+  "emailLocalPassesFor": {
+    "message": "ଲାଟିନ୍ ଅକ୍ଷରରେ ବ୍ୟବହାରକାରୀ ନାମ ଲାଗେ କିନ୍ତୁ ତାହା ଅଲଗା।"
+  },
+  "emailLocalStyled": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମରେ ସାଧାରଣ ଅକ୍ଷର କିମ୍ବା ଅଙ୍କର ଚଉଡ଼ା କିମ୍ବା ସଜା ରୂପ ଅଛି। ପଢ଼ିଲେ {reads} ଲାଗେ କିନ୍ତୁ ଠିକଣା ଅଲଗା।"
+  },
+  "emailLocalMixed": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମରେ ଲାଟିନ୍ ଓ {alphabet} ଲିପି ମିଶିଛି। କିଛି ମେଲ୍ ସେବା ଏପରି ଠିକଣାକୁ ପଠାଇପାରେ ନାହିଁ।"
+  },
+  "emailLocalMarks": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମର ଅକ୍ଷରରେ ଏପରି ଚିହ୍ନ ଅଛି ଯାହା ସାଧାରଣ a ରୁ z ରେ ନାହିଁ। ସେଗୁଡ଼ିକ ବିନା {plain} ଅଲଗା ଠିକଣା।"
+  },
+  "emailLocalScript": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମ ଲାଟିନ୍ ବଦଳରେ {alphabet} ଲିପିରେ ଅଛି। କିଛି ମେଲ୍ ସେବା ଏପରି ଠିକଣାକୁ ପଠାଇପାରେ ନାହିଁ।"
+  },
+  "emailLocalOther": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମରେ ସାଧାରଣ ଲାଟିନ୍ ଅକ୍ଷର, ଅଙ୍କ ଓ ଚିହ୍ନ ବାହାରେ ଅନ୍ୟ ବର୍ଣ୍ଣ ଅଛି। କିଛି ମେଲ୍ ସେବା ଏପରି ଠିକଣାକୁ ପଠାଇପାରେ ନାହିଁ।"
+  },
+  "emailOpenMailApp": {
+    "message": "ଇମେଲ୍ ଆପ୍ ଖୋଲନ୍ତୁ"
+  },
+  "contextMenuCheckSelection": {
+    "message": "ବାଛିଥିବା ଲେଖା Visilant ରେ ଯାଞ୍ଚ କରନ୍ତୁ"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Visilant ରେ QR କୋଡ୍ ସ୍କାନ୍ କରନ୍ତୁ"
+  },
+  "qrNotFound": {
+    "message": "ଏହି ଛବିରେ QR କୋଡ୍ ମିଳିଲା ନାହିଁ"
+  },
+  "qrDecodeError": {
+    "message": "ଛବି ପଢ଼ିହେଲା ନାହିଁ"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant ଏଠି କୋଡ୍ ଯାଞ୍ଚ କରିପାରିଲା ନାହିଁ। ପୃଷ୍ଠା ପୁଣି ଲୋଡ୍ କରି ସ୍କାନ୍ କରନ୍ତୁ। କୋଡ୍‌ରେ ଅଛି:"
+  },
+  "qrPayloadType": {
+    "message": "ବିଷୟବସ୍ତୁର ପ୍ରକାର"
+  },
+  "qrTypeTel": {
+    "message": "ଫୋନ୍ ନମ୍ବର"
+  },
+  "qrTypeWifi": {
+    "message": "ୱାଇ-ଫାଇ ନେଟୱାର୍କ"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "ସ୍ଥାନ"
+  },
+  "qrTypeText": {
+    "message": "ଲେଖା"
+  },
+  "checkFieldTitle": {
+    "message": "ଲିଙ୍କ୍, ଇମେଲ୍ ଠିକଣା କିମ୍ବା QR କୋଡ୍ ଯାଞ୍ଚ କରନ୍ତୁ"
+  },
+  "checkFieldPlaceholder": {
+    "message": "ଲିଙ୍କ୍, ଡୋମେନ୍ କିମ୍ବା ଇମେଲ୍ ଠିକଣା ପେଷ୍ଟ କରନ୍ତୁ"
+  },
+  "checkFieldButton": {
+    "message": "ଯାଞ୍ଚ କରନ୍ତୁ"
+  },
+  "checkFieldPasteHint": {
+    "message": "କିମ୍ବା QR କୋଡ୍ ଛବି ଏଠି ପେଷ୍ଟ କରନ୍ତୁ କି ଟାଣି ଛାଡ଼ନ୍ତୁ"
+  },
+  "checkFieldInvalid": {
+    "message": "ଯାଞ୍ଚ ପାଇଁ କିଛି ନାହିଁ। ଲିଙ୍କ୍, ଡୋମେନ୍ କିମ୍ବା ଇମେଲ୍ ଠିକଣା ଦିଅନ୍ତୁ"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR କୋଡ୍ ଛବି ବାଛନ୍ତୁ"
+  },
+  "emailPublicProvider": {
+    "message": "ସାର୍ବଜନୀନ ଇମେଲ୍ ସେବା"
+  },
+  "emailPublicProviderHint": {
+    "message": "ଏଠି ଯେକେହି ଠିକଣା ପଞ୍ଜୀକରଣ କରିପାରିବେ। ତେଣୁ ଡୋମେନ୍ ବଦଳରେ ବ୍ୟବହାରକାରୀ ନାମ ଦେଖି ଚିହ୍ନନ୍ତୁ।"
+  },
+  "emailDisposableDomain": {
+    "message": "ଅସ୍ଥାୟୀ ଇମେଲ୍ ସେବା"
+  },
+  "emailDisposableHint": {
+    "message": "ଏଠି ଯେକେହି ନାମ ନ ଦେଇ କିଛି ସେକେଣ୍ଡରେ ଠିକଣା କରିପାରିବେ। ଅସଲି କମ୍ପାନି ଏପରି ଠିକଣା କ୍ୱଚିତ୍ ବ୍ୟବହାର କରନ୍ତି।"
+  },
+  "emailCaveatTitle": {
+    "message": "ଇମେଲ୍ ଉପରେ ସନ୍ଦେହ ହେଉଛି କି? ପ୍ରଥମେ ଏହା ପଢ଼ନ୍ତୁ"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "କେବଳ ଠିକଣା ଯାଞ୍ଚ ହୋଇଛି। ସନ୍ଦେଶ କିମ୍ବା ପଠାଇଥିବା ସର୍ଭର ଯାଞ୍ଚ ହୋଇନାହିଁ। ଉପର ତଥ୍ୟରୁ ସନ୍ଦେଶ ସୁରକ୍ଷିତ ବୋଲି ଜଣାପଡ଼େ ନାହିଁ।"
+  },
+  "emailCaveatReadAddress": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମରେ ଗୋଟିଏ ଅକ୍ଷର ବଦଳିଲେ ଯଥେଷ୍ଟ। ଏହି ବ୍ୟକ୍ତିଙ୍କ ପୁରୁଣା ସନ୍ଦେଶ ଥିଲେ ଦୁଇ ଠିକଣା ମିଳାନ୍ତୁ।"
+  },
+  "emailCaveatSenderHacked": {
+    "message": "ଅସଲି ପ୍ରେରକଙ୍କ ଖାତା ମଧ୍ୟ ହ୍ୟାକ୍ ହୋଇପାରେ। ସନ୍ଦେଶ ଆପଣଙ୍କୁ କ’ଣ କରିବାକୁ କହୁଛି ଭାବନ୍ତୁ।"
+  },
+  "emailCaveatLinks": {
+    "message": "ସନ୍ଦେଶର ଲିଙ୍କ୍ କିମ୍ବା QR କୋଡ୍ ମଧ୍ୟ Visilant ରେ ଯାଞ୍ଚ କରିପାରିବେ। ନୂଆ ସାଇଟ୍ ଖୋଲିବା ପୂର୍ବରୁ {virustotal-url} କିମ୍ବା {urlscan} ରେ ଦେଖନ୍ତୁ କେହି ଏହାକୁ ବିପଜ୍ଜନକ କହିଛନ୍ତି କି ନାହିଁ।"
+  },
+  "emailCaveatAttachments": {
+    "message": "ସନ୍ଦେହ ଥିଲେ ସାଙ୍ଗରେ ଆସିଥିବା ଫାଇଲ୍ ଖୋଲନ୍ତୁ ନାହିଁ। ବିଶ୍ୱାସଯୋଗ୍ୟ ଲୋକଙ୍କୁ ପଚାରନ୍ତୁ କିମ୍ବା ଫାଇଲ୍ {virustotal-file} କୁ ପଠାନ୍ତୁ। ସନ୍ଦେହ ରହିଲେ ଡାଉନଲୋଡ୍ ବି କରନ୍ତୁ ନାହିଁ।"
+  },
+  "addressCompareTitle": {
+    "message": "ଆଗରୁ ବିଶ୍ୱାସ କରୁଥିବା ଠିକଣା ସହ ମିଳାନ୍ତୁ"
+  },
+  "addressCompareHint": {
+    "message": "ଠିକ୍ ବୋଲି ଜାଣିଥିବା ଠିକଣା, ଯେପରି ପୁରୁଣା ସନ୍ଦେଶରୁ, ପେଷ୍ଟ କରନ୍ତୁ। ପ୍ରତି ଫରକ ଚିହ୍ନିତ ହେବ।"
+  },
+  "addressComparePlaceholder": {
+    "message": "ପୁରୁଣା ସନ୍ଦେଶର ଠିକଣା"
+  },
+  "addressCompareChecked": {
+    "message": "ଯାଞ୍ଚ ହୋଇଥିବା"
+  },
+  "addressCompareKnown": {
+    "message": "ଭରସାଯୋଗ୍ୟ"
+  },
+  "addressCompareIdentical": {
+    "message": "ଦୁଇ ଠିକଣା ପୂରା ସମାନ"
+  },
+  "addressCompareCaseOnly": {
+    "message": "ଠିକଣା ଏକା, କେବଳ ସାନ ବଡ଼ ଅକ୍ଷରର ଫରକ। ଡୋମେନ୍‌ରେ ଏଥିରେ ଫରକ ପଡ଼େନାହିଁ। ମେଲ୍ ସର୍ଭର ମଧ୍ୟ ନାମକୁ ସେପରି ଦେଖେ।"
+  },
+  "addressCompareDiffers": {
+    "message": "ଠିକଣା ଅଲଗା। {n}ଟି ଅକ୍ଷର ମେଳ ଖାଉନାହିଁ"
+  },
+  "addressCompareDiffersOne": {
+    "message": "ଠିକଣା ଅଲଗା। ଗୋଟିଏ ଅକ୍ଷର ମେଳ ଖାଉନାହିଁ"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "ଲେଖାରେ ଇମେଲ୍ ଠିକଣା ମିଳିଲା ନାହିଁ"
+  },
+  "emailListsTitle": {
+    "message": "ଇମେଲ୍ ଠିକଣାଗୁଡ଼ିକ"
+  },
+  "emailListsDesc": {
+    "message": "ଇମେଲ୍ ଠିକଣା ଯାଞ୍ଚ ପାଇଁ ମୂଳ ତାଲିକାରେ ଆପଣ ଯୋଡ଼ିଥିବା ନାମ।"
+  },
+  "emailCustomPublicLabel": {
+    "message": "ସାର୍ବଜନୀନ ଇମେଲ୍ ସେବାଗୁଡ଼ିକ"
+  },
+  "emailCustomPublicDesc": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ, ସବ୍‌ଡୋମେନ୍ ସହ। ଏଠିକା ଠିକଣା ସାର୍ବଜନୀନ ଇମେଲ୍ ସେବା ଭାବେ ଦିଶିବ। ଭିଜିଟ୍ ଅନୁସାରେ ବିଚାର ହେବ ନାହିଁ।"
+  },
+  "emailCustomDisposableLabel": {
+    "message": "ଅସ୍ଥାୟୀ ଇମେଲ୍ ସେବାଗୁଡ଼ିକ"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ, ସବ୍‌ଡୋମେନ୍ ସହ। ଏଠିକା ଠିକଣା ଅସ୍ଥାୟୀ ଇମେଲ୍ ସେବା ଭାବେ ଦିଶିବ। ଭିଜିଟ୍ ଅନୁସାରେ ବିଚାର ହେବ ନାହିଁ।"
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "ଅସ୍ଥାୟୀ ଇମେଲ୍ ସେବାର ତାଲିକା"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ ଠିକଣା, ଯେଉଁଠି ଡୋମେନ୍‌ର ସାଧା ଟେକ୍ସଟ୍ ତାଲିକା ଥିବ।"
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "ସାର୍ବଜନୀନ ଇମେଲ୍ ସେବାର ତାଲିକା"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଡୋମେନ୍‌ର ସାଧା ଟେକ୍ସଟ୍ ତାଲିକାର ଏକ ଠିକଣା। କେବଳ ଏହି ତାଲିକାରେ ଥିବା ଡୋମେନ୍ ଭିଜିଟ୍ ଅନୁସାରେ ବିଚାର ହେବ। ସେଠି ଯେକେହି ପଞ୍ଜୀକରଣ କରିପାରିବେ ବୋଲି ଦିଶିବ।"
+  },
+  "emailDisposableUpdateNow": {
+    "message": "ଏବେ ଅପଡେଟ୍ କରନ୍ତୁ"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "ଡୋମେନ୍ ଲୋଡ୍ ହେଲା"
+  },
+  "emailDisposableUpdateError": {
+    "message": "ତାଲିକା ଲୋଡ୍ ହେଲା ନାହିଁ। ଠିକଣା ଯାଞ୍ଚ କରନ୍ତୁ"
+  },
+  "checkPanelTitle": {
+    "message": "ଠିକଣା ଯାଞ୍ଚ"
+  },
+  "closeDialog": {
+    "message": "ବନ୍ଦ କରନ୍ତୁ"
+  },
+  "emailDomainLabel": {
+    "message": "ଡୋମେନ୍"
+  },
+  "externalLookupsTitle": {
+    "message": "ଅନ୍ୟଠି ଯାଞ୍ଚ କରନ୍ତୁ"
+  },
+  "externalLookupsCaveat": {
+    "message": "ପ୍ରତି ଲିଙ୍କ୍ ପଛ ଟ୍ୟାବ୍‌ରେ ଅନ୍ୟ ସାଇଟ୍ ଖୋଲେ। ତାହା ଡୋମେନ୍ ଓ ଆପଣଙ୍କ ଇଣ୍ଟରନେଟ୍ ଠିକଣା ଦେଖିବ।"
+  },
+  "lookupServicesDesc": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ, ଯେପରି ନାମ = https://example.com/check/{domain}। କେବଳ {domain} ଥିବା https ଲିଙ୍କ୍ ଚଳିବ। ଲିଙ୍କ୍ ନ ଦେଖାଇବା ପାଇଁ ଖାଲି ରଖନ୍ତୁ।"
+  },
+  "lookupServicesNote": {
+    "message": "କେବଳ ଲିଙ୍କ୍। କ୍ଲିକ୍ ନ କରିବା ଯାଏ ଅନୁରୋଧ ଯିବ ନାହିଁ।"
+  },
+  "optionsVerbose": {
+    "message": "ବ୍ୟାଖ୍ୟା"
+  },
+  "optionsVerboseDesc": {
+    "message": "ଏହି ପୃଷ୍ଠାର ପ୍ରତି ସେଟିଂ ତଳେ ଏପରି ଗୋଟିଏ ଧାଡ଼ି ଦିଶେ।"
+  },
+  "sectionReset": {
+    "message": "ଏହି ବିଭାଗର ମୂଳ ସେଟିଂ ଫେରାନ୍ତୁ"
+  },
+  "emailDisposableSources": {
+    "message": "ଉତ୍ସ"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "ବିଫଳ"
+  },
+  "welcomeTitle": {
+    "message": "Visilant ପ୍ରସ୍ତୁତ"
+  },
+  "welcomeSubtitle": {
+    "message": "ଆପଣଙ୍କ ପାଇଁ ଗୋଟିଏ କାମ କରାଯାଇଛି।"
+  },
+  "welcomeWhyTitle": {
+    "message": "ଇତିହାସ କାହିଁକି ପଢ଼ାଗଲା"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant ଅପରିଚିତ ସାଇଟ୍ ବିଷୟରେ ଚେତାଏ। ଆଗେ ଆପଣ କେଉଁ ସାଇଟ୍ ଚିହ୍ନନ୍ତି ଜାଣିବା ଦରକାର। ସେଥିପାଇଁ ଥରେ ବ୍ରାଉଜର ଇତିହାସ ପଢ଼ାଯାଏ।"
+  },
+  "welcomeStatusReading": {
+    "message": "ବ୍ରାଉଜର ଇତିହାସ ପଢ଼ାଯାଉଛି…"
+  },
+  "welcomeStatusSaving": {
+    "message": "ମିଳିଥିବା ତଥ୍ୟ ରଖାଯାଉଛି…"
+  },
+  "welcomeStatusDone": {
+    "message": "ନିୟମିତ ବ୍ୟବହାର କରୁଥିବା ସାଇଟ୍‌ରେ ଚେତାବନୀ ଆସିବ ନାହିଁ। ନୂଆ ଓ କ୍ୱଚିତ୍ ବ୍ୟବହାର କରୁଥିବା ସାଇଟ୍‌ରେ ଆସିବ।"
+  },
+  "welcomeStatusFailed": {
+    "message": "ଇମ୍ପୋର୍ଟ ସରିନାହିଁ। Visilant ଏବେ ବି ସବୁ ସାଇଟ୍‌କୁ ନୂଆ ମାନୁଛି। ପୁଣି ଚଲାଇପାରିବେ।"
+  },
+  "welcomeStatusCancelled": {
+    "message": "ସରିବା ପୂର୍ବରୁ ଇମ୍ପୋର୍ଟ ବନ୍ଦ ହେଲା। ପୁଣି ଚଲାଇପାରିବେ।"
+  },
+  "welcomeDetailsRunning": {
+    "message": "ସାଇଟ୍ ଗଣା ସରିଛି। ପ୍ରଥମ ଭିଜିଟ୍ ତାରିଖ ଓ ସକ୍ରିୟ ଦିନ ଯୋଡ଼ାଯାଉଛି। ସେଯାଏ ପରିଚିତ ସାଇଟ୍‌ରେ ବି ଚେତାବନୀ ମିଳିପାରେ।"
+  },
+  "welcomeKeepOpen": {
+    "message": "ଏହି ପୃଷ୍ଠା ବନ୍ଦ କରି ବ୍ରାଉଜିଂ ଚାଲୁ ରଖିପାରିବେ। ବ୍ରାଉଜର ବନ୍ଦ କଲେ ପରଥର ଇମ୍ପୋର୍ଟ ଅଟକିଥିବା ଜାଗାରୁ ଚାଲିବ।"
+  },
+  "welcomeTabDone": {
+    "message": "ଇମ୍ପୋର୍ଟ ସରିଲା"
+  },
+  "welcomeDetailsFailed": {
+    "message": "ସାଇଟ୍ ଗଣା ସରିଛି, କିନ୍ତୁ ପ୍ରଥମ ଭିଜିଟ୍ ତାରିଖ ଓ ସକ୍ରିୟ ଦିନ ଯୋଡ଼ିବା ସରିନାହିଁ। ସେଯାଏ ପରିଚିତ ସାଇଟ୍‌ରେ ବି ଚେତାବନୀ ମିଳିପାରେ।"
+  },
+  "welcomeSavedTitle": {
+    "message": "କ’ଣ ରଖାଗଲା"
+  },
+  "welcomeSavedHostname": {
+    "message": "ସାଇଟ୍‌ର ହୋଷ୍ଟ ନାମ, ଯେପରି example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "ସେଠାକୁ କେତେ ଥର ଯାଇଛନ୍ତି"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "ପ୍ରଥମ ରେକର୍ଡ ହୋଇଥିବା ଭିଜିଟ୍ ତାରିଖ"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "ଶେଷ ଥର କେବେ ଯାଇଛନ୍ତି"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "କେତେ ଅଲଗା ଅଲଗା ଦିନ ଯାଇଛନ୍ତି"
+  },
+  "welcomeSavedRetention": {
+    "message": "ବ୍ରାଉଜର ପୁରୁଣା ଇତିହାସ ହଟାଇଦିଏ। ତେଣୁ ବର୍ଷ ବର୍ଷ ଧରି ଯାଉଥିବା ସାଇଟ୍‌ରେ ବି କମ୍ ଭିଜିଟ୍ ଓ ପ୍ରଥମ ଭିଜିଟ୍ ପାଇଁ ପର ତାରିଖ ଦିଶିପାରେ। ଏବେଠୁ Visilant ନିଜ ହିସାବ ରଖିବ।"
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "କିଛି ପଢ଼ାଯାଇନାହିଁ। ଦରକାର ବି ନଥିଲା।"
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "ଆରମ୍ଭରେ କିଛି ହେଲା ନାହିଁ କାହିଁକି"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant ଅପରିଚିତ ସାଇଟ୍‌ରେ ଚେତାଏ। ଏହି ବ୍ରାଉଜର ଏକ୍ସଟେନ୍ସନ୍‌କୁ ଇତିହାସ ଦିଏ ନାହିଁ। ଯଥେଷ୍ଟ ଥର ନ ଯିବା ଯାଏ ଆପଣଙ୍କ ବ୍ୟାଙ୍କ ସହ ବର୍ଷ ବର୍ଷ ଧରି ଯାଉଥିବା ସାଇଟ୍ ବି ଅପରିଚିତ ଦିଶିବ।"
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "ବ୍ରାଉଜ୍ କଲାବେଳେ କ’ଣ ରେକର୍ଡ ହୁଏ"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "ପ୍ରଥମ ଥର ସାଇଟ୍ ଖୋଲିବାଠାରୁ। ତା’ ଆଗର କିଛି ନୁହେଁ।"
+  },
+  "welcomeNotSavedTitle": {
+    "message": "କ’ଣ ରଖାଯାଇନାହିଁ"
+  },
+  "welcomeNotSaved": {
+    "message": "ପୃଷ୍ଠା ଠିକଣା, ଶୀର୍ଷକ, ଖୋଜିଥିବା ଶବ୍ଦ ଓ ଟାଇପ୍ କରିଥିବା ଯେକୌଣସି ତଥ୍ୟ।"
+  },
+  "welcomeStorageTitle": {
+    "message": "କେଉଁଠି ରହେ"
+  },
+  "welcomeStorageBody": {
+    "message": "ଏହି ଡିଭାଇସ୍ ବ୍ରାଉଜରରେ ହିଁ। Visilant ର ସର୍ଭର କିମ୍ବା ଖାତା ନାହିଁ। ସେଟିଂସ୍‌ରୁ ସବୁ ଲିଭାଇପାରିବେ।"
+  },
+  "welcomeOpenSettings": {
+    "message": "ସେଟିଂସ୍ ଖୋଲନ୍ତୁ"
+  },
+  "welcomeDone": {
+    "message": "ସରିଲା"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "ସେଟିଂସ୍ ଥରେ ଦେଖନ୍ତୁ"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant ବ୍ୟବହାର ତଥ୍ୟ ସଂଗ୍ରହ କରେ ନାହିଁ। ଅଧିକାଂଶଙ୍କୁ କ’ଣ ସୁବିଧା ହେବ ଜଣଙ୍କ ଅନୁମାନ ଅନୁସାରେ ମୂଳ ସେଟିଂ ରହିଛି। କ’ଣ ପାଇଁ, କେବେ ଓ କିପରି ଚେତାବନୀ ମିଳିବ ବଦଳାଇପାରିବେ।"
+  },
+  "emailMailSitesLabel": {
+    "message": "ଇମେଲ୍ ସେବାର ସାଇଟ୍"
+  },
+  "emailMailSitesDesc": {
+    "message": "କେଉଁ ଡୋମେନ୍‌ର ମେଲ୍ କେଉଁଠି ପଢ଼ାଯାଏ। ଧାଡ଼ିକୁ ଗୋଟିଏ ଯୋଡ଼ି, ଯେପରି gmail.com = mail.google.com। ଜଣାଶୁଣା ସେବା ଆଗରୁ ଅଛି।"
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "ଇମେଲ୍ ସେବା ସାଇଟ୍‌ର ତାଲିକା"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "ଧାଡ଼ିକୁ ଗୋଟିଏ ଠିକଣା, ଯେଉଁଠି ଏପରି ଯୋଡ଼ିର ତାଲିକା ଥିବ।"
+  },
+  "mailSiteLabel": {
+    "message": "ମେଲ୍ ପଢ଼ାଯାଏ"
+  },
+  "mailSiteNote": {
+    "message": "ଏହି ଡୋମେନ୍‌ର ମେଲ୍ ଏଠି ଦେଖାଇଥିବା ସାଇଟ୍‌ରେ ପଢ଼ାଯାଏ। ତେଣୁ ଡୋମେନ୍‌ର ନିଜ ଭିଜିଟ୍ ଅପେକ୍ଷା ସେହି ସାଇଟ୍‌ର ଭିଜିଟ୍ ଅଧିକ କାମରେ ଆସେ।"
+  },
+  "familiarityNoDatesTitle": {
+    "message": "କିଛି ସାଇଟ୍‌ର ତଥ୍ୟ ବ୍ରାଉଜର ଇତିହାସଠୁ ପୁରୁଣା"
+  },
+  "familiarityNoDatesText": {
+    "message": "ଟି ସାଇଟ୍‌ର ସକ୍ରିୟ ଦିନ କିମ୍ବା ପ୍ରଥମ ଭିଜିଟ୍ ତାରିଖ ନାହିଁ। ବ୍ରାଉଜର ଇତିହାସରେ ବି ଆଉ ନାହିଁ। ସେହି ଦୁଇ ସର୍ତ୍ତ ଏହି ସାଇଟ୍‌ଗୁଡ଼ିକ ପାଇଁ ପୂରଣ ହେବ ନାହିଁ।"
+  },
+  "familiarityNoImportTitle": {
+    "message": "କିଛି ସାଇଟ୍ Visilant ପୂର୍ବରୁ ଥିଲା"
+  },
+  "familiarityNoImportText": {
+    "message": "ଟି ସାଇଟ୍‌ର ସକ୍ରିୟ ଦିନ କିମ୍ବା ପ୍ରଥମ ଭିଜିଟ୍ ତାରିଖ ନାହିଁ। ବ୍ରାଉଜର ଏକ୍ସଟେନ୍ସନ୍‌କୁ ଇତିହାସ ଦିଏ ନାହିଁ। ସେହି ଦୁଇ ସର୍ତ୍ତ ଏହି ସାଇଟ୍‌ଗୁଡ଼ିକ ପାଇଁ ପୂରଣ ହେବ ନାହିଁ।"
+  },
+  "settingsNotSaved": {
+    "message": "ପରିବର୍ତ୍ତନ ସେଭ୍ ହେଲା ନାହିଁ। ବ୍ରାଉଜର ମନା କରିବାର କାରଣ: {reason}। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+  },
+  "settingsNotSavedFull": {
+    "message": "ପରିବର୍ତ୍ତନ ସେଭ୍ ହେଲା ନାହିଁ। ସିଙ୍କ୍ ହୋଇଥିବା ସେଟିଂ ପାଇଁ ଜାଗା ନାହିଁ। ତଳେ ଗୋଟିଏ ତାଲିକା ଛୋଟ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+  },
+  "settingsNotSavedTooOften": {
+    "message": "ପରିବର୍ତ୍ତନ ସେଭ୍ ହେଲା ନାହିଁ। କମ୍ ସମୟରେ ବ୍ରାଉଜର ସୀମିତ ପରିବର୍ତ୍ତନ ଗ୍ରହଣ କରେ। କିଛି ମିନିଟ୍ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "ପରିବର୍ତ୍ତନ ସେଭ୍ ହେଲା ନାହିଁ। ବ୍ରାଉଜର କାରଣ କହିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "ପରିବର୍ତ୍ତନ ସେଭ୍ ହେଲା ନାହିଁ। Visilant ର ସେଟିଂ ରଖୁଥିବା ଅଂଶ ଉତ୍ତର ଦେଲା ନାହିଁ। ପୃଷ୍ଠା ପୁଣି ଲୋଡ୍ କରନ୍ତୁ। ନ ହେଲେ ବ୍ରାଉଜର ଏକ୍ସଟେନ୍ସନ୍ ପୃଷ୍ଠାରେ Visilant ବନ୍ଦ କରି ପୁଣି ଚାଲୁ କରନ୍ତୁ।"
+  },
+  "emailRecipientsNotChecked": {
+    "message": "ଟି ଅତିରିକ୍ତ ଲେଖା ଇମେଲ୍ ଠିକଣା ପରି ଲାଗୁ ନଥିବାରୁ ଯାଞ୍ଚ ହୋଇନାହିଁ"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} ଜଣ ପ୍ରାପକ · {domains}ଟି ଡୋମେନ୍"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} ଜଣ ପ୍ରାପକ · ୧ଟି ଡୋମେନ୍"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "ବ୍ୟବହାରକାରୀ ନାମ @ ଡୋମେନ୍"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "ଡୋମେନ୍ ଉପରେ ପଏଣ୍ଟର ରଖନ୍ତୁ କିମ୍ବା ଠିକଣା ଖୋଲନ୍ତୁ। ସେହି ଡୋମେନ୍ ଥିବା ସବୁ ଠିକଣାରେ ଡୋମେନ୍ ଚାରିପଟେ {frame} ଦିଶିବ। କେଉଁଠି ବି ନ ଦିଶିଲେ ଅନ୍ୟ ଠିକଣାରେ ସେହି ଡୋମେନ୍ ନାହିଁ।"
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "ବାଇଗଣୀ ଫ୍ରେମ୍"
+  },
+  "emailRecipientsChoose": {
+    "message": "ବଡ଼ କରି ଦେଖିବାକୁ ଓ ଭରସାଯୋଗ୍ୟ ଠିକଣା ସହ ମିଳାଇବାକୁ ଉପରେ ଏକ ଠିକଣା ବାଛନ୍ତୁ।"
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · {total} ଜଣ ପ୍ରାପକଙ୍କ ମଧ୍ୟରୁ #{n}"
+  },
+  "emailFieldToHelp": {
+    "message": "ମୁଖ୍ୟ ପ୍ରାପକ। ସନ୍ଦେଶ ପାଇଥିବା ସମସ୍ତେ ଏହି ଠିକଣା ଦେଖନ୍ତି।"
+  },
+  "emailFieldCcHelp": {
+    "message": "ନକଲ। ଜାଣିବା ପାଇଁ ସନ୍ଦେଶ ପାଆନ୍ତି। ସବୁ ପ୍ରାପକ ଏହି ଠିକଣା ଦେଖନ୍ତି।"
+  },
+  "emailFieldBccHelp": {
+    "message": "ଗୁପ୍ତ ନକଲ। ସନ୍ଦେଶ ପାଆନ୍ତି କିନ୍ତୁ ଅନ୍ୟ କୌଣସି ପ୍ରାପକ ଏହି ଠିକଣା ଦେଖନ୍ତି ନାହିଁ।"
+  },
+  "cautionsOne": {
+    "message": "ଗୋଟିଏ କଥା ଧ୍ୟାନ ଦିଅନ୍ତୁ"
+  },
+  "cautionsMany": {
+    "message": "{n}ଟି କଥା ଧ୍ୟାନ ଦିଅନ୍ତୁ"
+  },
+  "emailFieldTo": {
+    "message": "ପ୍ରାପକ"
+  },
+  "emailFieldCc": {
+    "message": "ନକଲ"
+  },
+  "emailFieldBcc": {
+    "message": "ଗୁପ୍ତ ନକଲ"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "ସାଇଟ୍ ଯାଞ୍ଚ ହେଉଛି"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "ସାଇଟ୍ ଯାଞ୍ଚ ବେଳେ କିଛି ସମୟ ପେଷ୍ଟ ରୋକାଯାଇଛି। ଏଯାଏ କିଛି ପେଷ୍ଟ ହୋଇନାହିଁ।"
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Visilant ପାଇଁ ସାଇଟ୍ ଅପରିଚିତ ଥିବାରୁ ପେଷ୍ଟ ରୋକାଯାଇଥିଲା। କିଛି ପେଷ୍ଟ ହୋଇନାହିଁ। ଏବେ ଆପଣଙ୍କ ଭିଜିଟ୍‌ରୁ ଏହା ପରିଚିତ ହୋଇଛି। ପୁଣି ପେଷ୍ଟ କରନ୍ତୁ।"
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "ଡିଭାଇସ୍ ଠିକ୍ ସମୟରେ ଯାଞ୍ଚ କରି ନ ପାରିବାରୁ ପେଷ୍ଟ ରୋକାଗଲା। କିଛି ପେଷ୍ଟ ହୋଇନାହିଁ। ଏହା ପରିଚିତ ସାଇଟ୍। ପୁଣି ପେଷ୍ଟ କରନ୍ତୁ।"
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "ଡିଭାଇସ୍ ଠିକ୍ ସମୟରେ ଯାଞ୍ଚ କରି ନ ପାରିବାରୁ ପେଷ୍ଟ ରୋକାଗଲା। କିଛି ପେଷ୍ଟ ହୋଇନାହିଁ। ଏହି ସାଇଟ୍‌ର ଚେତାବନୀ ବନ୍ଦ। ପୁଣି ପେଷ୍ଟ କରନ୍ତୁ।"
+  },
+  "pasteInterceptPageHeading": {
+    "message": "ଆପଣ ଥିବା ପୃଷ୍ଠା"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "ଏହି ସାଇଟ୍ ଯାଞ୍ଚ ହୋଇପାରିଲା ନାହିଁ"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "କିଛି ପେଷ୍ଟ ହୋଇନାହିଁ। Visilant ଏବେ ଯାଞ୍ଚ କରିପାରିଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା ପାଇଁ ପୃଷ୍ଠା ରିଲୋଡ୍ କରନ୍ତୁ। ଏଠି ଟାଇପ୍ କରିଥିବା ଲେଖା ହଜିପାରେ। ଠିକ୍ ସାଇଟ୍ ବୋଲି ନିଶ୍ଚିତ ଥିଲେ “ପେଷ୍ଟ କରିବାକୁ ଦିଅନ୍ତୁ” ଦବାଇ ପୁଣି ପେଷ୍ଟ କରନ୍ତୁ।"
+  },
+  "pasteInterceptUnderstood": {
+    "message": "ବୁଝିଲି"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant ନିଜେ ପଛରେ କେଉଁଠି ବି ସାଇନ୍ ଇନ୍ ନ କରି ଲିଙ୍କ୍ ଖୋଲେ। ଆପଣଙ୍କ ଲଗଇନ୍ ତଥ୍ୟ ଯାଏ ନାହିଁ। କିନ୍ତୁ ଶେଷ ସାଇଟ୍ ସହ ବାଟର ସବୁ ସାଇଟ୍ ଆପଣଙ୍କ ଇଣ୍ଟରନେଟ୍ ଠିକଣାରୁ ଭିଜିଟ୍ ଦେଖେ। ଲିଙ୍କ୍ ଖୋଲିବା ମାତ୍ରେ ଇମେଲ୍ ନିଶ୍ଚିତ କରିବା କିମ୍ବା ସଦସ୍ୟତା ରଦ୍ଦ ପରି କାମ ହେଉଥିଲେ ତାହା ହୋଇସାରିଥିବ। ଥରେ ଚାଲୁଥିବା ଲିଙ୍କ୍ ଆଉ ନ ଚାଲିପାରେ। କିଛି ପୃଷ୍ଠା ପ୍ରଥମେ ଅସଲି ବ୍ରାଉଜରରେ ଖୋଲିବାକୁ ପଡ଼େ, ତେଣୁ ସବୁବେଳେ ଗନ୍ତବ୍ୟ ଜଣାପଡ଼େ ନାହିଁ।"
+  },
+  "addressSpellingHelp": {
+    "message": "ସାଧାରଣ ଲାଟିନ୍ a ରୁ z ବାହାରେ ଅନ୍ୟ ଅକ୍ଷର ଥିବା ଠିକଣାର ଦୁଇ ରୂପ ଅଛି। ଗୋଟିଏ ପଢ଼ିହେବା ରୂପ, ଆଉଟି xn-- ଥିବା କୋଡ୍ ରୂପ, ଯାହାକୁ Punycode କୁହାଯାଏ। ଠିକଣା ଗୋଟିଏ। ଅନ୍ୟ ଲିପିର ଅକ୍ଷର ଲାଟିନ୍ ପରି ଦିଶିପାରେ। ତେଣୁ ନକଲି ସାଇଟ୍ ପରିଚିତ ସାଇଟ୍ ପରି ଦିଶିପାରେ। ସେହି ଭାଷାର ସାଇଟ୍‌ରେ xn-- ଥିବା ସାଧାରଣ।"
+  },
+  "linkContextMenuCheckMail": {
+    "message": "ଏହି ଇମେଲ୍ ଲିଙ୍କ୍ ଯାଞ୍ଚ କରନ୍ତୁ"
+  },
+  "antiTamperingParentRule": {
+    "message": "ପୂରା ସାଇଟ୍ ପାଇଁ ବନ୍ଦ ଅଛି। ପୁଣି ଚାଲୁ କଲେ ପୂରା ସାଇଟ୍ ପାଇଁ ହେବ:"
+  },
+  "ignoredSiteNotice": {
+    "message": "ଏହି ସାଇଟ୍‌ର ଚେତାବନୀ ବନ୍ଦ"
+  },
+  "ignoredSiteResume": {
+    "message": "ଚାଲୁ କରନ୍ତୁ"
+  },
+  "ignoredSiteTooltip": {
+    "message": "ଆପଣ ଏହି ସାଇଟ୍‌ର ଚେତାବନୀ ବନ୍ଦ କରିଛନ୍ତି। ଚାଲୁ କଲେ ଟାଇପ୍, କପି ଓ ପେଷ୍ଟ ବେଳେ ପୁଣି ଚେତାବନୀ ମିଳିବ।"
+  },
+  "warningsActiveNotice": {
+    "message": "ଏହି ସାଇଟ୍‌ର ଚେତାବନୀ ଚାଲୁ"
+  },
+  "warningsActiveTooltip": {
+    "message": "ଏଠି ଟାଇପ୍, କପି ଓ ପେଷ୍ଟ ଚେତାବନୀ ଚାଲୁ ଅଛି। ବନ୍ଦ କଲେ ଏହି ୱିଣ୍ଡୋରୁ ପୁଣି ଚାଲୁ କରିବା ଯାଏ ଏଠି ସବୁ ବନ୍ଦ ରହିବ।"
+  },
+  "ignoredSiteSilence": {
+    "message": "ବନ୍ଦ କରନ୍ତୁ"
+  },
+  "silencedSitesTitle": {
+    "message": "ଚେତାବନୀ ବନ୍ଦ ଥିବା ସାଇଟ୍"
+  },
+  "silencedFamiliarNote": {
+    "message": "ଏବେ ପରିଚିତ ତେଣୁ ଯାହାହେଉ ଚେତାବନୀ ଆସିବ ନାହିଁ:"
+  },
+  "silencedFamiliarClear": {
+    "message": "ତାଲିକାରୁ ହଟାନ୍ତୁ"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "ସାଇଟ୍ ପରିଚିତ ହେଲେ ତାଲିକାରୁ ହଟାନ୍ତୁ"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "ଏବେ ପରିଚିତ ସବୁ ସାଇଟ୍ ହଟାଏ। ବାକି ସାଇଟ୍ ପରିଚିତ ହେଲେ ପର ଭିଜିଟ୍‌ରେ ହଟାଏ। ପରେ ନିୟମ କଡ଼ା କଲେ ପୁଣି ଚେତାବନୀ ଆସିବ। ଚେତାବନୀ ବନ୍ଦ କଲାବେଳେ ଆଗରୁ ପରିଚିତ ସାଇଟ୍ ତାଲିକାରେ ରହେ।"
+  },
+  "silencedSitesDesc": {
+    "message": "Visilant ୱିଣ୍ଡୋରୁ ଯେଉଁ ସାଇଟ୍‌ର ଚେତାବନୀ ବନ୍ଦ କରିଛନ୍ତି, ଧାଡ଼ିକୁ ଗୋଟିଏ। ଚେତାବନୀ ଫେରାଇବାକୁ ସେହି ଧାଡ଼ି ହଟାନ୍ତୁ।"
+  },
+  "silencedSitesRejected": {
+    "message": "ସେଭ୍ ହୋଇନାହିଁ। ଏଗୁଡ଼ିକ ସାଇଟ୍ ନାମ ନୁହେଁ:"
+  },
+  "addressCharInvisible": {
+    "message": "ଅଦୃଶ୍ୟ ଅକ୍ଷର $1 ଠିକଣାରେ ଅଛି କିନ୍ତୁ ଦିଶୁନାହିଁ।"
+  },
+  "addressCharNotPlain": {
+    "message": "$1 ଅକ୍ଷରଟି a ରୁ z, 0 ରୁ 9 କିମ୍ବା ହାଇଫେନ୍ ମଧ୍ୟରୁ କିଛି ନୁହେଁ"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 ସାଧାରଣ ଲାଟିନ୍ ଅକ୍ଷର, ଅଙ୍କ କିମ୍ବା ଚିହ୍ନ ନୁହେଁ"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 ବିନ୍ଦୁ ପରି ଦିଶୁଛି କିନ୍ତୁ ଅଲଗା ଚିହ୍ନ"
+  },
+  "addressTrailingDot": {
+    "message": "ଏକଦମ ଶେଷରେ ବିନ୍ଦୁ ଅଛି। ସେହି ସାଇଟ୍‌କୁ ଯାଏ।"
+  },
+  "familiarityFactPassed": {
+    "message": "ପୂରଣ ହେଲା"
+  },
+  "familiarityFactFailed": {
+    "message": "ପୂରଣ ହେଲା ନାହିଁ"
+  },
+  "familiarityFactResult": {
+    "message": "ଫଳ"
+  },
+  "framesTurnOff": {
+    "message": "ଠିକଣା ଅଂଶର ଫ୍ରେମ୍ ବନ୍ଦ କରନ୍ତୁ। ଏବେ ଚାଲୁ ଅଛି"
+  },
+  "framesTurnOn": {
+    "message": "ଠିକଣା ଅଂଶର ଫ୍ରେମ୍ ଚାଲୁ କରନ୍ତୁ। ଏବେ ବନ୍ଦ ଅଛି"
+  },
+  "addressDisplayGroup": {
+    "message": "ଠିକଣା କିପରି ଦିଶେ"
+  },
+  "linkInterceptCancel": {
+    "message": "ଖୋଲନ୍ତୁ ନାହିଁ"
+  },
+  "statusChecking": {
+    "message": "ଯାଞ୍ଚ ଚାଲିଛି"
+  },
+  "popupTextSize": {
+    "message": "ଲେଖାର ଆକାର"
+  },
+  "popupTextSmaller": {
+    "message": "ଲେଖା ଛୋଟ କରନ୍ତୁ"
+  },
+  "popupTextLarger": {
+    "message": "ଲେଖା ବଡ଼ କରନ୍ତୁ"
+  },
+  "addressFramesLabel": {
+    "message": "ଠିକଣାର ଅଂଶ ଚାରିପଟେ ଫ୍ରେମ୍"
+  },
+  "addressPartsAsk": {
+    "message": "ଏହି ଠିକଣାର ପ୍ରତି ଅଂଶର ଅର୍ଥ"
+  },
+  "addressPartUserText": {
+    "message": "ଡୋମେନ୍ ମାଲିକ ଏହି ନାମ ଦିଅନ୍ତି। ସାର୍ବଜନୀନ ଇମେଲ୍ ସେବାରେ ଯେକେହି ନିଜ ନାମ ବାଛିପାରିବେ।"
+  },
+  "addressPartLevelsTitle": {
+    "message": "ସାଇଟ୍ ନାମ ପୂର୍ବର ସ୍ତର"
+  },
+  "addressPartLevelsText": {
+    "message": "ସାଇଟ୍ ମାଲିକ ଏଠି ଯାହା ଚାହିଁବେ ଲେଖି ଯେକୌଣସି ସମୟରେ ବଦଳାଇପାରିବେ। ଏଠି ପରିଚିତ ନାମ ଥିଲେ କିଛି ପ୍ରମାଣ ହୁଏ ନାହିଁ।"
+  },
+  "addressPartNameTitle": {
+    "message": "ସାଇଟ୍‌ର ନିଜ ନାମ"
+  },
+  "addressPartNameText": {
+    "message": "କେହି ନିଜ ପାଇଁ ପଞ୍ଜୀକରଣ କରିଛନ୍ତି। ସେ ରଖିଥିବା ଯାଏ {ending} ତଳେ ଅନ୍ୟ କେହି ଏହି ନାମ ନେଇପାରିବେ ନାହିଁ।"
+  },
+  "addressPartEndingTitle": {
+    "message": "ଶେଷ ଅଂଶ"
+  },
+  "addressPartEndingText": {
+    "message": "ନାମ ପଞ୍ଜୀକରଣ କରୁଥିବା ବ୍ୟକ୍ତି ତାଲିକାରୁ ବାଛନ୍ତି। ଏଥିରୁ ସାଇଟ୍ ମାଲିକ କିଏ ଜଣାପଡ଼େ ନାହିଁ।"
+  },
+  "addressPartPlatformTitle": {
+    "message": "ଯେଉଁ ପ୍ଲାଟଫର୍ମରେ ଯେକେହି ସାଇଟ୍ କରିପାରିବେ"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} ଏହାର ଜଣେ ବ୍ୟବହାରକାରୀ, ନିଜେ ପ୍ଲାଟଫର୍ମ ନୁହେଁ।"
+  },
+  "addressFramesLegend": {
+    "message": "ଠିକଣା ଭାଗ ଭାଗ ହୋଇ ଦିଶେ। କେଉଁ ଭାଗ କାହାର ଫ୍ରେମ୍ ସୂଚାଏ:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "ଖଣ୍ଡିତ ରେଖାରେ ସାଇଟ୍ ନାମ ପୂର୍ବର ସ୍ତର।"
+  },
+  "addressFramesLegendName": {
+    "message": "ହାଲୁକା ରଙ୍ଗରେ ଅଖଣ୍ଡ ରେଖା ସାଇଟ୍‌ର ନିଜ ନାମ।"
+  },
+  "addressFramesLegendEnding": {
+    "message": "ଧୂସର ଅଣ୍ଡାକାରରେ ଶେଷ ଅଂଶ।"
+  },
+  "addressFramesLegendTones": {
+    "message": "ଲାଲ୍ ଫ୍ରେମ୍ ବିପଦ ସଙ୍କେତ ଥିବା ଅଂଶକୁ ଓ କମଳା ଫ୍ରେମ୍ ଧ୍ୟାନ ଦେବା ଅଂଶକୁ ଦେଖାଏ।"
+  },
+  "addressFramesDesc": {
+    "message": "ପ୍ରତି ଅଂଶରେ ଫ୍ରେମ୍ ଥାଏ। ମାଲିକ ଚିହ୍ନାଉଥିବା ଅଂଶରେ ମୋଟା ଫ୍ରେମ୍ ଥାଏ। ବନ୍ଦ କଲେ ସେହି ଅଂଶ ମୋଟା ଅକ୍ଷରରେ ଦିଶେ।"
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "ଏତେ ଲମ୍ବା ଧାଡ଼ିରେ ସାଇଟ୍‌ର ଅସଲି ନାମ ଆଖି ଆଢୁଆଳରେ ରହିପାରେ।"
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "ଚିହ୍ନିବା ପାଇଁ ଏଥିରେ ସାଇଟ୍ ନାମ ନାହିଁ।"
+  },
+  "emailFieldSubject": {
+    "message": "ବିଷୟ"
+  },
+  "emailFieldBody": {
+    "message": "ସନ୍ଦେଶ"
+  },
+  "emailRemotePublicHint": {
+    "message": "ଆପଣ ଡାଉନଲୋଡ୍ କରିଥିବା ତାଲିକା ଅନୁସାରେ ଏହା ସାର୍ବଜନୀନ ଇମେଲ୍ ସେବା, ଯେଉଁଠି ଯେକେହି ପଞ୍ଜୀକରଣ କରିପାରିବେ। ତଥାପି ଭିଜିଟ୍ ଅନୁସାରେ ବିଚାର ହୁଏ।"
+  },
+  "redFlagsOne": {
+    "message": "୧ଟି ବିପଦ ସଙ୍କେତ"
+  },
+  "redFlagsMany": {
+    "message": "{n}ଟି ବିପଦ ସଙ୍କେତ"
+  },
+  "linkInterceptHeading": {
+    "message": "ଲିଙ୍କ୍ ଖୋଲିବା ପୂର୍ବରୁ ରୋକି ପଚାରନ୍ତୁ"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "ଖୋଲିବା ପୂର୍ବରୁ ଲିଙ୍କ୍ ବିଷୟରେ Visilant ଯାହା ଜାଣେ ୱିଣ୍ଡୋରେ ଦିଶେ। ବାଛିଥିବା କାରଣ ମଧ୍ୟରୁ କିଛି ଲାଗୁ ନ ହେଲେ ସାଙ୍ଗେ ସାଙ୍ଗେ ଖୋଲେ।"
+  },
+  "linkInterceptRedFlags": {
+    "message": "ଅତି କମରେ {n}ଟି ବିପଦ ସଙ୍କେତ ଥିଲେ"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "ବିପଦ ସଙ୍କେତ ମାନେ ଲିଙ୍କ୍‌ରେ ଠକେଇର ଚିହ୍ନ। ଯେପରି @ ଆଗରେ ଭ୍ରମ ସୃଷ୍ଟି କରୁଥିବା ନାମ, ଅନ୍ୟ ଡୋମେନ୍ ଭିତରେ ଜଣାଶୁଣା ଡୋମେନ୍, ମିଶାମିଶି ଲିପି, କେବଳ ସାର୍ବଜନୀନ IP ଠିକଣା, ପରିଚିତ ସାଇଟ୍ ପରି ନାମ କିମ୍ବା ଅଲଗା ସାଇଟ୍ ଦେଖାଉଥିବା ଲେଖା। ପରିଚିତ ସାଇଟ୍‌କୁ ଗଲେ ବି ଲିଙ୍କ୍ ଅଟକିବ।"
+  },
+  "linkInterceptShortLinks": {
+    "message": "ଲିଙ୍କ୍ ଛୋଟ କରିବା ସେବା ଦେଇ ଗଲେ"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "ଛୋଟ ଲିଙ୍କ୍ ଗନ୍ତବ୍ୟ ଲୁଚାଏ। ଯାଞ୍ଚ ୱିଣ୍ଡୋରେ ଅନୁସରଣ କରି ପ୍ରକୃତ ଗନ୍ତବ୍ୟ ଦେଖିପାରିବେ।"
+  },
+  "linkInterceptClickAgain": {
+    "message": "ଏହି ଲିଙ୍କ୍ ପୃଷ୍ଠାର ଅଲଗା ବକ୍ସରେ ଅଛି। Visilant ସେଠାରୁ ଖୋଲିପାରେ ନାହିଁ। ଅନୁମତି ଦେଲେ ଏବେ କିଛି ଖୋଲିବ ନାହିଁ। ମିନିଟେ ଭିତରେ ପୁଣି ଲିଙ୍କ୍‌ରେ କ୍ଲିକ୍ କରନ୍ତୁ।"
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "ସେବାର ନିଜ ସାଇଟ୍‌ରେ ମଧ୍ୟ"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "କିଛି ସାଇଟ୍ ପ୍ରତି ଲିଙ୍କ୍ ନିଜ ସେବା ଦେଇ ପଠାଏ, ଯେପରି X ରେ t.co। ଏହି ବିକଳ୍ପ ହଟାଇଲେ ସେଠି ବିପଦ ସଙ୍କେତ ଥିଲେ ହିଁ ଲିଙ୍କ୍ ଅଟକିବ।"
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "ଅପରିଚିତ ସାଇଟ୍‌କୁ ନେଲେ"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "ନୂଆ ପୃଷ୍ଠାର ଅଧିକାଂଶ ଲିଙ୍କ୍ ଏପରି ହୋଇପାରେ। ଏହା ବନ୍ଦ ଥିଲେ ବି ଅପରିଚିତ ସାଇଟ୍‌ରେ ଟାଇପ୍ କଲେ ଚେତାବନୀ ମିଳିବ।"
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "ଏହି ଲିଙ୍କ୍‌ରେ ବିପଦ ସଙ୍କେତ"
+  },
+  "listOr": {
+    "message": "କିମ୍ବା"
+  },
+  "mailLinkHeading": {
+    "message": "ଇମେଲ୍ ଲିଙ୍କ୍"
+  },
+  "mailLinkNoAddress": {
+    "message": "ଯାଞ୍ଚ ପାଇଁ ଠିକଣା ନାହିଁ। ଏଥିରେ ଅଛି:"
+  },
+  "helpButtonLabel": {
+    "message": "ଅଧିକ ଜାଣନ୍ତୁ"
+  },
+  "emailForwardingDomain": {
+    "message": "ଇମେଲ୍ ଅନ୍ୟତ୍ର ପଠାଇବା ସେବା"
+  },
+  "emailForwardingHint": {
+    "message": "ଏହି ଠିକଣାକୁ ପଠାଇଥିବା ମେଲ୍ ଅନ୍ୟ ମେଲ୍‌ବକ୍ସକୁ ଯାଏ। ଠିକଣା ପଛରେ କିଏ ଅଛନ୍ତି ଜଣାପଡ଼େ ନାହିଁ।"
+  },
+  "emailCustomForwardingLabel": {
+    "message": "ଇମେଲ୍ ଅନ୍ୟତ୍ର ପଠାଇବା ସେବାଗୁଡ଼ିକ"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "ପ୍ରତି ଧାଡ଼ିରେ ଗୋଟିଏ, ସବ୍‌ଡୋମେନ୍ ସହ। ଏଠିକା ଠିକଣା ଇମେଲ୍ ଅନ୍ୟତ୍ର ପଠାଇବା ସେବା ଭାବେ ଦିଶିବ। ଭିଜିଟ୍ ଅନୁସାରେ ବିଚାର ହେବ ନାହିଁ।"
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "ଏଠିକୁ ଲେଖୁଛନ୍ତି କି? ଠିକଣା ଦେଇଥିବା ବ୍ୟକ୍ତି ନିଜ ଅସଲି ଠିକଣା ଗୋପନ ରଖିଛନ୍ତି, ଅନେକ ସମୟରେ କେବଳ ସ୍ପାମ୍ ଏଡ଼ାଇବା ପାଇଁ। କିନ୍ତୁ ଆପଣଙ୍କ ସନ୍ଦେଶ କିଏ ପଢ଼ିବେ ଜାଣିପାରିବେ ନାହିଁ।"
+  },
+  "emailAddressDetails": {
+    "message": "ଠିକଣା ବିବରଣୀ"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "ନୂଆ ଟ୍ୟାବ୍‌ରେ ଠିକଣା ବିବରଣୀ"
+  }
+}

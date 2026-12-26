@@ -1,0 +1,1565 @@
+{
+  "extensionName": {
+    "message": "Visilant"
+  },
+  "extensionDescription": {
+    "message": "మీ బ్రౌజింగ్ చరిత్ర ఆధారంగా ఒకేలా కనిపించే చిరునామాలు, అసలు సైట్లను పోలిన నకిలీ సైట్లతో చేసే మోసాల నుంచి రక్షణ"
+  },
+  "securityWarning": {
+    "message": "పరిచయం లేని సైట్"
+  },
+  "inputWarningMessage": {
+    "message": "మీరు పరిచయం లేని సైట్‌లో టైప్ చేస్తున్నారు. పాస్‌వర్డ్ లేదా కార్డు వివరాలు ఇచ్చే ముందు బ్రౌజర్ టూల్‌బార్ లేదా ఎక్స్‌టెన్షన్ల మెనూ నుంచి Visilant తెరిచి మీరు అనుకున్న సైట్ ఇదేనా అని చూసుకోండి."
+  },
+  "copyAction": {
+    "message": "కాపీ చేయండి"
+  },
+  "copyDone": {
+    "message": "కాపీ అయింది"
+  },
+  "copyFailed": {
+    "message": "ఇక్కడ కాపీ చేయలేకపోయాం"
+  },
+  "copyWarningMessage": {
+    "message": "పరిచయం లేని సైట్‌లో ఇప్పుడే ఏదో కాపీ అయింది. అది మీరు ఎంచుకున్నది కాకపోవచ్చు. ముఖ్యమైన చోట పేస్ట్ చేసే ముందు ఒకసారి చూడండి."
+  },
+  "avoidShell": {
+    "message": "కొన్ని కీలు నొక్కి ఆ తర్వాత Run బాక్స్ లేదా టెర్మినల్ వంటి చోట పేస్ట్ చేయమని సైట్ చెబితే అలా చేయకండి. దాంతో మీ కంప్యూటర్‌ను ఇతరుల అధీనంలోకి తీసుకెళ్లే కమాండ్ అమలు కావచ్చు."
+  },
+  "verifyContent": {
+    "message": "నిజంగా ఏం కాపీ అయిందో చూడటానికి ముందు ఏదైనా నోట్‌లో పేస్ట్ చేయండి."
+  },
+  "warningSilenceHint": {
+    "message": "ఈ సైట్‌కు హెచ్చరికలు ఆపడానికి బ్రౌజర్ టూల్‌బార్ లేదా ఎక్స్‌టెన్షన్ల మెనూ నుంచి Visilant తెరవండి. ఏదైనా సైట్ వాటిని ఆపమని అడిగితే అది మోసం."
+  },
+  "settings": {
+    "message": "సెట్టింగ్‌లు"
+  },
+  "onThisPage": {
+    "message": "ఈ పేజీలో"
+  },
+  "generalSettings": {
+    "message": "సాధారణం"
+  },
+  "familiaritySettings": {
+    "message": "సైట్ పరిచయానికి నియమాలు"
+  },
+  "familiarityIntro": {
+    "message": "సైట్‌ను ఎప్పుడు పరిచయమైనదిగా పరిగణించాలో ఇక్కడ నిర్ణయించండి. హెచ్చరికలు, ఐకాన్ రంగు, లింక్ తనిఖీలు, పేస్ట్ ఆపడం దీనిపై ఆధారపడతాయి."
+  },
+  "familiarityVisits": {
+    "message": "సందర్శనలు"
+  },
+  "familiarityVisitsDesc": {
+    "message": "మీరు సైట్‌ను ఎన్నిసార్లు వాడారో తెలిపే సంఖ్య. పేజీలో క్లిక్, ట్యాప్, టైప్ లేదా స్క్రోల్ చేస్తేనే లెక్కలోకి వస్తుంది. లోడ్ లేదా రీలోడ్ చేస్తే రాదు. ఒక నిమిషంలో ఎన్ని సార్లు వచ్చినా ఒకటే."
+  },
+  "familiarityActiveDays": {
+    "message": "వాడిన రోజులు"
+  },
+  "familiarityActiveDaysDesc": {
+    "message": "మీరు ఎన్ని వేర్వేరు రోజుల్లో వచ్చారో తెలిపే సంఖ్య. ఒకే మధ్యాహ్నం పదిసార్లు వచ్చినా ఒక రోజే."
+  },
+  "familiarityAge": {
+    "message": "తొలి సందర్శన నుంచి"
+  },
+  "familiarityVisitsCompact": {
+    "message": "కనీసం {n} సందర్శనలు"
+  },
+  "familiarityActiveDaysCompact": {
+    "message": "కనీసం {n} రోజులు వాడాలి"
+  },
+  "familiarityAgeCompact": {
+    "message": "తొలి సందర్శన నుంచి కనీసం {n} రోజులు"
+  },
+  "familiarityAgeDesc": {
+    "message": "మొదటిసారి వచ్చినట్లు నమోదైన తేదీ నుంచి గడిచిన రోజులు."
+  },
+  "familiarityAtLeastLabel": {
+    "message": "కనీసం"
+  },
+  "familiarityVisitsUnit": {
+    "message": "సందర్శనలు"
+  },
+  "familiarityDaysUnit": {
+    "message": "రోజులు"
+  },
+  "familiarityRequiredAtLeast": {
+    "message": "కనీసం కావాల్సినవి:"
+  },
+  "familiarityModeLabel": {
+    "message": "ఎన్ని షరతులు నెరవేరాలి"
+  },
+  "familiarityModeAll": {
+    "message": "అమల్లో ఉన్న షరతులన్నీ"
+  },
+  "familiarityModeAny": {
+    "message": "వాటిలో ఏదైనా ఒకటి"
+  },
+  "familiarityModeAtLeast": {
+    "message": "వాటిలో నిర్ణీత సంఖ్య"
+  },
+  "familiarityModeAtLeastLabel": {
+    "message": "నెరవేరాల్సిన షరతుల సంఖ్య"
+  },
+  "familiarityKeepOne": {
+    "message": "కనీసం ఒక షరతు అమల్లో ఉండాలి."
+  },
+  "familiarityShowThresholds": {
+    "message": "ప్రతి షరతుకూ ఏం కావాలో చూపండి"
+  },
+  "familiarityShowThresholdsDesc": {
+    "message": "సైట్‌కు సంబంధించిన సంఖ్య పక్కన షరతు నెరవేరడానికి కావాల్సిన సంఖ్య కనిపిస్తుంది."
+  },
+  "familiarityFactCheck": {
+    "message": "షరతు"
+  },
+  "familiarityFactValue": {
+    "message": "ఈ సైట్"
+  },
+  "familiarityFactNeeded": {
+    "message": "కనీసం"
+  },
+  "familiarityNeedsImportTitle": {
+    "message": "కొన్ని సైట్లకు తేదీల నమోదు లేదు"
+  },
+  "familiarityNeedsImportText": {
+    "message": "సైట్లలో వాడిన రోజులు లేదా తొలి సందర్శన తేదీ నమోదు కాలేదు కాబట్టి ఆ షరతులు నెరవేరవు. చరిత్ర మొత్తాన్ని దిగుమతి చేస్తే ఈ వివరాలు వస్తాయి."
+  },
+  "familiarityNeedsImportLink": {
+    "message": "చరిత్ర దిగుమతికి వెళ్లండి"
+  },
+  "displaySettings": {
+    "message": "టూల్‌బార్ ఐకాన్"
+  },
+  "displaySettingsPinNote": {
+    "message": "రెండు సెట్టింగ్‌లకూ Visilant ఐకాన్‌ను బ్రౌజర్ టూల్‌బార్‌కు పిన్ చేయాలి."
+  },
+  "displaySettingsPinNoteAndroid": {
+    "message": "ఈ బ్రౌజర్‌లో Visilant ఐకాన్ మెనూలోని ఎక్స్‌టెన్షన్ల విభాగంలో ఉంటుంది. రెండు సెట్టింగ్‌లూ అక్కడే కనిపిస్తాయి."
+  },
+  "dynamicIcon": {
+    "message": "రంగు మారే ఐకాన్"
+  },
+  "dynamicIconDesc": {
+    "message": "పరిచయం లేని సైట్‌లో ఎరుపు రంగు. దాని హెచ్చరికలు ఆపితే బూడిద రంగు."
+  },
+  "showBadge": {
+    "message": "ఐకాన్‌పై సంఖ్య"
+  },
+  "badgeContentLabel": {
+    "message": "ఏ సంఖ్య చూపాలి"
+  },
+  "badgeContentDesc": {
+    "message": "ఫలితాన్ని బట్టి రంగు మారుతుంది. పరిచయం లేని సైట్‌కు హెచ్చరికలు ఆపితే బూడిద రంగులో ఉంటుంది. పరిచయ నియమాల్లో ఆపిన షరతును ఇక్కడ ఎంచుకోలేరు."
+  },
+  "badgeContentVisits": {
+    "message": "సందర్శనలు"
+  },
+  "badgeContentActiveDays": {
+    "message": "వాడిన రోజులు"
+  },
+  "badgeContentAge": {
+    "message": "తొలి సందర్శన నుంచి"
+  },
+  "badgeContentChecks": {
+    "message": "నెరవేరిన షరతులు"
+  },
+  "showBadgeDesc": {
+    "message": "ప్రస్తుత సైట్‌కు సంబంధించిన ఒక సంఖ్య ఐకాన్‌పై కనిపిస్తుంది."
+  },
+  "notificationSettings": {
+    "message": "హెచ్చరికలు"
+  },
+  "showWarningNotification": {
+    "message": "హెచ్చరికలు చూపండి"
+  },
+  "showWarningNotificationDesc": {
+    "message": "పరిచయం లేని సైట్లలో, కింద ఎంచుకున్న సందర్భాల్లో మాత్రమే."
+  },
+  "notificationStyle": {
+    "message": "హెచ్చరికలు ఎక్కడ కనిపించాలి"
+  },
+  "browserNotifications": {
+    "message": "సిస్టమ్ నోటిఫికేషన్"
+  },
+  "browserNotificationsDesc": {
+    "message": "సిస్టమ్ పేజీ బయట చూపుతుంది కాబట్టి సైట్లు జోక్యం చేసుకోలేవు. “అంతరాయం కలిగించవద్దు” మోడ్ వీటిని నిశ్శబ్దంగా ఉంచుతుంది."
+  },
+  "inPageNotifications": {
+    "message": "పేజీలో"
+  },
+  "inPageNotificationsDesc": {
+    "message": "పేజీలోనే కనిపిస్తుంది. సిస్టమ్ ఆపలేదు కానీ నకిలీ సైట్ దాచడానికి ప్రయత్నించవచ్చు."
+  },
+  "bothNotifications": {
+    "message": "రెండు చోట్లా"
+  },
+  "notificationStylePinNote": {
+    "message": "ఏది ఎంచుకున్నా Visilant ఐకాన్ పేజీ బయట ఉంటుంది. ఏ సైట్ దానిని ఆపలేదు, తీసేయలేదు, దానిపై నకిలీ ఐకాన్ చూపలేదు. కంప్యూటర్‌లో టూల్‌బార్‌కు పిన్ చేసి ఉంచండి."
+  },
+  "databaseManagement": {
+    "message": "మీ డేటా"
+  },
+  "importing": {
+    "message": "దిగుమతి అవుతోంది…"
+  },
+  "importHistoryIntro": {
+    "message": "మీరు ఏ సైట్లు వాడుతున్నారో తెలుసుకోవడానికి బ్రౌజర్ చరిత్రను ఈ పరికరంలోనే చదువుతాం. ఎక్కడికీ ఏమీ పంపం."
+  },
+  "importStatusNever": {
+    "message": "ఇంకా ఏమీ దిగుమతి కాలేదు. కింద దిగుమతి ప్రారంభించండి."
+  },
+  "importStatusRunning": {
+    "message": "ప్రస్తుతం దిగుమతి జరుగుతోంది."
+  },
+  "importStatusComplete": {
+    "message": "తేదీలతో సహా పూర్తిగా దిగుమతి అయింది."
+  },
+  "importStatusPartial": {
+    "message": "సందర్శనల సంఖ్య వచ్చింది. తొలి సందర్శన తేదీలు, వాడిన రోజులు చేర్చడానికి దిగుమతి చేయండి."
+  },
+  "importStatusInterrupted": {
+    "message": "దిగుమతి మధ్యలో ఆగి మళ్లీ మొదలు కాలేదు. మళ్లీ ప్రారంభిస్తే ఆగిన చోటు నుంచి కొనసాగుతుంది."
+  },
+  "importStatusCancelled": {
+    "message": "పూర్తి కాకముందే దిగుమతి ఆపారు. సందర్శనల లెక్క అసంపూర్ణంగా ఉండవచ్చు. మళ్లీ దిగుమతి చేయండి."
+  },
+  "importStatusFailed": {
+    "message": "గత దిగుమతిలో లోపం వచ్చింది. మళ్లీ దిగుమతి చేయండి."
+  },
+  "importStatusUnsupported": {
+    "message": "ఈ బ్రౌజర్ చరిత్రను ఎక్స్‌టెన్షన్లు చదవలేవు. దిగుమతి చేసేదేమీ లేదు. మీరు సందర్శించే కొద్దీ సైట్లు పరిచయమవుతాయి."
+  },
+  "importLastRun": {
+    "message": "చివరి దిగుమతి"
+  },
+  "importSitesStored": {
+    "message": "సైట్లు"
+  },
+  "importHistoryRun": {
+    "message": "చరిత్ర మళ్లీ దిగుమతి చేయండి"
+  },
+  "importHistoryFirstRun": {
+    "message": "చరిత్ర దిగుమతి చేయండి"
+  },
+  "importHistoryRunDesc": {
+    "message": "మళ్లీ చేసినా లెక్కలు సరిపోలుస్తాం, కలపం. చరిత్ర పెద్దదైతే సమయం పడుతుంది. రద్దు చేసినా ఇప్పటికే చదివిన సమాచారం పోదు."
+  },
+  "statsUnknown": {
+    "message": "నమోదు కాలేదు"
+  },
+  "statsNoneYet": {
+    "message": "ఏవీ లేవు"
+  },
+  "statsImportHint": {
+    "message": "ఈ వివరాల కోసం బ్రౌజర్ చరిత్రను దిగుమతి చేయండి"
+  },
+  "untrackedHostBadge": {
+    "message": "లెక్కలో లేదు"
+  },
+  "untrackedHostTitle": {
+    "message": "ఇక్కడి సందర్శనలు లెక్కించం"
+  },
+  "untrackedHostText": {
+    "message": "localhost లేదా printer.lan వంటి పేరు ఒక నెట్‌వర్క్‌లోనే పనిచేస్తుంది. ఇంటర్నెట్‌లో ఎవరూ దాన్ని నమోదు చేయలేరు కాబట్టి ఇది మరో సైట్‌కు నకిలీ కాదు. Visilant ఇక్కడ సందర్శనలు లెక్కించదు, హెచ్చరించదు."
+  },
+  "untrackedIpBadge": {
+    "message": "IP చిరునామా"
+  },
+  "untrackedIpTitle": {
+    "message": "ఇది IP చిరునామా, డొమైన్ పేరు కాదు"
+  },
+  "untrackedIpText": {
+    "message": "మీ ఇంటి రౌటర్ వంటి ప్రైవేట్ నెట్‌వర్క్ చిరునామా. ఇంటర్నెట్‌లో ఎవరికీ దీనిపై యాజమాన్యం ఉండదు కాబట్టి Visilant ఇక్కడ సందర్శనలు లెక్కించదు, హెచ్చరించదు."
+  },
+  "resetData": {
+    "message": "డేటా రీసెట్ చేయండి"
+  },
+  "visitsInfo": {
+    "message": "సైట్ సందర్శనల సమాచారం అంతా"
+  },
+  "allSettings": {
+    "message": "అన్ని సెట్టింగ్‌లు"
+  },
+  "resetSelectedData": {
+    "message": "ఎంచుకున్న డేటా రీసెట్ చేయండి"
+  },
+  "confirmReset": {
+    "message": "రీసెట్ నిర్ధారించండి"
+  },
+  "confirmResetMessage": {
+    "message": "కింది డేటా నిజంగా రీసెట్ చేయాలా?"
+  },
+  "cannotBeUndone": {
+    "message": "ఈ చర్యను వెనక్కి తీసుకోలేరు"
+  },
+  "cancel": {
+    "message": "రద్దు"
+  },
+  "reset": {
+    "message": "రీసెట్"
+  },
+  "languageSettings": {
+    "message": "భాష సెట్టింగ్‌లు"
+  },
+  "selectLanguage": {
+    "message": "భాష ఎంచుకోండి"
+  },
+  "languageEnglish": {
+    "message": "ఇంగ్లిష్"
+  },
+  "languageRussian": {
+    "message": "రష్యన్"
+  },
+  "languageUkrainian": {
+    "message": "ఉక్రేనియన్"
+  },
+  "showInputWarning": {
+    "message": "టైప్ లేదా పేస్ట్ చేసేటప్పుడు"
+  },
+  "showInputWarningDesc": {
+    "message": "పాస్‌వర్డ్, కార్డు నంబర్ లేదా కోడ్ తప్పుడు సైట్‌కు వెళ్లకుండా హెచ్చరించడానికి ఇదే చివరి అవకాశం."
+  },
+  "showCopyWarning": {
+    "message": "మీరు లేదా మీ తరఫున సైట్ ఏదైనా కాపీ చేసినప్పుడు"
+  },
+  "showCopyWarningDesc": {
+    "message": "మీరు ఎంచుకున్న దానికి బదులు క్లిప్‌బోర్డులోకి టెర్మినల్ కమాండ్ వంటిది రావచ్చు. మీరు బటన్ నొక్కగానే సైట్ స్వయంగా ఏదైనా కాపీ చేసినప్పుడూ ఇది వర్తిస్తుంది."
+  },
+  "bothWarningTriggers": {
+    "message": "రెండు సందర్భాల్లోనూ"
+  },
+  "blockPasteOnUnfamiliar": {
+    "message": "పరిచయం లేని సైట్లలో పేస్ట్ ఆపండి"
+  },
+  "blockPasteOnUnfamiliarDesc": {
+    "message": "చిరునామా చూసుకునేలా మొదటిసారి పేస్ట్ ఆపుతాం. అనుమతించి మళ్లీ పేస్ట్ చేయండి. ఈ పేజీలో మళ్లీ అడగం. పై హెచ్చరికలు ఆపినా ఇది పనిచేస్తుంది."
+  },
+  "pasteInterceptTitle": {
+    "message": "పేస్ట్ ఆపాం"
+  },
+  "pasteInterceptMessage": {
+    "message": "ఏమీ పేస్ట్ కాలేదు. ఇది పరిచయం లేని సైట్. పాస్‌వర్డ్, కార్డు నంబర్ లేదా కోడ్ అయితే మీరు తెరవాలనుకున్న సైట్ ఇదేనా అని ముందు చూసుకోండి."
+  },
+  "pasteInterceptRepeatHint": {
+    "message": "“పేస్ట్‌కు అనుమతించు” నొక్కి మళ్లీ పేస్ట్ చేయండి. ఈ పేజీలో మళ్లీ అడగం."
+  },
+  "pasteInterceptAllow": {
+    "message": "పేస్ట్‌కు అనుమతించు"
+  },
+  "pasteInterceptCancel": {
+    "message": "పేస్ట్ చేయవద్దు"
+  },
+  "pasteInterceptReveal": {
+    "message": "విషయం చూపండి"
+  },
+  "pasteInterceptHide": {
+    "message": "విషయం దాచండి"
+  },
+  "pasteInterceptChars": {
+    "message": "అక్షరాలు"
+  },
+  "pasteInterceptKindText": {
+    "message": "వచనం"
+  },
+  "pasteInterceptKindUrl": {
+    "message": "వెబ్ చిరునామా"
+  },
+  "pasteInterceptKindEmail": {
+    "message": "ఇమెయిల్ చిరునామా"
+  },
+  "pasteInterceptKindDigits": {
+    "message": "అంకెలు, ఉదా. కార్డు నంబర్ లేదా కోడ్"
+  },
+  "warningTriggerEventsTitle": {
+    "message": "ఎప్పుడు హెచ్చరించాలి"
+  },
+  "currentDomain": {
+    "message": "ఈ చిరునామా"
+  },
+  "checkedDomain": {
+    "message": "తనిఖీ చేసిన చిరునామా"
+  },
+  "baseDomain": {
+    "message": "సైట్"
+  },
+  "relatedDomains": {
+    "message": "ఈ సైట్‌లోని చిరునామాలు"
+  },
+  "foldTotal": {
+    "message": "మొత్తం"
+  },
+  "foldMax": {
+    "message": "అత్యధికం"
+  },
+  "familySummaryTitle": {
+    "message": "ఈ సైట్‌లోని చిరునామాలన్నీ కలిపి"
+  },
+  "shortenerHostNotice": {
+    "message": "లింకులు కుదించే సేవ. దీని లింకులు ఏ సైట్‌కైనా తీసుకెళ్లగలవు. ఇక్కడ మీ సందర్శనలతో వాటి గమ్యం తెలియదు."
+  },
+  "familyOnlyCheckedDomain": {
+    "message": "ఈ సైట్‌లో మరేమీ నమోదు కాలేదు."
+  },
+  "listNumberLabel": {
+    "message": "సంఖ్య"
+  },
+  "listShowLabel": {
+    "message": "చూపండి"
+  },
+  "listSortLabel": {
+    "message": "క్రమం"
+  },
+  "sortByName": {
+    "message": "పేరు"
+  },
+  "sortToName": {
+    "message": "పేరు ప్రకారం అమర్చండి. ప్రస్తుతం చూపిన సంఖ్య క్రమంలో ఉన్నాయి"
+  },
+  "sortToNumber": {
+    "message": "చూపిన సంఖ్య ప్రకారం అమర్చండి. ప్రస్తుతం పేరు క్రమంలో ఉన్నాయి"
+  },
+  "firstVisitOn": {
+    "message": "తొలి సందర్శన తేదీ"
+  },
+  "sortOrderToAsc": {
+    "message": "పెరిగే క్రమంలో అమర్చండి. ప్రస్తుతం తగ్గే క్రమం"
+  },
+  "sortOrderToDesc": {
+    "message": "తగ్గే క్రమంలో అమర్చండి. ప్రస్తుతం పెరిగే క్రమం"
+  },
+  "caseToUpper": {
+    "message": "పెద్ద అక్షరాలు చూపండి. ప్రస్తుతం చిన్నవి"
+  },
+  "caseToLower": {
+    "message": "చిన్న అక్షరాలు చూపండి. ప్రస్తుతం పెద్దవి"
+  },
+  "punycodeShowAscii": {
+    "message": "కోడ్ రూపం (Punycode) చూపండి. ప్రస్తుతం చదవగల రూపం"
+  },
+  "punycodeShowUnicode": {
+    "message": "చదవగల రూపం చూపండి. ప్రస్తుతం కోడ్ రూపం (Punycode)"
+  },
+  "domainOriginal": {
+    "message": "చదవగల రూపం"
+  },
+  "domainPunycode": {
+    "message": "కోడ్ రూపం (Punycode)"
+  },
+  "current": {
+    "message": "ప్రస్తుత"
+  },
+  "noVisitData": {
+    "message": "ఈ సైట్‌కు ఇంకా సందర్శనలు నమోదు కాలేదు."
+  },
+  "visitWebsite": {
+    "message": "సైట్ గురించి Visilant కు ఏం తెలుసో చూడటానికి సైట్ తెరవండి"
+  },
+  "logoAlt": {
+    "message": "Visilant లోగో"
+  },
+  "tamperingMessage": {
+    "message": "ఈ పేజీ Visilant హెచ్చరికలను దాచడానికి ప్రయత్నించింది. నకిలీ సైట్లు ఇలా చేస్తాయి. కొన్ని అసలు సైట్లలో పొరపాటున కూడా ఇలా జరుగుతుంది. ఇక్కడ ఏదైనా టైప్ చేసే ముందు బ్రౌజర్ టూల్‌బార్ లేదా ఎక్స్‌టెన్షన్ల మెనూ నుంచి Visilant తెరిచి సైట్ తనిఖీ చేయండి."
+  },
+  "linkSafetySettings": {
+    "message": "లింక్ తనిఖీ"
+  },
+  "linkSafetySettingsDesc": {
+    "message": "లింక్ తెరవకముందే అది ఎక్కడికి వెళ్తుందో చూపుతుంది."
+  },
+  "linkSafetyEnabled": {
+    "message": "లింకులు తనిఖీ చేయండి"
+  },
+  "linkTooltipTrigger": {
+    "message": "లింక్ తనిఖీ ఎప్పుడు చూపాలి"
+  },
+  "linkTooltipTriggerHover": {
+    "message": "పాయింటర్ ఉంచినప్పుడు"
+  },
+  "linkTooltipTriggerHoverDesc": {
+    "message": "లింక్‌పై పాయింటర్ నిలిచినప్పుడు కనిపిస్తుంది. చిన్న లింకులను వెంటనే అనుసరించేలా ఉంటే అప్పుడే అభ్యర్థన వెళ్తుంది."
+  },
+  "linkHoverDelay": {
+    "message": "తనిఖీ కనిపించడానికి పట్టే సమయం"
+  },
+  "linkHoverDelayDesc": {
+    "message": "లింక్‌పై పాయింటర్ ఎంతసేపు ఉంచాలి."
+  },
+  "linkHoverDelaySeconds": {
+    "message": "సె."
+  },
+  "linkHoverDelayInstant": {
+    "message": "వెంటనే"
+  },
+  "linkTooltipTriggerClickRight": {
+    "message": "రైట్ క్లిక్ చేసినప్పుడు (సందర్భ మెనూ)"
+  },
+  "linkTooltipTriggerClickRightDesc": {
+    "message": "లింక్‌పై రైట్ క్లిక్ చేస్తే మెనూలో “ఈ లింక్ తనిఖీ చేయండి” కనిపిస్తుంది."
+  },
+  "linkTooltipTriggerHoverUnavailable": {
+    "message": "ఫోన్‌లో లింక్‌పై ఉంచడానికి పాయింటర్ లేదు కాబట్టి ఇది అందుబాటులో లేదు."
+  },
+  "linkTooltipTriggerClickRightUnavailable": {
+    "message": "Android కోసం Firefox లో నొక్కిపట్టినప్పుడు వచ్చే మెనూకి ఎక్స్‌టెన్షన్లు అంశాలను జోడించలేవు."
+  },
+  "linkTooltipTriggerTouchNote": {
+    "message": "ఈ పరికరంలో పాయింటర్, రైట్ క్లిక్ లేవు. ఆపిన లింకులకే తనిఖీ కనిపిస్తుంది. ఏ లింకులు ఆపాలో కింద ఎంచుకోండి."
+  },
+  "linkTooltipTriggerNoMenusNote": {
+    "message": "నొక్కిపట్టినప్పుడు వచ్చే మెనూకి ఈ బ్రౌజర్ ఎక్స్‌టెన్షన్లను అంశాలు జోడించనివ్వదు. కాబట్టి లింక్‌పై పాయింటర్ ఉంచితే తనిఖీ కనిపిస్తుంది."
+  },
+  "linkShowVisitCount": {
+    "message": "లింక్ తనిఖీలో పరిచయం వివరాలు చూపండి"
+  },
+  "linkShowVisitCountDesc": {
+    "message": "ఫలితంతో పాటు సందర్శనలు, వాడిన రోజులు, తొలి సందర్శన నుంచి గడిచిన రోజులు ఎప్పుడు చూపాలి."
+  },
+  "linkShowVisitCountAlways": {
+    "message": "ఎప్పుడూ"
+  },
+  "linkShowVisitCountNever": {
+    "message": "ఎప్పుడూ వద్దు"
+  },
+  "linkShowVisitCountUnfamiliar": {
+    "message": "పరిచయం లేని సైట్లకే"
+  },
+  "linkShowVisitCountFamiliar": {
+    "message": "పరిచయమైన సైట్లకే"
+  },
+  "linkShortUrlSection": {
+    "message": "చిన్న లింకులు"
+  },
+  "linkShortUrlModeOff": {
+    "message": "ఎప్పుడూ అనుసరించవద్దు"
+  },
+  "linkShortUrlModeButton": {
+    "message": "బటన్ నొక్కినప్పుడు అనుసరించండి"
+  },
+  "linkShortUrlModeButtonDesc": {
+    "message": "లింక్ తనిఖీలో బటన్ నొక్కేవరకు అభ్యర్థన వెళ్లదు."
+  },
+  "linkShortUrlModeAuto": {
+    "message": "వెంటనే అనుసరించండి"
+  },
+  "linkShortUrlModeAutoDesc": {
+    "message": "మీరు చూసే ప్రతి చిన్న లింక్ మార్గంలో చివరి సైట్ సహా అన్నింటికీ వెంటనే అభ్యర్థన వెళ్తుంది, క్లిక్ చేయకపోయినా సరే."
+  },
+  "linkShortUrlShowFullUrl": {
+    "message": "సైట్ పేరుతో పాటు గమ్యం పూర్తి చిరునామా చూపండి"
+  },
+  "linkShortUrlTraceChain": {
+    "message": "మార్గంలోని ప్రతి దశ చూపండి"
+  },
+  "linkShortUrlResolveAny": {
+    "message": "తెలిసిన చిన్న లింకులతో పాటు ఏ లింకునైనా అనుసరించే అవకాశం ఇవ్వండి"
+  },
+  "linkShortUrlResolveAnyDesc": {
+    "message": "అంతర్గత జాబితాలో ఏదైనా సేవ లేకపోతే ఉపయోగపడుతుంది. “వెంటనే అనుసరించండి” ఎంచుకుంటే చూసే ప్రతి లింకుకూ అభ్యర్థన వెళ్తుంది."
+  },
+  "linkShortUrlListUpdateUrl": {
+    "message": "లింకులు కుదించే సేవల జాబితాలు"
+  },
+  "linkShortUrlListUpdateUrlDesc": {
+    "message": "ఒక్కో పంక్తిలో ఒక చిరునామా. ప్రతి చిరునామాలో సేవల జాబితా సాదా వచనంగా ఉండాలి. బటన్ నొక్కితే డౌన్‌లోడ్ అవుతుంది."
+  },
+  "linkScopeMode": {
+    "message": "ఎక్కడ అమలు చేయాలి"
+  },
+  "linkScopeModeDesc": {
+    "message": "లింకులు ఎక్కడ తనిఖీ చేయాలి. ఊహించని లింకులు ఎక్కడైనా రావచ్చు కాబట్టి ప్రతి సైట్‌లోనూ తనిఖీ చేయడం మంచిది."
+  },
+  "linkScopeEverywhere": {
+    "message": "ప్రతి సైట్‌లో"
+  },
+  "linkScopeWhitelist": {
+    "message": "ఈ సైట్లలో మాత్రమే"
+  },
+  "linkScopeBlacklist": {
+    "message": "ఈ సైట్లు మినహా అన్నిచోట్లా"
+  },
+  "linkScopeDomains": {
+    "message": "పంక్తికి ఒక డొమైన్"
+  },
+  "linkScopeDomainsNote": {
+    "message": "పంక్తికి ఒకటి. సబ్‌డొమైన్‌లు కూడా వర్తిస్తాయి."
+  },
+  "linkTooltipFamiliar": {
+    "message": "పరిచయమైన సైట్"
+  },
+  "linkTooltipUnfamiliar": {
+    "message": "పరిచయం లేని సైట్"
+  },
+  "linkTooltipNeverVisited": {
+    "message": "ఎప్పుడూ వెళ్లలేదు"
+  },
+  "linkTooltipMismatchWarning": {
+    "message": "లింక్ ఒక సైట్ చూపించి మరొక సైట్‌కు తీసుకెళ్తుంది."
+  },
+  "linkTooltipShowsDomain": {
+    "message": "చూపేది"
+  },
+  "linkTooltipLeadsTo": {
+    "message": "తీసుకెళ్లేది"
+  },
+  "addressMeantToReadAs": {
+    "message": "ఇలా చదివేలా ఉంది"
+  },
+  "domainMarkerUserinfo": {
+    "message": "@ ముందు తప్పుదారి పట్టించే పేరు ఉంది, పట్టించుకోవద్దు"
+  },
+  "domainMarkerIpHost": {
+    "message": "IP చిరునామా, డొమైన్ పేరు కాదు"
+  },
+  "domainMarkerHostedOn": {
+    "message": "{platform} లో ఎవరైనా సైట్ సృష్టించవచ్చు. ఈ సైట్‌ను ప్లాట్‌ఫామ్ స్వయంగా నడపదు."
+  },
+  "domainMarkerEmbeddedSuffix": {
+    "message": "{domain} లా కనిపించేలా చేశారు కానీ అసలు సైట్ {site}"
+  },
+  "domainMarkerDeepSubdomains": {
+    "message": "చాలా ఎక్కువ సబ్‌డొమైన్ స్థాయిలు"
+  },
+  "domainMarkerMixedScripts": {
+    "message": "చిరునామాలోని ఒకే భాగంలో వేర్వేరు లిపులు"
+  },
+  "domainMarkerLatinTwins": {
+    "message": "అన్నీ లాటిన్‌లా కనిపించే {alphabet} అక్షరాలే"
+  },
+  "domainMarkerLatinTwinsWhy": {
+    "message": "చదివితే లాటిన్ పేరు అనిపిస్తుంది కానీ చిరునామా వేరు."
+  },
+  "domainMarkerNonLatin": {
+    "message": "లాటిన్‌లోని {ending} కంటే ముందు {alphabet} లిపిలో {name} ఉంది"
+  },
+  "domainMarkerOtherEnding": {
+    "message": "{endingAlphabet} లిపిలోని {ending} కంటే ముందు {alphabet} లిపిలో {name} ఉంది"
+  },
+  "domainMarkerOtherEndingUnnamed": {
+    "message": "వేరే లిపిలోని {ending} కంటే ముందు {alphabet} లిపిలో {name} ఉంది"
+  },
+  "domainMarkerNonLatinWhy": {
+    "message": "పేరు, దాని చివరి భాగం ఒకే లిపిలో ఉంటాయని Visilant భావిస్తుంది."
+  },
+  "domainMarkerNonLatinWhyExamples": {
+    "message": "{alphabet} లిపిలోని పేరుకు చివరి భాగం కూడా అదే లిపిలో ఉంటుందని Visilant భావిస్తుంది, ఉదా. {examples}"
+  },
+  "scriptCyrillic": {
+    "message": "సిరిలిక్"
+  },
+  "scriptGreek": {
+    "message": "గ్రీకు"
+  },
+  "scriptArmenian": {
+    "message": "ఆర్మేనియన్"
+  },
+  "scriptGeorgian": {
+    "message": "జార్జియన్"
+  },
+  "scriptHebrew": {
+    "message": "హీబ్రూ"
+  },
+  "scriptArabic": {
+    "message": "అరబిక్"
+  },
+  "scriptDevanagari": {
+    "message": "దేవనాగరి"
+  },
+  "scriptBengali": {
+    "message": "బెంగాలీ"
+  },
+  "scriptThai": {
+    "message": "థాయ్"
+  },
+  "scriptCjk": {
+    "message": "చైనీస్, జపనీస్ లేదా కొరియన్"
+  },
+  "scriptOther": {
+    "message": "లాటిన్ కాని"
+  },
+  "lookalikeWhoFamiliar": {
+    "message": "పరిచయమైన సైట్"
+  },
+  "lookalikeWhoProvider": {
+    "message": "పేరున్న ఇమెయిల్ సేవ"
+  },
+  "lookalikeReasonConfusable": {
+    "message": "{who} {site} లా కనిపించేలా కొన్ని అక్షరాల స్థానంలో వాటిలాగే కనిపించే అక్షరాలు పెట్టి ఉండవచ్చు"
+  },
+  "lookalikeReasonEditDistance": {
+    "message": "{who} {site} లా కనిపించేలా ఒకటి రెండు అక్షరాలు మార్చి ఉండవచ్చు"
+  },
+  "lookalikeReasonContains": {
+    "message": "{who} {site} లా కనిపించేలా అదనపు వచనం చేర్చి ఉండవచ్చు"
+  },
+  "lookalikeReasonSubdomain": {
+    "message": "{who} {site} లా చూపించి ఉండవచ్చు కానీ అసలు సైట్ {real}"
+  },
+  "lookalikeReasonSameName": {
+    "message": "{who} {site} లా కనిపించేలా అదే పేరుకు వేరే ముగింపు పెట్టి ఉండవచ్చు"
+  },
+  "verdictUnchecked": {
+    "message": "తనిఖీ చేయలేదు"
+  },
+  "linkInterceptTitleUnchecked": {
+    "message": "లింక్ తనిఖీ చేయలేదు"
+  },
+  "linkUncheckedNotice": {
+    "message": "Visilant ప్రస్తుతం సైట్ తనిఖీ చేయలేకపోయింది. ఇంతకు ముందు వచ్చారో లేదో చెప్పలేదు. పేజీ మళ్లీ లోడ్ చేస్తే సాధారణంగా సరి అవుతుంది."
+  },
+  "linkInterceptOpen": {
+    "message": "లింక్ తెరవండి"
+  },
+  "linkInterceptOpenNewTab": {
+    "message": "కొత్త ట్యాబ్‌లో తెరవండి"
+  },
+  "linkInterceptAllowLink": {
+    "message": "ఈ లింక్‌ను అనుమతించండి"
+  },
+  "mismatchVisitsHidden": {
+    "message": "సెట్టింగ్‌ల ప్రకారం దాచాం"
+  },
+  "linkInterceptTitleLocal": {
+    "message": "మీ స్థానిక నెట్‌వర్క్‌కు లింక్"
+  },
+  "linkInterceptLocalHint": {
+    "message": "ఈ లింక్ ఇంటర్నెట్ సైట్‌కు బదులు మీ కంప్యూటర్ లేదా నెట్‌వర్క్‌లోని రౌటర్ వంటి పరికరానికి వెళ్తుంది. వెబ్ పేజీ ఇలాంటి లింక్‌తో దాని సెట్టింగ్‌లు మార్చగలదు."
+  },
+  "linkInterceptTitle": {
+    "message": "ముందున్నది పరిచయం లేని సైట్"
+  },
+  "linkInterceptTitleHidden": {
+    "message": "చిన్న లింక్"
+  },
+  "linkInterceptTitleFamiliar": {
+    "message": "లింక్ తనిఖీ"
+  },
+  "linkInterceptPhishingHint": {
+    "message": "మీరు వాడే సైట్‌కు వెళ్లాలనుకుంటే ఇది పాస్‌వర్డ్ లేదా డబ్బు దొంగిలించడానికి చేసిన నకిలీ కావచ్చు. ఆ సైట్‌ను ఎప్పటిలా బుక్‌మార్క్ నుంచి లేదా చిరునామా టైప్ చేసి తెరవండి."
+  },
+  "linkInterceptDomainInfo": {
+    "message": "సైట్ వివరాలు"
+  },
+  "linkInterceptContinue": {
+    "message": "అయినా తెరవండి"
+  },
+  "linkInterceptStatus": {
+    "message": "స్థితి"
+  },
+  "linkTooltipDestination": {
+    "message": "గమ్యం"
+  },
+  "linkContextMenuCheckDomain": {
+    "message": "కొత్త ట్యాబ్‌లో సైట్ వివరాలు"
+  },
+  "linkContextMenuCheckLink": {
+    "message": "ఈ లింక్ తనిఖీ చేయండి"
+  },
+  "linkTooltipShortener": {
+    "message": "చిన్న లింక్"
+  },
+  "linkTooltipShortenedUrl": {
+    "message": "అసలు గమ్యం"
+  },
+  "linkTooltipResolvingUrl": {
+    "message": "లింక్‌ను అనుసరిస్తున్నాం…"
+  },
+  "linkTooltipResolveRefused": {
+    "message": "ఈ లింక్ మీ నెట్‌వర్క్‌లోని రౌటర్ లేదా కంప్యూటర్‌కు వెళ్తుంది. Visilant అక్కడే ఆగుతుంది కాబట్టి తుది గమ్యం తెలియదు."
+  },
+  "linkTooltipResolveError": {
+    "message": "లింక్ ఎక్కడికి వెళ్తుందో కనుగొనలేకపోయాం"
+  },
+  "linkTooltipResolveSameDomain": {
+    "message": "Visilant లింక్‌ను అనుసరించింది. అది అదే సైట్‌లో ఉంది."
+  },
+  "linkTooltipResolveSameDomainShortener": {
+    "message": "చిన్న లింక్ గమ్యం దొరకలేదు. అది పనిచేయకపోవచ్చు లేదా సేవ తనిఖీని అడ్డుకుని ఉండవచ్చు."
+  },
+  "linkResolveTry": {
+    "message": "గమ్యం కనుక్కోండి"
+  },
+  "linkShortUrlSectionWarning": {
+    "message": "చిన్న లింక్‌ను అనుసరిస్తే చివరి సైట్ సహా దారిలో ప్రతి సైట్‌కూ అభ్యర్థన వెళ్తుంది. మీ ఇంటర్నెట్ చిరునామా నుంచి సందర్శన ప్రతి సైట్‌కూ కనిపిస్తుంది. ఒకేసారి పనిచేసే లింక్ మళ్లీ పనిచేయకపోవచ్చు. పేజీ చూపం, స్క్రిప్ట్ నడపం."
+  },
+  "linkTooltipRetryResolve": {
+    "message": "మళ్లీ ప్రయత్నించండి"
+  },
+  "linkTooltipShortUrlWarning": {
+    "message": "లింక్ అసలు గమ్యం కనిపించకుండా ఉంది."
+  },
+  "linkTooltipRedirectChain": {
+    "message": "దారిలోని దశలు"
+  },
+  "linkTooltipResolveDisclaimer": {
+    "message": "చాలావరకు"
+  },
+  "linkResolveWhyNotCertain": {
+    "message": "Visilant సైన్ ఇన్ చేయకుండా లింక్ తెరిచింది. సైన్ ఇన్ చేసినవారికి సైట్ వేరే పేజీ చూపవచ్చు కాబట్టి మీరు వేరే చోటికి చేరవచ్చు. కొన్ని పేజీలు అసలు బ్రౌజర్‌లో తెరిచాకే ముందుకు పంపుతాయి. Visilant అలా తెరవదు."
+  },
+  "linkTooltipMarkAsShortener": {
+    "message": "లింకులు కుదించే సేవగా గుర్తించండి"
+  },
+  "linkShortUrlCustomDomains": {
+    "message": "మీ లింకులు కుదించే సేవలు"
+  },
+  "linkShortUrlCustomDomainsDesc": {
+    "message": "పంక్తికి ఒకటి. సబ్‌డొమైన్‌లతో సహా అంతర్గత జాబితాకు చేరతాయి."
+  },
+  "antiTamperingSettings": {
+    "message": "జోక్యం నుంచి రక్షణ"
+  },
+  "antiTamperingSettingsDesc": {
+    "message": "పేజీ Visilant హెచ్చరికలను దాచితే తెలియజేస్తుంది. పొరపాటు హెచ్చరికలు వచ్చే అసలు సైట్లను కింద చేర్చవచ్చు. తర్వాత అవి మీకు తెలియకుండా హెచ్చరికలు దాచగలవు. నమ్మకం ఉన్నవే చేర్చండి."
+  },
+  "antiTamperingExcludedDomains": {
+    "message": "మినహాయించిన డొమైన్‌లు"
+  },
+  "antiTamperingExcludedDomainsDesc": {
+    "message": "పంక్తికి ఒకటి. సబ్‌డొమైన్‌లతో సహా ఈ సైట్లలో జోక్యం నుంచి రక్షణ ఆపబడింది."
+  },
+  "antiTamperingProtected": {
+    "message": "ఈ సైట్ Visilant హెచ్చరికలు దాస్తుందేమో గమనిస్తున్నాం"
+  },
+  "antiTamperingNotProtected": {
+    "message": "ఈ సైట్ Visilant హెచ్చరికలు దాస్తుందేమో గమనించడం లేదు"
+  },
+  "antiTamperingDisableForSite": {
+    "message": "ఆపండి"
+  },
+  "antiTamperingEnableForSite": {
+    "message": "ఆన్ చేయండి"
+  },
+  "antiTamperingTooltipWhat": {
+    "message": "పేజీ తన హెచ్చరికలు దాస్తుందేమో Visilant గమనిస్తుంది. నకిలీ సైట్ అలా చేయవచ్చు."
+  },
+  "antiTamperingTooltipOn": {
+    "message": "Visilant ఈ సైట్‌ను గమనిస్తోంది. హెచ్చరికలు దాచితే మీకు తెలుస్తుంది. బాగా తెలిసిన సైట్‌లో పొరపాటు హెచ్చరికలు వస్తేనే ఆపండి. మీరు ఆపాలనే నకిలీ సైట్ కోరుకుంటుంది."
+  },
+  "antiTamperingTooltipOff": {
+    "message": "Visilant ఈ సైట్‌ను గమనించడం లేదు. ఇది హెచ్చరికలు దాచితే గుర్తించలేదు. పొరపాటు హెచ్చరికలు ఆగగానే తిరిగి ఆన్ చేయండి."
+  },
+  "themeSettings": {
+    "message": "థీమ్"
+  },
+  "themeSystem": {
+    "message": "సిస్టమ్ ప్రకారం"
+  },
+  "themeLight": {
+    "message": "లేత"
+  },
+  "themeDark": {
+    "message": "ముదురు"
+  },
+  "emailTooltipTitle": {
+    "message": "ఇమెయిల్ చిరునామా"
+  },
+  "emailTooltipMismatchWarning": {
+    "message": "లింక్ ఒక చిరునామా చూపిస్తుంది కానీ ఇమెయిల్ మరొకదానికి వెళ్తుంది."
+  },
+  "emailTooltipActualAddress": {
+    "message": "వెళ్లేది"
+  },
+  "emailMismatchHowTo": {
+    "message": "తేడాలున్న చోట వేర్వేరు నిలువు వరుసలు ఉంటాయి. ఒకటే అయితే రెండింటికీ కలిపి ఒకసారి చూపిస్తాం."
+  },
+  "emailUsernameLabel": {
+    "message": "వినియోగదారు పేరు"
+  },
+  "emailMismatchNoUsername": {
+    "message": "లింక్ వచనంలో లేదు"
+  },
+  "emailMismatchGoesToOf": {
+    "message": "వెళ్లేది ({total} మందిలో #{n})"
+  },
+  "emailMismatchNotByVisits": {
+    "message": "ఈ డొమైన్ ఎవరూ తెరవరు కాబట్టి సందర్శనలతో అంచనా వేయం"
+  },
+  "emailTooltipParams": {
+    "message": "ముందే నింపిన సందేశ వివరాలు"
+  },
+  "emailSuspiciousPattern": {
+    "message": "డొమైన్ మధ్యలో తెలిసిన ముగింపు కనిపిస్తోంది"
+  },
+  "emailLocalInvisibleOne": {
+    "message": "వినియోగదారు పేరులో ఒక కనిపించని అక్షరం ఉంది. అది లేకుండా చూడటానికి అలాగే ఉన్నా చిరునామా వేరు."
+  },
+  "emailLocalInvisibleMany": {
+    "message": "వినియోగదారు పేరులో {n} కనిపించని అక్షరాలున్నాయి. అవి లేకుండా చూడటానికి అలాగే ఉన్నా చిరునామా వేరు."
+  },
+  "emailLocalLookalikeOne": {
+    "message": "వినియోగదారు పేరులో 1 అక్షరం లాటిన్‌లా కనిపిస్తున్నా అది {alphabet} లిపిలోనిది."
+  },
+  "emailLocalLookalikeMany": {
+    "message": "వినియోగదారు పేరులో {n} అక్షరాలు లాటిన్‌లా కనిపిస్తున్నా అవి {alphabet} లిపిలోనివి."
+  },
+  "emailLocalReadsAs": {
+    "message": "చదివితే {reads} అనిపిస్తుంది కానీ చిరునామా వేరు."
+  },
+  "emailLocalPassesFor": {
+    "message": "లాటిన్ అక్షరాల్లో వినియోగదారు పేరులా ఉంది కానీ అది వేరు."
+  },
+  "emailLocalStyled": {
+    "message": "వినియోగదారు పేరులో సాధారణ అక్షరాలు లేదా అంకెల వెడల్పాటి లేదా అలంకరించిన రూపాలున్నాయి. చదివితే {reads} అనిపిస్తుంది కానీ చిరునామా వేరు."
+  },
+  "emailLocalMixed": {
+    "message": "వినియోగదారు పేరులో లాటిన్, {alphabet} అక్షరాలు కలిశాయి. కొన్ని మెయిల్ సేవలు ఇలాంటి చిరునామాకు పంపలేవు."
+  },
+  "emailLocalMarks": {
+    "message": "వినియోగదారు పేరులో సాధారణ a నుంచి z వరకు లేని గుర్తులు అక్షరాలపై ఉన్నాయి. ఆ గుర్తులు తీసేస్తే {plain} వేరే చిరునామా."
+  },
+  "emailLocalScript": {
+    "message": "వినియోగదారు పేరు లాటిన్ బదులు {alphabet} లిపిలో ఉంది. కొన్ని మెయిల్ సేవలు ఇలాంటి చిరునామాకు పంపలేవు."
+  },
+  "emailLocalOther": {
+    "message": "వినియోగదారు పేరులో సాధారణ లాటిన్ అక్షరాలు, అంకెలు, గుర్తులు కాకుండా ఇతర అక్షరాలున్నాయి. కొన్ని మెయిల్ సేవలు ఇలాంటి చిరునామాకు పంపలేవు."
+  },
+  "emailOpenMailApp": {
+    "message": "ఇమెయిల్ యాప్ తెరవండి"
+  },
+  "contextMenuCheckSelection": {
+    "message": "ఎంచుకున్న వచనాన్ని Visilant తో తనిఖీ చేయండి"
+  },
+  "contextMenuDecodeQr": {
+    "message": "Visilant తో QR కోడ్ స్కాన్ చేయండి"
+  },
+  "qrNotFound": {
+    "message": "ఈ చిత్రంలో QR కోడ్ దొరకలేదు"
+  },
+  "qrDecodeError": {
+    "message": "ఈ చిత్రం చదవలేకపోయాం"
+  },
+  "qrNotificationContents": {
+    "message": "Visilant ఇక్కడ కోడ్ తనిఖీ చేయలేకపోయింది. పేజీ మళ్లీ లోడ్ చేసి స్కాన్ చేయండి. కోడ్‌లో ఉన్నది:"
+  },
+  "qrPayloadType": {
+    "message": "సమాచారం రకం"
+  },
+  "qrTypeTel": {
+    "message": "ఫోన్ నంబర్"
+  },
+  "qrTypeWifi": {
+    "message": "వైఫై నెట్‌వర్క్"
+  },
+  "qrTypeSms": {
+    "message": "SMS"
+  },
+  "qrTypeGeo": {
+    "message": "స్థానం"
+  },
+  "qrTypeText": {
+    "message": "వచనం"
+  },
+  "checkFieldTitle": {
+    "message": "లింక్, ఇమెయిల్ చిరునామా లేదా QR కోడ్ తనిఖీ చేయండి"
+  },
+  "checkFieldPlaceholder": {
+    "message": "లింక్, డొమైన్ లేదా ఇమెయిల్ చిరునామా పేస్ట్ చేయండి"
+  },
+  "checkFieldButton": {
+    "message": "తనిఖీ చేయండి"
+  },
+  "checkFieldPasteHint": {
+    "message": "లేదా QR కోడ్ చిత్రం ఇక్కడ పేస్ట్ చేయండి లేదా లాగి వదలండి"
+  },
+  "checkFieldInvalid": {
+    "message": "తనిఖీ చేయడానికి ఏమీ లేదు. లింక్, డొమైన్ లేదా ఇమెయిల్ చిరునామా ఇవ్వండి"
+  },
+  "checkFieldSelectFile": {
+    "message": "QR కోడ్ చిత్రం ఎంచుకోండి"
+  },
+  "emailPublicProvider": {
+    "message": "అందరికీ అందుబాటులోని ఇమెయిల్ సేవ"
+  },
+  "emailPublicProviderHint": {
+    "message": "ఇక్కడ ఎవరైనా చిరునామా నమోదు చేసుకోవచ్చు. డొమైన్ బదులు వినియోగదారు పేరును బట్టి గుర్తించండి."
+  },
+  "emailDisposableDomain": {
+    "message": "తాత్కాలిక ఇమెయిల్ సేవ"
+  },
+  "emailDisposableHint": {
+    "message": "ఇక్కడ ఎవరైనా పేరు చెప్పకుండా క్షణాల్లో చిరునామా సృష్టించవచ్చు. అసలు సంస్థలు ఇలాంటివి దాదాపుగా వాడవు."
+  },
+  "emailCaveatTitle": {
+    "message": "ఇమెయిల్ అనుమానంగా ఉందని తనిఖీ చేస్తున్నారా? ముందు ఇది చదవండి"
+  },
+  "emailCaveatNoMailbox": {
+    "message": "ఇక్కడ చిరునామా మాత్రమే తనిఖీ చేశాం. సందేశం లేదా దాన్ని పంపిన సర్వర్ తనిఖీ చేయలేదు. పై వివరాలతో సందేశం సురక్షితమని చెప్పలేం."
+  },
+  "emailCaveatReadAddress": {
+    "message": "వినియోగదారు పేరులో ఒక అక్షరం మార్చినా చాలు. ఆ వ్యక్తి పాత సందేశం ఉంటే రెండు చిరునామాలూ పోల్చండి."
+  },
+  "emailCaveatSenderHacked": {
+    "message": "నిజమైన పంపినవారి ఖాతా కూడా హ్యాక్ కావచ్చు. సందేశం మిమ్మల్ని ఏం చేయమంటోందో ఆలోచించండి."
+  },
+  "emailCaveatLinks": {
+    "message": "సందేశంలోని లింక్ లేదా QR కోడ్ కూడా Visilant తో తనిఖీ చేయవచ్చు. కొత్త సైట్ తెరిచే ముందు {virustotal-url} లేదా {urlscan} లో దాన్ని ఎవరైనా ప్రమాదకరమని నివేదించారేమో చూడండి."
+  },
+  "emailCaveatAttachments": {
+    "message": "అనుమానమున్న జోడింపు తెరవకండి. నమ్మకమైన వ్యక్తిని అడగండి లేదా ఫైల్‌ను {virustotal-file} కు పంపండి. సందేహం ఉంటే డౌన్‌లోడ్ కూడా చేయకండి."
+  },
+  "addressCompareTitle": {
+    "message": "మీకు ముందే నమ్మకమున్న చిరునామాతో పోల్చండి"
+  },
+  "addressCompareHint": {
+    "message": "సరైనదని తెలిసిన చిరునామాను, ఉదాహరణకు పాత సందేశం నుంచి, పేస్ట్ చేయండి. ప్రతి తేడా గుర్తిస్తాం."
+  },
+  "addressComparePlaceholder": {
+    "message": "పాత సందేశంలోని చిరునామా"
+  },
+  "addressCompareChecked": {
+    "message": "తనిఖీ చేసినది"
+  },
+  "addressCompareKnown": {
+    "message": "నమ్మదగినది"
+  },
+  "addressCompareIdentical": {
+    "message": "చిరునామాలు ఒకటే"
+  },
+  "addressCompareCaseOnly": {
+    "message": "చిరునామాలు ఒకటే. చిన్న, పెద్ద అక్షరాల తేడా మాత్రమే. డొమైన్‌కు ఆ తేడా ఉండదు. మెయిల్ సర్వర్లు పేరునూ అలాగే చూస్తాయి."
+  },
+  "addressCompareDiffers": {
+    "message": "చిరునామాలు వేరు. {n} అక్షరాలు సరిపోలలేదు"
+  },
+  "addressCompareDiffersOne": {
+    "message": "చిరునామాలు వేరు. 1 అక్షరం సరిపోలలేదు"
+  },
+  "addressCompareNotAnAddress": {
+    "message": "వచనంలో ఇమెయిల్ చిరునామా దొరకలేదు"
+  },
+  "emailListsTitle": {
+    "message": "ఇమెయిల్ చిరునామాలు"
+  },
+  "emailListsDesc": {
+    "message": "ఇమెయిల్ చిరునామా తనిఖీ కోసం అంతర్గత జాబితాలకు మీరు చేసిన చేర్పులు."
+  },
+  "emailCustomPublicLabel": {
+    "message": "అందరికీ అందుబాటులోని ఇమెయిల్ సేవలు"
+  },
+  "emailCustomPublicDesc": {
+    "message": "పంక్తికి ఒకటి, సబ్‌డొమైన్‌లతో సహా. ఇక్కడి చిరునామాను అందరికీ అందుబాటులోని ఇమెయిల్ సేవగా చూపిస్తాం. సందర్శనలతో అంచనా వేయం."
+  },
+  "emailCustomDisposableLabel": {
+    "message": "తాత్కాలిక ఇమెయిల్ సేవలు"
+  },
+  "emailCustomDisposableDesc": {
+    "message": "పంక్తికి ఒకటి, సబ్‌డొమైన్‌లతో సహా. ఇక్కడి చిరునామాను తాత్కాలిక ఇమెయిల్ సేవగా చూపిస్తాం. సందర్శనలతో అంచనా వేయం."
+  },
+  "emailDisposableUpdateUrlLabel": {
+    "message": "తాత్కాలిక ఇమెయిల్ సేవల జాబితాలు"
+  },
+  "emailDisposableUpdateUrlDesc": {
+    "message": "పంక్తికి ఒక చిరునామా. ప్రతిచోటా డొమైన్‌ల జాబితా సాదా వచనంలో ఉండాలి."
+  },
+  "emailPublicUpdateUrlLabel": {
+    "message": "అందరికీ అందుబాటులోని ఇమెయిల్ సేవల జాబితాలు"
+  },
+  "emailPublicUpdateUrlDesc": {
+    "message": "పంక్తికి ఒక సాదా వచన డొమైన్ జాబితా చిరునామా. ఈ జాబితాల్లో మాత్రమే ఉన్న డొమైన్‌ను సందర్శనలతోనే అంచనా వేసి అక్కడ ఎవరైనా నమోదు చేసుకోవచ్చని చూపుతాం."
+  },
+  "emailDisposableUpdateNow": {
+    "message": "ఇప్పుడే అప్‌డేట్ చేయండి"
+  },
+  "emailDisposableUpdateSuccess": {
+    "message": "డొమైన్‌లు లోడ్ అయ్యాయి"
+  },
+  "emailDisposableUpdateError": {
+    "message": "జాబితా లోడ్ కాలేదు. చిరునామా తనిఖీ చేయండి"
+  },
+  "checkPanelTitle": {
+    "message": "చిరునామా తనిఖీ"
+  },
+  "closeDialog": {
+    "message": "మూసివేయండి"
+  },
+  "emailDomainLabel": {
+    "message": "డొమైన్"
+  },
+  "externalLookupsTitle": {
+    "message": "మరోచోట తనిఖీ చేయండి"
+  },
+  "externalLookupsCaveat": {
+    "message": "ప్రతి లింక్ వెనుక ట్యాబ్‌లో మరో సైట్ తెరుస్తుంది. ఆ సైట్‌కు డొమైన్, మీ ఇంటర్నెట్ చిరునామా కనిపిస్తాయి."
+  },
+  "lookupServicesDesc": {
+    "message": "పంక్తికి ఒకటి, ఉదా. పేరు = https://example.com/check/{domain}. {domain} ఉన్న https లింకులనే అనుమతిస్తాం. లింకులు చూపకూడదంటే ఖాళీగా ఉంచండి."
+  },
+  "lookupServicesNote": {
+    "message": "ఇవి లింకులు మాత్రమే. క్లిక్ చేసేవరకు అభ్యర్థన వెళ్లదు."
+  },
+  "optionsVerbose": {
+    "message": "వివరణలు"
+  },
+  "optionsVerboseDesc": {
+    "message": "ఈ పేజీలో ప్రతి సెట్టింగ్ కింద ఇలాంటి వాక్యం చూపుతుంది."
+  },
+  "sectionReset": {
+    "message": "ఈ విభాగం అసలు సెట్టింగ్‌లు పునరుద్ధరించండి"
+  },
+  "emailDisposableSources": {
+    "message": "మూలాలు"
+  },
+  "emailDisposableSourcesFailed": {
+    "message": "విఫలం"
+  },
+  "welcomeTitle": {
+    "message": "Visilant సిద్ధంగా ఉంది"
+  },
+  "welcomeSubtitle": {
+    "message": "మీ కోసం ఒక పని ముందుగానే చేశాం."
+  },
+  "welcomeWhyTitle": {
+    "message": "మీ చరిత్ర ఎందుకు చదివాం"
+  },
+  "welcomeWhyBody": {
+    "message": "Visilant పరిచయం లేని సైట్ల గురించి హెచ్చరిస్తుంది. అందుకే ఏవి మీకు పరిచయమో ముందు తెలుసుకోవాలి. దానికోసం ఒకసారి బ్రౌజర్ చరిత్ర చదువుతాం."
+  },
+  "welcomeStatusReading": {
+    "message": "బ్రౌజర్ చరిత్ర చదువుతున్నాం…"
+  },
+  "welcomeStatusSaving": {
+    "message": "దొరికిన సమాచారం భద్రపరుస్తున్నాం…"
+  },
+  "welcomeStatusDone": {
+    "message": "క్రమంగా వాడే సైట్లకు హెచ్చరికలు రావు. కొత్తగా లేదా అరుదుగా వాడేవాటికి వస్తాయి."
+  },
+  "welcomeStatusFailed": {
+    "message": "దిగుమతి పూర్తి కాలేదు. Visilant ఇంకా ప్రతి సైట్‌నూ కొత్తదిగా చూస్తుంది. మీరు మళ్లీ ప్రయత్నించవచ్చు."
+  },
+  "welcomeStatusCancelled": {
+    "message": "దిగుమతి పూర్తవకముందే ఆపారు. మళ్లీ ప్రారంభించవచ్చు."
+  },
+  "welcomeDetailsRunning": {
+    "message": "సైట్లు లెక్కించాం. తొలి సందర్శన తేదీలు, వాడిన రోజులు ఇంకా చేర్చుతున్నాం. అప్పటివరకు పరిచయమైన సైట్లకూ హెచ్చరికలు రావచ్చు."
+  },
+  "welcomeKeepOpen": {
+    "message": "ఈ పేజీ మూసి బ్రౌజింగ్ కొనసాగించవచ్చు. బ్రౌజర్ మూసేస్తే తర్వాతిసారి దిగుమతి ఆగినచోట నుంచి కొనసాగుతుంది."
+  },
+  "welcomeTabDone": {
+    "message": "దిగుమతి పూర్తయింది"
+  },
+  "welcomeDetailsFailed": {
+    "message": "సైట్లు లెక్కించాం కానీ తొలి సందర్శన తేదీలు, వాడిన రోజులు చేర్చడం పూర్తికాలేదు. అప్పటివరకు పరిచయమైన సైట్లకూ హెచ్చరికలు రావచ్చు."
+  },
+  "welcomeSavedTitle": {
+    "message": "ఏం భద్రపరిచాం"
+  },
+  "welcomeSavedHostname": {
+    "message": "సైట్ హోస్ట్ పేరు, ఉదా. example.com"
+  },
+  "welcomeSavedCount": {
+    "message": "మీరు అక్కడికి ఎన్నిసార్లు వెళ్లారు"
+  },
+  "welcomeSavedFirstSeen": {
+    "message": "మొదటిసారి వచ్చినట్లు నమోదైన తేదీ"
+  },
+  "welcomeSavedLastSeen": {
+    "message": "చివరిసారి అక్కడికి ఎప్పుడు వెళ్లారు"
+  },
+  "welcomeSavedActiveDays": {
+    "message": "ఎన్ని వేర్వేరు రోజుల్లో వెళ్లారు"
+  },
+  "welcomeSavedRetention": {
+    "message": "బ్రౌజర్లు పాత చరిత్ర తీసేస్తాయి కాబట్టి ఏళ్లుగా వాడుతున్న సైట్‌కూ తక్కువ సందర్శనలు, మొదట వెళ్లిన తర్వాతి తేదీ కనిపించవచ్చు. ఇక నుంచి Visilant సొంతంగా లెక్క ఉంచుతుంది."
+  },
+  "welcomeSubtitleNoImport": {
+    "message": "ఏమీ చదవలేదు. అవసరం కూడా లేదు."
+  },
+  "welcomeWhyTitleNoImport": {
+    "message": "ప్రారంభంలో ఏమీ ఎందుకు జరగలేదు"
+  },
+  "welcomeWhyBodyNoImport": {
+    "message": "Visilant పరిచయం లేని సైట్ల గురించి హెచ్చరిస్తుంది. ఈ బ్రౌజర్ ఎక్స్‌టెన్షన్లకు చరిత్ర ఇవ్వదు. మీరు తగినన్ని సార్లు వెళ్లేవరకు మీ బ్యాంకు సహా ఏళ్లుగా వాడుతున్న సైట్లనూ కొంతకాలం పరిచయం లేనివిగా చూపుతుంది."
+  },
+  "welcomeSavedTitleNoImport": {
+    "message": "బ్రౌజ్ చేస్తుండగా ఏం నమోదవుతుంది"
+  },
+  "welcomeSavedNoImportNote": {
+    "message": "మీరు సైట్ మొదట తెరిచినప్పటి నుంచే. అంతకు ముందుది ఏదీ లేదు."
+  },
+  "welcomeNotSavedTitle": {
+    "message": "ఏం భద్రపరచలేదు"
+  },
+  "welcomeNotSaved": {
+    "message": "పేజీ చిరునామాలు, శీర్షికలు, వెతికిన పదాలు, మీరు టైప్ చేసినవేవీ."
+  },
+  "welcomeStorageTitle": {
+    "message": "ఎక్కడ ఉంచుతాం"
+  },
+  "welcomeStorageBody": {
+    "message": "ఈ పరికరంలో ఈ బ్రౌజర్‌లోనే. Visilant కు సర్వర్ లేదా ఖాతా లేదు. సెట్టింగ్‌లలో మొత్తం తుడిచేయవచ్చు."
+  },
+  "welcomeOpenSettings": {
+    "message": "సెట్టింగ్‌లు తెరవండి"
+  },
+  "welcomeDone": {
+    "message": "పూర్తయింది"
+  },
+  "welcomeDefaultsTitle": {
+    "message": "సెట్టింగ్‌లు ఒకసారి చూడండి"
+  },
+  "welcomeDefaultsBody": {
+    "message": "Visilant వాడుక వివరాలు సేకరించదు. చాలామందికి ఏవి సరిపోతాయనే ఒకరి అంచనాతో మొదటి సెట్టింగ్‌లు నిర్ణయించాం. దేని గురించి, ఎప్పుడు, ఎలా హెచ్చరించాలో మార్చుకోవచ్చు."
+  },
+  "emailMailSitesLabel": {
+    "message": "ఇమెయిల్ సేవల సైట్లు"
+  },
+  "emailMailSitesDesc": {
+    "message": "ఏ డొమైన్ మెయిల్ ఎక్కడ చదువుతారో పంక్తికి ఒక జత ఇవ్వండి, ఉదా. gmail.com = mail.google.com. ప్రముఖ సేవలు ముందే ఉన్నాయి."
+  },
+  "emailMailSitesUpdateUrlLabel": {
+    "message": "ఇమెయిల్ సేవల సైట్ల జాబితాలు"
+  },
+  "emailMailSitesUpdateUrlDesc": {
+    "message": "పంక్తికి ఒక చిరునామా. ప్రతి చిరునామాలో ఇలాంటి జతల జాబితా ఉండాలి."
+  },
+  "mailSiteLabel": {
+    "message": "మెయిల్ చదివేది"
+  },
+  "mailSiteNote": {
+    "message": "ఈ డొమైన్ మెయిల్ ఇక్కడ చూపిన సైట్‌లో చదువుతారు. కాబట్టి డొమైన్ సందర్శనల కంటే ఆ సైట్ సందర్శనలే ఎక్కువ ఉపయోగపడతాయి."
+  },
+  "familiarityNoDatesTitle": {
+    "message": "కొన్ని సైట్ల వివరాలు బ్రౌజర్ చరిత్ర కంటే పాతవి"
+  },
+  "familiarityNoDatesText": {
+    "message": "సైట్లకు వాడిన రోజులు లేదా తొలి సందర్శన తేదీ లేవు. ఇవి బ్రౌజర్ చరిత్రలో కూడా ఇక లేవు. ఆ రెండు షరతులు ఈ సైట్లకు నెరవేరవు."
+  },
+  "familiarityNoImportTitle": {
+    "message": "కొన్ని సైట్లు Visilant కంటే ముందువి"
+  },
+  "familiarityNoImportText": {
+    "message": "సైట్లకు వాడిన రోజులు లేదా తొలి సందర్శన తేదీ లేవు. ఈ బ్రౌజర్ ఎక్స్‌టెన్షన్లకు చరిత్ర ఇవ్వదు. ఆ రెండు షరతులు ఈ సైట్లకు నెరవేరవు."
+  },
+  "settingsNotSaved": {
+    "message": "మార్పు సేవ్ కాలేదు. బ్రౌజర్ నిరాకరించిన కారణం: {reason}. మళ్లీ ప్రయత్నించండి."
+  },
+  "settingsNotSavedFull": {
+    "message": "మార్పు సేవ్ కాలేదు. సింక్ చేసిన సెట్టింగ్‌లకు స్థలం నిండింది. కింద ఏదైనా జాబితా కుదించి మళ్లీ ప్రయత్నించండి."
+  },
+  "settingsNotSavedTooOften": {
+    "message": "మార్పు సేవ్ కాలేదు. తక్కువ సమయంలో పరిమిత మార్పులనే బ్రౌజర్ అనుమతిస్తుంది. కొన్ని నిమిషాలు ఆగి మళ్లీ ప్రయత్నించండి."
+  },
+  "settingsNotSavedUnexplained": {
+    "message": "మార్పు సేవ్ కాలేదు. బ్రౌజర్ కారణం చెప్పలేదు. మళ్లీ ప్రయత్నించండి."
+  },
+  "settingsNotSavedNoAnswer": {
+    "message": "మార్పు సేవ్ కాలేదు. Visilant లో సెట్టింగ్‌లు నిల్వ చేసే భాగం స్పందించలేదు. పేజీ మళ్లీ లోడ్ చేయండి. కుదరకపోతే బ్రౌజర్ ఎక్స్‌టెన్షన్ల పేజీలో Visilant ఆపి మళ్లీ ఆన్ చేయండి."
+  },
+  "emailRecipientsNotChecked": {
+    "message": "ఇతర నమోదులు ఇమెయిల్ చిరునామాల్లా లేవు కాబట్టి తనిఖీ చేయలేదు"
+  },
+  "emailRecipientsSummary": {
+    "message": "{recipients} మంది స్వీకర్తలు · {domains} డొమైన్‌లు"
+  },
+  "emailRecipientsSummaryOneDomain": {
+    "message": "{recipients} మంది స్వీకర్తలు · 1 డొమైన్"
+  },
+  "emailRecipientsAddressColumn": {
+    "message": "వినియోగదారు పేరు @ డొమైన్"
+  },
+  "emailRecipientsMatchHint": {
+    "message": "డొమైన్‌పై పాయింటర్ ఉంచండి లేదా చిరునామా తెరవండి. అదే డొమైన్ ఉన్న ప్రతి చిరునామాలో డొమైన్ చుట్టూ {frame} కనిపిస్తుంది. ఎక్కడా లేకపోతే మరో చిరునామాలో ఆ డొమైన్ లేదు."
+  },
+  "emailRecipientsMatchFrame": {
+    "message": "ఊదా అంచు"
+  },
+  "emailRecipientsChoose": {
+    "message": "పెద్దగా చూసి నమ్మకమైన చిరునామాతో పోల్చడానికి పైన చిరునామా ఎంచుకోండి."
+  },
+  "emailRecipientPosition": {
+    "message": "{field} · {total} మంది స్వీకర్తల్లో #{n}"
+  },
+  "emailFieldToHelp": {
+    "message": "ప్రధాన స్వీకర్త. సందేశం అందుకున్న వారందరికీ ఈ చిరునామా కనిపిస్తుంది."
+  },
+  "emailFieldCcHelp": {
+    "message": "కాపీ. విషయం తెలియడానికి సందేశం అందుతుంది. అందరికీ ఈ చిరునామా కనిపిస్తుంది."
+  },
+  "emailFieldBccHelp": {
+    "message": "రహస్య కాపీ. సందేశం అందుతుంది కానీ మరే స్వీకర్తకూ ఈ చిరునామా కనిపించదు."
+  },
+  "cautionsOne": {
+    "message": "గమనించాల్సిన విషయం 1"
+  },
+  "cautionsMany": {
+    "message": "గమనించాల్సిన విషయాలు {n}"
+  },
+  "emailFieldTo": {
+    "message": "వీరికి"
+  },
+  "emailFieldCc": {
+    "message": "కాపీ"
+  },
+  "emailFieldBcc": {
+    "message": "రహస్య కాపీ"
+  },
+  "pasteInterceptCheckingTitle": {
+    "message": "సైట్ తనిఖీ చేస్తున్నాం"
+  },
+  "pasteInterceptCheckingMessage": {
+    "message": "సైట్ తనిఖీ అయ్యే వరకు కాసేపు పేస్ట్ ఆపాం. ఇంకా ఏమీ పేస్ట్ కాలేదు."
+  },
+  "pasteInterceptNowFamiliarMessage": {
+    "message": "Visilant కు ఈ సైట్ పరిచయం లేదు కాబట్టి పేస్ట్ ఆపాం. ఏమీ పేస్ట్ కాలేదు. ఇప్పుడది మీ సందర్శనల వల్ల పరిచయమైంది. మళ్లీ పేస్ట్ చేయండి."
+  },
+  "pasteInterceptSafeMessage": {
+    "message": "పరికరం సకాలంలో సైట్ తనిఖీ చేయలేకపోవడంతో పేస్ట్ ఆపాం. ఏమీ పేస్ట్ కాలేదు. ఇది పరిచయమైన సైట్. మళ్లీ పేస్ట్ చేయండి."
+  },
+  "pasteInterceptSilencedMessage": {
+    "message": "పరికరం సకాలంలో సైట్ తనిఖీ చేయలేకపోవడంతో పేస్ట్ ఆపాం. ఏమీ పేస్ట్ కాలేదు. ఈ సైట్‌కు హెచ్చరికలు ఆపి ఉన్నాయి. మళ్లీ పేస్ట్ చేయండి."
+  },
+  "pasteInterceptPageHeading": {
+    "message": "మీరున్న పేజీ"
+  },
+  "pasteInterceptErrorTitle": {
+    "message": "సైట్ తనిఖీ చేయలేకపోయాం"
+  },
+  "pasteInterceptErrorMessage": {
+    "message": "ఏమీ పేస్ట్ కాలేదు. Visilant ఇప్పుడు సైట్ తనిఖీ చేయలేకపోయింది. మళ్లీ ప్రయత్నించడానికి పేజీ రీలోడ్ చేయండి. ఇక్కడ టైప్ చేసినవి పోవచ్చు. సరైన సైట్‌లో ఉన్నారని నమ్మకమైతే “పేస్ట్‌కు అనుమతించు” నొక్కి మళ్లీ పేస్ట్ చేయండి."
+  },
+  "pasteInterceptUnderstood": {
+    "message": "అర్థమైంది"
+  },
+  "linkResolveHelp": {
+    "message": "Visilant ఎక్కడా సైన్ ఇన్ చేయకుండా నేపథ్యంలో లింక్ తెరుస్తుంది. మీ లాగిన్‌లు పంపదు. కానీ చివరి సైట్ సహా దారిలో ప్రతి సైట్‌కూ మీ ఇంటర్నెట్ చిరునామా నుంచి సందర్శన కనిపిస్తుంది. లింక్ తెరవగానే ఇమెయిల్ నిర్ధారించడం లేదా సభ్యత్వం రద్దు చేయడం వంటివి జరిగితే అవి అప్పటికే పూర్తవుతాయి. ఒక్కసారి పనిచేసే లింక్ మీకు మళ్లీ పనిచేయకపోవచ్చు. కొన్ని పేజీలు ముందు అసలు బ్రౌజర్‌లో తెరవాల్సి ఉంటుంది కాబట్టి Visilant కొన్నిసార్లు గమ్యం చెప్పలేదు."
+  },
+  "addressSpellingHelp": {
+    "message": "సాధారణ లాటిన్ a నుంచి z కాకుండా ఇతర అక్షరాలున్న చిరునామాకు రెండు రూపాలుంటాయి. ఒకటి చదవగల రూపం, మరొకటి xn-- ఉన్న కోడ్ రూపం. దీన్ని Punycode అంటారు. చిరునామా ఒక్కటే. వేరే లిపి అక్షరాలు లాటిన్‌లా కనిపిస్తే నకిలీ సైట్ మీకు పరిచయమైన సైట్‌లా కనిపించగలదు. ఆ భాషలోని సైట్‌లో xn-- చిరునామా సాధారణమే."
+  },
+  "linkContextMenuCheckMail": {
+    "message": "ఈ ఇమెయిల్ లింక్ తనిఖీ చేయండి"
+  },
+  "antiTamperingParentRule": {
+    "message": "సైట్ మొత్తానికీ ఆపి ఉంది. మళ్లీ ఆన్ చేస్తే సైట్ మొత్తానికీ వర్తిస్తుంది:"
+  },
+  "ignoredSiteNotice": {
+    "message": "ఈ సైట్‌కు హెచ్చరికలు ఆఫ్‌లో ఉన్నాయి"
+  },
+  "ignoredSiteResume": {
+    "message": "ఆన్ చేయండి"
+  },
+  "ignoredSiteTooltip": {
+    "message": "ఈ సైట్‌కు మళ్లీ హెచ్చరించవద్దని ఎంచుకున్నారు. ఆన్ చేస్తే టైప్, కాపీ, పేస్ట్ చేసేటప్పుడు మళ్లీ హెచ్చరికలు వస్తాయి."
+  },
+  "warningsActiveNotice": {
+    "message": "ఈ సైట్‌కు హెచ్చరికలు ఆన్‌లో ఉన్నాయి"
+  },
+  "warningsActiveTooltip": {
+    "message": "ఇక్కడ టైప్, కాపీ, పేస్ట్ హెచ్చరికలు ఆన్‌లో ఉన్నాయి. ఆపితే ఈ విండో నుంచి మళ్లీ ఆన్ చేసేవరకు ఈ సైట్‌లో అన్నీ ఆగుతాయి."
+  },
+  "ignoredSiteSilence": {
+    "message": "ఆపండి"
+  },
+  "silencedSitesTitle": {
+    "message": "హెచ్చరికలు ఆపిన సైట్లు"
+  },
+  "silencedFamiliarNote": {
+    "message": "ఇవి ఇప్పుడు పరిచయమయ్యాయి కాబట్టి ఎలాగూ హెచ్చరికలు రావు:"
+  },
+  "silencedFamiliarClear": {
+    "message": "జాబితా నుంచి తొలగించండి"
+  },
+  "autoUnsilenceFamiliar": {
+    "message": "సైట్లు పరిచయమయ్యాక జాబితా నుంచి తొలగించండి"
+  },
+  "autoUnsilenceFamiliarDesc": {
+    "message": "ఇప్పుడు పరిచయమైన సైట్లను తీసేస్తుంది. మిగిలినవి పరిచయమయ్యాక మీ తర్వాతి సందర్శనలో తీసేస్తుంది. తర్వాత నియమాలు కఠినం చేస్తే మళ్లీ హెచ్చరిక వస్తుంది. హెచ్చరికలు ఆపేటప్పటికే పరిచయమైన సైట్ అలాగే ఉంటుంది."
+  },
+  "silencedSitesDesc": {
+    "message": "Visilant విండో నుంచి మీరు హెచ్చరికలు ఆపిన సైట్లు, పంక్తికి ఒకటి. మళ్లీ హెచ్చరికలు రావాలంటే ఆ పంక్తి తీసేయండి."
+  },
+  "silencedSitesRejected": {
+    "message": "సేవ్ కాలేదు. ఇవి సైట్ పేర్లు కావు:"
+  },
+  "addressCharInvisible": {
+    "message": "కనిపించని అక్షరం $1 చిరునామాలో ఉంది కానీ మీకు కనిపించదు."
+  },
+  "addressCharNotPlain": {
+    "message": "$1 అక్షరం a నుంచి z, 0 నుంచి 9 లేదా హైఫన్‌లలో ఏదీ కాదు"
+  },
+  "addressCharNotAscii": {
+    "message": "$1 సాధారణ లాటిన్ అక్షరం, అంకె లేదా గుర్తు కాదు"
+  },
+  "addressNotPlainDot": {
+    "message": "$1 చుక్కలా కనిపిస్తుంది కానీ వేరే గుర్తు"
+  },
+  "addressTrailingDot": {
+    "message": "చివర చుక్క ఉంది. అదే సైట్‌కు వెళ్తుంది."
+  },
+  "familiarityFactPassed": {
+    "message": "నెరవేరింది"
+  },
+  "familiarityFactFailed": {
+    "message": "నెరవేరలేదు"
+  },
+  "familiarityFactResult": {
+    "message": "ఫలితం"
+  },
+  "framesTurnOff": {
+    "message": "చిరునామా భాగాల అంచులు ఆపండి. ప్రస్తుతం ఆన్‌లో ఉన్నాయి"
+  },
+  "framesTurnOn": {
+    "message": "చిరునామా భాగాల అంచులు ఆన్ చేయండి. ప్రస్తుతం ఆఫ్‌లో ఉన్నాయి"
+  },
+  "addressDisplayGroup": {
+    "message": "చిరునామాలు చూపే విధానం"
+  },
+  "linkInterceptCancel": {
+    "message": "తెరవవద్దు"
+  },
+  "statusChecking": {
+    "message": "తనిఖీ జరుగుతోంది"
+  },
+  "popupTextSize": {
+    "message": "వచన పరిమాణం"
+  },
+  "popupTextSmaller": {
+    "message": "వచనం చిన్నదిగా చేయండి"
+  },
+  "popupTextLarger": {
+    "message": "వచనం పెద్దదిగా చేయండి"
+  },
+  "addressFramesLabel": {
+    "message": "చిరునామా భాగాల చుట్టూ అంచులు"
+  },
+  "addressPartsAsk": {
+    "message": "ఈ చిరునామాలో ప్రతి భాగం అర్థం"
+  },
+  "addressPartUserText": {
+    "message": "డొమైన్ యజమాని ఈ పేర్లు ఇస్తారు. అందరికీ అందుబాటులోని ఇమెయిల్ సేవలో ఎవరైనా తమ పేరు ఎంచుకోవచ్చు."
+  },
+  "addressPartLevelsTitle": {
+    "message": "సైట్ పేరుకు ముందు స్థాయిలు"
+  },
+  "addressPartLevelsText": {
+    "message": "సైట్ యజమాని ఇక్కడ ఏమైనా రాసి ఎప్పుడైనా మార్చవచ్చు. తెలిసిన పేరు ఇక్కడ కనిపించినా అది రుజువు కాదు."
+  },
+  "addressPartNameTitle": {
+    "message": "సైట్ సొంత పేరు"
+  },
+  "addressPartNameText": {
+    "message": "ఎవరో ఈ పేరు తమ కోసం నమోదు చేసుకున్నారు. వారి వద్ద ఉన్నంతకాలం {ending} కింద ఇంకెవరూ తీసుకోలేరు."
+  },
+  "addressPartEndingTitle": {
+    "message": "చివరి భాగం"
+  },
+  "addressPartEndingText": {
+    "message": "పేరు నమోదు చేసేవారు జాబితా నుంచి ఎంచుకుంటారు. సైట్ యజమాని ఎవరో దీనితో తెలియదు."
+  },
+  "addressPartPlatformTitle": {
+    "message": "ఎవరైనా సైట్ సృష్టించగల ప్లాట్‌ఫామ్"
+  },
+  "addressPartPlatformText": {
+    "message": "{name} అనేది దాని వినియోగదారుల్లో ఒకరు. స్వయంగా ప్లాట్‌ఫామ్ కాదు."
+  },
+  "addressFramesLegend": {
+    "message": "ప్రతి చిరునామా భాగాలుగా కనిపిస్తుంది. అంచులు ఏ భాగం ఎవరిదో చెబుతాయి:"
+  },
+  "addressFramesLegendLevels": {
+    "message": "చిన్న గీతలతో సైట్ పేరుకు ముందు స్థాయిలు."
+  },
+  "addressFramesLegendName": {
+    "message": "లేత రంగుపై నిరంతర గీతతో సైట్ సొంత పేరు."
+  },
+  "addressFramesLegendEnding": {
+    "message": "బూడిద రంగు గుండ్రని గడిలో చివరి భాగం."
+  },
+  "addressFramesLegendTones": {
+    "message": "ఎరుపు అంచు ప్రమాద సూచన ఉన్న భాగాన్ని, నారింజ అంచు గమనించాల్సిన భాగాన్ని చూపుతాయి."
+  },
+  "addressFramesDesc": {
+    "message": "చిరునామాలో ప్రతి భాగానికీ అంచు ఉంటుంది. యజమానిని తెలిపే భాగానికి మందమైన అంచు ఉంటుంది. ఆపితే ఆ భాగం బొద్దు అక్షరాల్లో కనిపిస్తుంది."
+  },
+  "domainMarkerDeepSubdomainsWhy": {
+    "message": "ఇంత పొడవైన వరుసలో అసలు సైట్ పేరు కనుమరుగు కావచ్చు."
+  },
+  "domainMarkerIpHostWhy": {
+    "message": "గుర్తుపట్టడానికి ఇందులో సైట్ పేరు లేదు."
+  },
+  "emailFieldSubject": {
+    "message": "విషయం"
+  },
+  "emailFieldBody": {
+    "message": "సందేశం"
+  },
+  "emailRemotePublicHint": {
+    "message": "డౌన్‌లోడ్ చేసిన జాబితా ప్రకారం ఇది ఎవరైనా నమోదు చేసుకోగల ఇమెయిల్ సేవ. అయినా మీ సందర్శనలతోనే అంచనా వేస్తాం."
+  },
+  "redFlagsOne": {
+    "message": "1 ప్రమాద సూచన"
+  },
+  "redFlagsMany": {
+    "message": "{n} ప్రమాద సూచనలు"
+  },
+  "linkInterceptHeading": {
+    "message": "లింక్ తెరిచే ముందు ఆపి అడగండి"
+  },
+  "linkInterceptHeadingDesc": {
+    "message": "లింక్ తెరిచే ముందు Visilant కు దాని గురించి తెలిసినవి విండోలో కనిపిస్తాయి. ఎంచుకున్న కారణాలేవీ వర్తించకపోతే వెంటనే తెరుచుకుంటుంది."
+  },
+  "linkInterceptRedFlags": {
+    "message": "కనీసం {n} ప్రమాద సూచనలు ఉంటే"
+  },
+  "linkInterceptRedFlagsDesc": {
+    "message": "ప్రమాద సూచన అంటే లింక్‌లోనే మోసపూరిత అంశం. ఉదా. @ ముందు తప్పుదారి పట్టించే పేరు, మరో డొమైన్‌లో తెలిసిన డొమైన్, కలిసిన లిపులు, కేవలం పబ్లిక్ IP చిరునామా, తెలిసిన సైట్‌లా చేసిన పేరు లేదా వేరే సైట్ చూపే వచనం. పరిచయమైన సైట్‌కు వెళ్లినా ఆ లింక్ ఆగుతుంది."
+  },
+  "linkInterceptShortLinks": {
+    "message": "లింకులు కుదించే సేవ ద్వారా వెళ్తే"
+  },
+  "linkInterceptShortLinksDesc": {
+    "message": "చిన్న లింక్ గమ్యాన్ని దాస్తుంది. తనిఖీ విండోలో దాన్ని అనుసరించి అసలు గమ్యం చూడవచ్చు."
+  },
+  "linkInterceptClickAgain": {
+    "message": "లింక్ పేజీలో వేరే గడిలో ఉంది. Visilant అక్కడి నుంచి తెరవలేదు. అనుమతించినంతనే ఏమీ తెరుచుకోదు. నిమిషంలోగా మళ్లీ లింక్‌పై క్లిక్ చేయండి."
+  },
+  "linkInterceptShortLinksOwnSite": {
+    "message": "సేవ సొంత సైట్‌లో కూడా"
+  },
+  "linkInterceptShortLinksOwnSiteDesc": {
+    "message": "కొన్ని సైట్లు ప్రతి లింక్‌నూ సొంత సేవ ద్వారా పంపుతాయి, ఉదా. X వాడే t.co. దీన్ని తీసేస్తే అక్కడ అలాంటి లింకులు ప్రమాద సూచన ఉంటేనే ఆగుతాయి."
+  },
+  "linkInterceptUnfamiliar": {
+    "message": "పరిచయం లేని సైట్‌కు వెళ్తే"
+  },
+  "linkInterceptUnfamiliarDesc": {
+    "message": "కొత్త పేజీలో ఎక్కువ లింకులు ఇలా ఉండవచ్చు. ఇది ఆపినా పరిచయం లేని సైట్‌లో టైప్ చేస్తే హెచ్చరిక వస్తుంది."
+  },
+  "linkInterceptTitleRedFlags": {
+    "message": "ఈ లింక్‌లో ప్రమాద సూచనలు"
+  },
+  "listOr": {
+    "message": "లేదా"
+  },
+  "mailLinkHeading": {
+    "message": "ఇమెయిల్ లింక్"
+  },
+  "mailLinkNoAddress": {
+    "message": "తనిఖీ చేయడానికి చిరునామా లేదు. ఇందులో ఉన్నది:"
+  },
+  "helpButtonLabel": {
+    "message": "మరింత తెలుసుకోండి"
+  },
+  "emailForwardingDomain": {
+    "message": "ఇమెయిల్ మళ్లించే సేవ"
+  },
+  "emailForwardingHint": {
+    "message": "ఈ చిరునామాకు పంపిన మెయిల్ మరో మెయిల్‌బాక్స్‌కు వెళ్తుంది. చిరునామా వెనుక ఎవరున్నారో తెలియదు."
+  },
+  "emailCustomForwardingLabel": {
+    "message": "ఇమెయిల్ మళ్లించే సేవలు"
+  },
+  "emailCustomForwardingDesc": {
+    "message": "పంక్తికి ఒకటి, సబ్‌డొమైన్‌లతో సహా. ఇక్కడి చిరునామాను ఇమెయిల్ మళ్లించే సేవగా చూపిస్తాం. సందర్శనలతో అంచనా వేయం."
+  },
+  "emailHiddenOwnerHelp": {
+    "message": "ఈ చిరునామాకు రాస్తున్నారా? ఇది ఇచ్చినవారు తమ అసలు చిరునామా గోప్యంగా ఉంచారు. తరచూ స్పామ్ తప్పించుకోవడానికే ఇలా చేస్తారు. మీ సందేశం ఎవరు చదువుతారో మాత్రం తెలియదు."
+  },
+  "emailAddressDetails": {
+    "message": "చిరునామా వివరాలు"
+  },
+  "linkContextMenuMailDetails": {
+    "message": "కొత్త ట్యాబ్‌లో చిరునామా వివరాలు"
+  }
+}

@@ -33,7 +33,7 @@ defineEmits<{ reset: [] }>()
 .section-reset {
   position: absolute;
   top: var(--space-4);
-  right: var(--space-4);
+  inset-inline-end: var(--space-4);
 }
 
 .section-reset:disabled {

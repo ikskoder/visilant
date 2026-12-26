@@ -121,6 +121,13 @@ function heading(index: number) {
     .replace('{total}', String(props.recipients.length + (props.notChecked ?? 0)))
 }
 
+// The card outside this list retains the last heading it received.
+watch(t, () => {
+  const index = chosen.value
+  if (index !== null && rows.value[index])
+    emit('choose', rows.value[index], heading(index), open.value === index)
+})
+
 function toggle(index: number) {
   open.value = open.value === index ? null : index
   if (props.detailable) {
@@ -257,7 +264,7 @@ const layout = computed(() => {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-3);
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .recipient-row {
@@ -343,11 +350,11 @@ const layout = computed(() => {
   display: none;
   position: absolute;
   z-index: 3;
-  left: calc(100% + 6px);
+  inset-inline-start: calc(100% + 6px);
   top: 50%;
   transform: translateY(-50%);
   width: max-content;
-  max-width: calc(240px * var(--vz-scale, 1));
+  max-width: min(calc(240px * var(--vz-scale, 1)), 58vw);
   padding: calc(6px * var(--vz-scale, 1)) calc(10px * var(--vz-scale, 1));
   border-radius: var(--radius-sm);
   background: var(--ink);

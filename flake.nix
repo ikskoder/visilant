@@ -32,6 +32,7 @@
           fileset = lib.fileset.unions [
             ./package.json
             ./pnpm-lock.yaml
+            ./patches
             ./.npmrc
             ./tsconfig.json
             ./modules.d.ts
@@ -58,9 +59,9 @@
           fetcherVersion = 2;
           src = lib.fileset.toSource {
             root = ./.;
-            fileset = lib.fileset.unions [ ./package.json ./pnpm-lock.yaml ./.npmrc ];
+            fileset = lib.fileset.unions [ ./package.json ./pnpm-lock.yaml ./patches ./.npmrc ];
           };
-          hash = "sha256-UQKPBPu0gJ7WRBoyop9hU1OubJtpmMQmOy57ki+Fo6E=";
+          hash = "sha256-cLUDdw0o1iIkJV1c5QP3TmpVrl3fhZ5keK/zJt8/NwE=";
         };
 
         # target: "chrome" | "firefox"

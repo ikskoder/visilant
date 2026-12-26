@@ -120,7 +120,7 @@ const cover = useVisualViewport(() => props.show && props.safetyLevel === false)
 
 .toast-list {
   list-style: disc;
-  padding-left: 20px;
+  padding-inline-start: 20px;
   display: grid;
   gap: 2px;
 }
