@@ -202,10 +202,10 @@ Visilant is open-source and operates locally within your browser:
 
 ## Reproducible Builds
 
-You do not have to take our word for what the store installed. Every release can be rebuilt from its tag, byte for byte. For example, to check the Firefox archive for v4.0.0:
+You do not have to take our word for what the store installed. Every release can be rebuilt from its tag, byte for byte. For example, to check the Firefox archive for v4.1.0:
 
 ```bash
-nix build github:ikskoder/visilant/v4.0.0#firefox
+nix build github:ikskoder/visilant/v4.1.0#firefox
 sha256sum result/*.xpi          # compare with SHA256SUMS on the release
 ```
 
