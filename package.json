@@ -3,12 +3,12 @@
   "displayName": "Visilant",
   "version": "4.0.0",
   "private": true,
-  "packageManager": "pnpm@10.22.0",
+  "packageManager": "pnpm@10.34.10",
   "description": "Browser-extension to provide protection against Homograph Attack & Clone Phishing based on your site visiting statistics",
   "license": "MIT",
   "engines": {
     "node": ">=22.21.1",
-    "pnpm": ">=10.22.0"
+    "pnpm": ">=10.34.10"
   },
   "scripts": {
     "dev": "npm run clear && cross-env NODE_ENV=development run-p dev:prepare dev:background dev:js dev:frame dev:clipboard dev:build",

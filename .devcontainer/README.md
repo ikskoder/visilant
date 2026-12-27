@@ -118,8 +118,8 @@ This is inherent to a bind-mounted dev container rather than a mistake in this o
 
 **Disk.** The image is 1.4 GB. The volumes start at roughly 1.6 GB and grow with whatever gets installed into them - the editor server alone is about 0.6 GB once VS Code has connected once, and anything installed globally inside the container lands on the `home` volume as well. The two Firefox builds add about 0.6 GB to the image. Measured here after a while in use, before Firefox was added: 1.4 GB image, 1.3 GB `home`, 0.8 GB `node_modules`, 0.6 GB `vscode-server`, so about 4 GB, on top of the host's own 2.1 GB of `node_modules` that this design deliberately keeps. `just container-down` keeps the volumes, `docker compose -f .devcontainer/compose.yaml down -v` removes them.
 
-## The pnpm advisories
+## Bumping pnpm
 
-`pnpm audit` on this project reports nothing about pnpm itself, because pnpm is not one of the project's dependencies – it comes from `flake.lock`. Checked separately, pnpm 10.22.0 falls inside the vulnerable range of a long list of advisories fixed in 10.34.5, including a bypass of the "lifecycle scripts are off by default" behaviour and several lockfile-integrity bypasses.
+`pnpm audit` on this project reports nothing about pnpm itself, because pnpm is not one of the project's dependencies. Its advisories have to be looked up separately, at <https://github.com/pnpm/pnpm/security/advisories>. 10.22.0 was left behind for that reason: a long list of them was fixed in 10.34.5, a bypass of the "lifecycle scripts are off by default" behaviour among them.
 
-The image ships 10.22.0 anyway, deliberately: it is the version the Nix release build uses, and two package managers building two `node_modules` trees from one lockfile is a worse problem than the one being avoided. Most of what those advisories buy an attacker, running a script at install time or writing outside `node_modules`, is what this container already contains. Fixing it properly means moving `flake.lock`, which moves Node and pnpm together, and that is a change of its own.
+The version is pinned in three places that move in one commit: the overlay in `flake.nix` (version and hash), `packageManager` and `engines` in `package.json`, and `node-tools/` here with its lock. Then rebuild the image. `flake.lock` does not have to move, so Node stays where it is.

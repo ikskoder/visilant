@@ -19,7 +19,7 @@ the hash of every file inside it.
 
 ## Without Nix
 
-Requires Node 22.21.1 and pnpm 10.22.0 – the versions the flake pins, repeated
+Requires Node 22.21.1 and pnpm 10.34.10 – the versions the flake pins, repeated
 in `package.json`. Tested on Ubuntu 24.04.
 
 ```

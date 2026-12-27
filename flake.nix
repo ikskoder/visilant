@@ -2,8 +2,8 @@
   description = "Visilant browser extension – reproducible builds and dev shell";
 
   inputs = {
-    # flake.lock pins the exact nixpkgs revision, and with it the exact node,
-    # pnpm and every build tool. That lock is what makes a build from a given
+    # flake.lock pins the exact nixpkgs revision, and with it the exact node and
+    # every build tool except pnpm, which is pinned below. That lock is what makes a build from a given
     # commit reproducible years later, so update it deliberately, not by habit.
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     flake-utils.url = "github:numtide/flake-utils";
@@ -12,14 +12,24 @@
   outputs = { nixpkgs, flake-utils, ... }:
     flake-utils.lib.eachDefaultSystem (system:
       let
-        pkgs = nixpkgs.legacyPackages.${system};
+        # pnpm is pinned here and not taken from nixpkgs, so that a security fix
+        # in it does not have to move Node and the whole toolchain as well. An
+        # overlay rather than a plain override, because fetchDeps and configHook
+        # look pnpm_10 up in the package set, and would go on using the old one.
+        # The hash is the `integrity` the npm registry gives for the tarball.
+        pkgs = nixpkgs.legacyPackages.${system}.extend (_: prev: {
+          pnpm_10 = prev.pnpm_10.override {
+            version = "10.34.10";
+            hash = "sha512-0/VP2B0ZRYbSINWus5ieYnqjzQrYomFiuuKkpuCkF41emQVtjTP2MDSwYz2pQsf1n4Q7q6Nxapg3qCbJqqAeSg==";
+          };
+        });
         inherit (pkgs) lib;
 
         # These two decide the build output. package.json repeats them in
         # `engines` and `packageManager` for people building without Nix, and
         # the versions have to stay in step.
         nodejs = pkgs.nodejs_22;
-        pnpm = pkgs.pnpm;
+        pnpm = pkgs.pnpm_10;
 
         pname = "visilant";
         version = (lib.importJSON ./package.json).version;
@@ -57,6 +67,10 @@
         pnpmDeps = pnpm.fetchDeps {
           inherit pname version;
           fetcherVersion = 2;
+          # pnpm 10.27 and later leave a link to the build directory in the store,
+          # and Nix refuses an output with a dangling link. Nothing reads it, and
+          # newer nixpkgs removes it the same way.
+          preFixup = "rm -rf $out/v10/projects";
           src = lib.fileset.toSource {
             root = ./.;
             fileset = lib.fileset.unions [ ./package.json ./pnpm-lock.yaml ./patches ./.npmrc ];

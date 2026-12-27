@@ -72,13 +72,10 @@ RUN /tmp/install-tools.sh && rm /tmp/install-tools.sh
 # Lifecycle scripts are off: install-time script execution is the vector this
 # whole container exists to contain, and neither package needs one here.
 #
-# The pnpm version is deliberately the one flake.nix hands the Nix build rather
-# than the newest patch. Two package managers producing two node_modules from
-# one lockfile is the drift this setup is meant to prevent, and pnpm 10.22 has
-# open advisories (a lifecycle-script-bypass among them) whose blast radius is
-# exactly what the container already contains: no host home directory, no
-# capabilities, a read-only root filesystem. Bumping it belongs with the flake
-# bump that moves both at once, not here on its own.
+# The pnpm version is the one flake.nix pins for the Nix build. Two package
+# managers producing two node_modules from one lockfile is the drift this setup
+# is meant to prevent, so a bump moves flake.nix, package.json and this pin in
+# one commit. check-workspace.sh fails the start when they differ.
 COPY node-tools/package.json node-tools/package-lock.json /opt/visilant-node-tools/
 RUN npm ci --prefix /opt/visilant-node-tools --omit=dev --ignore-scripts \
     && ln -s /opt/visilant-node-tools/node_modules/.bin/pnpm /usr/local/bin/pnpm \

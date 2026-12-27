@@ -12,7 +12,8 @@ nothing else.
 | Input | Pinned by |
 |---|---|
 | nixpkgs revision, and with it the compiler toolchain | `flake.lock` |
-| Node.js 22.21.1, pnpm 10.22.0 | `flake.nix` (`nodejs_22`, `pnpm`), repeated in `package.json` |
+| Node.js 22.21.1 | `flake.lock`, through `nodejs_22` in `flake.nix`, repeated in `package.json` |
+| pnpm 10.34.10, by integrity hash | the overlay in `flake.nix`, repeated in `package.json` |
 | Every npm dependency, by integrity hash | `pnpm-lock.yaml`, installed with `--frozen-lockfile` |
 | Which source files enter the build | the file list in `flake.nix` – an allowlist, so a stray file in a working copy cannot change the output |
 | Timestamps, entry order and permissions inside the archive | [scripts/pack.ts](scripts/pack.ts) – one fixed date, paths sorted, mode 0644 |
@@ -49,7 +50,7 @@ that for both targets, and CI runs it on every build.
 
 ### Without Nix
 
-Node 22.21.1 and pnpm 10.22.0 give the same archive on a normal Linux machine:
+Node 22.21.1 and pnpm 10.34.10 give the same archive on a normal Linux machine:
 
 ```bash
 pnpm install --frozen-lockfile
