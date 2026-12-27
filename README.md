@@ -23,6 +23,7 @@ This README describes the source in this branch. For a published build, see the 
   - [Email Addresses](#email-addresses)
   - [Advanced Homograph Protection](#advanced-homograph-protection)
   - [Interactive Popup Dashboard](#interactive-popup-dashboard)
+  - [Languages](#languages)
   - [Theming & Responsive UI](#theming--responsive-ui)
   - [Smart Detection](#smart-detection)
   - [Hardened Security](#hardened-security)
@@ -93,6 +94,10 @@ Clicking the extension icon reveals a dashboard where you can:
 - **Per-Site Anti-Tampering Toggle**: See whether tamper detection is active for the current site and quickly disable or re-enable it without leaving the popup.
 - **Check Anything by Hand**: Open the check field from the popup to inspect a URL, domain, email address or `mailto:` link. Paste, drop or choose a QR code image to read its contents. On browsers with extension context menus, you can also check selected text from the page.
 
+### Languages
+
+Visilant is fully translated into the 50 most spoken languages in the world. On a fresh install Visilant picks the first of your browser's preferred languages that it supports, or English if there is none. You can change it in settings under **General**, and the new language applies without a reload. All translations ship inside the extension, so nothing is downloaded.
+
 ### Theming & Responsive UI
 
 - **Light / Dark / System Theme**: Pick a theme that suits your environment or follow your system preference.
@@ -131,7 +136,7 @@ Visilant implements multiple layers of protection to ensure reliable operation e
      - Choose whether the icon carries a counter, and what that counter shows: any one of the checks you have switched on, or how many of them the site passes. With a single check in use there is nothing to choose between, so the question is not asked.
      - Turn on the optional icon colour change to show unfamiliar sites in red and silenced unfamiliar sites in grey. Silencing a site leaves its familiarity verdict and anti-tampering settings in effect.
 
-   - **Link safety**:
+   - **Link check**:
 
      - Link Safety is enabled by default. It checks links on pages and shows where each one leads and how well you know that site.
      - Choose the right-click menu (the default) or hover with a configurable delay. Click holds use their own settings.
@@ -140,7 +145,7 @@ Visilant implements multiple layers of protection to ensure reliable operation e
      - Configure short-link resolution. The default is on demand. You can turn it off, enable automatic resolution, show the full resolved URL and observed redirect steps, or offer resolution for any web link. The separate click-hold setting can still pause a known short link with resolution off.
      - Set the scope: all websites, only specific domains, or everywhere except certain domains.
 
-   - **General**: Choose a light, dark, or system-matching theme, and decide whether the settings page explains itself. The explanations are on by default and worth keeping unless you know the settings by heart – switching them off only makes the page shorter.
+   - **General**: Choose the language, pick a light, dark, or system-matching theme, and decide whether the settings page explains itself. The explanations are on by default and worth keeping unless you know the settings by heart – switching them off only makes the page shorter.
 
    - **Email addresses**: Add public, temporary and forwarding email services. Use remote sources for the public and temporary lists or for mappings from an email domain to its webmail site.
 
@@ -148,12 +153,12 @@ Visilant implements multiple layers of protection to ensure reliable operation e
 
    - **Anti-tampering**: List the sites where the tamper check should stay out of the way – ones that rebuild their page constantly and set it off for no reason.
 
-   - **Notifications**:
+   - **Warnings**:
 
      - Select typing, copying, or both as notification triggers. Both are on by default. See [Notification Triggers](#notification-triggers).
      - Choose system notifications, in-page warnings, or both. In-page warnings are the default.
      - **Hold pastes on unfamiliar sites** works independently of **Show warnings** and is off by default. When a paste is held, **Allow pasting** lets you repeat it and lets later pastes through on that page. If the site became familiar while the paste was held, the dialog tells you it has changed.
-     - **Sites you have silenced**: The warnings for one site are turned off in the popup, whatever the familiarity rules say about it, and this list names every site you have done that to – one host to a line. Delete a line to bring its warnings back. A site on the list that is familiar by now gets no warnings anyway, so the page names those sites and removes them with one button. An opt-in setting does the same on its own: a site leaves the list on your next visit once it is familiar, which matters only if you later make the familiarity rules stricter. The in-page warning deliberately carries no such button, only a line saying where the switch is: a page that wants to be trusted can write "press Don't show again to continue" beside its own login form, and it has no way to reach the popup.
+     - **Sites with warnings turned off**: The warnings for one site are turned off in the popup, whatever the familiarity rules say about it, and this list names every site you have done that to – one host to a line. Delete a line to bring its warnings back. A site on the list that is familiar by now gets no warnings anyway, so the page names those sites and removes them with one button. An opt-in setting does the same on its own: a site leaves the list on your next visit once it is familiar, which matters only if you later make the familiarity rules stricter. The in-page warning deliberately carries no such button, only a line saying where the switch is: a page that wants to be trusted can write "press Don't show again to continue" beside its own login form, and it has no way to reach the popup.
      - You can also disable notifications completely if you prefer a non-intrusive browsing experience. However, be sure to check the visit count on the extension icon during important interactions, as otherwise, the extension's effectiveness is greatly diminished.
 
    Sections with preferences have their own reset buttons. **Your data** controls resetting visit records or preferences across the extension. Use the silenced-sites list or the popup to resume warnings for individual sites.
@@ -206,7 +211,7 @@ sha256sum result/*.xpi          # compare with SHA256SUMS on the release
 
 `scripts/verify.sh <downloaded.xpi>`, run from the matching release tag, goes one step further and compares the copy your browser actually installed with a fresh build, file by file, skipping only the metadata the store adds when it signs. Release archives also carry a Sigstore-signed provenance attestation tying them to the commit and workflow that built them, and anyone can rerun the build in a fork through the **reproduce** workflow.
 
-Node, pnpm and every dependency are pinned through `flake.lock` and `pnpm-lock.yaml`, and the archive is packed with fixed timestamps and sorted entries, which is what makes two builds identical. Full instructions are in [REPRODUCE.md](REPRODUCE.md).
+Node is pinned through `flake.lock`, pnpm in `flake.nix` and every dependency in `pnpm-lock.yaml`, and the archive is packed with fixed timestamps and sorted entries, which is what makes two builds identical. Full instructions are in [REPRODUCE.md](REPRODUCE.md).
 
 ## Limitations
 
@@ -225,6 +230,8 @@ While Visilant enhances awareness of "unfamiliar" websites, its limitations incl
 - **Clipboard writes a page can hide**: Catching the Clipboard API means wrapping `writeText()` and `write()` in the page's own JavaScript, and a hostile page has one known way round that. It creates a frame and, in the same instant, takes the frame's own unwrapped copy of the method, before the browser has run any extension script inside it, then calls it on the page's clipboard. The write goes through with no warning. In Chrome and current Firefox this works with a `srcdoc`, blob, `javascript:` or sandboxed frame. In Firefox 140 it works with an ordinary empty frame as well. No extension can close this from inside the page: a fresh frame can be reached through `window[0]` or `frames[0]`, and a fresh window through `window.open()`, and none of these passes through anything an extension can intercept. The same timing gap applies to `execCommand('copy')` run in such a frame. A related, harder trick borrows the method of a frame that has already loaded, which is reported, but at a moment the page chooses, and a page that also runs itself almost out of stack at that moment may keep the report from arriving. A page that writes to the clipboard and navigates away at once also takes the in-page warning with it. Treat any site that asks you to paste something into Win+R, a terminal or a "Run" box as hostile, whatever Visilant shows.
 
 - **A page can tell that Visilant is installed**: A page can find out that the extension is there, and a scam aimed at Visilant's users could change its approach. In Chrome the extension's files sit at an address that is the same for every install, so a page can try to load its style sheet or its text strings and see whether that works (Firefox gives every install an address of its own). On every browser the wrapped clipboard methods look different from the browser's own if a page reads their source, and the box Visilant draws its warnings in is an element in the page. That box is put on every page whenever any of Visilant's protections is on, whether you know the site or not, so its presence says nothing about your visits. What a page can still do is provoke a check and watch what happens. After you have clicked on it, it can copy something to your clipboard and see whether a warning appears, or place a link to a near copy of a site and see whether your click on it is held. A warning that appears only on unfamiliar sites, or only for a link that imitates a site you know, can be seen by the page it appears on. This needs you to act on that page, and you would see the warning it provoked.
+
+- **Clicks right after a page opens**: Link Safety starts holding clicks once Visilant has read its settings and set itself up on the page. A link clicked before that opens without a check. This usually takes a moment, and longer on a slow or busy device.
 
 - **Script Injection Limitations**: In-page features depend on the browser allowing content scripts to run. Some browser pages, store pages, PDFs and tabs opened before an installation or update may lack a content script. Anti-tampering protection can report attempts to remove or hide the in-page UI, but a hostile page can still interfere with page-level code. One concrete case: a page that calls `document.open()` wipes every event listener in the document, Visilant's included. Visilant notices and puts its own back, but only once the page's script has finished, so a page that adds a listener of its own in that same script, to swallow your keystrokes before Visilant sees them, can keep the typing warning from appearing. The interaction listeners rely on browser-generated events, so fields filled using synthetic events can go unobserved. The icon remains accessible from the desktop toolbar or the **Extensions** menu on Firefox for Android.
 

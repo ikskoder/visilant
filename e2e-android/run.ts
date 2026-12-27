@@ -517,6 +517,17 @@ test('a list edited in the settings reaches a tab that was already open', async 
 // Runner
 // ==========================================
 
+/** Set the interface language and return the one it replaced. */
+function switchLanguage(port: number, code: string) {
+  return withBackground(port, async (session, background) => String(await session.evaluate(background, `
+    browser.storage.sync.get("settings").then(r => {
+      const s = JSON.parse(r.settings);
+      const before = s.selectedLanguage;
+      s.selectedLanguage = ${JSON.stringify(code)};
+      return browser.storage.sync.set({settings: JSON.stringify(s)}).then(() => before);
+    })`)))
+}
+
 async function main() {
   const port = await forwardDebugger()
   const only = process.argv[2]
@@ -525,6 +536,10 @@ async function main() {
     console.error(`no test matches ${JSON.stringify(only)}`)
     process.exit(1)
   }
+
+  // The cases look for English words, and a fresh install takes the phone's
+  // language, so the run is in English and the phone gets its own back after
+  const language = await switchLanguage(port, 'en')
 
   let failed = 0
   for (const [index, testCase] of chosen.entries()) {
@@ -539,6 +554,8 @@ async function main() {
       console.log(`    ${error instanceof Error ? error.message : String(error)}`.replace(/\n/g, '\n    '))
     }
   }
+
+  await switchLanguage(port, language)
 
   console.log(`\n1..${chosen.length}  ${chosen.length - failed} passed, ${failed} failed`)
   process.exit(failed ? 1 : 0)

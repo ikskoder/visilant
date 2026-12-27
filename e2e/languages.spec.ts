@@ -10,6 +10,8 @@ test('changing language updates open extension views and leaves the host page al
   const check = await context.newPage()
   await check.goto(`${base}/popup/index.html?check=1`)
   await serveSite(page, 'https://shop.test/', '<html lang="fr" dir="ltr"><body><a href="https://paypa1.test/">https://paypal.test/</a></body></html>')
+  // A click made before the page's own copy of Visilant is up is not held
+  await page.waitForTimeout(2000)
   await page.bringToFront()
   await page.locator('a').click()
   await expect.poll(() => allText(page)).toContain('Don\'t open')
