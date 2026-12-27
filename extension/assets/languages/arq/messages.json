@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "واش معنى كل جزء من هاد العنوان؟"
   },
+  "addressPartsCheck": {
+    "message": "واش تراجع؟"
+  },
+  "addressPartsCheckSite": {
+    "message": "قارن الاسم والنهاية مع عنوان الموقع اللي حاب تروحلو حرف بحرف."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "تأكّد من اسم الموقع والمنصّة. المواقع في نفس المنصّة يقدرو يكونو تاع ناس مختلفين."
+  },
   "addressPartUserText": {
     "message": "يوزّع مالك النطاق أسماء المستخدمين. وفي خدمات البريد المتاحة للجميع يمكن لأي شخص اختيار اسم."
   },
@@ -1437,25 +1446,28 @@
     "message": "المستويات التي تسبق اسم الموقع"
   },
   "addressPartLevelsText": {
-    "message": "مول الموقع يقدر يكتب هنا واش يحب ويبدّلو في أي وقت. وجود اسم مألوف هنا ما يثبت والو."
+    "message": "مول الموقع يقدر يحط هنا حتى اسم شركة أخرى. وجود كلمة مألوفة هنا ما يثبت والو."
   },
   "addressPartNameTitle": {
     "message": "اسم الموقع نفسه"
   },
   "addressPartNameText": {
-    "message": "سجّله شخص لنفسه، ولا يمكن لغيره الحصول عليه تحت اللاحقة {ending} ما دام يحتفظ به."
+    "message": "الاسم هذا يتخيّر وقت تسجيل الموقع."
   },
   "addressPartEndingTitle": {
     "message": "اللاحقة"
   },
   "addressPartEndingText": {
-    "message": "يختارها من يسجّل الاسم من قائمة. لا تكشف هوية مالك الموقع."
+    "message": "نفس الاسم بلاحقة أخرى يقدر يكون تاع واحد آخر."
+  },
+  "addressPartPlatformNameText": {
+    "message": "غالبًا واحد من مستعملي المنصّة هو اللي يخيّر الاسم."
   },
   "addressPartPlatformTitle": {
-    "message": "منصّة أي واحد يقدر يدير فيها موقع"
+    "message": "المنصّة"
   },
   "addressPartPlatformText": {
-    "message": "يشير {name} إلى أحد مستخدمي المنصة، وليس إلى المنصة نفسها."
+    "message": "كل مستعمل يقدر يدير الموقع تاعو هنا."
   },
   "addressPartPlatformWwwText": {
     "message": "قد يعود الاسم {name} إلى المنصة نفسها أو إلى أحد مستخدميها. لا يستطيع Visilant تحديد صاحبه."

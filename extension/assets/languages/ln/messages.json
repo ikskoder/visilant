@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Ndimbola ya eteni mokomoko ya adresi oyo"
   },
+  "addressPartsCheck": {
+    "message": "Otalela nini"
+  },
+  "addressPartsCheckSite": {
+    "message": "Talá nkombo mpe nsuka na yango na adrɛsi ya site oyo olingi, lɛtrɛ mokomoko."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Talá nkombo ya site mpe ya plateforme. Basite ya plateforme moko ekoki kozala ya bato ndenge na ndenge."
+  },
   "addressPartUserText": {
     "message": "Nkolo ya domaine nde apesaka bankombo oyo. Na service ya email ya bato nyonso, moto nyonso akoki kopona moko."
   },
@@ -1437,25 +1446,28 @@
     "message": "Niveaux liboso ya nkombo ya site"
   },
   "addressPartLevelsText": {
-    "message": "Nkolo ya site akoki kokoma nyonso awa mpe kobongola yango ntango nyonso. Nkombo oyo oyebi awa endimisi eloko te."
+    "message": "Nkolo ya site akoki kotya awa ata nkombo ya kompanyi mosusu. Liloba oyo oyebi awa endimisi eloko te."
   },
   "addressPartNameTitle": {
     "message": "Nkombo ya site yango moko"
   },
   "addressPartNameText": {
-    "message": "Moto moko akomisaki yango mpo na ye. Ntango azali naino na yango, moto mosusu akoki kozwa yango na nse ya {ending} te."
+    "message": "Baponaka nkombo yango ntango bakomisaka site."
   },
   "addressPartEndingTitle": {
     "message": "Nsuka"
   },
   "addressPartEndingText": {
-    "message": "Moto oyo akomisi nkombo aponaka yango na liste. Elakisaka te nani azali nkolo ya site."
+    "message": "Nkombo moko na nsuka mosusu ekoki kozala ya moto mosusu."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Mbala mingi moto oyo asalelaka plateforme nde aponaka nkombo yango."
   },
   "addressPartPlatformTitle": {
-    "message": "Plateforme oyo moto nyonso akoki kosala site na yango"
+    "message": "Plateforme"
   },
   "addressPartPlatformText": {
-    "message": "{name} ezali moko ya basaleli na yango, ezali plateforme yango moko te."
+    "message": "Bato ndenge na ndenge bakoki kosala basite na bango awa."
   },
   "addressPartPlatformWwwText": {
     "message": "Nkombo {name} ekoki kozala ya plateforme yango moko to ya moko ya basaleli na yango. Visilant ekoki koyeba te ezali ya nani."

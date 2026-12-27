@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "اس پتے کے ہر حصے کا مطلب"
   },
+  "addressPartsCheck": {
+    "message": "کیا جانچیں؟"
+  },
+  "addressPartsCheckSite": {
+    "message": "نام اور آخری حصے کو مطلوبہ سائٹ کے پتے سے حرف بہ حرف ملائیں۔"
+  },
+  "addressPartsCheckPlatform": {
+    "message": "سائٹ کا نام اور پلیٹ فارم دونوں جانچیں۔ ایک ہی پلیٹ فارم پر سائٹس کے مالک مختلف ہو سکتے ہیں۔"
+  },
   "addressPartUserText": {
     "message": "ڈومین کا مالک یہ نام دیتا ہے۔ عوامی ای میل سروس میں کوئی بھی ایک نام منتخب کر سکتا ہے۔"
   },
@@ -1437,25 +1446,28 @@
     "message": "سائٹ کے نام سے پہلے کی سطحیں"
   },
   "addressPartLevelsText": {
-    "message": "مالک یہاں کچھ بھی لکھ سکتا ہے اور جب چاہے بدل سکتا ہے۔ یہاں مانوس نام سے کچھ ثابت نہیں ہوتا۔"
+    "message": "سائٹ کا مالک یہاں کسی دوسری کمپنی کا نام بھی ڈال سکتا ہے۔ یہاں مانوس لفظ سے کچھ ثابت نہیں ہوتا۔"
   },
   "addressPartNameTitle": {
     "message": "سائٹ کا اپنا نام"
   },
   "addressPartNameText": {
-    "message": "کسی نے یہ اپنے لیے رجسٹر کیا ہے۔ جب تک یہ اس کے پاس ہے کوئی اور اسے {ending} کے تحت نہیں لے سکتا۔"
+    "message": "یہ نام سائٹ کی رجسٹریشن کے وقت چنا جاتا ہے۔"
   },
   "addressPartEndingTitle": {
     "message": "لاحقہ"
   },
   "addressPartEndingText": {
-    "message": "نام رجسٹر کرنے والا اسے فہرست سے منتخب کرتا ہے۔ اس سے مالک کا پتا نہیں چلتا۔"
+    "message": "یہی نام مختلف لاحقے کے ساتھ کسی اور کا ہو سکتا ہے۔"
+  },
+  "addressPartPlatformNameText": {
+    "message": "عام طور پر پلیٹ فارم کا کوئی صارف یہ نام چنتا ہے۔"
   },
   "addressPartPlatformTitle": {
-    "message": "پلیٹ فارم جہاں کوئی بھی سائٹ بنا سکتا ہے"
+    "message": "پلیٹ فارم"
   },
   "addressPartPlatformText": {
-    "message": "{name} اس کا ایک صارف ہے، خود پلیٹ فارم نہیں۔"
+    "message": "مختلف صارفین یہاں اپنی سائٹس بنا سکتے ہیں۔"
   },
   "addressPartPlatformWwwText": {
     "message": "نام {name} خود پلیٹ فارم کا یا اس کے کسی صارف کا ہو سکتا ہے۔ کس کا ہے، یہ Visilant نہیں بتا سکتا۔"

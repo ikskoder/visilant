@@ -68,9 +68,14 @@ const hasStatus = computed(() => Boolean(props.badge) || (!props.pending && flag
       <span v-if="heading" class="vz-eyebrow inline-flex items-center gap-1"><VzIcon v-if="headingIcon" :name="headingIcon" />{{ heading }}</span>
       <span v-if="note" class="vz-small">({{ note }})</span>
       <VzHelp v-if="note && noteHelp" :text="noteHelp" :about="hostname" />
+      <span v-if="heading" class="vz-address-actions">
+        <CopyButton :text="hostname" /><AddressParts :address="hostname" />
+      </span>
     </div>
     <SecureText :text="hostname" :case-override="caseOverride" size="l" :diff="diff(hostname)">
-      <CopyButton :text="hostname" /><AddressParts :address="hostname" />
+      <template v-if="!heading">
+        <CopyButton :text="hostname" /><AddressParts :address="hostname" />
+      </template>
     </SecureText>
     <OtherSpelling :shown="hostname" :other="punycode" :diff="punycode ? diff(punycode) : undefined" />
     <slot name="url" />
@@ -110,7 +115,7 @@ const hasStatus = computed(() => Boolean(props.badge) || (!props.pending && flag
 }
 
 /* Belongs to the note before it, so it stands closer than the row's own gap */
-.address-block__row :deep(.vz-help) {
+.address-block__row > :deep(.vz-help) {
   margin-inline-start: calc(var(--space-1) - var(--space-2));
 }
 </style>

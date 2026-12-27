@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Maana ya kila sehemu ya anwani hii"
   },
+  "addressPartsCheck": {
+    "message": "Cha kukagua"
+  },
+  "addressPartsCheckSite": {
+    "message": "Linganisha jina na mwisho wake na anwani ya tovuti unayotaka, herufi kwa herufi."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Kagua jina la tovuti na jukwaa. Tovuti kwenye jukwaa moja zinaweza kuwa na wamiliki tofauti."
+  },
   "addressPartUserText": {
     "message": "Mmiliki wa kikoa hutoa majina haya. Kwenye huduma ya barua pepe ya umma mtu yeyote anaweza kuchagua moja."
   },
@@ -1437,25 +1446,28 @@
     "message": "Viwango vinavyotangulia tovuti"
   },
   "addressPartLevelsText": {
-    "message": "Mmiliki wa tovuti anaweza kuandika chochote hapa na kukibadili wakati wowote. Jina unalolijua hapa halithibitishi chochote."
+    "message": "Mmiliki wa tovuti anaweza kuweka hapa hata jina la kampuni nyingine. Neno unalolijua hapa halithibitishi chochote."
   },
   "addressPartNameTitle": {
     "message": "Jina la tovuti yenyewe"
   },
   "addressPartNameText": {
-    "message": "Mtu amelisajili kwa matumizi yake. Mwingine hawezi kulipata chini ya {ending} maadamu bado analimiliki."
+    "message": "Jina hili huchaguliwa wakati wa kusajili tovuti."
   },
   "addressPartEndingTitle": {
     "message": "Kiishio"
   },
   "addressPartEndingText": {
-    "message": "Anayesajili jina hukichagua kutoka kwenye orodha. Hakikuambii nani anamiliki tovuti."
+    "message": "Jina lilelile lenye kiishio tofauti linaweza kuwa la mtu mwingine."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Kwa kawaida mtumiaji wa jukwaa huchagua jina hili."
   },
   "addressPartPlatformTitle": {
-    "message": "Jukwaa ambalo yeyote anaweza kuunda tovuti"
+    "message": "Jukwaa"
   },
   "addressPartPlatformText": {
-    "message": "{name} ni mmoja wa watumiaji wake, si jukwaa lenyewe."
+    "message": "Watumiaji mbalimbali wanaweza kuunda tovuti zao hapa."
   },
   "addressPartPlatformWwwText": {
     "message": "Jina {name} linaweza kuwa la jukwaa lenyewe au la mmoja wa watumiaji wake. Visilant haiwezi kujua ni la nani."

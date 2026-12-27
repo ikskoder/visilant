@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "地址的各个部分分别代表什么"
   },
+  "addressPartsCheck": {
+    "message": "需要核对的部分"
+  },
+  "addressPartsCheckSite": {
+    "message": "请对照目标网站的地址，逐字核对名称和后缀。"
+  },
+  "addressPartsCheckPlatform": {
+    "message": "请核对网站名称和平台。同一平台上的网站可能属于不同的人。"
+  },
   "addressPartUserText": {
     "message": "由域名所有者分配。使用公共邮箱服务时，任何人都可以自行选择用户名。"
   },
@@ -1437,25 +1446,28 @@
     "message": "网站名称前的各级子域名"
   },
   "addressPartLevelsText": {
-    "message": "网站所有者可以在这里随意填写，随时修改。这里出现熟悉的名称并不能证明网站身份。"
+    "message": "网站所有者甚至可以在这里填写其他公司的名称。这里出现熟悉的词并不能证明什么。"
   },
   "addressPartNameTitle": {
     "message": "网站自己的名称"
   },
   "addressPartNameText": {
-    "message": "注册人持有这个名称期间，其他人无法在 {ending} 下注册同名网站。"
+    "message": "注册网站时选定的名称。"
   },
   "addressPartEndingTitle": {
     "message": "域名后缀"
   },
   "addressPartEndingText": {
-    "message": "注册域名时从列表中选取，无法据此判断网站归谁所有。"
+    "message": "名称相同但后缀不同的网站，可能属于其他人。"
+  },
+  "addressPartPlatformNameText": {
+    "message": "通常由平台用户选择这个名称。"
   },
   "addressPartPlatformTitle": {
-    "message": "任何人都能建站的平台"
+    "message": "平台"
   },
   "addressPartPlatformText": {
-    "message": "{name} 是该平台的用户，并不代表平台本身。"
+    "message": "不同用户可以在这里创建自己的网站。"
   },
   "addressPartPlatformWwwText": {
     "message": "名称 {name} 可能属于平台本身，也可能属于平台的某个用户。Visilant 无法判断属于谁。"

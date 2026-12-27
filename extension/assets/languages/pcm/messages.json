@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Wetin each part of this address mean"
   },
+  "addressPartsCheck": {
+    "message": "Wetin to check"
+  },
+  "addressPartsCheckSite": {
+    "message": "Check the name and how e end against the address of the site wey you want, letter by letter."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Check the site name and the platform. Different people fit own sites for the same platform."
+  },
   "addressPartUserText": {
     "message": "Na the domain owner dey give these ones out. For public email service, anybody fit pick one."
   },
@@ -1437,25 +1446,28 @@
     "message": "Levels before the site"
   },
   "addressPartLevelsText": {
-    "message": "The site owner fit write anything here and change am anytime. Even if you sabi name wey dey here, e no prove anything."
+    "message": "The site owner fit even put another company name here. Even if you sabi word wey dey here, e no prove anything."
   },
   "addressPartNameTitle": {
     "message": "The site own name"
   },
   "addressPartNameText": {
-    "message": "Somebody register am for imself. As long as e keep am, nobody else fit get the name under {ending} again."
+    "message": "Dem dey choose this name when dem register the site."
   },
   "addressPartEndingTitle": {
     "message": "The ending"
   },
   "addressPartEndingText": {
-    "message": "Person wey register name go pick am from list. E no tell you who get the site."
+    "message": "The same name with different ending fit belong to another person."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Na person wey dey use the platform usually dey choose this name."
   },
   "addressPartPlatformTitle": {
-    "message": "Platform wey anybody fit make site on"
+    "message": "Platform"
   },
   "addressPartPlatformText": {
-    "message": "{name} na one of the people wey dey use am, no be the platform itself."
+    "message": "Different people fit create their own sites here."
   },
   "addressPartPlatformWwwText": {
     "message": "The name {name} fit belong to the platform itself or to one of the people wey dey use am. Visilant no fit tell who get am."

@@ -19,9 +19,7 @@ import { isIpHost } from '~/logic/domain-markers'
  * the top layer: a tooltip scrolls its content and would cut a card hung
  * below the address off at its edge.
  *
- * The mark sits in the address's own unit, after the copy button, so it never
- * falls to a line of its own. The card does not: it is moved out to the
- * surface. Inside, it took the address's owner frames for its own
+ * The card is moved out of the address to the surface. Inside, it took the address's owner frames for its own
  * pieces, the levels drawn as the site, and the address measured its pieces
  * for line breaks and found the card's.
  *
@@ -61,7 +59,8 @@ const parts = computed(() => {
   const ending = join(labels.length - suffix, labels.length)
   if (!name || !ending || labels.some(label => !label))
     return null
-  return { levels, name, ending, platform: Boolean(shape.platform), www: isPlatformWww(host.value, shape.platform) }
+  const site = join(labels.length - owner, labels.length)
+  return { site, levels, name, ending, platform: Boolean(shape.platform), www: isPlatformWww(host.value, shape.platform) }
 })
 
 const open = ref(false)
@@ -111,9 +110,15 @@ function position() {
   const width = Math.min(box.offsetWidth, window.innerWidth - 16)
   const left = Math.max(8, Math.min(r.left - 24, window.innerWidth - width - 8))
   const below = r.bottom + 6
-  const height = box.offsetHeight
-  const top = below + height > window.innerHeight - 8 && r.top - 6 - height >= 8 ? r.top - 6 - height : below
-  place.value = { left: `${left}px`, top: `${top}px`, ...(scale ? { '--vz-scale': scale } : {}) }
+  // On a small screen let the card scroll on the roomier side of the mark.
+  const above = r.top - 6
+  const roomBelow = window.innerHeight - 8 - below
+  const roomAbove = above - 8
+  const up = box.scrollHeight + 2 > roomBelow && roomAbove > roomBelow
+  const maxHeight = `${up ? roomAbove : roomBelow}px`
+  box.style.maxHeight = maxHeight
+  const top = up ? above - box.offsetHeight : below
+  place.value = { maxHeight, left: `${left}px`, top: `${top}px`, ...(scale ? { '--vz-scale': scale } : {}) }
 }
 
 // Told by where the press is, not by the event path: on a web page the card
@@ -163,6 +168,7 @@ watch(open, async (isOpen) => {
   try {
     if (isOpen) {
       box.showPopover?.()
+      box.scrollTop = 0
       position()
     }
     else {
@@ -200,10 +206,6 @@ onBeforeUnmount(() => {
   listen(false)
 })
 
-const nameText = computed(() => t.value('addressPartNameText').split('{ending}'))
-const platformText = computed(() => t.value('addressPartPlatformText').split('{name}'))
-// In place of both sentences above: neither "somebody registered it" nor "one
-// of its users" is known of www on a platform
 const wwwText = computed(() => t.value('addressPartPlatformWwwText').split('{name}'))
 </script>
 
@@ -235,6 +237,12 @@ const wwwText = computed(() => t.value('addressPartPlatformWwwText').split('{nam
         @mouseenter="show"
         @mouseleave="hideSoon"
       >
+        <div class="vz-parts__check">
+          <strong>{{ t('addressPartsCheck') }}</strong>
+          <SecureText :text="parts.site" size="l" :case-override="caseOverride" plain data-check-site />
+          <span>{{ parts.platform ? t('addressPartsCheckPlatform') : t('addressPartsCheckSite') }}</span>
+        </div>
+        <strong class="vz-parts__heading">{{ t('addressPartsAsk') }}</strong>
         <dl class="vz-parts__list">
           <template v-if="username !== null">
             <dt><SecureText kind="account" :text="username" size="s" :case-override="caseOverride" plain /></dt>
@@ -253,14 +261,12 @@ const wwwText = computed(() => t.value('addressPartPlatformWwwText').split('{nam
             <b>{{ t('addressPartNameTitle') }}.</b> {{ wwwText[0] }}<SecureText kind="label" part="name" :text="parts.name" size="s" :case-override="caseOverride" plain />{{ wwwText[1] }}
           </dd>
           <dd v-else data-part="name">
-            <b>{{ t('addressPartNameTitle') }}.</b> {{ nameText[0] }}<SecureText kind="label" part="ending" :text="parts.ending" size="s" :case-override="caseOverride" plain />{{ nameText[1] }}
+            <b>{{ t('addressPartNameTitle') }}.</b> {{ parts.platform ? t('addressPartPlatformNameText') : t('addressPartNameText') }}
           </dd>
           <dt><SecureText kind="label" part="ending" :text="parts.ending" size="s" :case-override="caseOverride" plain /></dt>
           <dd v-if="parts.platform" data-part="platform">
             <b>{{ t('addressPartPlatformTitle') }}.</b>
-            <template v-if="!parts.www">
-              {{ platformText[0] }}<SecureText kind="label" part="name" :text="parts.name" size="s" :case-override="caseOverride" plain />{{ platformText[1] }}
-            </template>
+            {{ t('addressPartPlatformText') }}
           </dd>
           <dd v-else data-part="ending">
             <b>{{ t('addressPartEndingTitle') }}.</b> {{ t('addressPartEndingText') }}

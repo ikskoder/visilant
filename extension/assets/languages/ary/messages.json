@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "شنو كيعني كل جزء من هاد العنوان؟"
   },
+  "addressPartsCheck": {
+    "message": "آش خاصك تراجع؟"
+  },
+  "addressPartsCheckSite": {
+    "message": "قارن السمية والنهاية مع عنوان الموقع اللي باغي حرف بحرف."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "راجع سمية الموقع والمنصة. المواقع فنفس المنصة يقدرو يكونو ديال ناس مختلفين."
+  },
   "addressPartUserText": {
     "message": "يوزّع مالك النطاق أسماء المستخدمين. وفي خدمات البريد المتاحة للجميع يمكن لأي شخص اختيار اسم."
   },
@@ -1437,25 +1446,28 @@
     "message": "المستويات التي تسبق اسم الموقع"
   },
   "addressPartLevelsText": {
-    "message": "مول الموقع يقدر يكتب هنا اللي بغا ويبدّلو فأي وقت. اسم مألوف هنا ما كيثبت والو."
+    "message": "مول الموقع يقدر يحط هنا حتى سمية ديال شركة أخرى. كلمة مألوفة هنا ما كتثبت والو."
   },
   "addressPartNameTitle": {
     "message": "اسم الموقع نفسه"
   },
   "addressPartNameText": {
-    "message": "سجّله شخص لنفسه، ولا يمكن لغيره الحصول عليه تحت اللاحقة {ending} ما دام يحتفظ به."
+    "message": "هاد السمية كتختار ملي كتسجل الموقع."
   },
   "addressPartEndingTitle": {
     "message": "اللاحقة"
   },
   "addressPartEndingText": {
-    "message": "يختارها من يسجّل الاسم من قائمة. لا تكشف هوية مالك الموقع."
+    "message": "نفس السمية بلاحقة أخرى تقدر تكون ديال شي واحد آخر."
+  },
+  "addressPartPlatformNameText": {
+    "message": "غالباً شي مستعمل ديال المنصة هو اللي كيختار هاد السمية."
   },
   "addressPartPlatformTitle": {
-    "message": "منصّة أي واحد يقدر يدير فيها موقع"
+    "message": "المنصة"
   },
   "addressPartPlatformText": {
-    "message": "يشير {name} إلى أحد مستخدمي المنصة، وليس إلى المنصة نفسها."
+    "message": "كل مستعمل يقدر يدير الموقع ديالو هنا."
   },
   "addressPartPlatformWwwText": {
     "message": "قد يعود الاسم {name} إلى المنصة نفسها أو إلى أحد مستخدميها. لا يستطيع Visilant تحديد صاحبه."

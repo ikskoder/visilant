@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Ma’anar kowane sashe na adireshin"
   },
+  "addressPartsCheck": {
+    "message": "Abin da za a duba"
+  },
+  "addressPartsCheckSite": {
+    "message": "Kwatanta suna da ƙarshensa da adireshin shafin da kake nema, harafi bayan harafi."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Duba sunan shafin da dandalin. Shafuka a dandali ɗaya na iya samun masu su daban-daban."
+  },
   "addressPartUserText": {
     "message": "Mai yankin ne yake bayar da su. A sabis ɗin imel na jama’a kowa zai iya zaɓar ɗaya."
   },
@@ -1437,25 +1446,28 @@
     "message": "Matakan da ke gaban sunan shafi"
   },
   "addressPartLevelsText": {
-    "message": "Mai shafin na iya rubuta duk abin da yake so a nan kuma ya sauya shi kowane lokaci. Sunan da ka sani a nan ba hujja ba ce."
+    "message": "Mai shafin na iya saka har sunan wani kamfani a nan. Kalmar da ka sani a nan ba hujja ba ce."
   },
   "addressPartNameTitle": {
     "message": "Sunan shafin kansa"
   },
   "addressPartNameText": {
-    "message": "Wani ya yi wa kansa rajistarsa. Muddin yana riƙe da shi ba wanda zai iya samun sunan a ƙarƙashin {ending} kuma."
+    "message": "Ana zaɓar sunan lokacin rajistar shafin."
   },
   "addressPartEndingTitle": {
     "message": "Ƙarshen suna"
   },
   "addressPartEndingText": {
-    "message": "Mai rajistar suna yana zaɓarsa daga jeri. Ba ya nuna mai shafin."
+    "message": "Suna ɗaya mai ƙarshe daban na iya zama na wani."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Yawanci mai amfani da dandalin ne ke zaɓar sunan."
   },
   "addressPartPlatformTitle": {
-    "message": "Dandalin da kowa zai iya ƙirƙirar shafi a kai"
+    "message": "Dandali"
   },
   "addressPartPlatformText": {
-    "message": "{name} ɗaya ne daga masu amfani da dandalin, ba dandalin kansa ba ne."
+    "message": "Mutane daban-daban na iya ƙirƙirar shafukansu a nan."
   },
   "addressPartPlatformWwwText": {
     "message": "Sunan {name} yana iya zama na dandalin kansa ko na ɗaya daga masu amfani da shi. Visilant ba zai iya gane na wa ne ba."

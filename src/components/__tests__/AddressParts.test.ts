@@ -24,11 +24,33 @@ describe('the card that reads an address part by part', () => {
     expect(await parts('paypal.com')).toEqual(['name', 'ending'])
   })
 
+  it.each([
+    ['login.google.example.com', 'example.com'],
+    ['billing@mail.example.co.uk.', 'example.co.uk'],
+    ['blog.alice.github.io', 'alice.github.io'],
+    ['www.github.io', 'www.github.io'],
+    ['почта.пример。рф', 'пример。рф'],
+  ])('shows the site to check before the parts of %s', async (address, site) => {
+    const wrapper = draw(address)
+    try {
+      await flushPromises()
+      const card = document.querySelector('[data-address-parts]')!
+      expect(card.firstElementChild?.querySelector('[data-check-site]')?.textContent).toBe(site)
+      expect(card.querySelector('[data-check-site] button')).toBeNull()
+      expect(card.querySelector('[data-part="name"] .vz-lbl--sfx')).toBeNull()
+    }
+    finally {
+      wrapper.unmount()
+    }
+  })
+
   it('reads a platform as one, with its user as the name', async () => {
     expect(await parts('alice.github.io')).toEqual(['name', 'platform'])
     const wrapper = draw('alice.github.io')
     await flushPromises()
-    expect(document.querySelector('[data-part="platform"]')?.textContent).toContain('alice')
+    expect(document.querySelector('[data-part="platform"]')?.textContent).not.toContain('alice')
+    expect(document.querySelector('[data-part="name"]')?.textContent).toContain('addressPartPlatformNameText')
+    expect(document.querySelector('.vz-parts__check')?.textContent).toContain('addressPartsCheckPlatform')
     wrapper.unmount()
   })
 
@@ -44,7 +66,7 @@ describe('the card that reads an address part by part', () => {
     const www = await said('www.github.io')
     expect(www).toContain('addressPartPlatformWwwText')
     expect(www).not.toContain('addressPartNameText')
-    expect(www).not.toContain('addressPartPlatformText')
+    expect(www).not.toContain('addressPartPlatformNameText')
     expect(await said('alice.github.io')).not.toContain('addressPartPlatformWwwText')
     // A level in front makes it somebody's site, www or not
     expect(await said('blog.www.github.io')).not.toContain('addressPartPlatformWwwText')

@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Co oznaczają części tego adresu"
   },
+  "addressPartsCheck": {
+    "message": "Co sprawdzić"
+  },
+  "addressPartsCheckSite": {
+    "message": "Porównaj nazwę i końcówkę z adresem właściwej strony, litera po literze."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Sprawdź nazwę strony i platformę. Strony na tej samej platformie mogą mieć różnych właścicieli."
+  },
   "addressPartUserText": {
     "message": "Te nazwy przydziela właściciel domeny. W publicznym serwisie pocztowym każdy może sobie taką wybrać."
   },
@@ -1437,25 +1446,28 @@
     "message": "Poziomy przed nazwą witryny"
   },
   "addressPartLevelsText": {
-    "message": "Właściciel witryny może tu wpisać cokolwiek i zmienić to w każdej chwili. Znana nazwa w tym miejscu niczego nie dowodzi."
+    "message": "Właściciel witryny może tu wpisać nawet nazwę innej firmy. Znane słowo w tym miejscu niczego nie dowodzi."
   },
   "addressPartNameTitle": {
     "message": "Właściwa nazwa witryny"
   },
   "addressPartNameText": {
-    "message": "Ktoś zarejestrował ją dla siebie i dopóki ją zachowa, nikt inny nie może jej użyć z końcówką {ending}"
+    "message": "Nazwę wybiera się przy rejestracji strony."
   },
   "addressPartEndingTitle": {
     "message": "Końcówka"
   },
   "addressPartEndingText": {
-    "message": "Osoba rejestrująca nazwę wybiera ją z listy. Nie mówi nic o właścicielu witryny."
+    "message": "Ta sama nazwa z inną końcówką może należeć do kogoś innego."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Zwykle wybiera ją użytkownik platformy."
   },
   "addressPartPlatformTitle": {
-    "message": "Platforma, na której każdy może utworzyć witrynę"
+    "message": "Platforma"
   },
   "addressPartPlatformText": {
-    "message": "{name} to jeden z użytkowników platformy, a nie sama platforma."
+    "message": "Różni użytkownicy mogą tu tworzyć własne strony."
   },
   "addressPartPlatformWwwText": {
     "message": "Nazwa {name} może należeć do samej platformy lub do jednego z jej użytkowników. Visilant nie może ustalić, do kogo."

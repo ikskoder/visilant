@@ -945,9 +945,14 @@ onMounted(async () => {
 
       <template v-if="currentHostname">
         <section data-domain-panel class="vz-card popup-card">
-          <span class="vz-eyebrow">
-            {{ currentHeading || (isStandalonePage ? translations.checkedDomain : translations.currentDomain) }}
-          </span>
+          <div class="popup-row">
+            <span class="vz-eyebrow">
+              {{ currentHeading || (isStandalonePage ? translations.checkedDomain : translations.currentDomain) }}
+            </span>
+            <span v-if="!isPunycode" class="vz-address-actions">
+              <CopyButton :text="shown(currentHostname)" /><AddressParts :address="shown(currentHostname)" />
+            </span>
+          </div>
           <!-- The address gets the whole width. The visit count used to sit at
                the right of this line, where it was the same number the facts
                below already give – in a column that says which check it belongs
@@ -955,24 +960,24 @@ onMounted(async () => {
                hostname never did. -->
           <div class="popup-address">
             <template v-if="isPunycode">
-              <span class="vz-eyebrow">{{ translations.domainOriginal }}</span>
-              <SecureText :kind="currentUsername ? 'email' : 'host'" :text="shown(unicodeHostname)" size="xl" :style="currentDomainFontSize" :diff="hostDiff(shown(unicodeHostname))">
-                <CopyButton :text="shown(unicodeHostname)" /><AddressParts :address="shown(unicodeHostname)" />
-              </SecureText>
+              <div class="popup-row">
+                <span class="vz-eyebrow">{{ translations.domainOriginal }}</span>
+                <span class="vz-address-actions">
+                  <CopyButton :text="shown(unicodeHostname)" /><AddressParts :address="shown(unicodeHostname)" />
+                </span>
+              </div>
+              <SecureText :kind="currentUsername ? 'email' : 'host'" :text="shown(unicodeHostname)" size="xl" :style="currentDomainFontSize" :diff="hostDiff(shown(unicodeHostname))" />
               <!-- What the two forms are, behind the same question mark and in
                    the same words as under every other address. It was a
                    window of its own here, with a text of its own -->
-              <div class="flex flex-wrap items-center gap-1 mt-2">
+              <div class="popup-spelling mt-2">
                 <span class="vz-eyebrow">{{ translations.domainPunycode }}</span>
                 <VzHelp :text="t('addressSpellingHelp')" :about="asciiHostname" />
+                <span class="vz-address-actions"><CopyButton :text="shown(asciiHostname)" /></span>
               </div>
-              <SecureText :kind="currentUsername ? 'email' : 'host'" :text="shown(asciiHostname)" size="xl" :style="currentDomainFontSize" :diff="hostDiff(shown(asciiHostname))">
-                <CopyButton :text="shown(asciiHostname)" />
-              </SecureText>
+              <SecureText :kind="currentUsername ? 'email' : 'host'" :text="shown(asciiHostname)" size="xl" :style="currentDomainFontSize" :diff="hostDiff(shown(asciiHostname))" />
             </template>
-            <SecureText v-else :kind="currentUsername ? 'email' : 'host'" :text="shown(currentHostname)" size="xl" :style="currentDomainFontSize" :diff="hostDiff(shown(currentHostname))">
-              <CopyButton :text="shown(currentHostname)" /><AddressParts :address="shown(currentHostname)" />
-            </SecureText>
+            <SecureText v-else :kind="currentUsername ? 'email' : 'host'" :text="shown(currentHostname)" size="xl" :style="currentDomainFontSize" :diff="hostDiff(shown(currentHostname))" />
           </div>
 
           <!-- The verdict, as Visilant's shield, and the red flags under the
@@ -1349,6 +1354,21 @@ html:not(.standalone-page) .popup-list--capped {
   display: grid;
   gap: 2px;
   min-width: 0;
+}
+
+/* Long translations wrap beside the two controls. The explanation below
+   them still gets the entire row. */
+.popup-spelling {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: var(--space-1);
+  align-items: center;
+}
+
+.popup-spelling > .vz-help__text {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  margin: 0;
 }
 
 .popup-rule {

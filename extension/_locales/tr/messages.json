@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Bu adresin bölümleri ne anlama geliyor?"
   },
+  "addressPartsCheck": {
+    "message": "Neyi kontrol etmeli"
+  },
+  "addressPartsCheckSite": {
+    "message": "Adı ve uzantıyı gitmek istediğiniz sitenin adresiyle harf harf karşılaştırın."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Site adını ve platformu kontrol edin. Aynı platformdaki sitelerin sahipleri farklı olabilir."
+  },
   "addressPartUserText": {
     "message": "Bunları alan adının sahibi verir. Herkese açık bir e-posta hizmetinde herkes kendine bir ad seçebilir."
   },
@@ -1437,25 +1446,28 @@
     "message": "Site adının önündeki düzeyler"
   },
   "addressPartLevelsText": {
-    "message": "Site sahibi buraya istediğini yazıp istediği anda değiştirebilir. Burada tanıdık bir ad görmeniz hiçbir şeyi kanıtlamaz."
+    "message": "Site sahibi buraya başka bir şirketin adını bile yazabilir. Burada tanıdık bir sözcük görmeniz hiçbir şeyi kanıtlamaz."
   },
   "addressPartNameTitle": {
     "message": "Sitenin kendi adı"
   },
   "addressPartNameText": {
-    "message": "Birisi bu adı kendi adına kaydettirmiş. Kayıt sürdüğü sürece başka kimse aynı adı {ending} uzantısıyla alamaz."
+    "message": "Bu ad site kaydedilirken seçilir."
   },
   "addressPartEndingTitle": {
     "message": "Uzantı"
   },
   "addressPartEndingText": {
-    "message": "Adı kaydettiren kişi uzantıyı bir listeden seçer. Uzantı site sahibinin kim olduğunu göstermez."
+    "message": "Aynı ad farklı bir uzantıyla başka birine ait olabilir."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Bu adı genellikle platformun bir kullanıcısı seçer."
   },
   "addressPartPlatformTitle": {
-    "message": "Herkesin site açabildiği platform"
+    "message": "Platform"
   },
   "addressPartPlatformText": {
-    "message": "{name} platformun kendisi değil, kullanıcılarından biri."
+    "message": "Farklı kullanıcılar burada kendi sitelerini oluşturabilir."
   },
   "addressPartPlatformWwwText": {
     "message": "{name} adı platformun kendisine ya da kullanıcılarından birine ait olabilir. Visilant kime ait olduğunu belirleyemez."

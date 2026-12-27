@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "アドレスの各部分の意味"
   },
+  "addressPartsCheck": {
+    "message": "確認する箇所"
+  },
+  "addressPartsCheckSite": {
+    "message": "名前と末尾を、目的のサイトのアドレスと一文字ずつ照らし合わせてください。"
+  },
+  "addressPartsCheckPlatform": {
+    "message": "サイト名とプラットフォームを確認してください。同じプラットフォームでもサイトの所有者は異なる場合があります。"
+  },
   "addressPartUserText": {
     "message": "ドメインの所有者が割り当てます。一般向けメールサービスでは誰でも好きな名前を選べます。"
   },
@@ -1437,25 +1446,28 @@
     "message": "サイト名の前の階層"
   },
   "addressPartLevelsText": {
-    "message": "サイトの所有者が自由に付けられ、いつでも変更できます。ここに見慣れた名前があっても、サイトの身元はわかりません。"
+    "message": "サイトの所有者は、ここに他社の名前を入れることもできます。見慣れた言葉があっても、何の証明にもなりません。"
   },
   "addressPartNameTitle": {
     "message": "サイト自体の名前"
   },
   "addressPartNameText": {
-    "message": "登録者が保有している間は、{ending} の下で他の人が同じ名前を使うことはできません。"
+    "message": "サイトを登録するときに選ぶ名前です。"
   },
   "addressPartEndingTitle": {
     "message": "末尾"
   },
   "addressPartEndingText": {
-    "message": "名前を登録する人が一覧から選びます。サイトの所有者はこれだけではわかりません。"
+    "message": "同じ名前でも、末尾が違えば別の人のものかもしれません。"
+  },
+  "addressPartPlatformNameText": {
+    "message": "通常はプラットフォームの利用者が選びます。"
   },
   "addressPartPlatformTitle": {
-    "message": "誰でもサイトを作れるプラットフォーム"
+    "message": "プラットフォーム"
   },
   "addressPartPlatformText": {
-    "message": "{name} は利用者の一人で、プラットフォームそのものではありません。"
+    "message": "利用者がそれぞれ自分のサイトを作れます。"
   },
   "addressPartPlatformWwwText": {
     "message": "{name} という名前は、プラットフォーム自体のものか、利用者のものかもしれません。どちらなのか Visilant には判断できません。"

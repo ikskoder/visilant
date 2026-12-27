@@ -332,10 +332,46 @@ const model = computed<Model>(() => {
  */
 const root = ref<HTMLElement | null>(null)
 const goesOn = ref<ReadonlySet<number>>(new Set())
+const insideMarks = ref<{ x: number, y: number }[]>([])
 let observer: ResizeObserver | null = null
 
+// A mark may itself be the only thing keeping an address on two lines
+// after a resize. Check the full width first, then measure the actual lines
+// again if a mark needs room at the edge.
+const reserve = ref(false)
+
 function measure() {
-  const pieces = root.value ? [...root.value.querySelectorAll<HTMLElement>('[data-piece]')] : []
+  const box = root.value
+  if (!box)
+    return
+  const pieces = [...box.querySelectorAll<HTMLElement>('[data-piece]')]
+  if (reserve.value)
+    box.classList.remove('vz-addr--reserve')
+  let found = lineEnds(pieces)
+  let marks = marksInside(box)
+  if (found.size || marks.length) {
+    const edge = box.getBoundingClientRect()
+    const room = Number.parseFloat(getComputedStyle(box).fontSize)
+    reserve.value = [...found].some(index => pieces[index].getBoundingClientRect().right + room > edge.right)
+      || marks.some(mark => mark.x + room > edge.width)
+  }
+  else {
+    reserve.value = false
+  }
+  if (reserve.value) {
+    box.classList.add('vz-addr--reserve')
+    found = lineEnds(pieces)
+    marks = marksInside(box)
+  }
+  if (found.size !== goesOn.value.size || [...found].some(index => !goesOn.value.has(index)))
+    goesOn.value = found
+  const same = marks.length === insideMarks.value.length
+    && marks.every((mark, index) => mark.x === insideMarks.value[index].x && mark.y === insideMarks.value[index].y)
+  if (!same)
+    insideMarks.value = marks
+}
+
+function lineEnds(pieces: HTMLElement[]) {
   const found = new Set<number>()
   let above: number | null = null
   pieces.forEach((piece, index) => {
@@ -345,10 +381,7 @@ function measure() {
       found.add(index - 1)
     above = top
   })
-  // Replaced only when it differs, or every measurement would draw again
-  if (found.size !== goesOn.value.size || [...found].some(index => !goesOn.value.has(index)))
-    goesOn.value = found
-  measureInside()
+  return found
 }
 
 /**
@@ -359,12 +392,9 @@ function measure() {
  * right edge, at that line's height. Read from the line boxes of the frame's
  * text, which a layout without boxes (a test page) does not have.
  */
-const insideMarks = ref<{ x: number, y: number }[]>([])
-
-function measureInside() {
-  const box = root.value
-  if (!box || typeof document.createRange !== 'function')
-    return
+function marksInside(box: HTMLElement) {
+  if (typeof document.createRange !== 'function')
+    return []
   const origin = box.getBoundingClientRect()
   const marks: { x: number, y: number }[] = []
   for (const frame of box.querySelectorAll<HTMLElement>('.vz-lbl, .vz-addr__acct')) {
@@ -388,10 +418,7 @@ function measureInside() {
     for (const line of lines.slice(0, -1))
       marks.push({ x: Math.round(right), y: Math.round((line.top + line.bottom) / 2 - origin.top) })
   }
-  const same = marks.length === insideMarks.value.length
-    && marks.every((mark, index) => mark.x === insideMarks.value[index].x && mark.y === insideMarks.value[index].y)
-  if (!same)
-    insideMarks.value = marks
+  return marks
 }
 
 let pending = 0
@@ -453,7 +480,7 @@ const firstPiece = computed(() => model.value.account ? 1 : 0)
   <span
     ref="root"
     class="secure-domain-display vz-addr"
-    :class="[size ? `vz-addr--${size}` : '', { 'vz-addr--noframes': !framesOn, 'vz-addr--box': !model.flat || kind === 'account', 'vz-addr--wrapped': goesOn.size > 0 || insideMarks.length > 0, 'vz-addr--owned': model.owner?.length, 'vz-addr--free': part === 'free' }]"
+    :class="[size ? `vz-addr--${size}` : '', { 'vz-addr--noframes': !framesOn, 'vz-addr--box': !model.flat || kind === 'account', 'vz-addr--reserve': reserve, 'vz-addr--wrapped': goesOn.size > 0 || insideMarks.length > 0, 'vz-addr--owned': model.owner?.length, 'vz-addr--free': part === 'free' }]"
     dir="ltr"
   >
     <!-- The default slot is what goes after the address, a copy button. It is

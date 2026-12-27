@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Arti tiap bagian alamat ini"
   },
+  "addressPartsCheck": {
+    "message": "Yang perlu diperiksa"
+  },
+  "addressPartsCheckSite": {
+    "message": "Cocokkan nama dan akhiran dengan alamat situs tujuan, huruf demi huruf."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Periksa nama situs dan platformnya. Situs di platform yang sama bisa berbeda pemilik."
+  },
   "addressPartUserText": {
     "message": "Nama ini diberikan oleh pemilik domain. Di layanan email umum siapa pun bisa memilihnya."
   },
@@ -1437,25 +1446,28 @@
     "message": "Tingkatan sebelum nama situs"
   },
   "addressPartLevelsText": {
-    "message": "Pemilik situs bisa menulis apa saja di sini dan mengubahnya kapan saja. Nama yang Anda kenal di sini tidak membuktikan apa pun."
+    "message": "Pemilik situs bahkan bisa memakai nama perusahaan lain di sini. Kata yang Anda kenal di sini tidak membuktikan apa pun."
   },
   "addressPartNameTitle": {
     "message": "Nama situs itu sendiri"
   },
   "addressPartNameText": {
-    "message": "Selama pendaftar masih memegang nama itu, orang lain tidak bisa memakai nama yang sama di bawah {ending}"
+    "message": "Nama ini dipilih saat mendaftarkan situs."
   },
   "addressPartEndingTitle": {
     "message": "Akhiran"
   },
   "addressPartEndingText": {
-    "message": "Pendaftar nama memilihnya dari daftar. Bagian ini tidak menunjukkan siapa pemilik situs."
+    "message": "Nama yang sama dengan akhiran lain bisa jadi milik orang lain."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Biasanya pengguna platform yang memilih nama ini."
   },
   "addressPartPlatformTitle": {
-    "message": "Platform tempat siapa pun bisa membuat situs"
+    "message": "Platform"
   },
   "addressPartPlatformText": {
-    "message": "{name} adalah salah satu penggunanya, bukan platform itu sendiri."
+    "message": "Pengguna yang berbeda dapat membuat situs sendiri di sini."
   },
   "addressPartPlatformWwwText": {
     "message": "Nama {name} bisa milik platform itu sendiri atau salah satu penggunanya. Visilant tidak dapat memastikan milik siapa."

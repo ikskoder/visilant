@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "地址每一段是么子意思"
   },
+  "addressPartsCheck": {
+    "message": "要核对的地方"
+  },
+  "addressPartsCheckSite": {
+    "message": "对照你要去的网站地址，一个字一个字核对名字和后缀。"
+  },
+  "addressPartsCheckPlatform": {
+    "message": "核对网站名字和平台。同一个平台上的网站可能是不同人的。"
+  },
   "addressPartUserText": {
     "message": "由域名所有者分配。使用公共邮箱服务时，哪个都可以自行选择用户名。"
   },
@@ -1437,25 +1446,28 @@
     "message": "网站名称前的各级子域名"
   },
   "addressPartLevelsText": {
-    "message": "网站主人在咯里想写么子就写么子，随时可以改。咯里有个熟悉的名字也说明不了么子。"
+    "message": "网站主人在咯里连别的公司的名字也可以写。咯里有个熟悉的词也说明不了么子。"
   },
   "addressPartNameTitle": {
     "message": "网站自家的名称"
   },
   "addressPartNameText": {
-    "message": "注册人持有咯个名称期间，其他人冇法子在 {ending} 下注册同名网站。"
+    "message": "注册网站的时节选的名字。"
   },
   "addressPartEndingTitle": {
     "message": "域名后缀"
   },
   "addressPartEndingText": {
-    "message": "注册域名的时候从列表里选的，看不出网站是哪个的。"
+    "message": "名字一样，后缀不同，就可能是别个的。"
+  },
+  "addressPartPlatformNameText": {
+    "message": "一般是平台用户选的名字。"
   },
   "addressPartPlatformTitle": {
-    "message": "哪个都能建站的平台"
+    "message": "平台"
   },
   "addressPartPlatformText": {
-    "message": "{name} 是该平台的用户，并不代表平台本身。"
+    "message": "不同的人可以在这里建自己的网站。"
   },
   "addressPartPlatformWwwText": {
     "message": "名称 {name} 可能属于平台本身，也可能属于平台的某个用户。Visilant 无法判断属于谁。"

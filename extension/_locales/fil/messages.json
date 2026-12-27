@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Kahulugan ng bawat bahagi ng address"
   },
+  "addressPartsCheck": {
+    "message": "Ano ang dapat tingnan"
+  },
+  "addressPartsCheckSite": {
+    "message": "Ihambing ang pangalan at hulihan sa address ng site na gusto mong puntahan, letra por letra."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Tingnan ang pangalan ng site at ang platform. Maaaring iba-iba ang may-ari ng mga site sa iisang platform."
+  },
   "addressPartUserText": {
     "message": "Ang may-ari ng domain ang nagbibigay nito. Sa pampublikong serbisyo ng email, kahit sino ay maaaring pumili ng pangalan."
   },
@@ -1437,25 +1446,28 @@
     "message": "Mga antas bago ang pangalan ng site"
   },
   "addressPartLevelsText": {
-    "message": "Kahit ano ay puwedeng isulat dito ng may-ari at puwedeng baguhin anumang oras. Walang pinatutunayan ang pamilyar na pangalan dito."
+    "message": "Puwedeng ilagay rito ng may-ari ng site kahit ang pangalan ng ibang kompanya. Walang pinatutunayan ang pamilyar na salita rito."
   },
   "addressPartNameTitle": {
     "message": "Sariling pangalan ng site"
   },
   "addressPartNameText": {
-    "message": "May nagparehistro nito at habang hawak niya ang pangalan, walang ibang makakakuha nito sa ilalim ng {ending}"
+    "message": "Pinipili ito kapag inirerehistro ang site."
   },
   "addressPartEndingTitle": {
     "message": "Hulapi"
   },
   "addressPartEndingText": {
-    "message": "Pinipili ito sa listahan ng nagpaparehistro. Hindi nito sinasabi kung sino ang may-ari ng site."
+    "message": "Maaaring iba ang may-ari ng parehong pangalan kapag iba ang hulapi."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Karaniwang gumagamit ng platform ang pumipili nito."
   },
   "addressPartPlatformTitle": {
-    "message": "Platform kung saan kahit sino ay makakagawa ng site"
+    "message": "Platform"
   },
   "addressPartPlatformText": {
-    "message": "Isa sa mga gumagamit nito ang {name} at hindi ito ang platform mismo."
+    "message": "Puwedeng gumawa rito ng sariling site ang iba’t ibang tao."
   },
   "addressPartPlatformWwwText": {
     "message": "Ang pangalang {name} ay maaaring sa platform mismo o sa isa sa mga gumagamit nito. Hindi matukoy ng Visilant kung kanino."

@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "地址嘅各個部分分別代表乜嘢"
   },
+  "addressPartsCheck": {
+    "message": "要核對嘅部分"
+  },
+  "addressPartsCheckSite": {
+    "message": "對住你想去嘅網站地址，逐個字核對名同後綴。"
+  },
+  "addressPartsCheckPlatform": {
+    "message": "核對網站名同平台。同一個平台嘅網站可以屬於唔同人。"
+  },
   "addressPartUserText": {
     "message": "由網域擁有人分配。使用公共電郵服務時，任何人都可以自行選擇用戶名稱。"
   },
@@ -1437,25 +1446,28 @@
     "message": "網站名稱前嘅各級子網域"
   },
   "addressPartLevelsText": {
-    "message": "網站擁有人可以喺呢度隨意填寫，隨時修改。呢度出現熟悉嘅名稱並唔可以證明網站身份。"
+    "message": "網站擁有人喺呢度連其他公司嘅名都可以寫。呢度出現熟悉嘅字眼並唔證明到啲乜。"
   },
   "addressPartNameTitle": {
     "message": "網站自己嘅名稱"
   },
   "addressPartNameText": {
-    "message": "只要註冊人仲持有呢個名稱，其他人就唔可以喺 {ending} 下面註冊同名網站。"
+    "message": "註冊網站嗰陣揀嘅名。"
   },
   "addressPartEndingTitle": {
     "message": "網域後綴"
   },
   "addressPartEndingText": {
-    "message": "註冊網域嗰陣喺清單揀嘅，靠佢睇唔出網站係邊個嘅。"
+    "message": "同一個名，後綴唔同，就可能係其他人嘅。"
+  },
+  "addressPartPlatformNameText": {
+    "message": "通常由平台用戶揀呢個名。"
   },
   "addressPartPlatformTitle": {
-    "message": "任何人都能建站嘅平台"
+    "message": "平台"
   },
   "addressPartPlatformText": {
-    "message": "{name} 係平台嘅用戶，唔係平台本身。"
+    "message": "唔同用戶可以喺度開自己嘅網站。"
   },
   "addressPartPlatformWwwText": {
     "message": "名稱 {name} 可能屬於平台本身，亦可能屬於平台嘅用戶。Visilant 判斷唔到屬於邊個。"

@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Was bedeuten die einzelnen Teile der Adresse?"
   },
+  "addressPartsCheck": {
+    "message": "Was Sie prüfen sollten"
+  },
+  "addressPartsCheckSite": {
+    "message": "Vergleichen Sie Namen und Endung Buchstabe für Buchstabe mit der Adresse der gewünschten Website."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Prüfen Sie den Namen der Website und die Plattform. Websites auf derselben Plattform können verschiedenen Personen gehören."
+  },
   "addressPartUserText": {
     "message": "Der Domaininhaber vergibt diese Namen. Bei öffentlichen E-Mail-Diensten kann jeder einen auswählen."
   },
@@ -1437,25 +1446,28 @@
     "message": "Ebenen vor dem Websitenamen"
   },
   "addressPartLevelsText": {
-    "message": "Der Inhaber kann hier Beliebiges schreiben und es jederzeit ändern. Ein vertrauter Name an dieser Stelle beweist nichts."
+    "message": "Der Inhaber der Website kann hier sogar den Namen eines anderen Unternehmens eintragen. Ein vertrautes Wort an dieser Stelle beweist nichts."
   },
   "addressPartNameTitle": {
     "message": "Eigentlicher Name der Website"
   },
   "addressPartNameText": {
-    "message": "Jemand hat diesen Namen registriert. Solange die Registrierung gilt, kann ihn niemand sonst unter {ending} verwenden."
+    "message": "Diesen Namen wählt man bei der Registrierung."
   },
   "addressPartEndingTitle": {
     "message": "Endung"
   },
   "addressPartEndingText": {
-    "message": "Wer einen Namen registriert, wählt sie aus einer Liste. Sie sagt nichts darüber aus, wem die Website gehört."
+    "message": "Derselbe Name mit einer anderen Endung kann jemand anderem gehören."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Meist wählt ein Nutzer der Plattform diesen Namen."
   },
   "addressPartPlatformTitle": {
-    "message": "Plattform, auf der jeder eine Website erstellen kann"
+    "message": "Plattform"
   },
   "addressPartPlatformText": {
-    "message": "Der Name {name} gehört zu einem Nutzer der Plattform und steht nicht für die Plattform selbst."
+    "message": "Hier können verschiedene Nutzer eigene Websites erstellen."
   },
   "addressPartPlatformWwwText": {
     "message": "Der Name {name} kann der Plattform selbst oder einem ihrer Nutzer gehören. Visilant kann nicht erkennen, wem."

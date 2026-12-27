@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "የእያንዳንዱ የአድራሻ ክፍል ትርጉም"
   },
+  "addressPartsCheck": {
+    "message": "ምን ማረጋገጥ አለብዎት"
+  },
+  "addressPartsCheckSite": {
+    "message": "ስሙንና መጨረሻውን ከፈለጉት ጣቢያ አድራሻ ጋር ፊደል በፊደል ያነጻጽሩ።"
+  },
+  "addressPartsCheckPlatform": {
+    "message": "የጣቢያውን ስምና መድረኩን ያረጋግጡ። በአንድ መድረክ ያሉ ጣቢያዎች የተለያዩ ባለቤቶች ሊኖሯቸው ይችላል።"
+  },
   "addressPartUserText": {
     "message": "የጎራው ባለቤት እነዚህን ስሞች ይሰጣል። ለሁሉም ክፍት በሆነ የኢሜይል አገልግሎት ላይ ማንም ስም መምረጥ ይችላል።"
   },
@@ -1437,25 +1446,28 @@
     "message": "ከድረ ገጹ ስም በፊት ያሉ ደረጃዎች"
   },
   "addressPartLevelsText": {
-    "message": "የድረ ገጹ ባለቤት እዚህ የፈለገውን ሊጽፍና በማንኛውም ጊዜ ሊቀይረው ይችላል። የሚያውቁት ስም እዚህ መታየቱ ማረጋገጫ አይደለም።"
+    "message": "የድረ ገጹ ባለቤት እዚህ የሌላ ኩባንያ ስም እንኳ ሊያስገባ ይችላል። የሚያውቁት ቃል እዚህ መታየቱ ማረጋገጫ አይደለም።"
   },
   "addressPartNameTitle": {
     "message": "የድረ ገጹ የራሱ ስም"
   },
   "addressPartNameText": {
-    "message": "አንድ ሰው ለራሱ አስመዝግቦታል። በእሱ እጅ እስካለ ድረስ ሌላ ሰው በ {ending} ሥር ይህን ስም ሊወስድ አይችልም።"
+    "message": "ይህ ስም ጣቢያው ሲመዘገብ ይመረጣል።"
   },
   "addressPartEndingTitle": {
     "message": "መጨረሻው"
   },
   "addressPartEndingText": {
-    "message": "ስም የሚያስመዘግበው ሰው ከዝርዝር ይመርጠዋል። የድረ ገጹን ባለቤት አያሳይም።"
+    "message": "ተመሳሳይ ስም ከሌላ መጨረሻ ጋር የሌላ ሰው ሊሆን ይችላል።"
+  },
+  "addressPartPlatformNameText": {
+    "message": "ብዙውን ጊዜ ይህን ስም የሚመርጠው የመድረኩ ተጠቃሚ ነው።"
   },
   "addressPartPlatformTitle": {
-    "message": "ማንም ድረ ገጽ ሊፈጥርበት የሚችል መድረክ"
+    "message": "መድረክ"
   },
   "addressPartPlatformText": {
-    "message": "{name} የመድረኩ ተጠቃሚ ነው፣ መድረኩ ራሱ አይደለም።"
+    "message": "የተለያዩ ተጠቃሚዎች እዚህ የራሳቸውን ጣቢያ መፍጠር ይችላሉ።"
   },
   "addressPartPlatformWwwText": {
     "message": "{name} የሚለው ስም የመድረኩ ራሱ ወይም የአንድ ተጠቃሚ ሊሆን ይችላል። Visilant የማን እንደሆነ ማወቅ አይችልም።"

@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Ìtumọ̀ apá kọ̀ọ̀kan nínú àdírẹ́sì yìí"
   },
+  "addressPartsCheck": {
+    "message": "Ohun tó yẹ kó o yẹ̀ wò"
+  },
+  "addressPartsCheckSite": {
+    "message": "Fi orúkọ àti ìparí rẹ̀ wé àdírẹ́sì ojú òpó tí o fẹ́, lẹ́tà kọ̀ọ̀kan."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Yẹ orúkọ ojú òpó àti pèpéle wò. Àwọn ojú òpó lórí pèpéle kan lè ní onílé ọ̀tọ̀ọ̀tọ̀."
+  },
   "addressPartUserText": {
     "message": "Olúwa ìkápá ló ń pín wọn. Ẹnikẹ́ni lè yan ọ̀kan níbi olùpèsè ímeèlì fún gbogbo ènìyàn."
   },
@@ -1437,25 +1446,28 @@
     "message": "Ìpele ṣáájú orúkọ ojúlé"
   },
   "addressPartLevelsText": {
-    "message": "Olúwa ojúlé lè kọ ohunkóhun síbí, ó sì lè yí i padà nígbàkigbà. Orúkọ tí o mọ̀ níbí kì í ṣe ẹ̀rí."
+    "message": "Olúwa ojúlé lè fi orúkọ ilé-iṣẹ́ mìíràn pàápàá síbí. Ọ̀rọ̀ tí o mọ̀ níbí kì í ṣe ẹ̀rí."
   },
   "addressPartNameTitle": {
     "message": "Orúkọ ojúlé fúnra rẹ̀"
   },
   "addressPartNameText": {
-    "message": "Ẹnìkan ti forúkọ rẹ̀ sílẹ̀ fún ara rẹ̀, kò sì sí ẹlòmíràn tó lè ní i lábẹ́ {ending} níwọ̀n ìgbà tó ṣì ní i."
+    "message": "A máa ń yan orúkọ yìí nígbà ìforúkọsílẹ̀ ojú òpó."
   },
   "addressPartEndingTitle": {
     "message": "Ìparí"
   },
   "addressPartEndingText": {
-    "message": "Ẹni tó forúkọ sílẹ̀ máa ń yàn án nínú àkójọ. Kò sọ ẹni tó ni ojúlé."
+    "message": "Orúkọ kan náà pẹ̀lú ìparí mìíràn lè jẹ́ ti ẹlòmíràn."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Olùlò pèpéle ló sábà máa ń yan orúkọ yìí."
   },
   "addressPartPlatformTitle": {
-    "message": "Pẹpẹ tí ẹnikẹ́ni lè dá ojúlé sí"
+    "message": "Pèpéle"
   },
   "addressPartPlatformText": {
-    "message": "{name} jẹ́ ọ̀kan nínú àwọn tó ń lo pẹpẹ, kì í ṣe pẹpẹ fúnra rẹ̀."
+    "message": "Oríṣiríṣi èèyàn lè dá ojú òpó tiwọn sílẹ̀ níbí."
   },
   "addressPartPlatformWwwText": {
     "message": "Orúkọ {name} lè jẹ́ ti pẹpẹ náà fúnra rẹ̀ tàbí ti ọ̀kan nínú àwọn tó ń lò ó. Visilant kò lè mọ ẹni tó ni ín."

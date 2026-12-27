@@ -342,6 +342,14 @@ test('a unicode lookalike is reported under its real ascii name', async ({ conte
   await expect(field(page).locator('[data-other-spelling]')).toHaveCount(0)
   await expect(page.locator('text=Readable form')).toBeVisible({ timeout: 5000 })
   await expect(page.locator('text=Coded form (punycode)')).toBeVisible()
+  await page.setViewportSize({ width: 390, height: 800 })
+  const spelling = page.locator('.popup-spelling')
+  await spelling.locator('[data-action="help"]').click()
+  const explanation = spelling.locator('[data-help-text]')
+  await expect(explanation).toBeVisible()
+  const row = await spelling.boundingBox()
+  const help = await explanation.boundingBox()
+  expect(help!.width).toBeGreaterThanOrEqual(row!.width - 1)
 })
 
 test('the letter a lookalike changed is underlined in the address', async ({ context, extensionId }) => {
@@ -817,4 +825,35 @@ test('following a link is not offered where the settings say never', async ({ co
   await expect(page.locator('[data-action="expand"]')).toHaveCount(0)
   // And no empty strip under the field where it was
   await expect(page.locator('.check-result')).toBeHidden()
+})
+
+test('the address gets its full width back after a wrap and the site stays together', async ({ context, extensionId }) => {
+  const page = await context.newPage()
+  await page.goto(`chrome-extension://${extensionId}/dist/popup/index.html?domain=login.example.com`)
+  const card = page.locator('[data-domain-panel]')
+  const address = card.locator('.popup-address .vz-addr').first()
+  const actions = card.locator('.vz-address-actions')
+  await expect(actions.locator('[data-action="copy"]')).toBeVisible()
+  await actions.locator('[data-action="address-parts"]').click()
+  await expect(page.locator('[data-check-site]:visible')).toHaveText('example.com')
+  await page.keyboard.press('Escape')
+  await page.evaluate(() => document.fonts.ready)
+  const widths = await address.evaluate((element) => {
+    const first = element.querySelector('.vz-seg')!.getBoundingClientRect()
+    const site = element.querySelector('[data-owner]')!.getBoundingClientRect()
+    return { wide: site.right - first.left + 8, narrow: site.width + 8 }
+  })
+  const resize = (width: number) => address.evaluate((element: HTMLElement, px) => {
+    element.style.width = `${px}px`
+  }, width)
+  await resize(widths.wide)
+  await expect(address).not.toHaveClass(/vz-addr--wrapped/)
+  await resize(widths.narrow)
+  await expect(address).toHaveClass(/vz-addr--wrapped/)
+  await expect(address.locator('.vz-goes-on')).toHaveCount(1)
+  const [first, name, ending] = await address.locator('.vz-lbl').evaluateAll(labels => labels.map(label => label.getBoundingClientRect()))
+  expect(name.top - first.bottom).toBeGreaterThan(2)
+  expect(Math.abs(name.top - ending.top)).toBeLessThan(2)
+  await resize(widths.wide)
+  await expect(address).not.toHaveClass(/vz-addr--wrapped/)
 })

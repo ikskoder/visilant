@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Qué significa cada parte de la dirección"
   },
+  "addressPartsCheck": {
+    "message": "Qué comprobar"
+  },
+  "addressPartsCheckSite": {
+    "message": "Compara el nombre y la terminación con la dirección del sitio que buscas, letra por letra."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Comprueba el nombre del sitio y la plataforma. Los sitios de una misma plataforma pueden tener distintos dueños."
+  },
   "addressPartUserText": {
     "message": "Los asigna el propietario del dominio. En un servicio de correo de acceso público cualquiera puede elegir uno."
   },
@@ -1437,25 +1446,28 @@
     "message": "Niveles antes del sitio"
   },
   "addressPartLevelsText": {
-    "message": "El propietario del sitio puede escribir lo que quiera aquí y cambiarlo en cualquier momento. Un nombre conocido en esta parte no demuestra nada."
+    "message": "El propietario del sitio puede poner aquí incluso el nombre de otra empresa. Una palabra conocida en esta parte no demuestra nada."
   },
   "addressPartNameTitle": {
     "message": "Nombre propio del sitio"
   },
   "addressPartNameText": {
-    "message": "Alguien lo registró y, mientras lo conserve, nadie más podrá usarlo bajo {ending}"
+    "message": "Se elige al registrar el sitio."
   },
   "addressPartEndingTitle": {
     "message": "Terminación"
   },
   "addressPartEndingText": {
-    "message": "Quien registra el nombre la elige de una lista. No indica a quién pertenece el sitio."
+    "message": "El mismo nombre con otra terminación puede pertenecer a otra persona."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Suele elegirlo un usuario de la plataforma."
   },
   "addressPartPlatformTitle": {
-    "message": "Plataforma donde cualquiera puede crear un sitio"
+    "message": "Plataforma"
   },
   "addressPartPlatformText": {
-    "message": "El nombre {name} corresponde a un usuario de la plataforma, no a la plataforma."
+    "message": "Aquí distintos usuarios pueden crear sus propios sitios."
   },
   "addressPartPlatformWwwText": {
     "message": "El nombre {name} puede ser de la propia plataforma o de uno de sus usuarios. Visilant no puede saber de quién es."

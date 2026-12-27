@@ -1904,19 +1904,31 @@
     "description": "Settings switch: draw a frame around each label of an address"
   },
   "addressPartsAsk": {
-    "message": "What each part of this address is",
+    "message": "Parts of the address",
     "description": "Name of the question mark after an address, and of the card it opens"
+  },
+  "addressPartsCheck": {
+    "message": "What to check",
+    "description": "Heading above the site to compare"
+  },
+  "addressPartsCheckSite": {
+    "message": "Compare the name and ending with the site you meant to visit, letter by letter.",
+    "description": "How to compare a site name and its ending"
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Check both the site name and the platform. Sites on the same platform can have different owners.",
+    "description": "How to check a site on a shared platform"
   },
   "addressPartUserText": {
     "message": "The owner of the domain gives these out. At a public email service anyone can pick one.",
     "description": "What the username of an email address is"
   },
   "addressPartLevelsTitle": {
-    "message": "Levels in front of the site",
+    "message": "Subdomains",
     "description": "In that card, the labels before the site's own name"
   },
   "addressPartLevelsText": {
-    "message": "The site's owner writes anything here and can change it at any moment. A familiar name here proves nothing.",
+    "message": "The site owner can put another company’s name here. A familiar word here proves nothing.",
     "description": "What the levels in front of a site are"
   },
   "addressPartNameTitle": {
@@ -1924,35 +1936,39 @@
     "description": "In that card, the label the owner registered"
   },
   "addressPartNameText": {
-    "message": "Somebody registered it for themselves, and nobody else can have it under {ending} while they keep it.",
-    "description": "What the site's own name is. {ending} is the ending, drawn in a frame"
+    "message": "The owner chooses this name when registering the site.",
+    "description": "The name alone, without its ending"
   },
   "addressPartEndingTitle": {
     "message": "The ending",
     "description": "In that card, the ending of a name, like com or co.uk"
   },
   "addressPartEndingText": {
-    "message": "Whoever registers a name picks it from a list. It says nothing about who owns the site.",
+    "message": "The same name with a different ending may belong to someone else.",
     "description": "What the ending is"
   },
+  "addressPartPlatformNameText": {
+    "message": "A user of the platform usually chooses this name.",
+    "description": "The name chosen on a shared platform"
+  },
   "addressPartPlatformTitle": {
-    "message": "A platform anyone can make a site on",
-    "description": "In that card, an ending that is a platform, like github.io"
+    "message": "Hosting platform",
+    "description": "Label for a shared platform such as github.io"
   },
   "addressPartPlatformText": {
-    "message": "{name} is one of its users, not the platform itself.",
-    "description": "What a platform ending means. {name} is the site's own name, drawn in a frame"
+    "message": "Different users can create their own sites here.",
+    "description": "What a shared platform is"
   },
   "addressPartPlatformWwwText": {
     "message": "The name {name} may be the platform's own or taken by one of its users. Visilant can't tell which.",
-    "description": "In the card that reads an address part by part, what the name www on a platform means, in place of addressPartNameText and addressPartPlatformText, which both claim to know whose it is. {name} is drawn in a frame"
+    "description": "For www on a platform the owner is unknown. {name} is drawn in a frame"
   },
   "addressFramesLegend": {
     "message": "Every address is drawn in parts, and the frame says whose each part is:",
     "description": "Above the sample address in the settings that shows what each frame means"
   },
   "addressFramesLegendLevels": {
-    "message": "Dashed: levels in front of the site.",
+    "message": "Dashed: subdomains.",
     "description": "In the settings legend, the dashed frame"
   },
   "addressFramesLegendName": {

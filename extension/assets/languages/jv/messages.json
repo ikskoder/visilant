@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Tegese saben perangan alamat iki"
   },
+  "addressPartsCheck": {
+    "message": "Sing perlu dipriksa"
+  },
+  "addressPartsCheckSite": {
+    "message": "Cocogna jeneng lan pungkasané karo alamat situs sing dituju, saben aksara."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Priksa jeneng situs lan platformé. Situs ing platform sing padha bisa béda sing duwé."
+  },
   "addressPartUserText": {
     "message": "Sing duwe domain menehi jeneng iki. Ing layanan email umum sapa wae bisa milih jenenge dhewe."
   },
@@ -1437,25 +1446,28 @@
     "message": "Undhakan sadurunge jeneng situs"
   },
   "addressPartLevelsText": {
-    "message": "Sing duwe situs bisa nulis apa wae ing kene lan ngowahi kapan wae. Jeneng sing kokkenal ing kene ora mbuktekake apa-apa."
+    "message": "Sing duwe situs malah bisa nulis jeneng perusahaan liya ing kéné. Tembung sing kokkenal ing kéné ora mbuktèkaké apa-apa."
   },
   "addressPartNameTitle": {
     "message": "Jeneng situse dhewe"
   },
   "addressPartNameText": {
-    "message": "Sajrone jeneng iki isih dicekel sing ndhaptar, wong liya ora bisa duwe jeneng sing padha ing sangisore {ending}"
+    "message": "Jeneng iki dipilih nalika ndhaptar situs."
   },
   "addressPartEndingTitle": {
     "message": "Panambang"
   },
   "addressPartEndingText": {
-    "message": "Sing ndhaptar jeneng milih saka dhaptar. Iki ora nuduhake sapa sing duwe situs."
+    "message": "Jeneng sing padha nanging panambangé béda bisa waé duwèké wong liya."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Biasané sing milih jeneng iki panganggo platform."
   },
   "addressPartPlatformTitle": {
-    "message": "Platform kanggo sapa wae sing arep nggawe situs"
+    "message": "Platform"
   },
   "addressPartPlatformText": {
-    "message": "{name} mung salah siji panganggone, dudu platforme dhewe."
+    "message": "Ing kéné saben panganggo bisa gawé situs dhéwé."
   },
   "addressPartPlatformWwwText": {
     "message": "Jeneng {name} bisa duweke platforme dhewe utawa salah siji panganggone. Visilant ora bisa mesthekake duweke sapa."

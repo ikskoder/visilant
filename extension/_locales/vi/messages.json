@@ -1430,6 +1430,15 @@
   "addressPartsAsk": {
     "message": "Ý nghĩa từng phần của địa chỉ"
   },
+  "addressPartsCheck": {
+    "message": "Cần kiểm tra gì"
+  },
+  "addressPartsCheckSite": {
+    "message": "Đối chiếu từng chữ trong tên và phần đuôi với địa chỉ trang bạn muốn mở."
+  },
+  "addressPartsCheckPlatform": {
+    "message": "Kiểm tra cả tên trang và nền tảng. Các trang trên cùng nền tảng có thể có chủ khác nhau."
+  },
   "addressPartUserText": {
     "message": "Chủ tên miền cấp tên này. Với dịch vụ email công cộng, ai cũng có thể tự chọn."
   },
@@ -1437,25 +1446,28 @@
     "message": "Các cấp đứng trước tên trang"
   },
   "addressPartLevelsText": {
-    "message": "Chủ trang có thể viết bất cứ gì ở đây và thay đổi bất kỳ lúc nào. Tên quen xuất hiện ở đây không chứng minh được gì."
+    "message": "Chủ trang có thể đặt cả tên của công ty khác ở đây. Từ quen thuộc ở đây không chứng minh được gì."
   },
   "addressPartNameTitle": {
     "message": "Tên riêng của trang"
   },
   "addressPartNameText": {
-    "message": "Khi người đăng ký còn giữ tên này, không ai khác có thể dùng cùng tên dưới đuôi {ending}"
+    "message": "Tên này được chọn khi đăng ký trang."
   },
   "addressPartEndingTitle": {
     "message": "Phần đuôi"
   },
   "addressPartEndingText": {
-    "message": "Người đăng ký tên chọn đuôi từ danh sách. Phần này không cho biết ai là chủ trang."
+    "message": "Cùng một tên nhưng khác phần đuôi có thể thuộc về người khác."
+  },
+  "addressPartPlatformNameText": {
+    "message": "Người dùng nền tảng thường chọn tên này."
   },
   "addressPartPlatformTitle": {
-    "message": "Nền tảng ai cũng có thể tạo trang"
+    "message": "Nền tảng"
   },
   "addressPartPlatformText": {
-    "message": "{name} là một người dùng trên nền tảng, không phải chính nền tảng."
+    "message": "Nhiều người có thể tạo trang riêng tại đây."
   },
   "addressPartPlatformWwwText": {
     "message": "Tên {name} có thể thuộc về chính nền tảng hoặc một người dùng của nền tảng. Visilant không thể xác định là của ai."

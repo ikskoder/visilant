@@ -1426,7 +1426,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                   <dt><SecureText kind="label" part="free" text="login.paypal.com" size="s" plain /></dt>
                   <dd><b>{{ t('addressFramesLegendLevels') }}</b> {{ t('addressPartLevelsText') }}</dd>
                   <dt><SecureText kind="label" part="name" text="secure-check" size="s" plain /></dt>
-                  <dd><b>{{ t('addressFramesLegendName') }}</b> {{ t('addressPartNameText').split('{ending}')[0] }}<SecureText kind="label" part="ending" text="test" size="s" plain />{{ t('addressPartNameText').split('{ending}')[1] }}</dd>
+                  <dd><b>{{ t('addressFramesLegendName') }}</b> {{ t('addressPartNameText') }}</dd>
                   <dt><SecureText kind="label" part="ending" text="test" size="s" plain /></dt>
                   <dd><b>{{ t('addressFramesLegendEnding') }}</b> {{ t('addressPartEndingText') }}</dd>
                 </dl>
