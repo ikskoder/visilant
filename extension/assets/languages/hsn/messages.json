@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "哪个都可以在 {platform} 上建网站。咯个网站不是平台自家办的。"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www 一般只是个前缀，但在 {platform} 上也可能是别个网站的名字。到底是哪一种，Visilant 判断不了。"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "看起来像 {domain} 实际上是 {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} 是该平台的用户，并不代表平台本身。"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "名称 {name} 可能属于平台本身，也可能属于平台的某个用户。Visilant 无法判断属于谁。"
   },
   "addressFramesLegend": {
     "message": "每个地址都分段显示，边框可以帮你辨认各部分归哪个控制："

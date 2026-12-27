@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "ማንም ሰው በ {platform} ላይ ድረ ገጽ መፍጠር ይችላል። ይህን ድረ ገጽ የሚያስተዳድረው መድረኩ ራሱ አይደለም።"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www ብዙውን ጊዜ ቅድመ ቅጥያ ብቻ ነው፣ ነገር ግን በ {platform} ላይ የሌላ ሰው ድረ ገጽ ስምም ሊሆን ይችላል። Visilant የትኛው እንደሆነ ማወቅ አይችልም።"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} እንዲመስል ተደርጓል፣ ትክክለኛው ድረ ገጽ ግን {site} ነው"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} የመድረኩ ተጠቃሚ ነው፣ መድረኩ ራሱ አይደለም።"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} የሚለው ስም የመድረኩ ራሱ ወይም የአንድ ተጠቃሚ ሊሆን ይችላል። Visilant የማን እንደሆነ ማወቅ አይችልም።"
   },
   "addressFramesLegend": {
     "message": "እያንዳንዱ አድራሻ በክፍሎች ይታያል፣ ክፈፉም እያንዳንዱ ክፍል የማን እንደሆነ ያሳያል፦"

@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} లో ఎవరైనా సైట్ సృష్టించవచ్చు. ఈ సైట్‌ను ప్లాట్‌ఫామ్ స్వయంగా నడపదు."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www సాధారణంగా ఒక ప్రిఫిక్స్ మాత్రమే, కానీ {platform} లో అది వేరొకరి సైట్ పేరు కూడా కావచ్చు. ఇక్కడ ఏది అనేది Visilant చెప్పలేదు."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} లా కనిపించేలా చేశారు కానీ అసలు సైట్ {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} అనేది దాని వినియోగదారుల్లో ఒకరు. స్వయంగా ప్లాట్‌ఫామ్ కాదు."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} అనే పేరు ప్లాట్‌ఫామ్‌దే కావచ్చు లేదా దాని వినియోగదారుల్లో ఒకరిది కావచ్చు. ఎవరిది అనేది Visilant చెప్పలేదు."
   },
   "addressFramesLegend": {
     "message": "ప్రతి చిరునామా భాగాలుగా కనిపిస్తుంది. అంచులు ఏ భాగం ఎవరిదో చెబుతాయి:"

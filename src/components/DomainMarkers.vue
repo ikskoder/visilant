@@ -4,7 +4,7 @@ import { computed, inject } from 'vue'
 import SecureText from '~/components/SecureText.vue'
 import { useI18n } from '~/composables/useI18n'
 import { useDomainMarkers } from '~/composables/useRedFlags'
-import { ADDRESS_SHAPE_KEY, askBackgroundShape } from '~/logic/address-shape'
+import { ADDRESS_SHAPE_KEY, askBackgroundShape, isPlatformWww } from '~/logic/address-shape'
 import { decodeHostname, imitatedDomains, NATIONAL_ENDINGS, SCRIPT_KEYS } from '~/logic/domain-markers'
 import { isRedFlagMarker } from '~/logic/red-flags'
 
@@ -130,7 +130,8 @@ function partOf(label: string): 'name' | 'ending' | 'free' | undefined {
 }
 
 const hostedSentence = computed(() => {
-  const [before = '', after = ''] = t.value('domainMarkerHostedOn').split('{platform}')
+  const key = isPlatformWww(props.hostname, platform.value) ? 'domainMarkerHostedOnWww' : 'domainMarkerHostedOn'
+  const [before = '', after = ''] = t.value(key).split('{platform}')
   const glue = /^[^\s\p{L}\p{N}]*/u.exec(after)?.[0] ?? ''
   return { before, glue, after: after.slice(glue.length) }
 })

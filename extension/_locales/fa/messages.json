@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "هرکسی می‌تواند در {platform} سایتی بسازد. این سایت را خود پلتفرم اداره نمی‌کند."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "معمولاً www فقط یک پیشوند است، اما در {platform} می‌تواند نام سایت شخص دیگری هم باشد. Visilant نمی‌تواند تشخیص دهد کدام است."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "شبیه {domain} ساخته شده ولی سایت واقعی {site} است"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "نام {name} متعلق به یکی از کاربران پلتفرم است، نه خود پلتفرم."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "نام {name} ممکن است متعلق به خود پلتفرم یا یکی از کاربران آن باشد. Visilant نمی‌تواند تشخیص دهد متعلق به کیست."
   },
   "addressFramesLegend": {
     "message": "هر نشانی در چند بخش نمایش داده می‌شود و قاب مشخص می‌کند هر بخش متعلق به کیست:"

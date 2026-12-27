@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} വഴി ആർക്കും സൈറ്റ് ഉണ്ടാക്കാം. ഈ സൈറ്റ് നടത്തുന്നത് ആ പ്ലാറ്റ്ഫോം തന്നെയല്ല."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www സാധാരണയായി ഒരു പ്രിഫിക്സ് മാത്രമാണ്, എന്നാൽ {platform} എന്നതിൽ അത് മറ്റൊരാളുടെ സൈറ്റിന്റെ പേരും ആകാം. ഇവിടെ ഏതാണെന്ന് Visilant-ന് പറയാനാവില്ല."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} പോലെ കാണിച്ചിട്ടുണ്ടെങ്കിലും യഥാർത്ഥ സൈറ്റ് {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} അതിലെ ഒരു ഉപയോക്താവാണ്, പ്ലാറ്റ്ഫോം തന്നെയല്ല."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} എന്ന പേര് പ്ലാറ്റ്ഫോമിന്റേതോ അതിലെ ഒരു ഉപയോക്താവിന്റേതോ ആകാം. ആരുടേതാണെന്ന് Visilant-ന് പറയാനാവില്ല."
   },
   "addressFramesLegend": {
     "message": "വിലാസം പല ഭാഗങ്ങളായി കാണാം. ഏതു ഭാഗം ആരുടേതെന്ന് ചട്ടക്കൂട് പറയും:"

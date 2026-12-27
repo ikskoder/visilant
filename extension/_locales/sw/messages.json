@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Mtu yeyote anaweza kutengeneza tovuti kwenye {platform} na tovuti hii haiendeshwi na jukwaa lenyewe."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Kwa kawaida www ni kiambishi tu, lakini kwenye {platform} inaweza pia kuwa jina la tovuti ya mtu mwingine. Visilant haiwezi kujua ni ipi kati ya hizo."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Imetengenezwa ionekane kama {domain} lakini tovuti halisi ni {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} ni mmoja wa watumiaji wake, si jukwaa lenyewe."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Jina {name} linaweza kuwa la jukwaa lenyewe au la mmoja wa watumiaji wake. Visilant haiwezi kujua ni la nani."
   },
   "addressFramesLegend": {
     "message": "Anwani huonyeshwa kwa sehemu. Fremu inaonyesha kila sehemu ni ya nani:"

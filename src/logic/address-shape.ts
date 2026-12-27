@@ -25,6 +25,18 @@ export const ADDRESS_SHAPE_KEY: InjectionKey<ShapeLookup> = Symbol('address-shap
  */
 export const ADDRESS_FRAMES_KEY: InjectionKey<Ref<boolean>> = Symbol('address-frames')
 
+/**
+ * Is this `www` in front of a platform, `www.github.io`?
+ *
+ * Anywhere else the prefix can be dropped. Here it stands where a user's name
+ * does, and the address does not say whether the platform kept it for itself or
+ * somebody took it. So it is a site of its own, and nothing on screen may claim
+ * to know whose.
+ */
+export function isPlatformWww(hostname: string, platform: string | undefined): boolean {
+  return Boolean(platform) && hostname.toLowerCase().replace(/[.\u3002\uFF0E\uFF61]$/, '') === `www.${platform}`
+}
+
 const CACHE_LIMIT = 500
 /** The background answers at most this many per question, see `addressShapesLogic`. */
 const BATCH_LIMIT = 200

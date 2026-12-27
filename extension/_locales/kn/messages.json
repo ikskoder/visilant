@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} ನಲ್ಲಿ ಯಾರು ಬೇಕಾದರೂ ಸೈಟ್ ಮಾಡಬಹುದು. ಇದನ್ನು ಸ್ವತಃ ಆ ವೇದಿಕೆಯೇ ನಡೆಸುವುದಿಲ್ಲ."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www ಸಾಮಾನ್ಯವಾಗಿ ಕೇವಲ ಪೂರ್ವಪ್ರತ್ಯಯ, ಆದರೆ {platform} ನಲ್ಲಿ ಅದು ಬೇರೆಯವರ ಸೈಟ್‌ನ ಹೆಸರೂ ಆಗಿರಬಹುದು. ಇಲ್ಲಿ ಯಾವುದು ಎಂದು Visilant ಹೇಳಲಾರದು."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} ಹಾಗೆ ಕಾಣುವಂತೆ ಮಾಡಿದೆ ಆದರೆ ನಿಜವಾದ ಸೈಟ್ {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} ಅದರ ಬಳಕೆದಾರರಲ್ಲಿ ಒಬ್ಬರು, ಸ್ವತಃ ವೇದಿಕೆ ಅಲ್ಲ."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} ಎಂಬ ಹೆಸರು ವೇದಿಕೆಯದ್ದೇ ಅಥವಾ ಅದರ ಬಳಕೆದಾರರೊಬ್ಬರದ್ದು ಆಗಿರಬಹುದು. ಯಾರದ್ದು ಎಂದು Visilant ಹೇಳಲಾರದು."
   },
   "addressFramesLegend": {
     "message": "ವಿಳಾಸಗಳನ್ನು ಭಾಗಗಳಾಗಿ ತೋರಿಸುತ್ತೇವೆ. ಯಾವ ಭಾಗ ಯಾರದು ಎಂದು ಚೌಕಟ್ಟು ತಿಳಿಸುತ್ತದೆ:"

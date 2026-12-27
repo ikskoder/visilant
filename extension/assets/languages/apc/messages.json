@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "أي حدا فيه يعمل موقع على {platform} وهالموقع ما بتديره المنصّة نفسها."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "عادةً www بس بادئة، بس على {platform} ممكن تكون كمان اسم موقع حدا تاني. Visilant ما بيقدر يعرف أي واحد منهم."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "معمول ليشبه {domain} بس الموقع الفعلي هو {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "يشير {name} إلى أحد مستخدمي المنصة، وليس إلى المنصة نفسها."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "قد يعود الاسم {name} إلى المنصة نفسها أو إلى أحد مستخدميها. لا يستطيع Visilant تحديد صاحبه."
   },
   "addressFramesLegend": {
     "message": "يُعرض كل عنوان في أجزاء، ويبيّن الإطار لمن يعود كل جزء:"

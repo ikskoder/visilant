@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} üzerinde herkes site açabilir. Bu siteyi platformun kendisi yönetmiyor."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www genellikle yalnızca bir ön ektir, ancak {platform} üzerinde başka birinin sitesinin adı da olabilir. Visilant hangisi olduğunu belirleyemez."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} gibi görünmesi sağlanmış ama gerçek site {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} platformun kendisi değil, kullanıcılarından biri."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} adı platformun kendisine ya da kullanıcılarından birine ait olabilir. Visilant kime ait olduğunu belirleyemez."
   },
   "addressFramesLegend": {
     "message": "Her adres bölümlere ayrılır. Çerçeve her bölümün kime ait olduğunu gösterir:"

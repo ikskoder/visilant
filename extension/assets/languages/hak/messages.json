@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "麼人都做得在 {platform} 起網站。這隻網站毋係平台自家經營个。"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www 通常只係前綴，毋過在 {platform} 也可能係別人網站个名。到底係哪種，Visilant 無法度判斷。"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "看起來像 {domain} 其實係 {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} 係該平台个使用者，並不代表平台本身。"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "名稱 {name} 可能屬於平台本身，也可能屬於平台个使用者。Visilant 無法度判斷屬於麼人。"
   },
   "addressFramesLegend": {
     "message": "逐隻地址都分段顯示，邊框做得幫你辨認各部分歸麼人控制："

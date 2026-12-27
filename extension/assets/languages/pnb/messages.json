@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} اُتے کوئی وی سائٹ بنا سکدا اے۔ ایہہ سائٹ پلیٹ فارم آپ نئیں چلاؤندا۔"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www عام طور تے صرف اک سابقہ ہوندا اے، پر {platform} اُتے ایہہ کسے ہور دی سائٹ دا ناں وی ہو سکدا اے۔ ایتھے کیہ اے، ایہہ Visilant نئیں دس سکدا۔"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "ایہہ {domain} ورگا بنایا گیا اے پر اصل سائٹ {site} اے"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} ایہنوں ورتن والا اے، آپ پلیٹ فارم نئیں۔"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "ناں {name} پلیٹ فارم دا اپنا یا اوہدے کسے ورتن والے دا ہو سکدا اے۔ کیہدا اے، ایہہ Visilant نئیں دس سکدا۔"
   },
   "addressFramesLegend": {
     "message": "ہر پتا حصیاں وچ وکھایا جاندا اے۔ فریم دَسّدا اے ہر حصہ کیہدا اے:"

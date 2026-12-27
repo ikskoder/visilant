@@ -819,6 +819,10 @@
     "message": "{platform} lets anyone make a site there. This one isn't run by the platform itself.",
     "description": "Marker on an unfamiliar site that is one of many on a shared hosting platform, as in alice.github.io. {platform} is the platform's address (github.io), drawn as an address. Its point is that the famous name in the address says nothing about who made this site"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "The www in front is usually just a prefix, but on {platform} it can also be the name of somebody's site. Visilant can't tell which.",
+    "description": "Marker in place of domainMarkerHostedOn when the address is www in front of a platform, as in www.github.io. On an ordinary site www can be dropped, but here it takes the place of a user's name, and nobody can tell from the address whether the platform kept it or a user took it. {platform} is drawn as an address"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Made to look like {domain} but the real site is {site}",
     "description": "Marker: a whole domain in the middle of the address, as in yourbank.com.pay-verify.top. {domain} is the domain the address is dressed as (yourbank.com), or several of them, each joined to the next with listOr and never with a comma, which beside an address reads as one of its dots, {site} is the site it belongs to (pay-verify.top). All are drawn as addresses"
@@ -1938,6 +1942,10 @@
   "addressPartPlatformText": {
     "message": "{name} is one of its users, not the platform itself.",
     "description": "What a platform ending means. {name} is the site's own name, drawn in a frame"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "The name {name} may be the platform's own or taken by one of its users. Visilant can't tell which.",
+    "description": "In the card that reads an address part by part, what the name www on a platform means, in place of addressPartNameText and addressPartPlatformText, which both claim to know whose it is. {name} is drawn in a frame"
   },
   "addressFramesLegend": {
     "message": "Every address is drawn in parts, and the frame says whose each part is:",

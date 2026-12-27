@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Siapa pun bisa membuat situs di {platform} dan situs ini tidak dikelola langsung oleh platform tersebut."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Biasanya www hanya awalan, tetapi di {platform} bisa juga berupa nama situs milik orang lain. Visilant tidak dapat memastikan yang mana."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Dibuat agar terlihat seperti {domain} padahal situs sebenarnya adalah {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} adalah salah satu penggunanya, bukan platform itu sendiri."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Nama {name} bisa milik platform itu sendiri atau salah satu penggunanya. Visilant tidak dapat memastikan milik siapa."
   },
   "addressFramesLegend": {
     "message": "Alamat ditampilkan per bagian. Bingkai menunjukkan siapa yang mengendalikan tiap bagian:"

@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} पर केहू साइट बना सकेला। ई साइट खुद प्लेटफार्म ना चलावेला।"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www आमतौर पर खाली एगो उपसर्ग होला, बाकिर {platform} पर ई केहू दोसर के साइट के नाम भी हो सकेला। इहाँ का बा, ई Visilant ना बता सकेला।"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} जइसन देखावल गइल बा बाकिर असल साइट ह {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} एकरा के इस्तेमाल करे वाला ह, खुद प्लेटफार्म ना ह।"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} नाम खुद प्लेटफार्म के या ओकर कवनो इस्तेमाल करे वाला के हो सकेला। केकर ह, ई Visilant ना बता सकेला।"
   },
   "addressFramesLegend": {
     "message": "हर पता टुकड़ा में लउकेला। घेरा बतावेला कि कवन हिस्सा केकर ह:"

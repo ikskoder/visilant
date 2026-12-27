@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "ทุกคนสร้างเว็บบน {platform} ได้ เว็บนี้ไม่ได้ดำเนินการโดยแพลตฟอร์มเอง"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "ปกติ www เป็นแค่คำนำหน้า แต่บน {platform} อาจเป็นชื่อเว็บของคนอื่นก็ได้ Visilant บอกไม่ได้ว่าเป็นแบบไหน"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "ทำให้ดูเหมือน {domain} แต่เว็บจริงคือ {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} เป็นผู้ใช้รายหนึ่งของแพลตฟอร์ม ไม่ใช่ตัวแพลตฟอร์มเอง"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "ชื่อ {name} อาจเป็นของแพลตฟอร์มเองหรือของผู้ใช้รายหนึ่ง Visilant บอกไม่ได้ว่าเป็นของใคร"
   },
   "addressFramesLegend": {
     "message": "แต่ละที่อยู่แบ่งเป็นส่วน ๆ กรอบบอกว่าใครควบคุมส่วนใด:"

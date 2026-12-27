@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} ରେ ଯେକେହି ସାଇଟ୍ ତିଆରି କରିପାରିବେ। ଏହି ସାଇଟ୍ ପ୍ଲାଟଫର୍ମ ନିଜେ ଚଳାଏ ନାହିଁ।"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www ସାଧାରଣତଃ କେବଳ ଏକ ଉପସର୍ଗ, କିନ୍ତୁ {platform} ରେ ଏହା ଅନ୍ୟ କାହାର ସାଇଟର ନାମ ମଧ୍ୟ ହୋଇପାରେ। ଏଠାରେ କେଉଁଟି, ତାହା Visilant କହିପାରିବ ନାହିଁ।"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} ପରି ଦେଖାଯାଉଛି କିନ୍ତୁ ଅସଲି ସାଇଟ୍ ହେଲା {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} ଏହାର ଜଣେ ବ୍ୟବହାରକାରୀ, ନିଜେ ପ୍ଲାଟଫର୍ମ ନୁହେଁ।"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} ନାମଟି ପ୍ଲାଟଫର୍ମର ନିଜର କିମ୍ବା ଏହାର ଜଣେ ବ୍ୟବହାରକାରୀଙ୍କର ହୋଇପାରେ। କାହାର, ତାହା Visilant କହିପାରିବ ନାହିଁ।"
   },
   "addressFramesLegend": {
     "message": "ଠିକଣା ଭାଗ ଭାଗ ହୋଇ ଦିଶେ। କେଉଁ ଭାଗ କାହାର ଫ୍ରେମ୍ ସୂଚାଏ:"

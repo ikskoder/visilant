@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Ai cũng có thể tạo trang trên {platform} nhưng trang này không do chính nền tảng quản lý."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Thường thì www chỉ là tiền tố, nhưng trên {platform} đó cũng có thể là tên trang của người khác. Visilant không thể xác định là trường hợp nào."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Trông như {domain} nhưng trang thực sự là {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} là một người dùng trên nền tảng, không phải chính nền tảng."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Tên {name} có thể thuộc về chính nền tảng hoặc một người dùng của nền tảng. Visilant không thể xác định là của ai."
   },
   "addressFramesLegend": {
     "message": "Địa chỉ được chia thành từng phần. Khung cho biết mỗi phần thuộc về ai:"

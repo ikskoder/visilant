@@ -377,6 +377,12 @@ test('a site on a shared platform says the platform does not run it, until it is
   await expect(line.locator('[data-marker-platform]')).toHaveText('github.io')
   await expect(page.locator('[data-marker="hosted-on"]')).toHaveCount(1)
 
+  // Here www may be the platform's own page or a site somebody made
+  await check(page, 'www.github.io')
+  await expect(line).toContainText('usually just a prefix', { timeout: 5000 })
+  await expect(line.locator('[data-marker-platform]')).toHaveText('github.io')
+  await expect(line).not.toContainText('isn\'t run by')
+
   // A name of its own has no platform to speak of
   await check(page, 'https://some-shop.com')
   await expect(page.locator('text=Checked address')).toBeVisible({ timeout: 5000 })

@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} پر کوئی بھی سائٹ بنا سکتا ہے۔ یہ سائٹ پلیٹ فارم خود نہیں چلاتا۔"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www عام طور پر صرف ایک سابقہ ہوتا ہے، لیکن {platform} پر یہ کسی اور کی سائٹ کا نام بھی ہو سکتا ہے۔ یہاں کیا ہے، یہ Visilant نہیں بتا سکتا۔"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "یہ {domain} جیسا بنایا گیا ہے مگر اصل سائٹ {site} ہے"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} اس کا ایک صارف ہے، خود پلیٹ فارم نہیں۔"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "نام {name} خود پلیٹ فارم کا یا اس کے کسی صارف کا ہو سکتا ہے۔ کس کا ہے، یہ Visilant نہیں بتا سکتا۔"
   },
   "addressFramesLegend": {
     "message": "ہر پتہ حصوں میں دکھایا جاتا ہے۔ فریم بتاتا ہے کہ ہر حصہ کس کا ہے:"

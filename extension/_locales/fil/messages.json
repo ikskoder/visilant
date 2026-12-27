@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Kahit sino ay puwedeng gumawa ng site sa {platform} at hindi ang platform mismo ang nagpapatakbo ng site na ito."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Karaniwang prefix lang ang www, pero sa {platform} ay puwede rin itong pangalan ng site ng ibang tao. Hindi matukoy ng Visilant kung alin dito."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Ginawang kamukha ng {domain} pero ang tunay na site ay {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "Isa sa mga gumagamit nito ang {name} at hindi ito ang platform mismo."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Ang pangalang {name} ay maaaring sa platform mismo o sa isa sa mga gumagamit nito. Hindi matukoy ng Visilant kung kanino."
   },
   "addressFramesLegend": {
     "message": "Hinahati sa mga bahagi ang address. Makikita sa kuwadro kung kanino ang bawat bahagi:"

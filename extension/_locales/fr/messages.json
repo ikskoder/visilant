@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Sur {platform} tout le monde peut créer un site. Celui-ci est géré par un utilisateur de la plateforme."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "En général, www n’est qu’un préfixe, mais sur {platform} ce peut aussi être le nom du site de quelqu’un d’autre. Visilant ne peut pas savoir lequel des deux."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "L’adresse imite {domain} mais le vrai site est {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "Le nom {name} désigne un utilisateur de la plateforme et non la plateforme elle-même."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Le nom {name} peut appartenir à la plateforme elle-même ou à l’un de ses utilisateurs. Visilant ne peut pas savoir à qui."
   },
   "addressFramesLegend": {
     "message": "Les cadres indiquent qui contrôle chaque partie de l’adresse :"

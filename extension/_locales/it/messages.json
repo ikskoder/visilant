@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Su {platform} chiunque può creare un sito. Questo è gestito da un utente della piattaforma."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Di solito www è solo un prefisso, ma su {platform} può essere anche il nome del sito di qualcun altro. Visilant non può stabilire quale dei due sia."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Il nome ricorda {domain} e in realtà porta a {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "Il nome {name} identifica un utente della piattaforma, non la piattaforma stessa."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Il nome {name} può appartenere alla piattaforma stessa o a un suo utente. Visilant non può stabilire a chi."
   },
   "addressFramesLegend": {
     "message": "Le cornici indicano chi controlla ogni parte dell’indirizzo:"

@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} 서비스에서는 누구나 사이트를 만들 수 있습니다. 이 사이트는 플랫폼이 직접 운영하지 않습니다."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www는 보통 접두사일 뿐이지만 {platform} 서비스에서는 다른 사람이 만든 사이트의 이름일 수도 있습니다. 어느 쪽인지 Visilant는 알 수 없습니다."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} 도메인처럼 보이지만 실제 사이트는 {site} 입니다"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} 사용자는 플랫폼 이용자 중 하나이며 플랫폼 자체가 아닙니다."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} 이름은 플랫폼 자체의 것이거나 플랫폼 이용자의 것일 수 있습니다. 어느 쪽인지 Visilant는 알 수 없습니다."
   },
   "addressFramesLegend": {
     "message": "주소는 부분별로 표시되며 테두리로 각 부분의 관리 주체를 구분합니다."

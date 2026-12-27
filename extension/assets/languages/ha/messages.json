@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Kowa na iya yin shafi a {platform} kuma ba masu dandalin ne ke tafiyar da wannan shafin ba."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Yawanci www kari ne kawai a gaban adireshi, amma a {platform} yana iya zama sunan shafin wani. Visilant ba zai iya gane wanne ne ba."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "An yi shi ya yi kama da {domain} amma ainihin shafin shi ne {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} ɗaya ne daga masu amfani da dandalin, ba dandalin kansa ba ne."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Sunan {name} yana iya zama na dandalin kansa ko na ɗaya daga masu amfani da shi. Visilant ba zai iya gane na wa ne ba."
   },
   "addressFramesLegend": {
     "message": "Kowane adireshi yana da sassa. Firam yana nuna mai kowane sashe:"

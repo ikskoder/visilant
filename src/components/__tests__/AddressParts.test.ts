@@ -32,6 +32,24 @@ describe('the card that reads an address part by part', () => {
     wrapper.unmount()
   })
 
+  // Nobody can tell from the address whether the platform kept the name
+  it('does not call www on a platform one of its users', async () => {
+    const said = async (address: string) => {
+      const wrapper = draw(address)
+      await flushPromises()
+      const text = Array.from(document.querySelectorAll('[data-part]')).map(part => part.textContent).join(' ')
+      wrapper.unmount()
+      return text
+    }
+    const www = await said('www.github.io')
+    expect(www).toContain('addressPartPlatformWwwText')
+    expect(www).not.toContain('addressPartNameText')
+    expect(www).not.toContain('addressPartPlatformText')
+    expect(await said('alice.github.io')).not.toContain('addressPartPlatformWwwText')
+    // A level in front makes it somebody's site, www or not
+    expect(await said('blog.www.github.io')).not.toContain('addressPartPlatformWwwText')
+  })
+
   it('reads the username of an email address first', async () => {
     expect(await parts('billing@mail.corp.test')).toEqual(['username', 'levels', 'name', 'ending'])
   })

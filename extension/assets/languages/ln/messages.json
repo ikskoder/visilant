@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Moto nyonso akoki kosala site na {platform} kasi site oyo etambwisami na plateforme yango moko te."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Mbala mingi www ezali kaka ebandeli ya adresi, kasi na {platform} ekoki mpe kozala nkombo ya site ya moto mosusu. Visilant ekoki koyeba te nini ezali awa."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Esalemi mpo ekokana na {domain} kasi site ya solo ezali {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} ezali moko ya basaleli na yango, ezali plateforme yango moko te."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Nkombo {name} ekoki kozala ya plateforme yango moko to ya moko ya basaleli na yango. Visilant ekoki koyeba te ezali ya nani."
   },
   "addressFramesLegend": {
     "message": "Adresi nyonso emonanaka na biteni, mpe kadre elakisaka eteni mokomoko ezali ya nani:"

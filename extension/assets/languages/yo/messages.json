@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Ẹnikẹ́ni lè dá ojúlé sí {platform} ṣùgbọ́n pẹpẹ náà fúnra rẹ̀ kì í ṣe olùṣàkóso ojúlé yìí."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Lọ́pọ̀ ìgbà www jẹ́ àfikún iwájú lásán, ṣùgbọ́n lórí {platform} ó tún lè jẹ́ orúkọ ojúlé ẹlòmíràn. Visilant kò lè mọ èyí tó jẹ́."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "A ṣe é kó dà bí {domain} ṣùgbọ́n ojúlé gidi ni {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} jẹ́ ọ̀kan nínú àwọn tó ń lo pẹpẹ, kì í ṣe pẹpẹ fúnra rẹ̀."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Orúkọ {name} lè jẹ́ ti pẹpẹ náà fúnra rẹ̀ tàbí ti ọ̀kan nínú àwọn tó ń lò ó. Visilant kò lè mọ ẹni tó ni ín."
   },
   "addressFramesLegend": {
     "message": "A fi àdírẹ́sì hàn ní apá, férémù sì sọ ẹni tó ni apá kọ̀ọ̀kan:"

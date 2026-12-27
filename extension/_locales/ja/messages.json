@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} では誰でもサイトを作れます。このサイトを運営しているのはプラットフォーム自体ではありません。"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www は通常ただの接頭辞ですが、 {platform} では他の人のサイト名である可能性もあります。どちらなのか Visilant には判断できません。"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} に見せかけていますが、実際のサイトは {site} です"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} は利用者の一人で、プラットフォームそのものではありません。"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} という名前は、プラットフォーム自体のものか、利用者のものかもしれません。どちらなのか Visilant には判断できません。"
   },
   "addressFramesLegend": {
     "message": "アドレスは部分ごとに表示されます。枠の形で各部分の管理者を見分けられます。"

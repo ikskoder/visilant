@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Anybody fit make site for {platform} but no be the platform itself dey run this one."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www for front na just prefix most times, but for {platform} e fit also be the name of another person site. Visilant no fit tell which one e be."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "E look like {domain} but the real site na {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} na one of the people wey dey use am, no be the platform itself."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "The name {name} fit belong to the platform itself or to one of the people wey dey use am. Visilant no fit tell who get am."
   },
   "addressFramesLegend": {
     "message": "Each address show in parts. The frame tell you who get each part:"

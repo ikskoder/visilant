@@ -2,7 +2,7 @@
 import { computed, inject, nextTick, onBeforeUnmount, ref, watch } from 'vue'
 import { trackOpenAddressParts } from '~/composables/openAddressParts'
 import { useI18n } from '~/composables/useI18n'
-import { ADDRESS_SHAPE_KEY, askBackgroundShape } from '~/logic/address-shape'
+import { ADDRESS_SHAPE_KEY, askBackgroundShape, isPlatformWww } from '~/logic/address-shape'
 import { isIpHost } from '~/logic/domain-markers'
 
 /**
@@ -61,7 +61,7 @@ const parts = computed(() => {
   const ending = join(labels.length - suffix, labels.length)
   if (!name || !ending || labels.some(label => !label))
     return null
-  return { levels, name, ending, platform: Boolean(shape.platform) }
+  return { levels, name, ending, platform: Boolean(shape.platform), www: isPlatformWww(host.value, shape.platform) }
 })
 
 const open = ref(false)
@@ -202,6 +202,9 @@ onBeforeUnmount(() => {
 
 const nameText = computed(() => t.value('addressPartNameText').split('{ending}'))
 const platformText = computed(() => t.value('addressPartPlatformText').split('{name}'))
+// In place of both sentences above: neither "somebody registered it" nor "one
+// of its users" is known of www on a platform
+const wwwText = computed(() => t.value('addressPartPlatformWwwText').split('{name}'))
 </script>
 
 <template>
@@ -246,12 +249,18 @@ const platformText = computed(() => t.value('addressPartPlatformText').split('{n
             </dd>
           </template>
           <dt><SecureText kind="label" part="name" :text="parts.name" size="s" :case-override="caseOverride" plain /></dt>
-          <dd data-part="name">
+          <dd v-if="parts.www" data-part="name" data-part-www>
+            <b>{{ t('addressPartNameTitle') }}.</b> {{ wwwText[0] }}<SecureText kind="label" part="name" :text="parts.name" size="s" :case-override="caseOverride" plain />{{ wwwText[1] }}
+          </dd>
+          <dd v-else data-part="name">
             <b>{{ t('addressPartNameTitle') }}.</b> {{ nameText[0] }}<SecureText kind="label" part="ending" :text="parts.ending" size="s" :case-override="caseOverride" plain />{{ nameText[1] }}
           </dd>
           <dt><SecureText kind="label" part="ending" :text="parts.ending" size="s" :case-override="caseOverride" plain /></dt>
           <dd v-if="parts.platform" data-part="platform">
-            <b>{{ t('addressPartPlatformTitle') }}.</b> {{ platformText[0] }}<SecureText kind="label" part="name" :text="parts.name" size="s" :case-override="caseOverride" plain />{{ platformText[1] }}
+            <b>{{ t('addressPartPlatformTitle') }}.</b>
+            <template v-if="!parts.www">
+              {{ platformText[0] }}<SecureText kind="label" part="name" :text="parts.name" size="s" :case-override="caseOverride" plain />{{ platformText[1] }}
+            </template>
           </dd>
           <dd v-else data-part="ending">
             <b>{{ t('addressPartEndingTitle') }}.</b> {{ t('addressPartEndingText') }}

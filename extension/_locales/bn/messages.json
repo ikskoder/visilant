@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} সবার জন্য সাইট বানানোর সুযোগ দেয়। এই সাইটটি প্ল্যাটফর্ম নিজে চালায় না।"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www সাধারণত শুধু একটি উপসর্গ, কিন্তু {platform} প্ল্যাটফর্মে এটি অন্য কারও সাইটের নামও হতে পারে। এখানে কোনটি, তা Visilant বলতে পারে না।"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} এর মতো দেখানো হয়েছে কিন্তু আসল সাইট {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} এর একজন ব্যবহারকারী, প্ল্যাটফর্ম নিজে নয়।"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} নামটি প্ল্যাটফর্মের নিজের বা কোনো ব্যবহারকারীর হতে পারে। কার, তা Visilant বলতে পারে না।"
   },
   "addressFramesLegend": {
     "message": "প্রতিটি ঠিকানা ভাগ করে দেখানো হয়। ফ্রেম বলে দেয় কোন অংশ কার:"

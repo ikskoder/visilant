@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "На платформе {platform} каждый может создать сайт. Этот сайт ведёт один из пользователей платформы."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Обычно www – просто приставка, но на платформе {platform} это может быть и имя чужого сайта. Visilant не может определить, что здесь."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Под видом {domain} вам показывают адрес сайта {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "За именем {name} стоит пользователь платформы, а не сама платформа."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Имя {name} может принадлежать самой платформе или её пользователю. Visilant не может определить, кому именно."
   },
   "addressFramesLegend": {
     "message": "Рамки показывают, кто отвечает за каждую часть адреса:"

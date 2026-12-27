@@ -103,6 +103,7 @@ const BLOCKS: Block[] = [
     rows: [
       ['A red flag and an orange line together', 'tt-mark-deep', 'dlg-markers', null, 'cp-markers'],
       ['A site on a shared platform', 'tt-hosted-on', null, null, null],
+      ['www on a shared platform', 'tt-hosted-on-www', null, null, null],
       ['A near miss of a known site', 'tt-look-two-edits', null, null, null],
       ['A short link', 'tooltip-shortener', 'dlg-short-resolved', null, null],
       ['A throwaway mail service', 'tooltip-email-disposable', null, null, 'cp-email-disposable'],
@@ -179,6 +180,7 @@ const BLOCKS: Block[] = [
     rows: [
       ['A site with levels in front', 'tt-parts'],
       ['A site on a platform', 'tt-parts-platform'],
+      ['www on a platform', 'tt-parts-www'],
       ['An email address', 'em-parts'],
     ],
   },

@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Na platformie {platform} każdy może utworzyć witrynę. Tej nie prowadzi sama platforma."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Zwykle www to tylko przedrostek, ale na platformie {platform} może to być też nazwa cudzej witryny. Visilant nie może ustalić, co jest prawdą tutaj."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Pod nazwą przypominającą {domain} kryje się witryna {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} to jeden z użytkowników platformy, a nie sama platforma."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Nazwa {name} może należeć do samej platformy lub do jednego z jej użytkowników. Visilant nie może ustalić, do kogo."
   },
   "addressFramesLegend": {
     "message": "Każdy adres jest podzielony na części. Ramka pokazuje, do kogo należy dana część:"

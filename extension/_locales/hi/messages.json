@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} पर कोई भी साइट बना सकता है। यह साइट खुद प्लेटफ़ॉर्म नहीं चलाता।"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www आम तौर पर सिर्फ़ एक उपसर्ग होता है, लेकिन {platform} पर यह किसी और की साइट का नाम भी हो सकता है। यहाँ क्या है, यह Visilant नहीं बता सकता।"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} जैसा दिखाया गया है, पर असली साइट है {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} इस प्लेटफ़ॉर्म का एक उपयोगकर्ता है, खुद प्लेटफ़ॉर्म नहीं।"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} नाम खुद प्लेटफ़ॉर्म का या उसके किसी उपयोगकर्ता का हो सकता है। किसका है, यह Visilant नहीं बता सकता।"
   },
   "addressFramesLegend": {
     "message": "हर पता हिस्सों में दिखता है। घेरे बताते हैं कि कौन सा हिस्सा किसका है:"

@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "啥人侪好辣 {platform} 浪做网站。搿只网站勿是平台自家办个。"
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www 一般只是个前缀，不过辣 {platform} 浪也可能是别人家网站个名字。到底是阿里一种，Visilant 判断勿出。"
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "看上去像 {domain} 实际是 {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} 是该平台个用户，并不代表平台本身。"
+  },
+  "addressPartPlatformWwwText": {
+    "message": "名称 {name} 可能属于平台本身，也可能属于平台个用户。Visilant 判断勿出属于啥人。"
   },
   "addressFramesLegend": {
     "message": "每只地址都分段显示，边框好帮侬辨认各部分归啥人控制："

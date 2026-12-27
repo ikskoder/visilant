@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "{platform} वर कोणीही साइट तयार करू शकते. ही साइट खुद्द प्लॅटफॉर्म चालवत नाही."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "www हा सहसा फक्त उपसर्ग असतो, पण {platform} वर ते दुसऱ्या कोणाच्या साइटचे नावही असू शकते. इथे काय आहे हे Visilant सांगू शकत नाही."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "{domain} सारखे दाखवले असले तरी खरी साइट आहे {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} हा त्याचा एक वापरकर्ता आहे, खुद्द प्लॅटफॉर्म नाही."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "{name} हे नाव खुद्द प्लॅटफॉर्मचे किंवा त्याच्या एखाद्या वापरकर्त्याचे असू शकते. कोणाचे आहे हे Visilant सांगू शकत नाही."
   },
   "addressFramesLegend": {
     "message": "प्रत्येक पत्ता भागांत दिसतो. कोणता भाग कोणाचा ते चौकट सांगते:"

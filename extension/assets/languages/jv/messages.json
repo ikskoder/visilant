@@ -614,6 +614,9 @@
   "domainMarkerHostedOn": {
     "message": "Sapa wae bisa nggawe situs ing {platform} lan situs iki ora diurus langsung dening platforme."
   },
+  "domainMarkerHostedOnWww": {
+    "message": "Biasane www mung ater-ater, nanging ing {platform} bisa uga dadi jeneng situse wong liya. Visilant ora bisa mesthekake sing endi."
+  },
   "domainMarkerEmbeddedSuffix": {
     "message": "Digawe saemper karo {domain} nanging situs asline yaiku {site}"
   },
@@ -1453,6 +1456,9 @@
   },
   "addressPartPlatformText": {
     "message": "{name} mung salah siji panganggone, dudu platforme dhewe."
+  },
+  "addressPartPlatformWwwText": {
+    "message": "Jeneng {name} bisa duweke platforme dhewe utawa salah siji panganggone. Visilant ora bisa mesthekake duweke sapa."
   },
   "addressFramesLegend": {
     "message": "Saben alamat dituduhake per perangan. Bingkai nuduhake sapa sing nguwasani saben perangan:"
