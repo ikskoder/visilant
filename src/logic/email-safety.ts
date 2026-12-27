@@ -190,7 +190,10 @@ export function collectMailtoRecipients(parsed: { addresses: string[], params: {
 // The final label allows the `xn--` form as well as letters. An international
 // domain written in ASCII has digits and hyphens in its last label, so an
 // address at one used to match nothing here and was never read as an address.
-const EMAIL_IN_TEXT_PATTERN = /[^\s@<>,;:"'()[\]]+@[^\s@<>,;:"'()[\]]+\.(?:xn--[a-z0-9-]{2,}|\p{L}{2,})(?![\w-])/iu
+// An apostrophe is part of a name between two letters of it, `o'brien`, and a
+// quotation mark anywhere else. Cut at it, `o'user@` read as `user@`: another
+// person's address, checked and compared in place of the one on screen.
+const EMAIL_IN_TEXT_PATTERN = /[^\s@<>,;:"'()[\]]+(?:'+[^\s@<>,;:"'()[\]]+)*@[^\s@<>,;:"'()[\]]+\.(?:xn--[a-z0-9-]{2,}|\p{L}{2,})(?![\w-])/iu
 
 /**
  * Find the first email-looking substring in free-form text.
@@ -221,4 +224,44 @@ export function canonicalMailDomain(domain: string): string {
 /** Whether two addresses are one: the username in any case, the domain in any spelling */
 export function sameMailAddress(a: { localPart: string, domain: string }, b: { localPart: string, domain: string }): boolean {
   return a.localPart.toLowerCase() === b.localPart.toLowerCase() && canonicalMailDomain(a.domain) === canonicalMailDomain(b.domain)
+}
+
+/** Quotation marks and brackets a word can stand in, and the marks that end a sentence. */
+const OPENING = /^[<([{"'«„“‘]+/
+const CLOSING = /[>)\]}"'»”’.,;:!?]+$/
+
+/** A word of a text without the punctuation around it. */
+export function bareWord(word: string): string {
+  const bare = word.replace(OPENING, '').replace(CLOSING, '')
+  // `/wiki/Foo_(bar)` ends in a bracket of its own
+  return bare.includes('(') && word.slice(word.indexOf(bare) + bare.length).startsWith(')') ? `${bare})` : bare
+}
+
+/**
+ * Whether the word opens with a mark a username may start with, and nothing
+ * closes it. "'user@shop.test'" is in quotes, "'user@shop.test" is another name.
+ */
+function opensWithItsOwnMark(word: string): boolean {
+  const opening = OPENING.exec(word)?.[0] ?? ''
+  const closing = CLOSING.exec(word)?.[0] ?? ''
+  return (opening.includes('\'') && !closing.includes('\'')) || (opening.includes('{') && !closing.includes('}'))
+}
+
+/**
+ * The one address a pasted text is, or null when that cannot be said of it.
+ *
+ * For a comparison, where `extractEmailFromText` is too willing: it finds an
+ * address inside whatever it is given and drops the rest, and an answer of "the
+ * same" must never rest on characters that were dropped. So the address in the
+ * angle brackets, or the only word with an @ in it, and that word read whole.
+ */
+export function readOneEmail(text: string): string | null {
+  const bracketed = [...text.matchAll(/<([^<>@]*@[^<>]*)>/g)]
+  if (bracketed.length > 1)
+    return null
+  const words = (bracketed.length ? bracketed[0][1] : text).split(/\s+/).filter(word => word.includes('@'))
+  if (words.length !== 1 || opensWithItsOwnMark(words[0]))
+    return null
+  const address = bareWord(words[0]).replace(/^mailto:/i, '')
+  return extractEmailFromText(address) === address ? address : null
 }

@@ -5,7 +5,7 @@
  * opens it), so every test here opens the popup document as an ordinary tab.
  */
 import { expect, test } from './fixtures'
-import { patchSettings, seedVisits } from './helpers'
+import { inWorker, patchSettings, seedVisits } from './helpers'
 
 // Evaluated inside the extension's service worker, where the MV3 API lives
 declare const chrome: any
@@ -726,4 +726,89 @@ test('a list separated by semicolons is read as a mail program reads it', async 
   const recipients = field(page).locator('.mail-recipients')
   await expect(recipients).toContainText('2 recipients · 2 domains', { timeout: 5000 })
   await expect(recipients).toContainText('evil.example')
+})
+
+// ==========================================
+// The address read whole, and a card that goes with its question
+// ==========================================
+
+test('a link with an email address in it is judged as the link, with a scheme or without', async ({ context, extensionId }) => {
+  await seedVisits(context, 'garden.test', 28, { activeDays: 20 })
+  const page = await openCheckPage(context, extensionId)
+  for (const link of ['https://evil.test/login?email=anna@garden.test', 'evil.test/login?email=anna@garden.test']) {
+    await check(page, link)
+    await expect(panel(page)).toContainText('Never visited')
+    await expect(panel(page)).toContainText('evil')
+    await expect(panel(page)).not.toContainText('garden')
+  }
+})
+
+test('an address with an apostrophe is compared whole', async ({ context, extensionId }) => {
+  const page = await openCheckPage(context, extensionId)
+  await check(page, 'user@shop.example.org')
+  await page.locator('button', { hasText: 'Compare with an address' }).click()
+  await page.locator('.address-compare input').fill('o\'user@shop.example.org')
+  await expect(page.locator('.address-compare')).toContainText('The addresses differ')
+  await page.locator('.address-compare input').fill('User <user@shop.example.org>')
+  await expect(page.locator('.address-compare')).toContainText('The addresses are identical')
+})
+
+test('an answer with no site in it takes the card of the last one away', async ({ context, extensionId }) => {
+  await seedVisits(context, 'garden.test', 28, { activeDays: 20 })
+  const page = await openCheckPage(context, extensionId)
+  for (const text of ['tel:+123456789', 'not an address', '']) {
+    await check(page, 'garden.test')
+    await expect(panel(page)).toContainText('Familiar site')
+    await check(page, text)
+    await expect(panel(page)).toHaveCount(0)
+  }
+})
+
+test('the card follows a reset made in another tab', async ({ context, extensionId }) => {
+  await seedVisits(context, 'garden.test', 28, { activeDays: 20 })
+  const page = await openCheckPage(context, extensionId)
+  await check(page, 'garden.test')
+  await expect(panel(page)).toContainText('Familiar site')
+  await inWorker(context, async () => chrome.storage.local.remove('garden.test'))
+  await expect(panel(page)).toContainText('Never visited', { timeout: 5000 })
+})
+
+test('an email domain in its own letters finds the visits kept in the xn-- form', async ({ context, extensionId }) => {
+  await seedVisits(context, 'xn--e1afmkfd.xn--p1ai', 24, { activeDays: 20 })
+  const page = await openCheckPage(context, extensionId)
+  for (const address of ['user@пример.рф', 'user@xn--e1afmkfd.xn--p1ai']) {
+    await check(page, address)
+    await expect(panel(page)).toContainText('Familiar site')
+  }
+})
+
+test('a platform is not credited with the visits to its tenants', async ({ context, extensionId }) => {
+  await seedVisits(context, 'alice.github.io', 19, { activeDays: 20 })
+  await seedVisits(context, 'bob.github.io', 4)
+  const page = await openCheckPage(context, extensionId)
+  await check(page, 'https://github.io')
+  await expect(panel(page)).toContainText('Never visited')
+  await expect(page.locator('[data-family-stats]')).toHaveCount(0)
+  await expect(page.locator('body')).not.toContainText('alice')
+})
+
+test('a name with a dot at the end is the same name', async ({ context, extensionId }) => {
+  await seedVisits(context, 'garden.test', 28, { activeDays: 20 })
+  const page = await openCheckPage(context, extensionId)
+  await check(page, 'https://garden.test./')
+  await expect(panel(page)).toContainText('Familiar site')
+})
+
+test('following a link is not offered where the settings say never', async ({ context, extensionId }) => {
+  const page = await openCheckPage(context, extensionId)
+  await check(page, 'https://bit.ly/abc123')
+  await expect(page.locator('[data-action="expand"]')).toBeVisible()
+  await inWorker(context, async () => {
+    const settings = JSON.parse((await chrome.storage.sync.get('settings')).settings ?? '{}')
+    settings.linkSafety = { ...settings.linkSafety, shortUrlMode: 'off' }
+    await chrome.storage.sync.set({ settings: JSON.stringify(settings) })
+  })
+  await expect(page.locator('[data-action="expand"]')).toHaveCount(0)
+  // And no empty strip under the field where it was
+  await expect(page.locator('.check-result')).toBeHidden()
 })

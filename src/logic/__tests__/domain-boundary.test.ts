@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { belongsToSite, hasKnownSuffix, hostingPlatform, isPlatformTenant, siteDomain, siteDomainOrSelf, visitKey } from '../domain-boundary'
+import { hasKnownSuffix, hostingPlatform, isPlatformTenant, siteDomain, siteFamily, visitKey } from '../domain-boundary'
 
 describe('siteDomain', () => {
   it('keeps two tenants of one platform apart', () => {
@@ -38,9 +38,9 @@ describe('siteDomain', () => {
   })
 
   it('falls back to the name itself, so those do not all share one bucket', () => {
-    expect(siteDomainOrSelf('1.2.3.4')).toBe('1.2.3.4')
-    expect(siteDomainOrSelf('10.0.0.5')).toBe('10.0.0.5')
-    expect(siteDomainOrSelf('github.io')).toBe('github.io')
+    expect(siteFamily('1.2.3.4').base).toBe('1.2.3.4')
+    expect(siteFamily('10.0.0.5').base).toBe('10.0.0.5')
+    expect(siteFamily('github.io').base).toBe('github.io')
   })
 })
 
@@ -62,15 +62,37 @@ describe('hostingPlatform', () => {
   })
 })
 
-describe('belongsToSite', () => {
+describe('visitKey, one name however it is written', () => {
+  it('drops the dot at the end, before and after the www', () => {
+    expect(visitKey('garden.test.')).toBe('garden.test')
+    expect(visitKey('www.garden.test.')).toBe('garden.test')
+    expect(visitKey('www.github.io.')).toBe('www.github.io')
+  })
+
+  it('takes the form the browser records', () => {
+    expect(visitKey('пример.рф')).toBe('xn--e1afmkfd.xn--p1ai')
+    expect(visitKey('WWW.Пример.рф')).toBe('xn--e1afmkfd.xn--p1ai')
+  })
+})
+
+describe('siteFamily', () => {
   it('accepts the site and its subdomains', () => {
-    expect(belongsToSite('example.com', 'example.com')).toBe(true)
-    expect(belongsToSite('mail.example.com', 'example.com')).toBe(true)
+    expect(siteFamily('mail.example.com').has('example.com')).toBe(true)
+    expect(siteFamily('example.com').has('mail.example.com')).toBe(true)
+  })
+
+  it('does not gather the tenants of a platform under its suffix', () => {
+    expect(siteFamily('github.io').has('github.io')).toBe(true)
+    expect(siteFamily('github.io').has('alice.github.io')).toBe(false)
+  })
+
+  it('finds the records of a name typed in its own letters', () => {
+    expect(siteFamily('mail.пример.рф').has('xn--e1afmkfd.xn--p1ai')).toBe(true)
   })
 
   it('rejects a name that only ends in the same letters', () => {
-    expect(belongsToSite('notexample.com', 'example.com')).toBe(false)
-    expect(belongsToSite('evil.github.io', 'alice.github.io')).toBe(false)
+    expect(siteFamily('example.com').has('notexample.com')).toBe(false)
+    expect(siteFamily('alice.github.io').has('evil.github.io')).toBe(false)
   })
 })
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { analyzeEmailAddress, canonicalMailDomain, collectMailtoRecipients, extractEmailFromText, parseMailtoUrl, sameMailAddress } from '../email-safety'
+import { analyzeEmailAddress, canonicalMailDomain, collectMailtoRecipients, extractEmailFromText, parseMailtoUrl, readOneEmail, sameMailAddress } from '../email-safety'
 
 describe('analyzeEmailAddress', () => {
   it('analyzes a plain ASCII address', () => {
@@ -214,5 +214,21 @@ describe('one mail address in any spelling', () => {
   it('takes the username in any case and the domain in any spelling', () => {
     expect(sameMailAddress({ localPart: 'Boss', domain: 'münich.example' }, { localPart: 'boss', domain: 'xn--mnich-kva.example' })).toBe(true)
     expect(sameMailAddress({ localPart: 'boss', domain: 'corp.test' }, { localPart: 'b0ss', domain: 'corp.test' })).toBe(false)
+  })
+})
+
+describe('readOneEmail', () => {
+  it('reads an address with a name, quotes or a scheme around it', () => {
+    for (const text of ['user@shop.test', ' "user@shop.test", ', '\'user@shop.test\'', 'Anna <user@shop.test>', 'other@known.test <user@shop.test>', 'mailto:user@shop.test', 'user@shop.test (Anna)'])
+      expect(readOneEmail(text)).toBe('user@shop.test')
+  })
+
+  it('keeps every character of the name', () => {
+    expect(readOneEmail('o\'user@shop.test')).toBe('o\'user@shop.test')
+  })
+
+  it('has no answer where part of the text would be dropped, or two could be meant', () => {
+    for (const text of ['\'user@shop.test', '{user@shop.test', 'x:user@shop.test', 'user@shop.test\'x', 'user@shop.test.x1', 'a@shop.test,user@shop.test', 'a@shop.test b@shop.test', 'Anna', 'A <a@shop.test>, B <b@shop.test>', 'user@shop.test@other.test'])
+      expect(readOneEmail(text)).toBeNull()
   })
 })

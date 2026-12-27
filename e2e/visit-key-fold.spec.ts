@@ -7,7 +7,7 @@ import { blankPage, inWorker, patchSettings, serveSite, waitForAutoImport } from
 // Evaluated inside the extension's own worker, where the namespace exists
 declare const chrome: any
 
-const FLAG = '__visilantWwwFolded'
+const FLAG = '__visilantVisitKeysFolded'
 
 /** Link checking on, stopping a click on a link to somewhere unfamiliar. */
 const CLICK_LEFT = {
@@ -55,18 +55,20 @@ async function reopenOnOldRecords(profile: string, records: Record<string, unkno
 
 // The first argument has to be a pattern, and this test asks for no fixture
 // eslint-disable-next-line no-empty-pattern
-test('an update moves the www records into the bare name, visits added up', async ({}, testInfo) => {
+test('an update moves the www and the dotted records into the bare name, visits added up', async ({}, testInfo) => {
   const context = await reopenOnOldRecords(testInfo.outputPath('profile'), {
     'fold-site.test': { count: 3, lastSeen: 2000, firstSeen: 500, activeDays: 2, ignored: false },
     'www.fold-site.test': { count: 9, lastSeen: 1000, firstSeen: 100, activeDays: 6, ignored: true },
+    'fold-site.test.': { count: 1, lastSeen: 900, firstSeen: 200, activeDays: 1, ignored: false },
   })
 
   const stored = await inWorker<Record<string, any>>(context, async () =>
-    chrome.storage.local.get(['fold-site.test', 'www.fold-site.test']))
+    chrome.storage.local.get(['fold-site.test', 'www.fold-site.test', 'fold-site.test.']))
   await context.close()
 
   expect(stored['www.fold-site.test']).toBeUndefined()
-  expect(stored['fold-site.test']).toEqual({ count: 12, lastSeen: 2000, firstSeen: 100, activeDays: 6, ignored: true })
+  expect(stored['fold-site.test.']).toBeUndefined()
+  expect(stored['fold-site.test']).toEqual({ count: 13, lastSeen: 2000, firstSeen: 100, activeDays: 6, ignored: true })
 })
 
 // The point of it all: a site used every day under www. is not a stranger when

@@ -98,14 +98,15 @@ export interface SilenceChanges {
  */
 export function planSilenceChanges(current: readonly string[], text: string): SilenceChanges {
   const typed = text.split(/\n/).map(line => line.trim()).filter(Boolean)
-  const rejected = typed.filter(line => !isPossibleHostKey(line))
+  // Judged in the form it would be stored in: `пример.рф` is a site like any other
+  const rejected = typed.filter(line => !isPossibleHostKey(visitKey(line)))
 
   // Both sides folded the way the records are keyed. Typing www.X for a site
   // stored as X used to plan a silence of www.X and a lift of X in one save, and
   // the lift, applied last, won. visitKey lowercases as well.
   const have = new Map(current.map(host => [visitKey(host), host]))
   const want = new Map(
-    typed.filter(isPossibleHostKey).map(line => [visitKey(line), visitKey(line)]),
+    typed.map(visitKey).filter(isPossibleHostKey).map(key => [key, key]),
   )
 
   return {

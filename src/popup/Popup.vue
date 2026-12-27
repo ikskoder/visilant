@@ -10,7 +10,7 @@ import { useI18n } from '~/composables/useI18n'
 import { useLookalikeDiff } from '~/composables/useLookalikes'
 import { useTheme } from '~/composables/useTheme'
 import { readCheckHandoff } from '~/logic/check-handoff'
-import { belongsToSite, siteDomainOrSelf, visitKey } from '~/logic/domain-boundary'
+import { siteFamily, visitKey } from '~/logic/domain-boundary'
 import { displayDomain } from '~/logic/domain-display'
 import { DOMAIN_METRICS, metricReading, metricSortValue } from '~/logic/domain-metric'
 import { classifyEmailDomain, MAIL_SERVICE_VERDICTS } from '~/logic/email-providers'
@@ -641,7 +641,7 @@ async function loadDomainData(hostname: string, context?: 'email', url?: string,
   // An IP address and an intranet name have no site to belong to, so each is a
   // family of one. Leaving this empty used to hide a record that plainly exists:
   // the page had visits stored under `192.168.1.10` and showed nothing at all.
-  baseDomain.value = siteDomainOrSelf(hostname)
+  baseDomain.value = hostname ? siteFamily(hostname).base : ''
   visits.value = {}
   visitsReadFor.value = ''
   familyHosts.value = []
@@ -649,18 +649,34 @@ async function loadDomainData(hostname: string, context?: 'email', url?: string,
   if (!baseDomain.value)
     return
 
+  await readVisits(hostname)
+}
+
+/**
+ * Read the records of one site, and swap them in at once.
+ *
+ * Nothing is emptied first, so a second reading of the site already on show
+ * does not blink through "no verdict".
+ */
+async function readVisits(hostname: string) {
+  const family = siteFamily(hostname)
   const allData = await browser.storage.local.get(null)
+  // A later load for another host may have started meanwhile
+  if (currentHostname.value !== hostname)
+    return
 
   const matched: string[] = []
+  const found: Record<string, any> = {}
   for (const key of Object.keys(allData)) {
     if (key === 'settings')
       continue
 
-    if (belongsToSite(key, baseDomain.value)) {
+    if (family.has(key)) {
       matched.push(key)
-      visits.value[key] = allData[key]
+      found[key] = allData[key]
     }
   }
+  visits.value = found
 
   // Sort: current hostname first, then alphabetical
   const own = visitKey(hostname)
@@ -671,9 +687,32 @@ async function loadDomainData(hostname: string, context?: 'email', url?: string,
       return 1
     return a.localeCompare(b)
   })
-  // A later load for another host may have finished first
-  if (currentHostname.value === hostname)
-    visitsReadFor.value = hostname
+  visitsReadFor.value = hostname
+}
+
+/**
+ * The card follows the records it was drawn from.
+ *
+ * Only a page tells the background it wants to hear of a reset or an import, and
+ * this window is not one: a check page left open went on saying "Familiar site"
+ * over a history that had been erased. An import writes in batches, so the
+ * reading waits a moment and takes them together.
+ */
+const VISITS_REREAD_DELAY_MS = 300
+let visitsReread: ReturnType<typeof setTimeout> | null = null
+
+function onVisitsChange(changes: Record<string, unknown>, area: string) {
+  const host = currentHostname.value
+  if (area !== 'local' || !host || visitsReread !== null)
+    return
+  const family = siteFamily(host)
+  if (!Object.keys(changes).some(family.has))
+    return
+  visitsReread = setTimeout(() => {
+    visitsReread = null
+    if (currentHostname.value)
+      void readVisits(currentHostname.value)
+  }, VISITS_REREAD_DELAY_MS)
 }
 
 async function openCheckPage() {
@@ -757,6 +796,7 @@ function onShortenerListChange(changes: Record<string, { newValue?: unknown }>, 
 onMounted(async () => {
   window.addEventListener('resize', refreshWidthCap)
   browser.storage.onChanged.addListener(onShortenerListChange)
+  browser.storage.onChanged.addListener(onVisitsChange)
   await loadShortenersFromStorage()
   shortenerListsVersion.value += 1
 })
@@ -764,6 +804,9 @@ onMounted(async () => {
 onUnmounted(() => {
   window.removeEventListener('resize', refreshWidthCap)
   browser.storage.onChanged.removeListener(onShortenerListChange)
+  browser.storage.onChanged.removeListener(onVisitsChange)
+  if (visitsReread !== null)
+    clearTimeout(visitsReread)
 })
 
 onMounted(async () => {

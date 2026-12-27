@@ -243,10 +243,64 @@ function visitsIn(allData: Record<string, unknown>, hostname: string): Omit<Visi
   return { stats, isSafe: isFamiliar(stats, normalizeFamiliarity(settings.value.familiarity)) }
 }
 
+/**
+ * The figures in the answer on show, read again when a record behind one of
+ * them changes: a reset or an import in the settings next door. See
+ * `onVisitsChange` in the popup, which does the same for the card.
+ */
+const VISITS_REREAD_DELAY_MS = 300
+let visitsReread: ReturnType<typeof setTimeout> | null = null
+
+function onVisitsChange(changes: Record<string, unknown>, area: string) {
+  const shown = result.value
+  if (area !== 'local' || visitsReread !== null || (shown?.type !== 'url' && shown?.type !== 'email'))
+    return
+  const names = shown.type === 'url' ? [shown.hostname] : shown.recipients.map(recipient => recipient.analysis.domain)
+  const keys = new Set(names.map(visitKey))
+  const sites = shown.mailSites.map(site => site.site)
+  if (!Object.keys(changes).some(key => keys.has(key) || sites.some(site => key === site || key.endsWith(`.${site}`))))
+    return
+  visitsReread = setTimeout(() => {
+    visitsReread = null
+    void rereadVisits()
+  }, VISITS_REREAD_DELAY_MS)
+}
+
+async function rereadVisits() {
+  const allData = await browser.storage.local.get(null)
+  const shown = result.value
+  if (shown?.type !== 'url' && shown?.type !== 'email')
+    return
+  if (shown.type === 'url')
+    Object.assign(shown, visitsIn(allData, shown.hostname))
+  else
+    shown.recipients.forEach(recipient => Object.assign(recipient, visitsIn(allData, recipient.analysis.domain)))
+  const domain = shown.type === 'url' ? shown.hostname : shown.analysis.domain
+  shown.mailSites = collectMailSiteFamilies(allData, domain, normalizeFamiliarity(settings.value.familiarity), Date.now(), visitKey)
+}
+
+onMounted(() => browser.storage.onChanged.addListener(onVisitsChange))
+onUnmounted(() => {
+  browser.storage.onChanged.removeListener(onVisitsChange)
+  if (visitsReread !== null)
+    clearTimeout(visitsReread)
+})
+
+/**
+ * An answer with no site in it, a phone number or a text that is no address.
+ *
+ * The card below goes with it: it kept the verdict of the site asked about
+ * before, a green shield straight under a question it did not answer.
+ */
+function showWithoutSite(answer: typeof result.value) {
+  result.value = answer
+  emit('checkedDomain', '')
+}
+
 async function checkUrl(url: string, generation = nextCheck()) {
   const hostname = getHostnameFromHref(url)
   if (!hostname) {
-    result.value = { type: 'invalid' }
+    showWithoutSite({ type: 'invalid' })
     return
   }
   const visitData = await getVisitData(hostname)
@@ -280,7 +334,7 @@ async function checkEmail(addrOrMailto: string, generation = nextCheck()) {
   // unchecked on the one page that is there to look at all of them
   const analysis = allRecipients.map(recipient => analyzeEmailAddress(recipient.address)).find(Boolean) ?? null
   if (!analysis) {
-    result.value = { type: 'invalid' }
+    showWithoutSite({ type: 'invalid' })
     return
   }
   // One read of the whole store for every recipient: a read per domain was a
@@ -336,7 +390,7 @@ async function runCheck(rawText: string) {
   const generation = nextCheck()
   const trimmed = rawText.trim()
   if (!trimmed) {
-    result.value = null
+    showWithoutSite(null)
     return
   }
 
@@ -358,10 +412,10 @@ async function runCheck(rawText: string) {
   }
   else if (kind !== 'text') {
     if (generation === checkGeneration)
-      result.value = { type: 'raw', payloadKind: kind, payload: trimmed }
+      showWithoutSite({ type: 'raw', payloadKind: kind, payload: trimmed })
   }
   else if (generation === checkGeneration) {
-    result.value = { type: 'invalid' }
+    showWithoutSite({ type: 'invalid' })
   }
 }
 
@@ -416,7 +470,7 @@ async function handleImage(blob: Blob) {
     if (generation !== checkGeneration)
       return
     if (!payload) {
-      result.value = { type: 'qr-error' }
+      showWithoutSite({ type: 'qr-error' })
       return
     }
     inputText.value = payload
@@ -424,7 +478,7 @@ async function handleImage(blob: Blob) {
   }
   catch {
     if (generation === checkGeneration)
-      result.value = { type: 'qr-error' }
+      showWithoutSite({ type: 'qr-error' })
   }
 }
 
@@ -581,7 +635,9 @@ function payloadTypeLabel(payloadKind: string) {
         </div>
 
         <!-- Expand shortened URL -->
-        <div v-if="result.resolve.status === 'idle' || (result.resolve.status === 'error' && !result.resolve.refused)" class="vz-ask">
+        <!-- Not offered where the user chose never to follow links, as on the
+             other surfaces -->
+        <div v-if="settings.linkSafety.shortUrlMode !== 'off' && (result.resolve.status === 'idle' || (result.resolve.status === 'error' && !result.resolve.refused))" class="vz-ask">
           <button
             class="vz-btn vz-btn--sm"
             data-action="expand"
@@ -764,6 +820,12 @@ function payloadTypeLabel(payloadKind: string) {
   gap: var(--space-3);
   padding-top: var(--space-3);
   border-top: 1px solid var(--line);
+}
+
+/* A link the card says everything about, with links not followed: nothing is left
+ * to say here, and the line above it would hang over an empty strip */
+.check-result:empty {
+  display: none;
 }
 
 .check-resolved {

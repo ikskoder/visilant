@@ -4,8 +4,8 @@ import { describe, expect, it } from 'vitest'
 import { applySilence, canAutoLift, familiarSilencedHosts, liftSilence } from '../auto-unsilence'
 import { DAY_MS } from '../familiarity'
 import { mergeImportedStats } from '../history-import'
+import { mergeVisitRecords } from '../visit-key-fold'
 import { applyVisit } from '../visit-stats'
-import { mergeVisitRecords } from '../www-fold'
 
 const NOW = 1_700_000_000_000
 

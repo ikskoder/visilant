@@ -3,7 +3,7 @@ import type { HistoryVisit } from './visit-stats'
 import { visitKey } from './domain-boundary'
 import { hasHistoryApi } from './platform'
 import { isTrackableHostname, summarizeVisits } from './visit-stats'
-import { updateVisitRecords, visitGeneration } from './visit-store'
+import { runVisitStep, updateVisitRecords, visitGeneration } from './visit-store'
 
 export interface ImportedDomainStats {
   count: number
@@ -83,8 +83,27 @@ export function mergeImportedStats(
  * by the larger of the two would keep the quick one for ever. So the quick pass
  * leaves this note, and the full pass takes its own figure in place of the quick
  * one while keeping whatever was counted live in between.
+ *
+ * `quick` is what the record stood at once the pass had written it, so anything
+ * above it was counted live.
  */
 export type QuickImportEntry = [before: number, quick: number]
+
+/**
+ * The note a quick pass leaves, on top of the one an earlier pass left.
+ *
+ * A full pass can be cancelled or killed, and the next import starts with a
+ * quick pass again. The visits counted live between the two belong to the count
+ * before the import, and the earlier quick figure does not: left out of the note,
+ * the difference between the two quick figures passed for live visits, and a site
+ * that reloads itself went from 3 visits to 20.
+ */
+export function quickImportNote(existing: number, imported: number, earlier?: QuickImportEntry): QuickImportEntry {
+  const before = earlier
+    ? earlier[0] + Math.max(0, existing - Math.max(...earlier))
+    : existing
+  return [before, Math.max(existing, imported)]
+}
 
 /** Where quick passes leave their notes until a full pass has used them. */
 export const QUICK_IMPORT_KEY = '__visilantQuickImport'
@@ -356,6 +375,8 @@ export async function runHistoryImport(options: {
   stage?: HistoryImportStage
   /** The stage to leave behind on success. `full-pending` keeps a chain alive. */
   nextStage?: HistoryImportStage
+  /** What has to be settled before anything is read. A failure of it fails the pass. */
+  prepare?: () => Promise<unknown>
 }): Promise<HistoryImportState> {
   const {
     mode,
@@ -367,6 +388,7 @@ export async function runHistoryImport(options: {
     runId = newImportRunId(),
     stage = mode === 'quick' ? 'quick-running' : 'full-running',
     nextStage = 'done',
+    prepare,
   } = options
 
   // Everything this run writes belongs to the records as they are now. A reset
@@ -419,7 +441,12 @@ export async function runHistoryImport(options: {
       return
     }
 
-    await browser.storage.local.set({ [HISTORY_IMPORT_STATE_KEY]: { ...state } })
+    // In line with the reset, which deletes this key along with the records. A run
+    // it stopped would otherwise put back a cancelled import nobody asked about.
+    await runVisitStep(async () => {
+      if (visitGeneration() === startedAtGeneration)
+        await browser.storage.local.set({ [HISTORY_IMPORT_STATE_KEY]: { ...state } })
+    })
   }
 
   const finish = async (status: HistoryImportStatus) => {
@@ -462,19 +489,17 @@ export async function runHistoryImport(options: {
       await updateVisitRecords(
         chunk,
         (hostname, existing, stored) => {
-          notes = (stored[QUICK_IMPORT_KEY] || {}) as Record<string, QuickImportEntry>
+          // One object for the whole batch. A fresh one per hostname, where
+          // nothing is stored yet, kept only the last note of the first batch
+          notes = (stored[QUICK_IMPORT_KEY] ?? notes) as Record<string, QuickImportEntry>
           const imported = stats.get(hostname)!
           if (mode === 'full') {
             const note = notes[hostname]
-            // Used once. Left behind, a later Re-import would read the gap
-            // between two quick passes as visits counted live.
+            // Used once: the count is honest from here on
             delete notes[hostname]
             return mergeImportedStats(existing, imported, note)
           }
-          // The first note for a hostname stands: a second quick pass would
-          // otherwise record its predecessor's inflated figure as the count before it
-          if (!notes[hostname])
-            notes[hostname] = [existing?.count || 0, imported.count]
+          notes[hostname] = quickImportNote(existing?.count || 0, imported.count, notes[hostname])
           return mergeImportedStats(existing, imported)
         },
         {
@@ -490,6 +515,7 @@ export async function runHistoryImport(options: {
 
   try {
     await publish()
+    await prepare?.()
 
     const history = await browser.history.search({
       text: '',
@@ -632,8 +658,14 @@ export async function runHistoryImport(options: {
 
       state.domains += carriedDomains
       state.visits += carriedVisits
-      // Every hostname has had its honest figure, so the notes have done their job
-      await browser.storage.local.remove(QUICK_IMPORT_KEY)
+      // Each note went as its hostname got an honest figure. One still here is
+      // about a hostname whose visits could not be read this time, and the next
+      // pass needs it to correct the count.
+      await runVisitStep(async () => {
+        const notes = (await browser.storage.local.get(QUICK_IMPORT_KEY))[QUICK_IMPORT_KEY]
+        if (notes && !Object.keys(notes).length)
+          await browser.storage.local.remove(QUICK_IMPORT_KEY)
+      })
       return await finish('done')
     }
 

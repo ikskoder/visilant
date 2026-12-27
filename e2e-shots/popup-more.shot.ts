@@ -121,7 +121,7 @@ const CASES: Case[] = [
   // Hosting platforms
   // ==========================================
   { name: 'pp-tenant', title: 'Popup on a site hosted on a shared platform', note: 'alice.github.io is a site of its own: bob.github.io is not counted as a relative.', seed: { 'alice.github.io': FAMILIAR, 'docs.alice.github.io': { visits: 5 }, 'bob.github.io': { visits: 9 } }, url: 'https://docs.alice.github.io/' },
-  { name: 'pp-platform-root', title: 'Popup on the platform itself', note: 'github.io. Every tenant is listed as a relative here. Worth a look whether that reads right.', seed: { 'alice.github.io': FAMILIAR, 'docs.alice.github.io': { visits: 5 }, 'bob.github.io': { visits: 9 } }, url: 'https://github.io/' },
+  { name: 'pp-platform-root', title: 'Popup on the platform itself', note: 'github.io. The tenants are sites of their own: none is listed here and none is counted.', seed: { 'alice.github.io': FAMILIAR, 'docs.alice.github.io': { visits: 5 }, 'bob.github.io': { visits: 9 } }, url: 'https://github.io/' },
 
   // ==========================================
   // What the address gives away

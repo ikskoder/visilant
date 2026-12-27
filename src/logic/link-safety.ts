@@ -123,12 +123,17 @@ export function isMailtoHref(href: string): boolean {
  */
 const IGNORABLE = /[\u00AD\u061C\u180E\u200B-\u200F\u2028\u2029\u202A-\u202E\u2060\u2066-\u2069\uFEFF]/g
 
+/** Text without the characters that take up no space. */
+export function withoutIgnorable(text: string): string {
+  return text.replace(IGNORABLE, '')
+}
+
 /**
  * Extract a domain from text that looks like a URL.
  * Handles: "google.com", "https://google.com/path", "www.google.com"
  */
 export function extractDomainFromText(text: string): string | null {
-  const trimmed = text.replace(IGNORABLE, '').trim()
+  const trimmed = withoutIgnorable(text).trim()
   if (!trimmed || trimmed.length > 500)
     return null
 

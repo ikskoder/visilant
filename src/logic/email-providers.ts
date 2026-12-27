@@ -1,5 +1,5 @@
 import { fetchTextBounded, MAX_LIST_SOURCES } from './bounded-fetch'
-import { matchesDomainSet } from './domain-set'
+import { asciiHost, matchesDomainSet } from './domain-set'
 
 // Classification of email domains: well-known public providers (anyone can
 // register an address – domain reputation says nothing about the sender),
@@ -323,7 +323,7 @@ function rebuildSets() {
 }
 
 function normalizeDomains(domains: string[]): string[] {
-  return domains.map(d => d.trim().toLowerCase()).filter(d => d.length > 0)
+  return domains.map(asciiHost).filter(d => d.length > 0)
 }
 
 /** Load the user's own list of public providers. */
@@ -463,7 +463,7 @@ export function isJudgedByVisits(kind: EmailProviderKind): boolean {
  * exact one. Both are said in orange, so nothing is played down by it.
  */
 export function classifyEmailDomain(domain: string): EmailProviderKind {
-  const lower = domain.trim().toLowerCase()
+  const lower = asciiHost(domain)
   if (matchesDomainSet(lower, customDisposableSet))
     return 'disposable'
   if (matchesDomainSet(lower, customForwardingSet))

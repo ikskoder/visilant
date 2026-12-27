@@ -1,4 +1,5 @@
 import { getDomain, getPublicSuffix, parse } from 'tldts'
+import { asciiHost } from './domain-set'
 
 /**
  * Where one owner's site stops and the next one's begins.
@@ -51,17 +52,6 @@ export function siteDomain(hostname: string): string | null {
 }
 
 /**
- * The same, with the hostname itself as the answer when there is no site.
- *
- * What most callers want: an IP address or an intranet name is its own family
- * of one, and grouping it under an empty string would put every one of them in
- * the same bucket.
- */
-export function siteDomainOrSelf(hostname: string): string {
-  return siteDomain(hostname) || hostname
-}
-
-/**
  * The platform a tenant sits on, when the boundary came from a private suffix.
  *
  * `alice.github.io` gives `github.io`, `example.com` gives null. Null is the
@@ -85,14 +75,23 @@ export function isPlatformTenant(hostname: string): boolean {
 }
 
 /**
- * Does this hostname belong to that site?
+ * The site a hostname's records are gathered under, and the test for a record
+ * that belongs to it.
  *
  * The one place the "or a subdomain of it" test is written, so a scan over
  * stored records cannot quietly use a different rule from the one that decided
- * what the site was.
+ * what the site was. The name comes in the form the records are kept in.
+ *
+ * A name with no site, `github.io` on its own or an IP address, is a family of
+ * one. Everything under a platform's suffix belongs to somebody else, and adding
+ * it up showed the visits to every tenant as visits to the platform.
  */
-export function belongsToSite(hostname: string, site: string): boolean {
-  return hostname === site || hostname.endsWith(`.${site}`)
+export function siteFamily(hostname: string): { base: string, has: (key: string) => boolean } {
+  const name = visitKey(hostname)
+  const site = siteDomain(name)
+  if (site === null)
+    return { base: name, has: key => key === name }
+  return { base: site, has: key => key === site || key.endsWith(`.${site}`) }
 }
 
 /**
@@ -106,7 +105,11 @@ export function belongsToSite(hostname: string, site: string): boolean {
  *
  * Only the prefix goes, and only while what is left is still somebody's site:
  * `www.com` is a registered name of its own, and `www.co.uk` or `www.github.io`
- * would leave nothing but a suffix behind. A loop rather than one cut, so the
+ * would leave nothing but a suffix behind.
+ *
+ * Two more spellings of one name go as well: the dot at the very end, which
+ * names the same host in DNS, and letters outside ASCII, which the browser
+ * records in their `xn--` form. A loop rather than one cut, so the
  * answer is the same however many times it is asked – a key travels between
  * contexts and gets folded again on the way.
  *
@@ -115,7 +118,7 @@ export function belongsToSite(hostname: string, site: string): boolean {
  * the key instead.
  */
 export function visitKey(hostname: string): string {
-  let key = hostname.toLowerCase()
+  let key = asciiHost(hostname).replace(/\.+$/, '')
   while (key.startsWith('www.')) {
     const rest = key.slice(4)
     if (siteDomain(rest) === null)

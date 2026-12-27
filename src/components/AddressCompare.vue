@@ -2,7 +2,7 @@
 import { computed, ref, watch } from 'vue'
 import { useI18n } from '~/composables/useI18n'
 import { compareAddresses } from '~/logic/address-compare'
-import { extractEmailFromText } from '~/logic/email-safety'
+import { readOneEmail } from '~/logic/email-safety'
 
 /**
  * The checked address against one the user already trusts.
@@ -38,7 +38,7 @@ watch(() => props.resetKey ?? props.address, () => {
 })
 
 /** Pasted text is usually a whole `Name <address>`, or a line out of a client. */
-const known = computed(() => extractEmailFromText(pasted.value.trim()))
+const known = computed(() => readOneEmail(pasted.value))
 
 const comparison = computed(() => known.value ? compareAddresses(props.address, known.value) : null)
 

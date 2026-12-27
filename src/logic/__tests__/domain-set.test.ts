@@ -14,6 +14,11 @@ describe('matchesDomainSet', () => {
     expect(matchesDomainSet('a.b.c.example.co.uk', set)).toBe(true)
   })
 
+  it('matches a name written with its final dot', () => {
+    expect(matchesDomainSet('bit.ly.', set)).toBe(true)
+    expect(matchesDomainSet('custom.bit.ly.', set)).toBe(true)
+  })
+
   it('does not match a parent of an entry', () => {
     expect(matchesDomainSet('google.com', set)).toBe(false)
     expect(matchesDomainSet('ly', set)).toBe(false)

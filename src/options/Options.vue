@@ -6,6 +6,7 @@ import type { HistoryImportState, ImportHealth } from '~/logic/history-import'
 import type { InterceptSettings, Settings, SiteVisitData } from '~/logic/storage'
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useI18n } from '~/composables/useI18n'
+import { useModalDialog } from '~/composables/useModalDialog'
 import { useTheme } from '~/composables/useTheme'
 import { familiarSilencedHosts } from '~/logic/auto-unsilence'
 import { resolveBadgeContent } from '~/logic/badge'
@@ -16,6 +17,7 @@ import { languages } from '~/logic/languages'
 import { fetchRemoteMailSiteLists, STORAGE_KEY_CUSTOM_MAIL_SITES, STORAGE_KEY_REMOTE_MAIL_SITES, updateRemoteMailSites } from '~/logic/mail-sites'
 import { isolatePageZoom } from '~/logic/page-zoom'
 import { hasContextMenus, hasHistoryApi, isAndroidBrowser, supportsHover } from '~/logic/platform'
+import { shareList } from '~/logic/shared-list'
 import { fetchRemoteShortenerLists, STORAGE_KEY_REMOTE_SHORTENERS } from '~/logic/shortener-lists'
 import { defaultInterceptSettings, defaultSettings, editSettingsThroughBackground, MAX_RED_FLAG_THRESHOLD, normalizeLinkSafety, settings, settingsReady, settingsWriteError } from '~/logic/storage'
 import { storageErrorKind, storageErrorText } from '~/logic/storage-error'
@@ -369,6 +371,22 @@ function sectionIsDefault(id: string): boolean {
     && (SECTION_REMOTE[id] || []).every(cache => cache.info.value === null)
 }
 
+/** Counts the resets of each fetched list, so an answer on its way knows it is late. */
+const listRuns = new Map<string, number>()
+const listRun = (key: string) => listRuns.get(key) ?? 0
+
+/** Throw away what a list's source answered, an answer still on its way included. */
+async function dropRemoteList(cache: typeof SECTION_REMOTE[string][number]) {
+  listRuns.set(cache.key, listRun(cache.key) + 1)
+  await browser.storage.local.remove(cache.key)
+  // This page holds its own copy of some of these lists, and the other
+  // contexts are watching the same keys – so the removal above is what
+  // reaches them, and this is only about the page doing the removing.
+  cache.clear?.()
+  cache.info.value = null
+  cache.status.value = 'idle'
+}
+
 /** Put one section back to how it ships, and nothing outside it. */
 async function resetSection(id: string) {
   const patch: Record<string, unknown> = {}
@@ -380,15 +398,7 @@ async function resetSection(id: string) {
   for (const text of SECTION_TEXTS[id] || [])
     text.value = ''
 
-  for (const cache of SECTION_REMOTE[id] || []) {
-    await browser.storage.local.remove(cache.key)
-    // This page holds its own copy of some of these lists, and the other
-    // contexts are watching the same keys – so the removal above is what
-    // reaches them, and this is only about the page doing the removing.
-    cache.clear?.()
-    cache.info.value = null
-    cache.status.value = 'idle'
-  }
+  await Promise.all((SECTION_REMOTE[id] || []).map(dropRemoteList))
 }
 
 // Last import of any kind, including the automatic one at install
@@ -439,6 +449,43 @@ const lastImportLabel = computed(() => {
   return `${new Date(state.finishedAt).toLocaleDateString(languageTag.value)} · ${state.domains.toLocaleString(languageTag.value)}`
 })
 
+const asDomainLines = (raw: string) => raw.split(/\n/).map(d => d.trim().toLowerCase()).filter(Boolean)
+
+/** The last list that was not saved, shown in the same place as a setting that was not */
+const listWriteError = ref<unknown>(null)
+function listWritten(error: unknown) {
+  listWriteError.value = error
+}
+
+const sharedLists = [
+  shareList(customShortenersText, 'customShorteners', asDomainLines, listWritten),
+  shareList(customPublicProvidersText, STORAGE_KEY_CUSTOM_PUBLIC, asDomainLines, listWritten),
+  shareList(customDisposableText, STORAGE_KEY_CUSTOM_DISPOSABLE, asDomainLines, listWritten),
+  shareList(customForwardingText, STORAGE_KEY_CUSTOM_FORWARDING, asDomainLines, listWritten),
+  // Mapping lines are stored as typed, separator and all – the parser is the one
+  // place that decides what a line means
+  shareList(customMailSitesText, STORAGE_KEY_CUSTOM_MAIL_SITES, raw =>
+    raw.split(/\n/).map(line => line.trim()).filter(Boolean), listWritten),
+]
+
+function watchSharedLists(changes: Record<string, { newValue?: unknown }>, area: string) {
+  if (area !== 'local')
+    return
+  for (const list of sharedLists) {
+    if (list.key in changes)
+      list.changed(changes[list.key].newValue)
+  }
+}
+
+// A line typed just before the page is reloaded or closed is still waiting for
+// its write, and the timer goes with the page
+function flushSharedLists() {
+  for (const list of sharedLists)
+    list.flush()
+}
+window.addEventListener('pagehide', flushSharedLists)
+document.addEventListener('visibilitychange', flushSharedLists)
+
 onMounted(async () => {
   // Zoom set on this page belongs to this page. Extension pages share one
   // origin, so without this the popup inherits whatever is chosen here.
@@ -457,12 +504,10 @@ onMounted(async () => {
     STORAGE_KEY_CUSTOM_MAIL_SITES,
     STORAGE_KEY_REMOTE_MAIL_SITES,
   ])
-  const list = (stored.customShorteners as string[]) || []
-  customShortenersText.value = list.join('\n')
-  customPublicProvidersText.value = ((stored[STORAGE_KEY_CUSTOM_PUBLIC] as string[]) || []).join('\n')
-  customDisposableText.value = ((stored[STORAGE_KEY_CUSTOM_DISPOSABLE] as string[]) || []).join('\n')
-  customForwardingText.value = ((stored[STORAGE_KEY_CUSTOM_FORWARDING] as string[]) || []).join('\n')
-  customMailSitesText.value = ((stored[STORAGE_KEY_CUSTOM_MAIL_SITES] as string[]) || []).join('\n')
+  // Followed from the moment they are read, so no change falls in between
+  for (const list of sharedLists)
+    list.load(stored[list.key])
+  browser.storage.onChanged.addListener(watchSharedLists)
 
   // What a previous update fetched, so the page opens showing the current state
   for (const [key, info] of [
@@ -488,6 +533,10 @@ onMounted(async () => {
 })
 
 onUnmounted(() => {
+  window.removeEventListener('pagehide', flushSharedLists)
+  document.removeEventListener('visibilitychange', flushSharedLists)
+  flushSharedLists()
+  browser.storage.onChanged.removeListener(watchSharedLists)
   browser.storage.onChanged.removeListener(watchImportState)
   browser.storage.onChanged.removeListener(watchSilences)
   if (silencedReread !== null)
@@ -497,45 +546,6 @@ onUnmounted(() => {
     clock = null
   }
 })
-
-/**
- * How long a list waits after the last keystroke before it is stored.
- *
- * Every one of these writes goes out to every context: the service worker and
- * every open tab are watching the same keys, and each of them rebuilds the whole
- * runtime set from the new value. Typing a domain a character at a time made
- * that happen once per character.
- *
- * Short enough that pressing Update straight after typing still finds the list
- * stored, long enough that a word typed at speed is one write.
- */
-const LIST_WRITE_DELAY_MS = 400
-
-function watchList(text: Ref<string>, key: string, parse: (raw: string) => string[]) {
-  let timer: ReturnType<typeof setTimeout> | null = null
-
-  watch(text, (newVal) => {
-    if (timer !== null)
-      clearTimeout(timer)
-
-    timer = setTimeout(() => {
-      timer = null
-      void browser.storage.local.set({ [key]: parse(newVal) })
-    }, LIST_WRITE_DELAY_MS)
-  })
-}
-
-const asDomainLines = (raw: string) => raw.split(/\n/).map(d => d.trim().toLowerCase()).filter(Boolean)
-
-watchList(customShortenersText, 'customShorteners', asDomainLines)
-watchList(customPublicProvidersText, STORAGE_KEY_CUSTOM_PUBLIC, asDomainLines)
-watchList(customDisposableText, STORAGE_KEY_CUSTOM_DISPOSABLE, asDomainLines)
-watchList(customForwardingText, STORAGE_KEY_CUSTOM_FORWARDING, asDomainLines)
-
-// Mapping lines are stored as typed, separator and all – the parser is the one
-// place that decides what a line means
-watchList(customMailSitesText, STORAGE_KEY_CUSTOM_MAIL_SITES, raw =>
-  raw.split(/\n/).map(line => line.trim()).filter(Boolean))
 
 const publicListUrls = computed(() => parseListUrls(settings.value.publicEmailListUrl || ''))
 const disposableListUrls = computed(() => parseListUrls(settings.value.disposableEmailListUrl || ''))
@@ -550,6 +560,8 @@ const mailSiteListUrls = computed(() => parseListUrls(settings.value.mailSiteLis
  */
 async function updateRemoteList(options: {
   urls: string[]
+  /** The sources as they stand now, which may have changed while one was answering */
+  current: () => string[]
   status: Ref<UpdateStatus>
   info: Ref<RemoteListInfo | null>
   storageKey: string
@@ -557,11 +569,12 @@ async function updateRemoteList(options: {
   /** Applies the result to this page's own runtime sets, where it has them */
   apply?: (domains: string[]) => void
 }) {
-  const { urls, status, info, storageKey, fetchLists, apply } = options
+  const { urls, current, status, info, storageKey, fetchLists, apply } = options
   if (!urls.length || status.value === 'loading')
     return
 
   status.value = 'loading'
+  const run = listRun(storageKey)
 
   // Anything thrown past the fetcher's own handling – a storage quota, a source
   // that answered with a gigabyte – has to land on the button. Without this the
@@ -569,6 +582,15 @@ async function updateRemoteList(options: {
   // update left the section unable to try again until the page was reloaded.
   try {
     const { domains, ok, failed } = await fetchLists(urls)
+    // Reset while the source was answering: what came back is the list the
+    // user has just thrown away
+    if (run !== listRun(storageKey))
+      return
+    // Or the source was changed, here or in another settings tab
+    if (current().join('\n') !== urls.join('\n')) {
+      status.value = 'idle'
+      return
+    }
     if (!ok) {
       status.value = 'error'
       return
@@ -576,19 +598,24 @@ async function updateRemoteList(options: {
 
     const updatedAt = Date.now()
     await browser.storage.local.set({ [storageKey]: { domains, updatedAt, urls } })
+    // The removal was queued behind the write, so it has the last word there
+    if (run !== listRun(storageKey))
+      return
     apply?.(domains)
 
     info.value = { count: domains.length, updatedAt, sources: ok, failed }
     status.value = 'success'
   }
   catch {
-    status.value = 'error'
+    if (run === listRun(storageKey))
+      status.value = 'error'
   }
 }
 
 function updatePublicListNow() {
   return updateRemoteList({
     urls: publicListUrls.value,
+    current: () => publicListUrls.value,
     status: publicUpdateStatus,
     info: publicRemoteInfo,
     storageKey: STORAGE_KEY_REMOTE_PUBLIC,
@@ -600,6 +627,7 @@ function updatePublicListNow() {
 function updateDisposableListNow() {
   return updateRemoteList({
     urls: disposableListUrls.value,
+    current: () => disposableListUrls.value,
     status: disposableUpdateStatus,
     info: disposableRemoteInfo,
     storageKey: STORAGE_KEY_REMOTE_DISPOSABLE,
@@ -611,6 +639,7 @@ function updateDisposableListNow() {
 function updateMailSiteListNow() {
   return updateRemoteList({
     urls: mailSiteListUrls.value,
+    current: () => mailSiteListUrls.value,
     status: mailSiteUpdateStatus,
     info: mailSiteRemoteInfo,
     storageKey: STORAGE_KEY_REMOTE_MAIL_SITES,
@@ -624,6 +653,7 @@ function updateMailSiteListNow() {
 function updateShortenerListNow() {
   return updateRemoteList({
     urls: shortenerListUrls.value,
+    current: () => shortenerListUrls.value,
     status: shortenerUpdateStatus,
     info: shortenerRemoteInfo,
     storageKey: STORAGE_KEY_REMOTE_SHORTENERS,
@@ -668,7 +698,7 @@ const importHealth = computed<ImportHealth>(() => canImportHistory
 const importRunning = computed(() => importHealth.value === 'running')
 /** Why the last change was not saved, in the words that say what to do about it. */
 const saveErrorText = computed(() => {
-  const error = settingsWriteError.value
+  const error = settingsWriteError.value ?? listWriteError.value
   switch (storageErrorKind(error)) {
     case 'full':
       return translations.value.settingsNotSavedFull
@@ -851,7 +881,9 @@ function toggleCriterion(id: FamiliarityCriterionId) {
  * The checkbox is a small target on a wide card, and every miss used to do
  * nothing. Only the threshold field is left out, where a click is aiming at the
  * number – the checkbox itself takes no pointer events, so a click on it lands
- * here too and toggles once rather than twice.
+ * here too. A press of Space on the checkbox does raise a click of its own, and
+ * that one is stopped at the checkbox: it used to toggle here and once more in
+ * `change`, so the keyboard could not switch a check at all.
  */
 function onCriterionCardClick(id: FamiliarityCriterionId, event: MouseEvent) {
   if ((event.target as HTMLElement | null)?.closest('input[type="number"]'))
@@ -1152,10 +1184,34 @@ async function importHistory() {
   }
 }
 
+/**
+ * What the open question is about, taken when it was opened.
+ *
+ * The dialog used to read the tick boxes under it, which the keyboard could
+ * still reach: one press of Space there added every setting to what was about
+ * to be erased.
+ */
+const resetAsked = ref({ visits: false, settings: false })
+const resetDialog = ref<HTMLElement | null>(null)
+const resetCancel = ref<HTMLButtonElement | null>(null)
+
+function askReset() {
+  resetAsked.value = { ...resetSelections.value }
+  showResetConfirm.value = true
+}
+
+useModalDialog({
+  visible: () => showResetConfirm.value,
+  initialFocus: () => resetCancel.value,
+  container: () => resetDialog.value,
+  onEscape: () => showResetConfirm.value = false,
+})
+
 async function resetSelected() {
   showResetConfirm.value = false
+  const asked = resetAsked.value
 
-  if (resetSelections.value.visits) {
+  if (asked.visits) {
     // Asked of the background rather than done here. The records are only half
     // of it: a running import is still writing them, the lookalike index is a
     // copy of them held in memory, and every badge and open tab is showing a
@@ -1172,7 +1228,7 @@ async function resetSelected() {
     await readSilencedSites()
   }
 
-  if (resetSelections.value.settings) {
+  if (asked.settings) {
     // Deep-cloned, not spread. A shallow copy shares `familiarity` and
     // `linkSafety` with the shipped defaults, and the next nested `v-model` on
     // this page then edits the defaults themselves - so "is this section at its
@@ -1189,14 +1245,7 @@ async function resetSelected() {
         text.value = ''
     }
 
-    for (const caches of Object.values(SECTION_REMOTE)) {
-      for (const cache of caches) {
-        await browser.storage.local.remove(cache.key)
-        cache.clear?.()
-        cache.info.value = null
-        cache.status.value = 'idle'
-      }
-    }
+    await Promise.all(Object.values(SECTION_REMOTE).flat().map(dropRemoteList))
   }
 
   // Reset selections
@@ -1298,7 +1347,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
     <div v-else>
       <!-- A setting that looks changed but was never stored is the one failure
            this page must not keep to the console -->
-      <VzNotice v-if="settingsWriteError" tone="danger" boxed class="max-w-md mx-auto mb-6" data-save-error>
+      <VzNotice v-if="settingsWriteError || listWriteError" tone="danger" boxed class="max-w-md mx-auto mb-6" data-save-error>
         {{ saveErrorText }}
       </VzNotice>
 
@@ -1494,6 +1543,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
                   :disabled="row.criterion.enabled && familiarityEnabledCount <= 1"
                   :aria-label="row.title"
                   :title="row.criterion.enabled && familiarityEnabledCount <= 1 ? translations.familiarityKeepOne : undefined"
+                  @click.stop
                   @change="toggleCriterion(row.id)"
                 >
                 <div class="flex-1 min-w-0">
@@ -2570,7 +2620,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
               <button
                 class="vz-btn vz-btn--destroy w-full mt-4"
                 :disabled="isImporting || !Object.values(resetSelections).some(Boolean)"
-                @click="showResetConfirm = true"
+                @click="askReset"
               >
                 {{ translations.resetSelectedData }}
               </button>
@@ -2603,7 +2653,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
   <!-- Reset Confirmation Dialog. Cancelling is the plain button, erasing is the
        one solid red button on the page: it destroys the user's own data -->
   <div v-if="showResetConfirm" class="fixed inset-0 vz-scrim flex items-center justify-center p-4 z-50">
-    <div class="vz-overlay vz-dialog" role="dialog" aria-modal="true" :aria-label="translations.confirmReset">
+    <div ref="resetDialog" class="vz-overlay vz-dialog" role="dialog" aria-modal="true" :aria-label="translations.confirmReset">
       <div class="vz-dialog__head">
         <VzIcon name="alert" large class="tone-danger" />
         <h3 class="vz-title">
@@ -2613,10 +2663,10 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
       <div class="grid gap-2 vz-body">
         <p>{{ translations.confirmResetMessage }}</p>
         <ul class="list-disc ps-5">
-          <li v-if="resetSelections.visits">
+          <li v-if="resetAsked.visits">
             {{ translations.visitsInfo }}
           </li>
-          <li v-if="resetSelections.settings">
+          <li v-if="resetAsked.settings">
             {{ translations.allSettings }}
           </li>
         </ul>
@@ -2625,7 +2675,7 @@ watch(settings, (_newVal, _oldVal) => { }, { deep: true })
         </p>
       </div>
       <div class="vz-dialog__actions">
-        <button class="vz-btn" data-action="cancel" @click="showResetConfirm = false">
+        <button ref="resetCancel" class="vz-btn" data-action="cancel" @click="showResetConfirm = false">
           {{ translations.cancel }}
         </button>
         <button class="vz-btn vz-btn--destroy" data-action="reset" @click="resetSelected">

@@ -7,7 +7,7 @@ import { applySilence, canAutoLift, familiarSilencedHosts, liftSilence, recordSt
 import { ACTION_ICONS, BADGE_COLORS, badgeText, toolbarLook } from '~/logic/badge'
 import { fetchBlobBounded } from '~/logic/bounded-fetch'
 import { putCheckHandoff } from '~/logic/check-handoff'
-import { addressShape, belongsToSite, hasKnownSuffix, hostingPlatform, siteDomain, siteDomainOrSelf, visitKey } from '~/logic/domain-boundary'
+import { addressShape, hasKnownSuffix, hostingPlatform, siteDomain, siteFamily, visitKey } from '~/logic/domain-boundary'
 import { buildFamiliarIndex, findLookalikes } from '~/logic/domain-similarity'
 import { getProviderReferenceDomains, withoutServiceNameMatches } from '~/logic/email-providers'
 import { analyzeEmailAddress } from '~/logic/email-safety'
@@ -22,10 +22,10 @@ import { decodeQrFromImageBitmapSource } from '~/logic/qr'
 import { settings as appSettings, normalizeLinkSafety, parseStoredSettings, settingsReady } from '~/logic/storage'
 import { clearAllTamperAlarms, clearTamperAlarm, hasTamperAlarm, raiseTamperAlarm } from '~/logic/tamper-alarms'
 import { addCustomShortener, clearCachedResolvedUrl, getCachedResolvedUrl, loadShortenersFromStorage, resolveUrlChain, setCachedResolvedUrl } from '~/logic/url-shorteners'
+import { foldVisitKeys } from '~/logic/visit-key-fold'
 import { visitKeysToRemove } from '~/logic/visit-reset'
 import { applyReport, isTrackableHostname } from '~/logic/visit-stats'
 import { removeVisitRecords, runVisitStep, updateVisitRecord, updateVisitRecords, visitGeneration } from '~/logic/visit-store'
-import { foldWwwRecords } from '~/logic/www-fold'
 
 // Load user-defined and remotely fetched shortener domains on service worker start
 loadShortenersFromStorage()
@@ -61,19 +61,22 @@ function backgroundReady(): Promise<void> {
 void backgroundReady().catch(error => console.error('Visilant: the settings could not be read', error))
 
 /**
- * The one-off move of `www.X` records into `X`, settled.
+ * The one-off move of `www.X` and `X.` records into `X`, settled.
  *
  * Queued here, at load and before any other code of this worker gets to write,
- * so it is first in the line every visit write stands in – see foldWwwRecords.
+ * so it is first in the line every visit write stands in – see foldVisitKeys.
  * The reads that do not stand in that line wait for this instead: until the
  * records have moved, a site somebody uses every day reads as never visited.
  *
  * A failure is reported and let through rather than kept: the flag stays unset,
  * so the next start tries again, and a worker that never answers is worse than
- * one that answers from the records as they are.
+ * one that answers from the records as they are. An import is the one thing that
+ * does not go ahead: it writes the whole history under the new names, and a merge
+ * after that would add the same visits a second time. So each one runs the merge
+ * again first, which is a single read where it is already done.
  */
-const visitKeysFolded: Promise<boolean> = foldWwwRecords().catch((error) => {
-  console.error('Visilant: the www records could not be merged', error)
+const visitKeysFolded: Promise<boolean> = foldVisitKeys().catch((error) => {
+  console.error('Visilant: the visit records could not be merged', error)
   // It may have got as far as rewriting the records before it failed, and a tab
   // redrawn for nothing costs less than one left on a verdict that moved
   return true
@@ -394,6 +397,7 @@ async function runAutoHistoryImportUnlocked(attempts = 0, existingRunId?: string
     runId,
     stage: 'quick-running',
     nextStage: 'full-pending',
+    prepare: foldVisitKeys,
   })
   if (quick.status !== 'done')
     return
@@ -514,6 +518,7 @@ async function runManualHistoryImport() {
       runId,
       stage: 'quick-running',
       nextStage: 'full-pending',
+      prepare: foldVisitKeys,
     })
 
     // Somebody else's run holds the key and this one never started
@@ -569,6 +574,16 @@ async function resumeInterruptedImport(): Promise<void> {
 
 /** The resume itself. Only ever called with the import lock already held. */
 async function resumeInterruptedImportUnlocked(): Promise<void> {
+  // Before the state is read, since the merge may reset its cursor. Left for the
+  // next start where it fails: published as failed, the pass would not be resumed
+  try {
+    await foldVisitKeys()
+  }
+  catch (error) {
+    console.error('Visilant: the import waits, the visit records could not be merged', error)
+    return
+  }
+
   const state = await readHistoryImportState()
   if (!state)
     return
@@ -802,12 +817,12 @@ async function handleRecordVisit(data: any, ctx?: MessageContext) {
 // the same aggregation the popup dashboard shows
 async function getDomainFamilyLogic(hostname: string) {
   await visitKeysFolded
-  const base = siteDomainOrSelf(hostname)
+  const { base, has } = siteFamily(hostname)
   const allData = await browser.storage.local.get(null)
   const entries: { hostname: string, count: number, activeDays?: number, firstSeen?: number }[] = []
   const records: SiteVisitData[] = []
   for (const key of Object.keys(allData)) {
-    if (!belongsToSite(key, base))
+    if (!has(key))
       continue
     const record = allData[key] as SiteVisitData | undefined
     if (typeof record?.count === 'number') {
@@ -1010,10 +1025,11 @@ function dueForFamilyCheck(registrable: string, now: number): boolean {
 /** Everything stored under one site, added up the way a verdict is taken. */
 async function familyStatsFor(site: string): Promise<FamiliarityStats> {
   const all = await browser.storage.local.get(null)
+  const { has } = siteFamily(site)
   const records: SiteVisitData[] = []
   for (const key of Object.keys(all)) {
     const record = all[key] as SiteVisitData | undefined
-    if (typeof record?.count === 'number' && belongsToSite(key, site))
+    if (typeof record?.count === 'number' && has(key))
       records.push(record)
   }
   return aggregateFamiliarityStats(records)

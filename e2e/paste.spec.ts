@@ -23,6 +23,7 @@ const SITE_HTML = blankPage('paste poc', `
   <div style="height:300px"></div>
   <input id="victim" type="text" style="width:320px">
   <input id="locked" type="text" readonly style="width:320px">
+  <textarea id="locked-area" readonly></textarea>
 `)
 
 /** Pre-seed the visit record so the site arrives already marked as ignored. */
@@ -132,9 +133,10 @@ test('a paste into a read-only field is not held', async ({ context }) => {
   // interrupt
   await patchSettings(context, { blockPasteOnUnfamiliar: true })
   const page = await openSite(context)
-  await pasteInto(page, '#locked')
-
-  expect(await overlayShowing(page)).toBe(false)
+  for (const field of ['#locked', '#locked-area']) {
+    await pasteInto(page, field)
+    expect(await overlayShowing(page)).toBe(false)
+  }
 })
 
 test('a paste on a site the user has ignored is not held', async ({ context }) => {

@@ -1,6 +1,6 @@
 import type { Page } from '@playwright/test'
 import { expect, test } from './fixtures'
-import { allText, blankPage, clickInDialog, inWorker, patchSettings, serveSite } from './helpers'
+import { allText, blankPage, clickInDialog, inWorker, patchSettings, seedVisits, serveSite } from './helpers'
 
 // Evaluated inside the extension's service worker
 declare const chrome: any
@@ -237,4 +237,31 @@ test('a long address in the dialog raises no error on the page', async ({ page, 
   await page.setViewportSize({ width: 1100, height: 800 })
   await page.waitForTimeout(500)
   expect(await page.evaluate(() => (window as any).__errors)).toEqual([])
+})
+
+/** A message the background sends to the page after a menu item, by its type. */
+async function send(context: any, type: string, data: Record<string, unknown>) {
+  await inWorker(context, async ({ host, message }: any) => {
+    const [tab] = await chrome.tabs.query({ url: `*://${host}/*` })
+    await chrome.tabs.sendMessage(tab.id, message, { frameId: 0 }).catch(() => {})
+  }, { host: SITE_HOST, message: { type, data } })
+}
+
+test('a QR code with a mail link shows everybody it writes to', async ({ page, context }) => {
+  await open(page)
+  await send(context, 'show-qr-result', { payload: 'mailto:anna@garden.test?cc=oleg@office.test&bcc=ivan@studio.test' })
+  await expect.poll(() => allText(page), { timeout: 15000, intervals: [300] }).toContain('garden')
+  const text = await allText(page)
+  expect(text).toContain('office')
+  expect(text).toContain('studio')
+})
+
+test('a selected link is checked as the link, not as the address inside it', async ({ page, context }) => {
+  await seedVisits(context, 'garden.test', 28, { activeDays: 20 })
+  await open(page)
+  await send(context, 'check-selection', { selectionText: 'https://shop.example.org/contact?email=anna@garden.test' })
+  await expect.poll(() => allText(page), { timeout: 15000, intervals: [300] }).toContain('shop')
+  const text = await allText(page)
+  expect(text).not.toContain('garden')
+  expect(text).not.toContain('Familiar site')
 })

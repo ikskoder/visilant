@@ -38,7 +38,9 @@ describe('extractCheckTarget', () => {
       .toEqual({ kind: 'url', value: 'https://evil.example/login' })
   })
 
-  it('prefers email over URL when both present', () => {
+  it('takes whichever stands first, an email or a link', () => {
+    expect(extractCheckTarget('https://c.com or a@b.com'))
+      .toEqual({ kind: 'url', value: 'https://c.com' })
     expect(extractCheckTarget('a@b.com and https://c.com'))
       .toEqual({ kind: 'email', value: 'a@b.com' })
   })
@@ -60,6 +62,72 @@ describe('extractCheckTarget', () => {
     expect(extractCheckTarget('just some words')).toBeNull()
     expect(extractCheckTarget('')).toBeNull()
     expect(extractCheckTarget('   ')).toBeNull()
+  })
+})
+
+describe('an @ that is not a mailbox', () => {
+  it.each([
+    'https://evil.test/login?email=anna@known.test',
+    'https://evil.test/anna@known.test',
+    'https://known.test@evil.test/',
+  ])('reads %s as the link it is', (link) => {
+    expect(extractCheckTarget(link)).toEqual({ kind: 'url', value: link })
+    expect(extractCheckTarget(`Open (${link}), now`)).toEqual({ kind: 'url', value: link })
+    expect(classifyQrPayload(link)).toEqual({ kind: 'url', value: link })
+  })
+
+  it('reads the same link without its scheme', () => {
+    const link = { kind: 'url', value: 'https://evil.test/login?email=anna@known.test' }
+    expect(extractCheckTarget('evil.test/login?email=anna@known.test')).toEqual(link)
+    expect(classifyQrPayload('evil.test/login?email=anna@known.test')).toEqual(link)
+    expect(extractCheckTarget('go to evil.test/login?email=anna@known.test now')).toEqual(link)
+  })
+})
+
+describe('a text of several words', () => {
+  it('gives the first link through both doors, never one glued from the whole text', () => {
+    for (const text of ['https://c.test or a@b.test', 'https://c.test and write to <a@b.test>'])
+      expect([extractCheckTarget(text), classifyQrPayload(text)]).toEqual([{ kind: 'url', value: 'https://c.test' }, { kind: 'url', value: 'https://c.test' }])
+  })
+})
+
+describe('an @ in a link to a host with no ending', () => {
+  it('is no mailbox', () => {
+    expect(extractCheckTarget('(evil.test/login?email=anna@known.test)')).toEqual({ kind: 'url', value: 'https://evil.test/login?email=anna@known.test' })
+    expect(extractCheckTarget('127.0.0.1/login?email=anna@known.test')).toEqual({ kind: 'url', value: 'https://127.0.0.1/login?email=anna@known.test' })
+    expect(extractCheckTarget('localhost/login?email=anna@known.test')).toBeNull()
+  })
+})
+
+describe('an address typed without its scheme', () => {
+  it('keeps the path, the query, the port and the www', () => {
+    expect(classifyQrPayload('go.test/abc?lang=ru').value).toBe('https://go.test/abc?lang=ru')
+    expect(classifyQrPayload('go.test:8443/abc').value).toBe('https://go.test:8443/abc')
+    expect(classifyQrPayload('www.github.io').value).toBe('https://www.github.io')
+    expect(classifyQrPayload('почта.рф/вход').value).toBe('https://почта.рф/вход')
+  })
+})
+
+describe('an email address read whole', () => {
+  it('keeps an apostrophe in the name and drops quotation marks around it', () => {
+    expect(extractCheckTarget('o\'user@shop.test')).toEqual({ kind: 'email', value: 'o\'user@shop.test' })
+    expect(extractCheckTarget('\'user@shop.test\'')).toEqual({ kind: 'email', value: 'user@shop.test' })
+  })
+
+  it('checks nothing rather than a part of what was typed', () => {
+    expect(extractCheckTarget('user@shop.test\'x')).toBeNull()
+    expect(extractCheckTarget('user@shop.test@other.test')).toBeNull()
+    expect(extractCheckTarget('o\'\'user@shop.test')?.value).toBe('o\'\'user@shop.test')
+  })
+
+  it('takes the address in the brackets over the one in the name', () => {
+    expect(extractCheckTarget('support@known.test <ceo@evil.test>')).toEqual({ kind: 'email', value: 'ceo@evil.test' })
+    expect(extractCheckTarget('support@known.test<ceo@evil.test>')).toEqual({ kind: 'email', value: 'ceo@evil.test' })
+    expect(extractCheckTarget('<ceo@evil.test>')).toEqual({ kind: 'email', value: 'ceo@evil.test' })
+  })
+
+  it('finds a recipient named in the query alone', () => {
+    expect(classifyPayload('mailto:?to=a@b.com')).toEqual({ kind: 'email', value: 'a@b.com' })
   })
 })
 

@@ -92,6 +92,13 @@ test('check page, larger text', async ({ context, extensionId, shot }) => {
   await shot(page, { name: 'check-empty-large', title: 'Check page at 140% text, nothing typed', note: 'The hint in the field stays on one line and ends in an ellipsis, it never wraps under the field\'s foot.', covers: [CHECK] }, { fullPage: true })
 })
 
+test('check page, short links not followed', async ({ context, extensionId, shot }) => {
+  await patchSettings(context, { linkSafety: { shortUrlMode: 'off' } })
+  const page = await openPage(context, extensionId, 'check=1')
+  await check(page, 'https://bit.ly/3xYz9Q', 'bit.ly')
+  await shot(page, { name: 'check-shortener-off', title: 'Check page: a short link, with short links not followed', note: 'No button to find where it leads.', covers: [CHECK] }, { fullPage: true })
+})
+
 const CHECKS: { name: string, title: string, input: string, card?: string, then?: (page: Page) => Promise<void> }[] = [
   { name: 'check-url', title: 'Check page: a link on a familiar family', input: 'https://checkout.paypal.test/pay?id=1', card: 'checkout.paypal.test' },
   { name: 'check-unknown', title: 'Check page: a domain never visited', input: 'totally-new-site.test', card: 'totally-new-site.test' },

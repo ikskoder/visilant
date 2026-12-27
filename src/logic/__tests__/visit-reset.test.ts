@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { FAMILIAR_INDEX_KEY } from '../familiar-index'
 import { HISTORY_AUTO_IMPORT_KEY, HISTORY_IMPORT_STATE_KEY } from '../history-import'
+import { VISIT_KEY_FOLD_KEY } from '../visit-key-fold'
 import { planSilenceChanges, silencedHosts, visitKeysToRemove } from '../visit-reset'
-import { WWW_FOLD_KEY } from '../www-fold'
 
 function visit(count: number) {
   return { count, lastSeen: 1_700_000_000_000, ignored: false }
@@ -34,8 +34,8 @@ describe('visitKeysToRemove', () => {
   // Wiped, the next start would fold again, and there is nothing left to fold –
   // but a half-way mark read as unfinished would delete nothing and cost a scan
   it('keeps the www fold flag, done or half-way', () => {
-    expect(visitKeysToRemove({ [WWW_FOLD_KEY]: true })).toEqual([])
-    expect(visitKeysToRemove({ [WWW_FOLD_KEY]: 'merged' })).toEqual([])
+    expect(visitKeysToRemove({ [VISIT_KEY_FOLD_KEY]: true })).toEqual([])
+    expect(visitKeysToRemove({ [VISIT_KEY_FOLD_KEY]: 'merged' })).toEqual([])
   })
 
   it('keeps every list the user typed or fetched', () => {

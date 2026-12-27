@@ -110,8 +110,10 @@ export function isEditableTarget(target: EventTarget | null): boolean {
     return false
 
   const tag = element.tagName
-  if (tag === 'TEXTAREA')
-    return true
+  if (tag === 'TEXTAREA') {
+    const area = element as HTMLTextAreaElement
+    return !area.readOnly && !area.disabled
+  }
   if (tag === 'INPUT') {
     const input = element as HTMLInputElement
     // Buttons, checkboxes and the like report a value but take no typed text

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { describeImportHealth, hasVisitRecords, hostnameFromHistoryUrl, importedCount, isHeldByAnother, mapWithConcurrency, mergeImportedStats, newImportRunId, shouldAutoImport } from '../history-import'
+import { describeImportHealth, hasVisitRecords, hostnameFromHistoryUrl, importedCount, isHeldByAnother, mapWithConcurrency, mergeImportedStats, newImportRunId, quickImportNote, shouldAutoImport } from '../history-import'
 
 function at(year: number, month: number, day: number, hour = 12) {
   return new Date(year, month - 1, day, hour).getTime()
@@ -65,6 +65,27 @@ describe('importedCount', () => {
     const once = importedCount(50, 60, [50, 10])
     expect(once).toBe(60)
     expect(importedCount(once, 60, [50, 10])).toBe(60)
+  })
+})
+
+describe('quickImportNote', () => {
+  it('keeps a second quick pass from passing its reloads off as visits', () => {
+    const first = quickImportNote(0, 10)
+    expect(first).toEqual([0, 10])
+    const second = quickImportNote(10, 30, first)
+    expect(importedCount(30, 3, second)).toBe(3)
+  })
+
+  it('keeps the visits counted live between the passes and after them', () => {
+    const second = quickImportNote(12, 30, quickImportNote(5, 10))
+    // 5 before and 2 between, then 1 after
+    expect(importedCount(31, 3, second)).toBe(8)
+  })
+
+  // History cleared between the two: the record stays above what the pass found
+  it('takes nothing for live when the second pass finds less than the first', () => {
+    const second = quickImportNote(10, 4, quickImportNote(0, 10))
+    expect(importedCount(10, 3, second)).toBe(3)
   })
 })
 

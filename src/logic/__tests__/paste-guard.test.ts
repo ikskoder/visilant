@@ -194,9 +194,11 @@ describe('isPasteSink', () => {
 
   // The read-only field is still not a sink, which is the case this must not undo
   it('leaves a read-only field alone', () => {
-    const input = document.createElement('input')
-    input.readOnly = true
-    expect(isPasteSink(pasteOn(input))).toBe(false)
+    for (const tag of ['input', 'textarea'] as const) {
+      const field = document.createElement(tag)
+      field.readOnly = true
+      expect(isPasteSink(pasteOn(field))).toBe(false)
+    }
   })
 
   it('still finds a real field the ordinary way', () => {

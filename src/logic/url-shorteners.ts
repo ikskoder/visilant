@@ -1,5 +1,5 @@
 import { readTextBounded } from './bounded-fetch'
-import { matchesDomainSet } from './domain-set'
+import { asciiHost, matchesDomainSet } from './domain-set'
 import { parseShortenerDomains, STORAGE_KEY_REMOTE_SHORTENERS } from './shortener-lists'
 import { classifyHost } from './visit-stats'
 
@@ -2630,7 +2630,8 @@ export function addCustomShortener(domain: string): void {
  * Load user-defined shortener domains (called on startup from storage).
  */
 export function loadCustomShorteners(domains: string[]): void {
-  customDomains = domains.map(d => d.trim().toLowerCase()).filter(d => d.length > 0)
+  // A link carries its host in this form, whatever letters the list was typed in
+  customDomains = domains.map(asciiHost).filter(d => d.length > 0)
   rebuildSet()
 }
 

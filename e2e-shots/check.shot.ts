@@ -62,7 +62,7 @@ const CASES: Case[] = [
   {
     name: 'ck-stale-card',
     title: 'Check page: nothing to check, after a real check',
-    note: 'paypal.test checked first, then plain words. The "nothing to check" line appears above the old card, which stays. Worth deciding whether it should.',
+    note: 'paypal.test checked first, then plain words. The old card goes away and the "nothing to check" line stands alone.',
     seed: FAMILY,
     input: 'paypal.test',
     card: 'paypal.test',

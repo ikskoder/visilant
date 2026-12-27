@@ -1200,7 +1200,7 @@ async function showEmailTooltip(anchor: LinkElement) {
   linkTooltipVisible.value = true
 }
 
-async function showEmailTooltipByAddress(addrOrMailto: string, asGiven = addrOrMailto) {
+async function showEmailTooltipByAddress(addrOrMailto: string) {
   const request = ++tooltipRequest
   const data = await buildEmailTooltipData(addrOrMailto, null, syntheticAnchorRect())
   if (request !== tooltipRequest)
@@ -1208,10 +1208,8 @@ async function showEmailTooltipByAddress(addrOrMailto: string, asGiven = addrOrM
   // A mail link with no address that reads as one, `mailto:?subject=Hi` or
   // `mailto:support`. Somebody asked, so they are shown what the link holds:
   // this used to end here with nothing on screen at all
-  // `asGiven` is the link whole: a QR code's mail link reaches here cut down
-  // to its address, which for a link with none is nothing to show
   if (!data) {
-    showRawPayloadTooltip(asGiven, 'text', true)
+    showRawPayloadTooltip(addrOrMailto, 'text', true)
     return
   }
   linkTooltipData.value = { ...data, asked: true }
@@ -3109,6 +3107,11 @@ browser.runtime.onMessage.addListener(((message: any, _sender: any, sendResponse
     // Prefer the live page selection: immune to selectionText truncation
     const text = window.getSelection()?.toString() || message.data?.selectionText || ''
     ensureTooltipUiMounted().then(() => {
+      // The panel is about one address, and a mail link may name several
+      if (/^mailto:\S+$/i.test(text.trim())) {
+        showEmailTooltipByAddress(text.trim())
+        return
+      }
       const target = extractCheckTarget(text)
       if (target)
         showCheckPanelForTarget(target)
@@ -3139,7 +3142,9 @@ browser.runtime.onMessage.addListener(((message: any, _sender: any, sendResponse
       if (kind === 'url')
         showLinkTooltipByUrl(value, { force: true })
       else if (kind === 'email')
-        showEmailTooltipByAddress(value, payload)
+        // A mail link whole: cut down to its first address, it left everybody
+        // in Cc and Bcc out of the answer
+        showEmailTooltipByAddress(/^mailto:/i.test(payload.trim()) ? payload.trim() : value)
       else
         showRawPayloadTooltip(payload, kind)
     })
